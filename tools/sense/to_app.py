@@ -17,7 +17,7 @@ for l in (R / 'data/sense/course.txt').read_text(encoding='utf-8').splitlines():
     if k.startswith('@'):
         t, note = rest.split('|')
         levels.append({'id': k[1:], 'title': t, 'lessons': [
-            {'id': f'{k[1:]}-talk', 'title': f'{t} — 외울 대화', 'kind': 'memorize', 'written_by': 'Claude 밑글 · Gemini 검수', 'video': '', 'note': note, 'sentences': [], 'footnotes': []},
+            {'id': f'{k[1:]}-talk', 'title': f'{t} — 외울 대화', 'kind': 'memorize', 'written_by': 'x', 'video': '', 'note': note, 'sentences': [], 'footnotes': []},
             {'id': f'{k[1:]}-ref', 'kind': 'ref', 'title': '', 'points': []}]})
     elif k == 'S':
         who, body = rest.split('|', 1)
