@@ -79,6 +79,14 @@ gan'on:ganoon ganu'n:ganoon iyun:iyon yong:iyon yang:iyan kana:ka mayro'n:mayroo
 """.split()))
 # 낱말이 아닌 찌꺼기(낱글자·접사 조각) — lemma 를 비워 뒤 단계에서 뺀다
 DROP = set("g m s n b t k p d l de mag nag mang la lala th".split())
+# 12-08 Gemini 낱말 뜻 검수에서 나온 묶기 지적 — 철자 변이·이음말 붙은 꼴·접사 붙은 꼴을 본디 낱말로, 뜻이 다른 것은 가른다.
+FIX.update(dict(x.split(':') for x in """
+pwede:puwede sa'yo:iyo maraming:marami 'ko:ko e:eh gano'n:ganoon ganun:ganoon ganon:ganoon pasensya:pasensiya humingi:hingi maghintay:hintay sa'kin:akin
+buong:buo tanging:tangi protektahan:protekta pangunahing:pangunahin palitan:palit bitawan:bitaw lagyan:lagay palakpakan:palakpak suriin:suri iba't:iba
+maari:maaari ganiyan:ganyan pagkatao:tao katao:tao pakawalan:pakawalan kawalan:wala ipinagmamalaki:ipagmalaki aminin:aminin umamin:aminin
+nangyari:mangyari nangyayari:mangyari mangyayari:mangyari mangyari:mangyari pangyayari:mangyari mangyaring:mangyari magulang:magulang kaharian:kaharian
+""".split()))
+DROP.add('uh')
 PRE = ['nakakapag', 'makakapag', 'nakapag', 'makapag', 'nakaka', 'makaka', 'nagpapa', 'magpapa', 'nagpa', 'magpa', 'ipinag', 'ipina', 'pinaka', 'napaka',
        'pinag', 'pagka', 'naka', 'maka', 'pina', 'nag', 'mag', 'pag', 'ipa', 'nang', 'mang', 'pang', 'nam', 'mam', 'pam', 'nan', 'man', 'pan', 'na', 'ma', 'ka', 'pa', 'i']
 V = 'aeiou'

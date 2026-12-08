@@ -148,17 +148,17 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 147,mundo,3215,61.55,0.05,0.0,,mundo,keep
 148,lalaki,3211,61.62,0.02,0.0,,lalaki,keep
 149,pala,3180,61.69,0.0,0.0,,pala,keep
-150,nangyari,3163,61.76,0.0,0.0,,yari,fix
+150,nangyari,3163,61.76,0.0,0.0,,mangyari,fix
 151,puwede,3129,61.83,0.01,0.0,,puwede,
 152,aking,3031,61.89,0.01,0.0,,akin,linker
 153,magiging,3022,61.96,0.01,0.0,,maging,fix
 154,mukhang,3021,62.02,0.02,0.0,,mukha,linker
 155,hanggang,3014,62.09,0.01,0.0,,hanggang,keep
 156,pag,2997,62.15,0.04,0.0,,kapag,fix
-157,buong,2954,62.22,0.01,0.0,,buong,
+157,buong,2954,62.22,0.01,0.0,,buo,fix
 158,mahal,2939,62.28,0.09,0.0,,mahal,keep
-159,pwede,2921,62.35,0.02,0.0,,pwede,
-160,sa'yo,2916,62.41,0.0,0.0,,sa'yo,
+159,pwede,2921,62.35,0.02,0.0,,puwede,fix
+160,sa'yo,2916,62.41,0.0,0.0,,iyo,fix
 161,pagkatapos,2860,62.47,0.01,0.0,,tapos,pagka-
 162,kapatid,2824,62.53,0.01,0.0,,kapatid,keep
 163,ulit,2805,62.59,0.0,0.0,,ulit,keep
@@ -169,7 +169,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 168,mama,2771,62.89,0.47,0.0,,mama,keep
 169,nating,2769,62.95,0.0,0.0,,natin,linker
 170,man,2765,63.01,0.05,0.03,,man,keep
-171,maraming,2685,63.07,0.01,0.0,,maraming,keep
+171,maraming,2685,63.07,0.01,0.0,,marami,fix
 172,pang,2684,63.13,0.01,0.0,,pa,fix
 173,sasabihin,2682,63.19,0.01,0.0,,sabi,fix
 174,bilang,2676,63.24,0.01,0.0,,bilang,
@@ -189,7 +189,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 188,pangalan,2451,64.02,0.01,0.0,,pangalan,keep
 189,'yung,2441,64.07,0.0,0.0,,iyon,fix
 190,unang,2438,64.12,0.04,0.0,,una,linker
-191,'ko,2418,64.18,0.0,0.0,,'ko,
+191,'ko,2418,64.18,0.0,0.0,,ko,fix
 192,eh,2400,64.23,0.01,0.0,,eh,
 193,yung,2395,64.28,0.01,0.0,,iyon,fix
 194,kaniya,2384,64.33,0.01,0.0,,kanya,fix
@@ -203,7 +203,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 202,kilala,2350,64.74,0.02,0.0,,kilala,
 203,problema,2342,64.79,0.0,0.0,,problema,
 204,anong,2334,64.84,0.03,0.0,,ano,fix
-205,e,2328,64.89,0.68,0.06,,e,
+205,e,2328,64.89,0.68,0.06,,eh,fix
 206,okay,2319,64.94,0.05,0.0,,okay,
 207,malaman,2312,64.99,0.0,0.0,,alam,fix
 208,gaya,2294,65.04,0.01,0.0,,gaya,
@@ -245,13 +245,13 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 244,diyan,1841,66.63,0.01,0.0,,diyan,
 245,ganoon,1824,66.67,0.0,0.0,,ganoon,keep
 246,huling,1815,66.71,0.04,0.0,,huli,linker
-247,gano'n,1814,66.75,0.0,0.0,,gano'n,keep
+247,gano'n,1814,66.75,0.0,0.0,,ganoon,fix
 248,ha,1802,66.79,0.02,0.0,,ha,
 249,english,1796,66.83,0.99,0.05,,english,
 250,amin,1794,66.87,0.01,0.0,,amin,
 251,kaso,1791,66.91,0.01,0.0,,kaso,
 252,sakit,1787,66.94,0.02,0.0,,sakit,
-253,pwedeng,1786,66.98,0.01,0.0,,pwede,linker
+253,pwedeng,1786,66.98,0.01,0.0,,puwede,linker+fix
 254,no'ng,1766,67.02,0.01,0.0,,noong,fix
 255,dahilan,1762,67.06,0.01,0.0,,dahilan,keep
 256,ama,1754,67.1,0.1,0.0,,ama,keep
@@ -276,7 +276,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 275,atin,1599,67.79,0.0,0.0,,atin,
 276,labas,1597,67.82,0.01,0.0,,labas,
 277,bawat,1596,67.86,0.01,0.0,,bawat,
-278,sa'kin,1583,67.89,0.0,0.0,,sa'kin,
+278,sa'kin,1583,67.89,0.0,0.0,,akin,fix
 279,daw,1581,67.92,0.0,0.0,,raw,fix
 280,matagal,1580,67.96,0.02,0.0,,tagal,ma-
 281,kamay,1573,67.99,0.01,0.0,,kamay,keep
@@ -307,7 +307,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 306,ulo,1424,68.8,0.01,0.0,,ulo,
 307,batang,1422,68.83,0.03,0.0,,bata,linker
 308,handa,1417,68.86,0.03,0.0,,handa,
-309,magulang,1416,68.89,0.02,0.0,,gulang,ma-
+309,magulang,1416,68.89,0.02,0.0,,magulang,fix
 310,agad,1398,68.92,0.0,0.0,,agad,
 311,plano,1398,68.95,0.01,0.0,,plano,
 312,gustong,1385,68.98,0.01,0.0,,gusto,linker
@@ -340,7 +340,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 339,isip,1268,69.76,0.01,0.0,,isip,
 340,balita,1265,69.78,0.01,0.0,,balita,
 341,naniniwala,1264,69.81,0.02,0.0,,tiwala,fix
-342,nangyayari,1262,69.84,0.0,0.0,,yari,fix
+342,nangyayari,1262,69.84,0.0,0.0,,mangyari,fix
 343,pagkakataon,1259,69.87,0.0,0.0,,pagkakataon,keep
 344,masama,1258,69.89,0.02,0.0,,masama,keep
 345,laban,1252,69.92,0.02,0.0,,laban,
@@ -370,7 +370,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 369,kumuha,1092,70.52,0.02,0.0,,kuha,fix
 370,tumawag,1090,70.54,0.02,0.0,,tawag,-um-
 371,bansa,1084,70.57,0.3,0.0,,bansa,
-372,mangyayari,1083,70.59,0.0,0.0,,yari,fix
+372,mangyayari,1083,70.59,0.0,0.0,,mangyari,fix
 373,ingles,1073,70.61,0.99,0.0,,ingles,
 374,ganyan,1071,70.64,0.01,0.0,,ganyan,keep
 375,simula,1071,70.66,0.03,0.0,,simula,
@@ -434,7 +434,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 433,nais,894,71.9,0.03,0.0,,nais,
 434,apat,894,71.91,0.03,0.0,,apat,
 435,nakilala,890,71.93,0.0,0.0,,kilala,na-
-436,pasensya,889,71.95,0.14,0.0,,pasensya,keep
+436,pasensya,889,71.95,0.14,0.0,,pasensiya,fix
 437,nakaraan,887,71.97,0.05,0.0,,nakaraan,keep
 438,niyan,887,71.99,0.0,0.0,,niyan,
 439,dinala,884,72.01,0.02,0.0,,dala,fix
@@ -472,7 +472,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 471,pagpatay,807,72.59,0.02,0.0,,patay,pag-
 472,opisina,806,72.61,0.03,0.0,,opisina,
 473,mahilig,805,72.63,0.02,0.0,,hilig,ma-
-474,mangyari,801,72.65,0.0,0.0,,yari,fix
+474,mangyari,801,72.65,0.0,0.0,,mangyari,fix
 475,salita,800,72.66,0.02,0.0,,salita,
 476,madalas,800,72.68,0.01,0.0,,madalas,
 477,tamang,798,72.7,0.0,0.0,,tama,linker
@@ -488,7 +488,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 487,gawa,779,72.87,0.02,0.0,,gawa,
 488,kumusta,775,72.88,0.17,0.0,,kumusta,
 489,makinig,770,72.9,0.03,0.0,,kinig,fix
-490,humingi,768,72.92,0.0,0.0,,humingi,
+490,humingi,768,72.92,0.0,0.0,,hingi,fix
 491,hari,766,72.93,0.32,0.0,,hari,
 492,bayan,762,72.95,0.05,0.0,,bayan,
 493,maliban,761,72.97,0.01,0.0,,liban,ma-
@@ -665,7 +665,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 664,boses,535,75.32,0.01,0.0,,boses,
 665,tapusin,534,75.33,0.03,0.0,,tapos,fix
 666,barko,534,75.34,0.01,0.0,,barko,
-667,tanging,533,75.35,0.02,0.0,,tanging,
+667,tanging,533,75.35,0.02,0.0,,tangi,fix
 668,kasing,533,75.36,0.01,0.0,,kasing,keep
 669,edad,533,75.37,0.06,0.0,,edad,
 670,boss,533,75.38,0.12,0.02,,boss,
@@ -685,7 +685,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 684,tiwala,521,75.54,0.01,0.0,,tiwala,
 685,pagkamatay,521,75.56,0.04,0.0,,patay,fix
 686,kaniyang,520,75.57,0.02,0.0,,kanya,fix
-687,protektahan,520,75.58,0.0,0.0,,protektahan,
+687,protektahan,520,75.58,0.0,0.0,,protekta,fix
 688,itim,517,75.59,0.3,0.0,,itim,
 689,taas,517,75.6,0.49,0.0,,taas,
 690,bag,516,75.61,0.02,0.01,,bag,
@@ -701,7 +701,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 700,victor,508,75.72,1.0,0.0,name,victor,
 701,kulay,506,75.73,0.02,0.0,,kulay,
 702,nawalan,506,75.74,0.01,0.0,,wala,fix
-703,ganiyan,506,75.76,0.0,0.0,,ganiyan,
+703,ganiyan,506,75.76,0.0,0.0,,ganyan,fix
 704,hinihintay,505,75.77,0.01,0.0,,hintay,fix
 705,naiisip,504,75.78,0.01,0.0,,isip,na-+i-
 706,hapon,504,75.79,0.74,0.0,,hapon,keep
@@ -793,7 +793,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 792,bumaba,438,76.66,0.03,0.0,,baba,-um-
 793,natagpuan,438,76.67,0.02,0.0,,tagpo,fix
 794,bundok,438,76.68,0.28,0.0,,bundok,
-795,maghintay,437,76.69,0.03,0.0,,maghintay,
+795,maghintay,437,76.69,0.03,0.0,,hintay,fix
 796,park,437,76.7,0.85,0.03,name,park,
 797,demonyo,437,76.71,0.08,0.0,,demonyo,
 798,ba'ng,437,76.72,0.0,0.0,,ba,fix
@@ -1237,7 +1237,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1236,lagay,278,79.99,0.0,0.0,,lagay,
 1237,karera,278,80.0,0.01,0.0,,karera,
 1238,dna,278,80.01,0.99,0.02,name,dna,
-1239,maaring,277,80.01,0.01,0.0,,maari,linker
+1239,maaring,277,80.01,0.01,0.0,,maaari,linker+fix
 1240,ulat,277,80.02,0.01,0.0,,ulat,
 1241,sagutin,276,80.02,0.01,0.0,,sagot,fix
 1242,sarap,275,80.03,0.0,0.0,,sarap,
@@ -1321,7 +1321,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1320,ipaalam,254,80.48,0.0,0.0,,alam,ipa-
 1321,bala,254,80.48,0.02,0.0,,bala,
 1322,dragon,254,80.49,0.56,0.02,,dragon,
-1323,pangyayari,253,80.49,0.12,0.0,,yari,fix
+1323,pangyayari,253,80.49,0.12,0.0,,mangyari,fix
 1324,tila,253,80.5,0.0,0.0,,tila,
 1325,iisang,253,80.5,0.0,0.0,,iisa,linker
 1326,niyong,253,80.51,0.0,0.0,,ninyo,fix
@@ -1339,7 +1339,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1338,la,252,80.57,0.65,0.11,,,drop
 1339,jang,252,80.58,1.0,0.0,name,jang,
 1340,lalong,251,80.58,0.03,0.0,,lalo,linker
-1341,ganun,251,80.59,0.01,0.0,,ganun,keep
+1341,ganun,251,80.59,0.01,0.0,,ganoon,fix
 1342,dibdib,251,80.6,0.01,0.0,,dibdib,
 1343,cute,251,80.6,0.02,0.0,,cute,
 1344,ulan,251,80.61,0.01,0.0,,ulan,
@@ -1354,7 +1354,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1353,nalalaman,248,80.66,0.01,0.0,,laman,na-+redup
 1354,biyahe,248,80.66,0.01,0.0,,biyahe,
 1355,itanong,247,80.67,0.0,0.0,,tanong,i-
-1356,iba't,246,80.67,0.01,0.0,,bakit,i-
+1356,iba't,246,80.67,0.01,0.0,,iba,fix
 1357,bibili,246,80.68,0.0,0.0,,bili,redup
 1358,alalahanin,246,80.68,0.01,0.0,,alalahanin,
 1359,mang,246,80.69,0.23,0.0,,,drop
@@ -1376,9 +1376,9 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1375,pinuntahan,243,80.77,0.02,0.0,,punta,-in-+-han
 1376,ipinadala,243,80.78,0.0,0.0,,dala,ipina-
 1377,d'on,243,80.78,0.0,0.0,,doon,fix
-1378,pakawalan,242,80.79,0.04,0.01,,kawal,pa-+-an
+1378,pakawalan,242,80.79,0.04,0.01,,pakawalan,fix
 1379,tumatawa,242,80.79,0.04,0.0,,tawa,-um-+redup
-1380,maari,241,80.8,0.02,0.0,,maari,
+1380,maari,241,80.8,0.02,0.0,,maaari,fix
 1381,alas,241,80.8,0.01,0.0,,alas,
 1382,nilagay,241,80.81,0.0,0.0,,lagay,fix
 1383,director,241,80.81,0.66,0.07,name,director,
@@ -1424,7 +1424,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1423,kamukha,234,81.02,0.01,0.0,,mukha,ka-
 1424,tungkulin,234,81.02,0.02,0.0,,tungkulin,
 1425,james,234,81.03,1.0,0.13,name,james,
-1426,pangunahing,233,81.03,0.02,0.0,,pangunahing,
+1426,pangunahing,233,81.03,0.02,0.0,,pangunahin,fix
 1427,binibini,233,81.04,0.06,0.0,,binibini,
 1428,pulang,233,81.04,0.11,0.0,,pula,linker
 1429,kakilala,233,81.05,0.02,0.0,,kilala,ka-
@@ -1456,7 +1456,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1455,nakatanggap,229,81.18,0.04,0.0,,tanggap,naka-
 1456,inilagay,229,81.18,0.02,0.0,,lagay,i-
 1457,girlfriend,229,81.19,0.01,0.0,,girlfriend,
-1458,pagkatao,228,81.19,0.0,0.0,,katao,pag-
+1458,pagkatao,228,81.19,0.0,0.0,,tao,fix
 1459,pilipinas,228,81.2,1.0,0.0,,pilipinas,
 1460,naglagay,228,81.2,0.01,0.0,,lagay,nag-
 1461,pumapasok,228,81.21,0.02,0.0,,pasok,-um-+pa-
@@ -1491,7 +1491,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1490,best,223,81.35,0.44,0.57,english,best,
 1491,panoorin,223,81.36,0.0,0.0,,nood,fix
 1492,tinanggap,223,81.36,0.01,0.0,,tanggap,-in-
-1493,kawalan,222,81.36,0.02,0.0,,kawal,-an
+1493,kawalan,222,81.36,0.02,0.0,,wala,fix
 1494,niyon,222,81.37,0.0,0.0,,niyon,
 1495,tinapay,222,81.37,0.01,0.0,,tinapay,
 1496,kondisyon,222,81.38,0.0,0.0,,kondisyon,
@@ -1625,7 +1625,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1624,online,204,81.97,0.07,0.15,,online,
 1625,sakaling,204,81.97,0.0,0.0,,sakali,linker
 1626,kumita,204,81.98,0.01,0.0,,kumita,fix
-1627,palitan,204,81.98,0.04,0.0,,palitan,
+1627,palitan,204,81.98,0.04,0.0,,palit,fix
 1628,manonood,204,81.99,0.0,0.0,,nood,fix
 1629,george,204,81.99,1.0,0.11,name,george,
 1630,restaurant,204,81.99,0.02,0.01,,restaurant,
@@ -1679,7 +1679,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1678,hinding-hindi,197,82.2,0.02,0.0,,hinding-hindi,
 1679,perpekto,196,82.21,0.0,0.0,,perpekto,
 1680,tignan,196,82.21,0.16,0.0,,tingin,fix
-1681,uh,196,82.21,0.13,0.03,,uh,
+1681,uh,196,82.21,0.13,0.03,,,drop
 1682,makatulog,196,82.22,0.0,0.0,,tulog,maka-
 1683,lahi,195,82.22,0.02,0.0,,lahi,
 1684,karangalan,195,82.23,0.02,0.0,,karangalan,
@@ -1688,7 +1688,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1687,kamahalan,195,82.24,0.74,0.0,name,mahal,ka-+-an
 1688,tsaka,195,82.24,0.05,0.0,,tsaka,
 1689,driver,195,82.25,0.01,0.02,,driver,
-1690,kaharian,195,82.25,0.44,0.0,,hari,ka-+-an
+1690,kaharian,195,82.25,0.44,0.0,,kaharian,fix
 1691,mae,195,82.26,1.0,0.0,name,mae,
 1692,gaetal,195,82.26,1.0,0.0,name,gaetal,
 1693,naniwala,194,82.26,0.02,0.0,,tiwala,fix
@@ -1910,12 +1910,12 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 1909,magtago,170,83.11,0.0,0.0,,tago,fix
 1910,general,170,83.12,0.69,0.2,name,general,
 1911,hall,170,83.12,0.73,0.17,name,hall,
-1912,ipinagmamalaki,169,83.12,0.03,0.0,,ipinagmamalaki,keep
+1912,ipinagmamalaki,169,83.12,0.03,0.0,,ipagmalaki,fix
 1913,agent,169,83.13,0.35,0.02,,agent,
 1914,magbasa,169,83.13,0.0,0.0,,basa,mag-
 1915,imbes,169,83.14,0.01,0.0,,imbes,
 1916,gumising,169,83.14,0.07,0.0,,gising,-um-
-1917,bitawan,169,83.14,0.05,0.0,,bitawan,
+1917,bitawan,169,83.14,0.05,0.0,,bitaw,fix
 1918,itapon,169,83.15,0.02,0.0,,tapon,fix
 1919,inaayos,169,83.15,0.01,0.0,,ayos,i-+na-
 1920,marka,168,83.15,0.02,0.0,,marka,
@@ -2054,7 +2054,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 2053,nagluluto,158,83.62,0.02,0.0,,luto,nag-+redup
 2054,sanhi,157,83.63,0.02,0.0,,sanhi,
 2055,kaalaman,157,83.63,0.02,0.0,,alam,ka-+-an
-2056,aminin,157,83.63,0.01,0.0,,amin,-in
+2056,aminin,157,83.63,0.01,0.0,,aminin,fix
 2057,bakasyon,157,83.64,0.02,0.0,,bakasyon,
 2058,kasamaan,157,83.64,0.01,0.0,,kasama,-an
 2059,hulihin,157,83.64,0.03,0.0,,huli,-hin
@@ -2067,10 +2067,10 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 2066,nagsimulang,156,83.67,0.01,0.0,,simula,linker+nag-
 2067,kaguluhan,156,83.67,0.07,0.0,,gulo,ka-+-han
 2068,ngiti,156,83.67,0.02,0.0,,ngiti,
-2069,mangyaring,156,83.68,0.04,0.0,,yari,linker+fix
+2069,mangyaring,156,83.68,0.04,0.0,,mangyari,fix
 2070,kinakabahan,156,83.68,0.01,0.0,,kaba,fix
 2071,duwag,156,83.68,0.0,0.0,,duwag,
-2072,umamin,156,83.69,0.05,0.0,,amin,um-
+2072,umamin,156,83.69,0.05,0.0,,aminin,fix
 2073,special,156,83.69,0.48,0.46,,special,
 2074,gina,156,83.69,1.0,0.01,name,gina,keep
 2075,parusa,156,83.7,0.01,0.0,,parusa,
@@ -2101,7 +2101,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 2100,nun,154,83.78,0.07,0.01,,noon,fix
 2101,social,154,83.78,0.21,0.45,,social,
 2102,estado,154,83.79,0.2,0.0,,estado,
-2103,ganon,154,83.79,0.35,0.0,,ganon,
+2103,ganon,154,83.79,0.35,0.0,,ganoon,fix
 2104,lilipat,154,83.79,0.02,0.0,,lipat,fix
 2105,honey,154,83.8,0.17,0.04,,honey,
 2106,magagalit,154,83.8,0.0,0.0,,galit,ma-+redup
@@ -2114,7 +2114,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 2113,makakain,153,83.82,0.01,0.0,,kain,maka-
 2114,kuko,153,83.83,0.02,0.0,,kuko,
 2115,pinoprotektahan,153,83.83,0.02,0.0,,protekta,fix
-2116,gano'ng,153,83.83,0.0,0.0,,gano'n,linker
+2116,gano'ng,153,83.83,0.0,0.0,,ganoon,linker
 2117,senior,153,83.84,0.22,0.05,,senior,
 2118,hinihiling,153,83.84,0.03,0.0,,hiling,-in-+redup
 2119,ihahatid,153,83.84,0.02,0.0,,hatid,i-+redup
@@ -2325,13 +2325,13 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 2324,palasyo,137,84.48,0.33,0.0,,palasyo,
 2325,libing,137,84.49,0.01,0.0,,libing,
 2326,nakakagulat,137,84.49,0.02,0.0,,gulat,nakaka-
-2327,lagyan,137,84.49,0.01,0.0,,lagyan,
+2327,lagyan,137,84.49,0.01,0.0,,lagay,fix
 2328,tokyo,137,84.5,0.99,0.06,name,tokyo,
 2329,manugang,137,84.5,0.0,0.0,,manugang,
 2330,nahirapan,137,84.5,0.01,0.0,,hirap,na-+-an
 2331,tinatanggap,136,84.51,0.04,0.0,,tanggap,-in-+redup
 2332,lungkot,136,84.51,0.01,0.0,,lungkot,
-2333,palakpakan,136,84.51,0.09,0.01,,palakpakan,
+2333,palakpakan,136,84.51,0.09,0.01,,palakpak,fix
 2334,depende,136,84.51,0.02,0.0,,depende,
 2335,henry,136,84.52,1.0,0.12,name,henry,
 2336,isasama,136,84.52,0.01,0.0,,sama,i-+redup
@@ -2429,7 +2429,7 @@ rank,token,freq,cum_pct,cap,en_ratio,flag,lemma,how
 2428,bisitahin,129,84.78,0.01,0.0,,bisita,-hin
 2429,weird,129,84.79,0.04,0.04,,weird,
 2430,ipasok,129,84.79,0.02,0.0,,pasok,i-
-2431,suriin,129,84.79,0.03,0.0,,suriin,
+2431,suriin,129,84.79,0.03,0.0,,suri,fix
 2432,sinasadya,129,84.8,0.01,0.0,,sadya,-in-+redup
 2433,pinalaki,129,84.8,0.0,0.01,,laki,pina-
 2434,gate,129,84.8,0.11,0.01,,gate,

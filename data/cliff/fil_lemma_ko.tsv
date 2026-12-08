@@ -1,7 +1,7 @@
 1	ang	조사	~은/는(주제 표지)	
 2	sa	전치	~에, ~에서, ~에게(방향·장소 표지)	
 3	na	부	이미, 이제; ~한(이음말)	
-4	ng	조사	~의, ~을(표지)	
+4	ng	조사	~을/를(목적격 표지), ~의, ~에 의해(행위자 표지)	
 5	mo	대	너의, 네가(2인칭 단수 소유·행위자)	
 6	ko	대	나의, 내가(1인칭 단수 소유·행위자)	
 7	ako	대	나, 저	
@@ -23,14 +23,14 @@
 23	pa	부	아직, 더, 또	
 24	ni	조사	~의(사람 이름 앞 표지)	
 25	alam	동	알다	
-27	nang	접속	~할 때, ~하게(이음말)	
+27	nang	부	~하게(부사화), 이미/그때(na + ng), ~할 때	
 28	tayo	대	우리(듣는 이 포함)	
 29	gusto	동	원하다, 좋아하다	
 30	natin	대	우리의(듣는 이 포함)	
 31	isang	수	하나의, 한	
 33	wala	동	없다	
 34	lahat	대	모두, 전부	
-35	kaya	접속	그래서; ~할 수 있다	뜻갈림
+35	kaya	부	~할 수 있다(가능); 그래서(접속사)	뜻갈림
 36	naman	부	~는 또, 그래도(강조·대조)	
 37	ano	의문	무엇	
 38	din	부	~도, 또한	
@@ -56,7 +56,7 @@
 65	nasa	전치	~에 있다(위치)	
 66	paano	의문	어떻게	
 67	kahit	접속	~일지라도, ~라도	
-68	sabi	동	말하다	
+68	sabi	명	말, 말하기; 말하다(동)	
 69	buhay	명	삶, 목숨; 살아 있다	뜻갈림
 72	iyo	대	너의, 네 것	
 73	iyan	대	그것(듣는 이 쪽)	
@@ -69,16 +69,16 @@
 80	baka	부	아마, ~일지도 모른다	
 81	kapag	접속	~할 때, ~하면	
 82	talaga	부	정말, 진짜로	
-83	tingin	동	보다, 바라보다	
+83	tingin	명	시선, 보기, 생각(견해)	
 84	makita	동	보다, 보이다	
 85	araw	명	날, 해, 태양	
 88	parang	부	~처럼, ~같다	
-90	mula	전치	~부터	
+90	mula	전치	~부터; ~에서 비롯되다	
 91	kita	대	내가 너를(ko + ka)	
 93	saan	의문	어디	
-95	kanya	대	그의, 그에게	
+95	kanya	대	그의, 그에게, 그의 것	
 96	bahay	명	집	
-97	gawa	동	만들다, 하다	
+97	gawa	명	일, 만든 것, 행위; 만들다, 하다(동)	
 99	oras	명	시간, 시	
 100	noong	접속	~했을 때, 그때	
 101	tungkol	전치	~에 관하여	
@@ -87,8 +87,8 @@
 107	iba	형	다른, 딴 것	
 108	bata	명	아이, 어린이	
 109	doon	부	거기(에), 저기	
-110	tapos	동	끝나다, 끝난 뒤	
-111	bago	형	새로운; ~하기 전에	뜻갈림
+110	tapos	부	그리고 나서, 그 다음에; 끝나다(동)	
+111	bago	형	새로운; ~하기 전에(전치/접속)	뜻갈림
 112	taon	명	해, 년	
 114	bagay	명	물건, 것; 어울리다	
 115	nito	대	이것의, 이것이	
@@ -110,27 +110,25 @@
 138	trabaho	명	일, 직장	
 140	siguro	부	아마, 아마도	
 141	huwag	부	~하지 마라	
-142	ayos	형	정돈된, 괜찮다	
+142	ayos	명	정돈, 상태; 괜찮다, 좋다(형)	
 144	alis	동	떠나다, 가 버리다	
 146	pera	명	돈	
 147	mundo	명	세상, 세계	
 148	lalaki	명	남자	
 149	pala	부	아 그렇구나, 알고 보니(놀람·깨달음)	
-150	yari	동	일어나다, 벌어지다	
+150	mangyari	동	일어나다, 벌어지다	
 151	puwede	형	가능하다, ~해도 된다	
 154	mukha	명	얼굴	
 155	hanggang	전치	~까지	
-157	buong	형	온전한, 전체의	
-158	mahal	동	사랑하다; 비싸다	뜻갈림
-159	pwede	형	가능하다, ~해도 된다	
-160	sa'yo	대	너에게	
+157	buo	형	온전한, 전체의	
+158	mahal	형	비싼, 소중한; 사랑하다(동)	뜻갈림
 162	kapatid	명	형제, 자매	
-163	ulit	부	다시, 또	
+163	ulit	명	반복; 다시, 또(부)	
 166	inyo	대	너희의, 너희 것	
-168	mama	명	엄마; 아저씨	뜻갈림
+168	mama	명	엄마; 아저씨(강세가 다름)	뜻갈림
 170	man	부	~도, ~라도(양보)	
-171	maraming	형	많은	
-174	bilang	전치	~로서; 수, 세다	뜻갈림
+171	marami	형	많다	
+174	bilang	명	수, 숫자; ~로서(전치); 세다(동)	뜻갈림
 175	tatay	명	아빠	
 176	dalawa	수	둘, 이	
 177	niyo	대	너희의, 너희가	
@@ -144,7 +142,6 @@
 186	muna	부	먼저, 우선	
 188	pangalan	명	이름	
 190	una	형	처음의, 첫째; 먼저	
-191	'ko	대	나의, 내가	
 192	eh	감탄	에이, 음(말끝 추임새)	
 195	gabi	명	밤; 토란	뜻갈림
 196	ganito	부	이렇게, 이와 같은	
@@ -152,17 +149,16 @@
 201	kanila	대	그들의, 그들에게	
 202	kilala	동	알다, 아는 사이다(사람)	
 203	problema	명	문제	
-205	e	감탄	에, 음(말끝 추임새)	
 206	okay	형	괜찮다, 좋다	외래
 208	gaya	전치	~처럼, 같이	
 210	diyos	명	신, 하느님	
-212	galing	동	~에서 오다; 훌륭함, 솜씨	뜻갈림
+212	galing	명	훌륭함, 능력; ~에서 오다(동)	뜻갈림
 214	dati	부	예전에, 이전의	
-216	ibig	동	원하다, 바라다	
-217	balik	동	돌아가다, 돌아오다	
+216	ibig	명	뜻, 의미; 원하다, 사랑(동)	
+217	balik	명	귀환, 돌아옴; 돌아가다, 돌아오다(동)	
 218	kaysa	접속	~보다	
-222	sunod	동	따르다, 다음의	
-223	gamit	동	사용하다; 쓰임, 도구	
+222	sunod	동	따르다; 다음의(형)	
+223	gamit	명	물건, 도구, 사용; 사용하다(동)	
 224	malapit	형	가깝다	
 226	kailan	의문	언제	
 229	masaya	형	즐겁다, 기쁘다	
@@ -170,22 +166,20 @@
 233	papa	명	아빠	
 237	panahon	명	때, 시대, 날씨	
 238	kotse	명	자동차	
-239	mabuti	형	좋다, 착하다	
-240	bukas	명	내일; 열려 있다	뜻갈림
-241	patay	형	죽다, 죽은	
-243	marami	형	많다	
+239	mabuti	형	좋다, 착하다, 건강하다	
+240	bukas	명	내일; 열려 있다(형)	뜻갈림
+241	patay	형	죽은, 꺼진; 죽다(동)	
 244	diyan	부	거기(듣는 이 쪽)	
 245	ganoon	부	그렇게, 그와 같은	
-246	huli	형	마지막의, 늦은; 붙잡다	뜻갈림
-247	gano'n	부	그렇게, 그와 같은	
+246	huli	형	마지막의, 늦은; 잡다(동)	뜻갈림
 248	ha	감탄	응?, 뭐?	
 249	english	명	영어	외래
-250	amin	대	우리의(듣는 이 제외)	
+250	amin	대	우리의, 우리에게(듣는 이 제외)	
 251	kaso	명	사건, 소송; 그런데	
-252	sakit	명	병, 아픔; 아프다	
+252	sakit	명	병, 아픔, 통증; 아프다(형)	
 255	dahilan	명	이유, 원인	
 256	ama	명	아버지	
-257	tawag	동	부르다, 전화하다	
+257	tawag	명	부름, 전화; 부르다, 전화하다(동)	
 258	ngunit	접속	그러나, 하지만	
 259	gaano	의문	얼마나	
 260	nasaan	의문	어디에 있나	
@@ -193,40 +187,39 @@
 264	sigurado	형	확실하다	
 265	buwan	명	달, 월	
 267	beses	명	번, 회	
-268	rinig	동	듣다, 들리다	
-269	salamat	명	감사, 고맙다	
-271	kuha	동	가지다, 얻다, 찍다	
+268	rinig	동	들리다, 듣다	
+269	salamat	감탄	고맙습니다, 감사	
+271	kuha	동	가져오다, 받다, 찍다	
 272	sir	명	선생님, 님(남성 호칭)	외래
-274	mayroon	동	있다, 가지고 있다	
+274	mayroon	동	있다	
 275	atin	대	우리의(듣는 이 포함)	
 276	labas	명	밖, 바깥	
 277	bawat	대	각, 모든	
-278	sa'kin	대	나에게	
-279	raw	부	~래, ~라고 한다(전언)	
-280	tagal	형	오래다, 시간이 걸리다	
+279	raw	조사	~래, ~라고 한다	
+280	tagal	명	오래됨, 걸린 시간	
 281	kamay	명	손	
-282	galit	명	화, 분노; 화나다	
+282	galit	형	화나다, 화, 분노	
 283	puso	명	심장, 마음	
-287	magaling	형	잘하다, 훌륭하다	
+287	magaling	형	훌륭하다, 잘하다, 낫다(병이)	
 288	malaki	형	크다	
 289	katawan	명	몸	
 290	tatlo	수	셋, 삼	
 291	lagi	부	항상, 늘	
-294	pasok	동	들어가다, 출근하다	
-295	dating	동	도착하다, 오다	뜻갈림
+294	pasok	동	들어가다, 출근하다, 등교하다	
+295	dating	동	오다, 도착하다	뜻갈림
 296	tubig	명	물	
 297	halaga	명	가치, 값	
-298	sobra	형	너무 많다, 지나치다	
+298	sobra	부	너무, 지나치게	
 303	roon	부	거기(에), 저기	
 304	mahirap	형	어렵다, 가난하다	
 306	ulo	명	머리	
-308	handa	형	준비되다	
-309	gulang	명	나이, 연령	
+308	handa	형	준비되다, 준비하다	
+309	magulang	명	부모	
 310	agad	부	곧바로, 즉시	
 311	plano	명	계획	
 313	minsan	부	때때로, 한번	
 314	mali	형	틀리다, 잘못되다	
-315	linggo	명	주, 일요일	
+315	linggo	명	일요일, 주	
 316	maliit	형	작다	
 318	pagkain	명	음식	
 319	upang	접속	~하기 위해	
@@ -234,21 +227,21 @@
 321	ina	명	어머니	
 322	kain	동	먹다	
 327	mag-isa	부	혼자	
-329	maaari	형	~할 수 있다, 가능하다	
+329	maaari	부	~할 수 있다, ~해도 된다	
 330	mata	명	눈	
-332	kanina	부	아까, 조금 전에	
-338	tulong	명	도움	
+332	kanina	부	아까, 방금 전에	
+338	tulong	명	도움, 돕다	
 340	balita	명	소식, 뉴스	
-341	tiwala	명	믿음, 신뢰	
+341	tiwala	명	믿음, 신뢰, 믿다	
 343	pagkakataon	명	기회	
 344	masama	형	나쁘다	
-345	laban	명	싸움, 대항	
-346	puno	명	나무; 가득 찬; 우두머리	뜻갈림
+345	laban	명	싸움, 대항, 싸우다	
+346	puno	명	나무, 우두머리	뜻갈림
 348	medyo	부	조금, 약간	
-349	narito	부	여기에 있다	
-351	higit	형	더 많은, 초과	
+349	narito	동	여기에 있다	
+351	higit	부	더, 초과	
 352	dugo	명	피	
-354	takot	명	두려움, 무섭다	
+354	takot	형	무섭다, 두려움	
 356	lakas	명	힘	
 357	bigay	동	주다	
 360	basta	접속	~하기만 하면, 아무튼	
@@ -258,145 +251,144 @@
 368	kasalanan	명	죄, 잘못	
 371	bansa	명	나라	
 373	ingles	명	영어	
-374	ganyan	부	그렇게, 그와 같은(듣는 이 쪽)	
-375	simula	명	시작	
+374	ganyan	대	그런, 그렇게	
+375	simula	명	시작, 시작하다	
 376	ospital	명	병원	
-377	kasal	명	결혼, 결혼식	
+377	kasal	명	결혼, 결혼식, 결혼하다	
 378	umaga	명	아침	
 379	doktor	명	의사	
 381	hayaan	동	내버려 두다, 허락하다	
 382	saka	접속	그리고 나서, 또	
 384	hanap	동	찾다	
-387	dala	동	가져가다, 데려가다	
+387	dala	동	가져오다, 가져가다, 데려오다	
 388	lola	명	할머니	
-389	oh	감탄	오, 자(감탄·호출)	
+389	oh	감탄	오, 어	
 390	okey	형	괜찮다, 좋다	외래
 391	pinto	명	문	
-392	tanong	명	질문	
+392	tanong	명	질문, 묻다	
 395	kapangyarihan	명	권력, 힘	
 396	malakas	형	강하다, 세다	
-397	ligtas	형	안전하다	
-399	ganda	명	아름다움, 예쁨	
+397	ligtas	형	안전하다, 구하다	
+399	ganda	명	아름다움, 예쁨, 예쁘다	
 400	yata	부	~인 것 같다, 아마	
 403	team	명	팀	외래
 405	school	명	학교	외래
 406	minuto	명	분(시간)	
-407	pasensiya	명	인내, 용서	
+407	pasensiya	명	양해, 용서; 참을성	
 408	uy	감탄	어이, 야(부름)	
 410	kuwarto	명	방	
-411	tunay	형	진짜의, 참된	
-412	tira	동	살다, 남다	
+411	tunay	형	진짜의, 참된, 사실	
+412	tira	동	살다, 거주하다, 남다	
 414	baril	명	총	
-415	bahala	동	알아서 하다, 책임지다	
-417	pati	접속	~까지도, ~뿐 아니라	
+415	bahala	형	알아서 하다, 책임지다	
+417	pati	부	~까지도, ~뿐 아니라	
 418	halos	부	거의	
 419	ah	감탄	아(감탄·깨달음)	
-420	pakialam	명	상관, 참견	
+420	pakialam	명	상관, 참견, 관심	
 422	katulad	형	비슷하다, ~와 같은	
 423	aso	명	개	
-424	intindi	동	이해하다	
+424	intindi	동	이해하다, 신경 쓰다	
 426	libro	명	책	
-427	mismo	형	바로 그, 자기 자신의	
-428	alala	명	염려, 기억	
+427	mismo	부	바로, 직접, 그 자체	
+428	alala	동	걱정하다, 기억하다	
 431	tigil	동	멈추다, 그치다	
 433	nais	동	원하다, 바라다	
 434	apat	수	넷, 사	
-436	pasensya	명	인내, 양해	
-437	nakaraan	형	지난	
-438	niyan	대	그것의(듣는 이 쪽)	
+437	nakaraan	명	과거, 지난	
+438	niyan	대	그것의, 그것이(듣는 이 쪽)	
 440	sasakyan	명	탈것, 차량	
 441	lalo	부	더욱, 특히	
-442	iwan	동	떠나다, 두고 가다	
+442	iwan	동	두고 가다, 남기다, 떠나다	
 444	hotel	명	호텔	외래
 446	uwi	동	귀가하다, 집에 가다	
-447	pareho	형	똑같다, 둘 다	
+447	pareho	형	똑같다, 둘 다, 마찬가지다	
 448	ilalim	명	아래, 밑	
 449	hayop	명	동물	
 451	bili	동	사다	
 453	anuman	대	무엇이든	
 454	ramdam	동	느끼다	
-455	harap	명	앞, 마주 봄	
+455	harap	명	앞, 마주하다	
 458	mamaya	부	조금 있다가, 나중에	
 459	phone	명	전화기	외래
 460	biktima	명	피해자, 희생자	
 462	relasyon	명	관계	
-463	sandali	명	잠깐, 잠시	
+463	sandali	부	잠깐, 잠시	
 467	lima	수	다섯, 오	
 468	buhok	명	머리카락	
 469	mabilis	형	빠르다	
 472	opisina	명	사무실	
-473	hilig	명	취미, 성향; 좋아하다	
-475	salita	명	말, 낱말	
+473	hilig	명	좋아하는 것, 취미, 성향	
+475	salita	명	말, 단어, 말하다	
 476	madalas	부	자주	
 478	bahagi	명	부분, 몫	
 481	party	명	파티	외래
 484	musika	명	음악	
 485	kuwento	명	이야기	
-488	kumusta	의문	어떻게 지내요?(안부)	
+488	kumusta	감탄	어떻게 지내요?, 안녕	
 489	kinig	동	듣다, 귀 기울이다	
-490	humingi	동	요청하다, 구하다	
+490	hingi	동	요청하다, 구하다	
 491	hari	명	왕	
-492	bayan	명	마을, 도시, 국민	
+492	bayan	명	마을, 고향, 나라, 국민	
 493	liban	전치	~을 제외하고	
-494	tuwing	접속	~할 때마다	
+494	tuwing	부	~할 때마다	
 495	ma	명	엄마	
 497	utang	명	빚	
 498	kahapon	부	어제	
-503	baliw	형	미치다, 미친 사람	
+503	baliw	형	미치다, 미친	
 505	gamot	명	약, 약물	
-506	sama	동	함께 가다, 동행하다	
-508	sagot	명	대답, 책임	
+506	sama	동	함께 가다, 데리고 가다, 섞다	
+508	sagot	명	대답, 대답하다, 책임	
 509	telepono	명	전화	
-510	usap	동	이야기하다	
+510	usap	동	이야기하다, 대화하다	
 511	negosyo	명	사업, 장사	
 514	magkaroon	동	가지게 되다, 생기다	
-515	daan	명	길; 지나가다	
+515	daan	명	길, 지나가다, 백(100)	
 516	malinaw	형	분명하다, 맑다	
 517	mahusay	형	능숙하다, 훌륭하다	
 518	madali	형	쉽다	
 520	inom	동	마시다	
-522	parte	명	부분, 역할	
+522	parte	명	부분, 몫, 역할	
 523	ideya	명	생각, 아이디어	
 524	lupa	명	땅, 흙	
 526	litrato	명	사진	
 529	kamatayan	명	죽음	
-531	lagay	명	상태, 놓다	
+531	lagay	동	놓다, 두다, 상태	
 533	katotohanan	명	진실, 사실	
 534	kundi	접속	~이 아니라, 그렇지 않으면	
 537	tabi	명	옆, 곁	
-538	dami	명	양, 수량	
+538	dami	명	많음, 양, 대부분	
 539	malamang	부	아마도, 십중팔구	
 542	abogado	명	변호사	
-543	kaunti	형	조금, 적다	
+543	kaunti	형	조금, 적다, 약간	
 544	klase	명	수업, 종류	
-545	ika	접사	~째(서수 접두)	
+545	ika	접사	~번째(서수 접두사)	
 547	pagod	형	피곤하다	
-549	tanga	형	바보 같다, 어리석다	
+549	tanga	형	바보 같다, 멍청하다	
 550	sitwasyon	명	상황	
-552	pakiusap	명	부탁	
+552	pakiusap	명	부탁, 제발	
 556	muli	부	다시	
-558	heto	대	여기 있다	
-560	tuloy	동	계속되다, 들어오다	
-561	ayon	전치	~에 따르면; 동의하다	
+558	heto	감탄	여기 있다, 자 여기	
+560	tuloy	동	계속하다, 들어오다, 이어지다	
+561	ayon	전치	~에 따르면, 맞다, 동의하다	
 564	wakas	명	끝, 마지막	
-567	asa	동	기대하다, 바라다	
+567	asa	동	기대하다, 바라다, 의지하다	
 572	pangarap	명	꿈, 소망	
 574	subok	동	시험하다, 시도하다	
 580	kuya	명	형, 오빠	
 581	palagi	부	항상, 늘	
 582	utak	명	뇌, 머리	
 584	regalo	명	선물	
-585	sina	조사	~와 ~는(여러 사람 이름 앞 표지)	
+585	sina	조사	~네, ~와 ~들(복수 인명 표지)	
 586	alak	명	술	
 587	dad	명	아빠	외래
 588	masarap	형	맛있다	
 590	impormasyon	명	정보	
 594	anim	수	여섯, 육	
 595	halimaw	명	괴물	
-596	marunong	형	할 줄 알다, 똑똑하다	
+596	marunong	형	할 줄 알다, 지식이 있다	
 598	grupo	명	그룹, 무리	
 599	araw-araw	부	매일	
-601	suot	동	입다, 착용하다	
+601	suot	명	옷, 복장; 입다	
 602	dagat	명	바다	
 603	numero	명	번호, 숫자	
 605	hangga't	접속	~하는 한, ~할 때까지	
@@ -405,13 +397,13 @@
 611	batas	명	법	
 612	may-ari	명	주인, 소유자	
 614	bigla	부	갑자기	
-615	sulat	동	쓰다; 편지	
+615	sulat	명	편지, 글; 쓰다	
 616	bulaklak	명	꽃	
 618	alaala	명	기억, 추억	
-620	hawak	동	잡다, 쥐다	
+620	hawak	명	잡기, 쥐고 있음; 잡다	
 621	hangin	명	바람, 공기	
 624	malayo	형	멀다	
-626	sikat	형	유명하다; 햇빛	뜻갈림
+626	sikat	형	유명하다, 인기 있다; 햇살	뜻갈림
 627	filipino	명	필리핀 사람, 필리핀어	
 629	paa	명	발, 다리	
 631	sampu	수	열, 십	
@@ -420,10 +412,10 @@
 635	tawad	명	흥정, 깎음; 용서	
 636	grabe	형	심하다, 엄청나다	
 638	droga	명	마약	
-639	limot	동	잊다	
+639	limot	명	잊음, 망각; 잊다	
 640	normal	형	정상이다	
 641	pare	명	친구, 형(남자 호칭); 신부	
-642	laro	명	놀이, 게임	
+642	laro	명	놀이, 게임, 경기	
 643	uri	명	종류	
 644	susi	명	열쇠	
 653	matanda	형	늙다, 나이 많은 사람	
@@ -436,7 +428,7 @@
 663	hirap	명	어려움, 고생	
 664	boses	명	목소리	
 666	barko	명	배, 선박	
-667	tanging	형	유일한	
+667	tangi	형	유일한, 오직 ~뿐인	
 668	kasing	접사	~만큼(동등 비교)	
 669	edad	명	나이	
 670	boss	명	상사, 사장	외래
@@ -444,19 +436,18 @@
 675	malungkot	형	슬프다, 쓸쓸하다	
 677	siyempre	부	물론	
 680	taglish	명	타갈리시(타갈로그어+영어 혼용)	외래
-687	protektahan	동	보호하다	
+687	protekta	동	보호하다	
 688	itim	형	검다, 검은색	
 689	taas	명	위, 높이	
 690	bag	명	가방	외래
 691	ate	명	누나, 언니	
 694	panalo	명	승리, 이김	
 695	bangka	명	작은 배, 카누	
-697	pili	동	선택하다	
+697	pili	명	선택; 선택하다	
 698	puro	부	온통, 오직	
-699	paborito	명	좋아하는 것, 가장 좋아하는	
+699	paborito	형	가장 좋아하는; 좋아하는 것	
 701	kulay	명	색	
-703	ganiyan	부	그렇게, 그와 같은	
-704	hintay	동	기다리다	
+704	hintay	명	기다림; 기다리다	
 706	hapon	명	오후	
 707	espesyal	형	특별하다	
 711	kompanya	명	회사	
@@ -472,29 +463,29 @@
 723	buti	명	좋음, 다행	
 724	gago	명	바보, 멍청이(욕)	
 727	bangkay	명	시체	
-728	lipas	동	지나다(시간이)	
+728	lipas	형	지나간, 시효가 지난; 지나다	
 729	gayon	부	그렇게, 그와 같은	
 730	tindahan	명	가게	
-731	riyan	부	거기(듣는 이 쪽)	
+731	riyan	대	거기(듣는 이 쪽)	
 732	langit	명	하늘	
 733	aral	명	공부, 가르침	
 734	abala	형	바쁘다	
 735	pangako	명	약속	
 736	personal	형	개인적인	
 737	hoy	감탄	이봐, 어이	
-741	pamamagitan	명	수단, 방법	
-744	tulog	명	잠, 자다	
+741	pamamagitan	명	중개, 수단, 방법	
+744	tulog	명	잠; 자다	
 745	gitna	명	가운데	
 748	kulang	형	부족하다	
 751	bato	명	돌	
 753	bintana	명	창문	
 756	korte	명	법정	
-759	lipat	동	옮기다, 이사하다	
+759	lipat	명	이동, 이사; 옮기다	
 760	desisyon	명	결정	
 761	silid	명	방	
 762	sapatos	명	신발	
 763	show	명	쇼	외래
-765	loko	형	미치다, 바보	
+765	loko	형	미친, 장난치는; 바보	
 766	larawan	명	그림, 사진	
 768	number	명	번호, 숫자	외래
 770	laman	명	내용, 속	
@@ -508,11 +499,10 @@
 787	kailanman	부	언제든지, 결코	
 790	tauhan	명	인물, 부하	
 791	isla	명	섬	
-793	tagpo	동	만나다, 찾아내다	
+793	tagpo	명	장면, 만남; 만나다	
 794	bundok	명	산	
-795	maghintay	동	기다리다	
 797	demonyo	명	악마	
-802	takas	동	도망치다	
+802	takas	명	도망, 탈출; 도망치다	
 803	panganib	명	위험	
 804	pelikula	명	영화	
 805	club	명	클럽	외래
@@ -523,7 +513,7 @@
 813	bilis	명	속도, 빠름	
 814	ewan	감탄	모르겠다	
 815	pansin	명	주의, 눈치	
-816	lintik	명	벼락	
+816	lintik	감탄	젠장, 빌어먹을; 벼락	
 818	kwarto	명	방	
 819	suspek	명	용의자	
 821	karapatan	명	권리	
@@ -533,7 +523,7 @@
 830	hitsura	명	외모, 모습	
 832	tara	감탄	가자	
 837	apoy	명	불	
-838	sira	형	망가지다, 고장 난	
+838	sira	형	고장 난, 망가진; 부수다	
 840	sorry	감탄	미안	외래
 841	katapusan	명	끝, 마지막	
 843	muntik	부	하마터면, 거의	
@@ -548,7 +538,7 @@
 857	kapalit	명	대신, 교환	
 858	bawal	형	금지되다	
 861	magkano	의문	얼마	
-865	nakaw	동	훔치다	
+865	nakaw	명	도둑질, 훔친 물건; 훔치다	
 866	luma	형	낡다, 오래되다	
 867	amoy	명	냄새	
 868	lungsod	명	도시	
@@ -561,11 +551,11 @@
 875	tita	명	이모, 고모	
 876	isda	명	물고기, 생선	
 877	nina	조사	~의(여러 사람 이름 앞 표지)	
-880	takbo	동	달리다	
+880	takbo	명	달리기, 주행; 달리다	
 882	pasyente	명	환자	
 883	empleyado	명	직원	
 884	resulta	명	결과	
-885	naroon	부	거기 있다	
+885	naroon	부	저기 있다	
 886	papel	명	종이	
 887	bus	명	버스	외래
 888	planeta	명	행성	
@@ -579,10 +569,10 @@
 904	kada	전치	~마다, 매	
 905	ibon	명	새	
 906	mensahe	명	메시지	
-907	pigil	동	참다, 막다	
+907	pigil	명	억제, 제지; 참다	
 909	kalahati	명	절반	
-910	tapat	형	충실하다, 정직하다; 맞은편	뜻갈림
-913	liwanag	명	빛, 밝기	
+910	tapat	형	정직하다, 충실하다; 맞은편	뜻갈림
+913	liwanag	명	빛, 밝기; 설명	
 916	opisyal	명	공무원, 관리	
 917	high	형	높은, 취한	외래
 918	tahanan	명	집, 거처	
@@ -595,7 +585,7 @@
 930	bukod	전치	~외에, 따로	
 934	tren	명	기차	
 935	kabila	명	반대편, 그쪽	
-936	sakay	동	타다	
+936	sakay	명	탑승, 승객; 타다	
 937	sundalo	명	군인	
 938	kulungan	명	감옥, 우리	
 940	hapunan	명	저녁 식사	
@@ -606,13 +596,13 @@
 949	kapitan	명	선장, 대장	
 950	king	명	왕	외래
 953	salarin	명	범인	
-956	tanda	명	표시, 기억; 늙다	
+956	tanda	명	표시, 기억; 나이	
 957	lihim	명	비밀	
 958	kanino	의문	누구에게, 누구의	
 960	mom	명	엄마	외래
 962	detective	명	형사	외래
 964	patawad	명	용서	
-967	basa	동	읽다; 젖다	뜻갈림
+967	basa	동	읽다; 젖은(형)	뜻갈림
 968	marahil	부	아마도	
 969	dulo	명	끝, 끄트머리	
 971	bibig	명	입	
@@ -626,14 +616,15 @@
 986	tugtog	동	연주하다	
 987	boyfriend	명	남자 친구	외래
 989	base	명	기지, 기초	외래
-991	gana	명	식욕, 의욕	
+991	gana	명	식욕, 의욕; 작동(동)	
 992	mesa	명	탁자, 책상	
 996	balak	명	계획, 의도	
+997	gulang	명	나이	
 999	lapit	동	다가오다	
 1001	panaginip	명	꿈(자면서 꾸는)	
 1002	pranses	명	프랑스 사람, 프랑스어	
 1005	apartment	명	아파트	외래
-1006	halip	명	대신	
+1006	halip	부	대신에	
 1008	ilog	명	강	
 1010	upo	동	앉다	
 1011	amo	명	주인	
@@ -653,7 +644,7 @@
 1036	kriminal	명	범죄자	
 1037	operasyon	명	수술, 작전	
 1039	tanggal	동	빠지다, 떼어내다	
-1041	bangko	명	은행; 의자	
+1041	bangko	명	은행; 벤치, 긴 의자	
 1043	stage	명	무대	외래
 1044	tahimik	형	조용하다	
 1047	kalye	명	거리, 길	
@@ -664,20 +655,19 @@
 1053	baboy	명	돼지	
 1054	pulisya	명	경찰	
 1055	layunin	명	목적, 목표	
-1056	ingat	형	조심하다	
+1056	ingat	명	조심, 주의	
 1059	love	명	사랑	외래
 1060	posisyon	명	위치, 직위	
 1063	aklat	명	책	
 1065	tumayo	동	서다, 일어서다	
 1066	apo	명	손주	
-1067	lala	형	심하다, 악화되다(malala)	
-1068	taga	접사	~출신의, ~사람	
+1067	lala	명	악화, 심함	
+1068	taga	접사	~출신의, ~하는 사람	
 1070	daliri	명	손가락	
 1071	banggit	동	언급하다	
 1072	salamin	명	거울, 안경	
 1081	sali	동	끼다, 참가하다	
 1086	tawa	명	웃음	
-1089	hingi	동	요청하다, 구하다	
 1090	habambuhay	부	평생, 영원히	
 1092	tour	명	여행, 투어	외래
 1093	meeting	명	회의	외래
@@ -725,9 +715,9 @@
 1171	inspektor	명	감독관, 경위	
 1172	detalye	명	세부 사항	
 1173	target	명	목표	외래
-1174	gulat	명	놀람	
+1174	gulat	명	놀람; 놀라다(동)	
 1175	away	명	싸움	
-1177	puti	형	희다, 흰색	
+1177	puti	명	흰색, 하양	
 1178	patas	형	공평하다	
 1181	layo	명	거리, 먼 곳	
 1182	tago	동	숨다, 숨기다	
@@ -749,13 +739,12 @@
 1214	abot	동	닿다, 건네다	
 1215	killer	명	살인자	외래
 1216	tsismis	명	소문, 험담	
-1220	gising	형	깨어 있다	
+1220	gising	동	깨다, 일어나다; 깨어 있는(형)	
 1221	tuwa	명	기쁨	
 1225	lawa	명	호수	
 1231	mahika	명	마법	
 1234	kilos	명	행동, 움직임	
 1237	karera	명	경주, 경력	
-1239	maari	형	~할 수 있다	
 1240	ulat	명	보고; 벌레	뜻갈림
 1242	sarap	명	맛있음	
 1243	sayang	감탄	아깝다, 아쉽다	
@@ -802,15 +791,14 @@
 1310	sahig	명	바닥	
 1311	sanay	형	익숙하다	
 1312	tapang	명	용기	
-1313	ayan	대	저기 있다, 그것 봐	
+1313	ayan	감탄	저기!, 거기 있네	
 1314	impiyerno	명	지옥	
 1315	pasahero	명	승객	
 1321	bala	명	총알	
 1322	dragon	명	용	외래
 1324	tila	부	~인 듯하다	
-1325	iisa	수	하나뿐인	
+1325	iisa	형	하나뿐인, 유일한	
 1331	paulit-ulit	부	되풀이하여	
-1341	ganun	부	그렇게	
 1342	dibdib	명	가슴	
 1343	cute	형	귀엽다	외래
 1344	ulan	명	비	
@@ -830,7 +818,7 @@
 1371	hiling	명	요청	
 1372	komportable	형	편안하다	
 1373	delikado	형	위험하다	
-1378	kawal	명	병사	
+1378	pakawalan	동	풀어 주다, 놓아주다	
 1381	alas	명	~시(시각 표지)	
 1386	department	명	부서	외래
 1387	payo	명	조언	
@@ -851,7 +839,7 @@
 1419	code	명	코드	외래
 1420	bote	명	병	
 1424	tungkulin	명	의무, 임무	
-1426	pangunahing	형	주된, 주요한	
+1426	pangunahin	형	주된, 주요한	
 1427	binibini	명	아가씨, 미혼 여성	
 1428	pula	형	붉다, 빨강	
 1430	halaman	명	식물	
@@ -864,7 +852,6 @@
 1452	malaya	형	자유롭다	
 1454	nood	동	보다(영상·공연)	
 1457	girlfriend	명	여자 친구	외래
-1458	katao	명	사람들	
 1459	pilipinas	명	필리핀	고유
 1463	media	명	미디어	외래
 1464	panig	명	쪽, 편	
@@ -886,7 +873,7 @@
 1500	bihag	명	포로, 인질	
 1501	report	명	보고서	외래
 1504	lakad	명	걷기, 외출	
-1509	ari	명	왕; 소유물	
+1509	ari	명	소유물, 재산	
 1511	tanto	동	깨닫다	
 1512	kulong	동	가두다, 갇히다	
 1513	epekto	명	효과, 영향	
@@ -920,7 +907,6 @@
 1597	isyu	명	쟁점, 문제	
 1601	ngalan	명	이름	
 1606	husto	형	딱 맞다, 알맞다	
-1607	buo	형	온전하다, 완전한	
 1611	cake	명	케이크	외래
 1612	paglilitis	명	재판	
 1613	guest	명	손님	외래
@@ -931,7 +917,7 @@
 1624	online	형	온라인	외래
 1625	sakali	부	한 번, 만일	
 1626	kumita	동	벌다(돈을)	
-1627	palitan	동	바꾸다	
+1627	palit	동	바꾸다, 갈다	
 1630	restaurant	명	식당	외래
 1631	sara	형	닫히다, 닫다	
 1634	militar	명	군대	
@@ -963,19 +949,19 @@
 1675	pari	명	신부, 사제	
 1678	hinding-hindi	부	결코 ~않다	
 1679	perpekto	형	완벽하다	
-1681	uh	감탄	어(말 막힘)	
 1683	lahi	명	종족, 인종	
 1684	karangalan	명	명예	
 1685	bilyon	수	십억	
 1688	tsaka	접속	그리고, 또	
 1689	driver	명	운전기사	외래
+1690	kaharian	명	왕국	
 1695	hay	감탄	휴(한숨)	
 1696	init	명	열, 더위	
 1698	emergency	명	비상, 응급	외래
 1702	asul	형	파랗다	
 1706	legal	형	합법적이다	외래
 1710	lason	명	독	
-1712	lobo	명	풍선	
+1712	lobo	명	풍선, 늑대	
 1719	order	명	주문	외래
 1721	ilegal	형	불법이다	
 1725	puwesto	명	자리, 위치	
@@ -1010,7 +996,7 @@
 1795	kalat	형	흩어지다, 어질러지다	
 1796	metro	명	수도권, 지하철	
 1797	inis	명	짜증	
-1798	buwisit	명	재수 없음, 짜증	
+1798	buwisit	명	짜증, 재수 없음	
 1799	ex	명	전 애인	외래
 1801	damdamin	명	감정	
 1803	suporta	명	지원	
@@ -1051,10 +1037,10 @@
 1905	bigo	형	실패하다	
 1906	habol	동	쫓다	
 1908	girl	명	소녀	외래
-1912	ipinagmamalaki	동	자랑스러워하다	
+1912	ipagmalaki	동	자랑스러워하다	
 1913	agent	명	요원	외래
 1915	imbes	접속	~ 대신에	
-1917	bitawan	동	놓아주다	
+1917	bitaw	동	놓다, 놓아주다	
 1918	tapon	동	버리다	
 1920	marka	명	표, 점수	
 1924	wow	감탄	우와	외래
@@ -1064,7 +1050,7 @@
 1930	kamera	명	카메라	
 1931	hilaga	명	북쪽	
 1932	rekord	명	기록	
-1933	puta	명	창녀, 제기랄(욕)	
+1933	puta	감탄	제기랄(욕), 창녀	
 1935	danas	동	겪다, 경험하다	
 1937	hina	명	약함	
 1938	lipunan	명	사회	
@@ -1087,7 +1073,7 @@
 1971	tanghali	명	정오, 낮	
 1974	konektado	형	연결되다	
 1980	konti	형	조금, 적다	
-1981	hula	명	추측	
+1981	hula	동	추측하다, 점을 치다	
 1984	kasabwat	명	공범	
 1985	insidente	명	사건	
 1986	nariyan	부	거기 있다	
@@ -1125,9 +1111,10 @@
 2046	hukom	명	판사	
 2053	luto	명	요리	
 2054	sanhi	명	원인	
+2056	aminin	동	인정하다, 털어놓다	
 2057	bakasyon	명	휴가	
 2061	tuhod	명	무릎	
-2062	kasali	형	참가하다, 포함되다	
+2062	kasali	명	참가자, 일원	
 2064	unikorniyo	명	유니콘	
 2068	ngiti	명	미소	
 2070	kaba	명	긴장, 두근거림	
@@ -1147,14 +1134,12 @@
 2097	liham	명	편지	
 2101	social	형	사회적인	외래
 2102	estado	명	주, 상태	
-2103	ganon	부	그렇게	
 2105	honey	명	자기야, 꿀	외래
 2109	ninuno	명	조상	
 2110	store	명	가게	외래
 2111	tibay	명	튼튼함	
 2112	pinsala	명	피해, 손상	
 2114	kuko	명	손톱, 발톱	
-2115	protekta	명	보호	
 2117	senior	명	선배, 노인	외래
 2119	hatid	동	데려다주다	
 2125	timog	명	남쪽	
@@ -1173,7 +1158,7 @@
 2164	tipo	명	종류, 타입	
 2168	star	명	별, 스타	외래
 2173	libing	명	장례	
-2174	kuwenta	명	계산, 이야기	
+2174	kuwenta	명	계산, 가치	
 2179	lokal	형	지역의	
 2180	milya	명	마일	
 2184	sarado	형	닫혀 있다	
@@ -1233,16 +1218,15 @@
 2299	robot	명	로봇	외래
 2303	jacket	명	재킷	외래
 2306	eksperto	명	전문가	
-2308	sisi	동	탓하다, 후회하다	
+2308	sisi	동	후회하다, 탓하다	
 2315	detektib	명	형사	
 2319	crew	명	승무원, 제작진	외래
 2321	mabagal	형	느리다	
 2322	late	형	늦은	외래
 2324	palasyo	명	궁전	
-2327	lagyan	동	넣어 주다, 채우다	
 2329	manugang	명	사위, 며느리	
-2333	palakpakan	동	박수 치다	
-2334	depende	동	~에 달려 있다	
+2333	palakpak	동	박수 치다	
+2334	depende	부	~에 따라 다르다	
 2340	family	명	가족	외래
 2341	tiya	명	이모, 고모	
 2342	insurance	명	보험	외래
@@ -1287,7 +1271,7 @@
 2421	app	명	앱	외래
 2424	pagsusuri	명	검사, 분석	
 2429	weird	형	이상한	외래
-2431	suriin	동	검사하다, 조사하다	
+2431	suri	동	조사하다, 검사하다	
 2434	gate	명	문, 출입구	외래
 2435	lagot	형	큰일 났다, 혼나다	
 2437	eskuwela	명	학교	
@@ -1295,7 +1279,7 @@
 2442	boro	명	(뜻 미상)	불확실
 2445	kumpara	명	비교	
 2446	harang	명	가로막음	
-2447	dali	형	빠름, 서두름	
+2447	dali	명	서두름, 쉬움	
 2448	lider	명	지도자	
 2453	buhangin	명	모래	
 2454	picture	명	사진	외래
