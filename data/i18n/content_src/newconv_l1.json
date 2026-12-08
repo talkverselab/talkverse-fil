@@ -1,0 +1,592 @@
+[
+{
+"ko": "옆집 아주머니와 아침 인사"
+},
+{
+"ko": "아파트 복도. {name}이 옆집 아주머니와 아침에 마주친다."
+},
+{
+"ko": "좋은 아침이에요!",
+"tl": "Magandang umaga po!"
+},
+{
+"ko": "좋은 아침! 어디 가?",
+"tl": "Magandang umaga rin! Saan ka pupunta?"
+},
+{
+"ko": "일하러요. 아주머니는요?",
+"tl": "Sa trabaho po. Kayo po?"
+},
+{
+"ko": "시장에. 생선 사러.",
+"tl": "Sa palengke. Bibili ako ng isda."
+},
+{
+"ko": "엄청 일찍 나오셨네요!",
+"tl": "Ang aga n’yo po!"
+},
+{
+"ko": "당연하지, 생선은 아침이 더 싱싱해.",
+"tl": "Siyempre, mas sariwa ang isda sa umaga."
+},
+{
+"ko": "조심히 다녀오세요!",
+"tl": "Ingat po kayo!"
+},
+{
+"ko": "너도, 얘야. 그래, 조심해!",
+"tl": "Ikaw rin, anak. Sige, ingat!"
+},
+{
+"ko": "어디 가?",
+"tl": "Saan ka pupunta?"
+},
+{
+"ko": "길에서 마주쳤을 때 인사처럼 묻는 말"
+},
+{
+"ko": "조심히 가세요!",
+"tl": "Ingat po kayo!"
+},
+{
+"ko": "헤어질 때 어른에게"
+},
+{
+"ko": "그래, 조심해!",
+"tl": "Sige, ingat!"
+},
+{
+"ko": "헤어질 때 가볍게"
+},
+{
+"ko": "어, 너 여기 웬일이야"
+},
+{
+"ko": "쇼핑몰 커피숍 줄. {name}이 친구 미카를 뜻밖에 만난다."
+},
+{
+"ko": "어, 미카! 너였구나!",
+"tl": "Uy, Mika! Ikaw pala!"
+},
+{
+"ko": "{name}! 여기서 뭐 해?",
+"tl": "{name}! Anong ginagawa mo rito?"
+},
+{
+"ko": "커피 사려고. 너는?",
+"tl": "Bibili lang ng kape. Ikaw?"
+},
+{
+"ko": "나도! 위층에서 공부하고 있었어.",
+"tl": "Ako rin! Nag-aaral ako sa taas."
+},
+{
+"ko": "진짜? 같이 사자.",
+"tl": "Talaga? Sabay na tayo bumili."
+},
+{
+"ko": "좋아! 대신 커피는 네가 사는 거다?",
+"tl": "Sige! Pero libre mo ako ng kape, ha?"
+},
+{
+"ko": "응? 왜 내가?",
+"tl": "Ha? Bakit ako?"
+},
+{
+"ko": "네가 줄 앞에 있으니까!",
+"tl": "Kasi ikaw ang nauna sa pila!"
+},
+{
+"ko": "너였구나!",
+"tl": "Ikaw pala!"
+},
+{
+"ko": "아는 사람을 뜻밖에 알아봤을 때"
+},
+{
+"ko": "나도!",
+"tl": "Ako rin!"
+},
+{
+"ko": "같다고 맞장구칠 때"
+},
+{
+"ko": "좋아!",
+"tl": "Sige!"
+},
+{
+"ko": "좋다고 받을 때"
+},
+{
+"ko": "길 좀 물을게요"
+},
+{
+"ko": "지프니 정류장. {name}이 지나가던 남자에게 길을 묻는다."
+},
+{
+"ko": "저기요, 키아포 가는 정류장이 어디예요?",
+"tl": "Kuya, saan po ang sakayan papuntang Quiapo?"
+},
+{
+"ko": "바로 저기, 모퉁이에. 하얀 지프니.",
+"tl": "Diyan lang, sa kanto. ’Yung jeep na puti."
+},
+{
+"ko": "키아포 멀어요?",
+"tl": "Malayo po ba ang Quiapo?"
+},
+{
+"ko": "별로 안 멀어. 한 20분쯤.",
+"tl": "Hindi naman. Mga twenty minutes lang."
+},
+{
+"ko": "차비가 얼마예요?",
+"tl": "Magkano po ang pamasahe?"
+},
+{
+"ko": "13페소밖에 안 해. 타갈로그어 할 줄 아네!",
+"tl": "Thirteen pesos lang. Marunong ka palang mag-Tagalog!"
+},
+{
+"ko": "조금요. 아직 배우는 중이에요.",
+"tl": "Kaunti lang po. Nag-aaral pa ako."
+},
+{
+"ko": "대단하네! 가자, 같이 타. 나도 거기 가.",
+"tl": "Galing! Tara, sabay na tayo. Doon din ako."
+},
+{
+"ko": "…이 어디예요?",
+"tl": "Saan po ang …?"
+},
+{
+"ko": "장소를 물을 때"
+},
+{
+"ko": "얼마예요?",
+"tl": "Magkano po?"
+},
+{
+"ko": "값을 물을 때"
+},
+{
+"ko": "조금요.",
+"tl": "Kaunti lang po."
+},
+{
+"ko": "칭찬에 겸손하게 답할 때"
+},
+{
+"ko": "이름이 뭐예요"
+},
+{
+"ko": "친구 생일 파티. {name}이 처음 보는 사람과 이름을 주고받는다."
+},
+{
+"ko": "안녕! 나는 {name}이야. 너는?",
+"tl": "Hi! Ako si {name}. Ikaw?"
+},
+{
+"ko": "파올로. 카를라 친구야?",
+"tl": "Paolo. Kaibigan ka ni Carla?"
+},
+{
+"ko": "응, 수업에서 알게 됐어.",
+"tl": "Oo, sa klase kami nagkakilala."
+},
+{
+"ko": "아, 한국어 반?",
+"tl": "Ah, sa Korean class?"
+},
+{
+"ko": "아니, 타갈로그어 반!",
+"tl": "Hindi, sa Tagalog class!"
+},
+{
+"ko": "에이? 카를라가 타갈로그어를 배워?",
+"tl": "Weh? Si Carla, nag-aaral ng Tagalog?"
+},
+{
+"ko": "걔는 학생이 아니고. 우리 선생님이야.",
+"tl": "Hindi siya estudyante. Teacher namin siya."
+},
+{
+"ko": "아, 그래서 그렇게 잘하는구나!",
+"tl": "Ay, kaya pala ang galing mo!"
+},
+{
+"ko": "나는 …야",
+"tl": "Ako si …"
+},
+{
+"ko": "이름을 말할 때"
+},
+{
+"ko": "에이, 진짜?",
+"tl": "Weh?"
+},
+{
+"ko": "믿기지 않을 때"
+},
+{
+"ko": "어쩐지!",
+"tl": "Kaya pala!"
+},
+{
+"ko": "이유를 알고 납득할 때"
+},
+{
+"ko": "이거 얼마예요"
+},
+{
+"ko": "사리사리 가게(동네 구멍가게). {name}이 물과 과자를 산다."
+},
+{
+"ko": "언니, 물 하나 주세요.",
+"tl": "Ate, pabili po ng tubig."
+},
+{
+"ko": "찬 거, 아니면 그냥?",
+"tl": "Malamig o hindi?"
+},
+{
+"ko": "찬 걸로요. 그리고 과자 하나요.",
+"tl": "’Yung malamig po. Tsaka isang chichirya."
+},
+{
+"ko": "여기 중에 어떤 거? 종류 많아.",
+"tl": "Alin dito? Marami kaming klase."
+},
+{
+"ko": "이거요. 다 해서 얼마예요?",
+"tl": "Ito po. Magkano lahat?"
+},
+{
+"ko": "45페소.",
+"tl": "Forty-five."
+},
+{
+"ko": "잔돈이 없어요. 100페소 괜찮아요?",
+"tl": "Wala po akong barya. Okay lang ba ang one hundred?"
+},
+{
+"ko": "그래, 거스름돈 있어. 또 와!",
+"tl": "Sige, may panukli ako. Balik ka ulit, ha!"
+},
+{
+"ko": "…주세요",
+"tl": "Pabili po ng …"
+},
+{
+"ko": "가게에서 물건을 달라고 할 때"
+},
+{
+"ko": "다 해서 얼마예요?",
+"tl": "Magkano lahat?"
+},
+{
+"ko": "계산할 때"
+},
+{
+"ko": "잔돈이 없어요.",
+"tl": "Wala po akong barya."
+},
+{
+"ko": "큰돈을 낼 때"
+},
+{
+"ko": "배고파 죽겠어"
+},
+{
+"ko": "사무실 점심시간. {name}과 동료 베아가 점심 메뉴를 고른다."
+},
+{
+"ko": "배고파. 밥 먹자!",
+"tl": "Gutom na ako. Kain na tayo!"
+},
+{
+"ko": "가자! 어디서 먹고 싶어?",
+"tl": "Tara! Saan mo gusto?"
+},
+{
+"ko": "아무 데나. 네가 정해.",
+"tl": "Kahit saan. Ikaw na bahala."
+},
+{
+"ko": "좋아, 옆 밥집. 거기 아도보 맛있어.",
+"tl": "Sige, sa karinderya sa tabi. Masarap ang adobo doon."
+},
+{
+"ko": "또 아도보야? 어제도 아도보였잖아!",
+"tl": "Adobo na naman? Kahapon nag-adobo rin tayo!"
+},
+{
+"ko": "그럼 시니강 먹자.",
+"tl": "E ’di mag-sinigang na lang tayo."
+},
+{
+"ko": "그래, 그거 좋아!",
+"tl": "Ayan, gusto ko ’yan!"
+},
+{
+"ko": "아무 데나라며, 불만이 왜 이렇게 많아!",
+"tl": "Kahit saan daw, pero ang daming reklamo!"
+},
+{
+"ko": "밥 먹자!",
+"tl": "Kain na tayo!"
+},
+{
+"ko": "같이 먹자고 할 때"
+},
+{
+"ko": "네가 알아서 해.",
+"tl": "Ikaw na bahala."
+},
+{
+"ko": "결정을 맡길 때"
+},
+{
+"ko": "그럼 …",
+"tl": "E ’di …"
+},
+{
+"ko": "대안을 낼 때"
+},
+{
+"ko": "비 오는데 우산 있어?"
+},
+{
+"ko": "집 앞. 비가 오는데 {name}이 그냥 나가려고 한다. 하숙집 할머니가 부른다."
+},
+{
+"ko": "할머니, 저 나가요.",
+"tl": "Lola, aalis na po ako."
+},
+{
+"ko": "잠깐, 비 와! 우산 있니?",
+"tl": "Teka, umuulan! May payong ka ba?"
+},
+{
+"ko": "없어요. 근데 가까워요.",
+"tl": "Wala po. Pero malapit lang naman."
+},
+{
+"ko": "아이고, 더 세질 거야. 이거 가져가.",
+"tl": "Naku, lalakas pa ’yan. Dalhin mo ’to."
+},
+{
+"ko": "고마워요, 할머니!",
+"tl": "Salamat po, Lola!"
+},
+{
+"ko": "그리고 겉옷도 챙겨. 추워.",
+"tl": "At magdala ka rin ng jacket. Malamig."
+},
+{
+"ko": "할머니, 필리핀은 안 추워요!",
+"tl": "Lola, hindi naman po malamig sa Pilipinas!"
+},
+{
+"ko": "비 오면 나한텐 추운 거야!",
+"tl": "Kapag umuulan, malamig na sa akin!"
+},
+{
+"ko": "다녀올게요.",
+"tl": "Aalis na po ako."
+},
+{
+"ko": "집을 나설 때"
+},
+{
+"ko": "잠깐!",
+"tl": "Teka!"
+},
+{
+"ko": "누군가를 멈춰 세울 때"
+},
+{
+"ko": "아이고!",
+"tl": "Naku!"
+},
+{
+"ko": "놀라거나 걱정할 때"
+},
+{
+"ko": "약속에 늦었어"
+},
+{
+"ko": "카페 앞. 친구 갑이 30분 늦게 나타난다."
+},
+{
+"ko": "갑! 나 아까부터 여기 있었어!",
+"tl": "Gab! Kanina pa ako rito!"
+},
+{
+"ko": "미안, 미안! 에드사 길 차 엄청 막혀.",
+"tl": "Sorry, sorry! Grabe ang traffic sa EDSA."
+},
+{
+"ko": "너 맨날 늦잖아.",
+"tl": "Lagi ka namang late."
+},
+{
+"ko": "맨날은 아니지! 가끔이지.",
+"tl": "Hindi naman lagi! Minsan lang."
+},
+{
+"ko": "가끔? 지난주에도 늦었잖아.",
+"tl": "Minsan? Last week, late ka rin."
+},
+{
+"ko": "알았어, 알았어. 내가 낼게.",
+"tl": "Okay, okay. Ako na magbabayad."
+},
+{
+"ko": "진짜? 좋아, 용서해 줄게.",
+"tl": "Talaga? Sige, pinapatawad na kita."
+},
+{
+"ko": "용서 엄청 빠르네!",
+"tl": "Ang bilis mo namang magpatawad!"
+},
+{
+"ko": "아까부터 기다렸어!",
+"tl": "Kanina pa ako dito!"
+},
+{
+"ko": "오래 기다렸다고 할 때"
+},
+{
+"ko": "장난 아니야!",
+"tl": "Grabe!"
+},
+{
+"ko": "정도가 심할 때"
+},
+{
+"ko": "내가 낼게.",
+"tl": "Ako na magbabayad."
+},
+{
+"ko": "계산을 맡겠다고 할 때"
+},
+{
+"ko": "주말에 뭐 해?"
+},
+{
+"ko": "학교 복도. 친구 카를로가 {name}에게 주말 계획을 묻는다."
+},
+{
+"ko": "카를로, 토요일에 계획 있어?",
+"tl": "Carlo, may plano ka ba sa Sabado?"
+},
+{
+"ko": "아직 없어. 왜?",
+"tl": "Wala pa. Bakit?"
+},
+{
+"ko": "인트라무로스에 가 보고 싶어서.",
+"tl": "Gusto ko sanang pumunta ng Intramuros."
+},
+{
+"ko": "오, 거기 예뻐! 나도 갈래.",
+"tl": "Ay, ang ganda doon! Sasama ako."
+},
+{
+"ko": "진짜? 몇 시에 만날까?",
+"tl": "Talaga? Anong oras tayo magkikita?"
+},
+{
+"ko": "열 시? 아직 너무 덥지 않을 때.",
+"tl": "Alas-diyes? Para hindi pa masyadong mainit."
+},
+{
+"ko": "좋아. 늦지 마!",
+"tl": "Sige. Huwag kang male-late, ha!"
+},
+{
+"ko": "나? 난 갑이 아니야!",
+"tl": "Ako? Hindi ako si Gab!"
+},
+{
+"ko": "계획 있어?",
+"tl": "May plano ka ba?"
+},
+{
+"ko": "약속을 잡기 전에 물을 때"
+},
+{
+"ko": "나도 갈래!",
+"tl": "Sasama ako!"
+},
+{
+"ko": "같이 가겠다고 할 때"
+},
+{
+"ko": "몇 시?",
+"tl": "Anong oras?"
+},
+{
+"ko": "시간을 정할 때"
+},
+{
+"ko": "택시에서"
+},
+{
+"ko": "그랩(호출 택시) 안. {name}이 기사와 짧게 이야기한다."
+},
+{
+"ko": "안녕하세요. 마카티로 가 주세요.",
+"tl": "Good evening po. Sa Makati po."
+},
+{
+"ko": "네. 관광객이세요?",
+"tl": "Sige po. Turista po kayo?"
+},
+{
+"ko": "아니요. 여기 살아요.",
+"tl": "Hindi po. Dito na po ako nakatira."
+},
+{
+"ko": "그래요? 얼마나 됐어요?",
+"tl": "Talaga po? Gaano na po katagal?"
+},
+{
+"ko": "1년 됐어요.",
+"tl": "Isang taon na po."
+},
+{
+"ko": "타갈로그어 정말 잘하시네요!",
+"tl": "Ang galing n’yo pong mag-Tagalog!"
+},
+{
+"ko": "고마워요. 근데 빠르면 못 알아들어요.",
+"tl": "Salamat po. Pero ’pag mabilis, hindi ko na naiintindihan."
+},
+{
+"ko": "아, 그래요? 그럼 천천히 갈게요… 운전을요.",
+"tl": "Ah, ganoon po ba? Sige po, dahan-dahan na lang ako… magmaneho."
+},
+{
+"ko": "여기 살아요.",
+"tl": "Dito na po ako nakatira."
+},
+{
+"ko": "어디 사는지 말할 때"
+},
+{
+"ko": "얼마나 됐어요?",
+"tl": "Gaano na katagal?"
+},
+{
+"ko": "기간을 물을 때"
+},
+{
+"ko": "천천히요.",
+"tl": "Dahan-dahan lang."
+},
+{
+"ko": "천천히 해 달라고 할 때"
+}
+]
