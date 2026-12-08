@@ -50,7 +50,7 @@ def main():
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
         if not d.is_dir(): continue
         s, t, empty, han, ph = {}, [], 0, 0, 0
-        for p in sorted(d.glob('*.json')):
+        for p in sorted(d.glob('newconv_*.json')):  # 태국어앱에서 딸려 온 dialogues·vocab·wordsets 는 넣지 않는다
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
                 if ko in ui: continue
                 if not tr: empty += 1; continue
