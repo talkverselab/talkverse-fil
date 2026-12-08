@@ -45,6 +45,9 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - 필리핀어 교재 판독본 2권(B0856 입문서 174쪽 · B0857 회화책 264쪽)이 PC `E:\전자책\01_전자책_외국어\_판독본HTML\xx\` 에 있다. 파일 이름·가져오는 법은 `RELAY_from_ebook.md`(커밋 안 됨), 없으면 전자책 세션에 묻는다. 가져올 때는 저장소 밖(스크래치)에 둔다.
 - **소장 전자책이라 개인용** — 본문·예문을 저장소(공개)·앱에 그대로 넣지 않는다. 문법 순서·주제·표현 범위를 확인하는 데만 쓴다. `<span class="uncertain">` 은 판독이 불확실한 글자.
 
+## Gemini 크롬(회화 검수)
+- M4 포트 **9273**, 프로필 `~/chrome-gemini-fil`(12-08 켬). 켜기: `ssh macmini4 'open -na "Google Chrome" --args --remote-debugging-port=9273 --user-data-dir=$HOME/chrome-gemini-fil --no-first-run --no-default-browser-check https://gemini.google.com/app'`, M6 터널 `ssh -fN -L 9273:127.0.0.1:9273 macmini4`. 구글 로그인은 사용자가 직접(쿠키 복사 금지). 작업이 끝나면 끈다.
+
 ## 다음 할 일 (차례 — uk 가 라오어에 준 순서)
 2. `~/talkverse/READY/fil.md` 9칸 채우기 · 태국어 내용이 보이는 메뉴 숨기기(uk 요청 — 사용자 지시를 받고).
 3. 내용 전환: ① 알파벳과 발음 ② L0 자주 쓰는 문장 ③ 절벽 낱말 약 1,500(말뭉치 → `~/corpus/fil/raw/`, 산출은 uz `tools/cliff/cliff_uz.py` 방식, 접사는 기본형으로 셈) ④ L1 회화(Claude 밑글 → Gemini 검수 — M4 Gemini 크롬은 다른 세션과 안 겹치는 포트, 사용자가 로그인) ⑤ 언어감각·문법 ⑥ 화면 문구의 「태국어」 ⑦ 음성은 맨 뒤.
