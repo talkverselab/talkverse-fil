@@ -107,3 +107,10 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - 앱: `python3 tools/cliff/to_app.py` → `assets/data/wordsets/fil_cliff_words.json`(th_cliff_words.json 지움), 구간 상수 `lib/services/cliff_service.dart`(80·127·348·1,238·2,500, 이름 L0A·L0B·L1·L2·L3), 열쇠 표에 `cliff`. 낱말 그림·한글 독음은 없음. 낱말 뜻은 아직 한국어만(20개 언어 번역 전 — NOTICES 15:45 「나」 겹침: 낱말 뜻은 pack_content 의 "c" 칸·`UiLang.trWord()` 로 실어야 함, 스페인어 eedbb9c 참고).
 - **빌드 4**(0.1.0+4): 안드로이드 https://apps.talkverse.uk/OfRup/1150 · PC 백업·BUILD_DONE 끝. iOS 는 올리는 중(`.work/ios_release.log`).
 - **다음**: 낱말 뜻 20개 언어 번역(Sonnet) → 서버 묶음 · L0 자주 쓰는 문장(밑글 → Gemini) · 한글 독음 규칙 · 문법·언어감각 · 화면 문구 · 화면 찍기 줄(`READY/shots/wait_turn.sh fil`) · Gemini 크롬(M4 9273)은 L0 문장 검수 뒤 끔.
+
+## 12-08 23:00 — 바로 문장·낱말 뜻 번역(빌드 5)
+- **바로 문장(L0)**: 밑글 `data/l0/phrases.txt`(형식 `@id|이름|이모지` / `필리핀어|한글 독음|한국어 뜻`) 64문장·6묶음 → `assets/data/phrases/quick_phrases.json`(칸 이름 th·roman·ko 는 화면이 읽는 그대로). Gemini 검수 `data/l0/gemini/prompts|raw/l0.md` — 받은 것: 문어체 두 문장을 Nice to meet you po·Excuse me po 로, ba 넣기, 뜻 다듬기, 더할 문장 5개. 받지 않은 것: 끝소리 g 를 ㅇ 으로(부송·구똥 — 틀림), pasensya 철자, 바르야. 열쇠 표에 `l0`. 독음은 손으로 적음(알파벳과 발음 화면과 같은 규칙: p·t·k = ㅃ·ㄸ·ㄲ).
+- ⚠ Gemini 답이 `|` 나 `;;` 로 칸을 나누게 하면 첫 줄에서 끊겨 들어왔다(세 번). 「표 없이 번호 목록, 칸은 / 로」라고 시키니 온전히 왔다 — 다음 프롬프트도 그렇게.
+- **낱말 뜻 번역**: 1,129낱말 × 20개 언어 → `data/i18n/content_tr/<코드>/words.json`{한국어 뜻: 번역}(지침 `data/i18n/WORDS_BRIEF.md`). 바로 문장 70줄 × 20 → `phrases.json`. pack_content 가 newconv·words·phrases 를 실어 올림(언어마다 문장 4,289). 화면의 Text 가 한국어 뜻을 그대로 열쇠로 찾아 옮긴다 — 화면 문구(ui_src)와 글자가 같은 뜻은 화면 문구 번역이 이긴다: 「금」「목」은 요일 약자와 겹쳐 「금(귀금속)」「목(몸)」으로 바꿈. 남은 겹침 7개(친구·이름·정보·가운데·여행·시작·길이)는 뜻이 같아 그대로.
+- **빌드 5**(0.1.0+5): 안드로이드 https://apps.talkverse.uk/OfRup/1155 · PC 백업·BUILD_DONE 끝. iOS 올리는 중.
+- **다음**: 회화 한글 독음(rd) 규칙 → 회화·낱말에 채우기 · 문법·언어감각 · 화면 문구(「필리핀어가림」 등 새 문구는 20개 언어 번역에 아직 없음) · 화면 찍기 줄 · 음성은 맨 뒤 · Gemini 크롬(M4 9273) 끄기는 문법 검수까지 본 뒤.
