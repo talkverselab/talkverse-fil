@@ -25,3 +25,30 @@ l3_lf_06: B|Twenty po isang piraso.|한 벌에 20페소예요. → B|Twenty po i
 l3_lf_07: A|Salamat po! Kayo po talaga ang nagtuturo sa aking magluto.|고맙습니다! 저한테 요리를 가르쳐 주시는 분은 정말 아주머니예요. → A|Salamat po! Kayo po talaga ang nagtuturo sa aking magluto.|고맙습니다! 아주머니가 정말 제 요리 선생님이세요.
 l3_lf_07: B|Dapat lang! Sayang ang bangus ko kung masama ang luto mo.|당연하지! 네가 맛없게 만들면 내 방우스가 아깝잖아. → B|Dapat lang! Sayang ang bangus ko kung hindi masarap ang luto mo.|당연하지! 네가 맛없게 만들면 내 방우스가 아깝잖아.
 l3_lf_08: B|Heto, dalawang kandila. Ingat lang, huwag mong iiwang may sindi.|여기, 초 두 개. 조심하고, 켜 둔 채로 두지 마. → B|Heto, dalawang kandila. Ingat lang, huwag mong iiwang may sindi.|여기, 초 두 개. 조심하고, 불 켜 둔 채로 자리 비우지 마.
+l3_lf_13: B|Five hundred sa unang huli. Kaya hiwa-hiwalay talaga kami rito.|처음 걸리면 500페소. 그래서 여기선 다들 꼭 나눠 버려. → B|Five hundred sa unang huli. Kaya pinaghihiwa-hiwalay talaga namin dito.|처음 걸리면 500페소. 그래서 여기선 다들 꼭 나눠 버려.
+l3_lf_14: A|Kuya, nabasag po ang screen ng cellphone ko. Magkano po ang papalit?|저기요, 휴대폰 화면이 깨졌어요. 가는 데 얼마예요? → A|Kuya, nabasag po ang screen ng cellphone ko. Magkano po ang pagpapalit?|저기요, 휴대폰 화면이 깨졌어요. 가는 데 얼마예요?
+l3_lf_15: B|Doon ka muna sa bakanteng kuwarto sa ibaba. Tuyo doon.|일단 아래층 빈방에서 자. 거긴 말라 있어. → B|Doon ka muna sa bakanteng kuwarto sa ibaba. Tuyo roon.|일단 아래층 빈방에서 자. 거긴 말라 있어.
+l3_lf_15: B|Twenty na bagyo taon-taon, anak. Ang bubong ko lang ang hindi pa nasasanay!|해마다 태풍이 스무 개란다. 내 지붕만 아직 익숙해지질 않았어! → B|Twenty na bagyo taon-taon, anak. Ang bubong ko lang ang hindi pa nasasanay!|해마다 태풍이 스무 개란다, 얘야. 내 지붕만 아직 익숙해지질 않았어!
+l3_lf_16: A|Tita Marites, tikman n’yo po ito. Nagluto po ako ng pagkaing Korean.|마리테스 아주머니, 이거 맛 좀 보세요. 제가 한국 음식을 만들었어요. → A|Tita Marites, tikman n’yo po ito. Nagluto po ako ng Korean food.|마리테스 아주머니, 이거 맛 좀 보세요. 제가 한국 음식을 만들었어요.
+l3_lf_16: A|Sige po, isusulat ko ang recipe. Madali lang po, basta may sesame oil.|네, 만드는 법 적어 드릴게요. 참기름만 있으면 쉬워요. → A|Sige po, isusulat ko ang recipe. Madali lang po, basta may sesame oil.|네, 레시피 적어 드릴게요. 참기름만 있으면 쉬워요.
+l3_lv_01: B|Depende. Anong papanoorin natin?|글쎄. 뭐 볼 건데? → B|Depende. Anong panonoorin natin?|글쎄. 뭐 볼 건데?
+l3_lv_02: B|Hindi. Pero kung hindi mo mauubos ang isang mangkok, hindi kita papayagan sa anak ko!|아니. 근데 한 그릇을 다 못 비우면 우리 딸은 못 준다! → B|Hindi. Pero kung hindi mo mauubos ang isang mangkok, hindi kita papayagan sa anak ko!|아니. 근데 한 그릇을 다 못 비우면 우리 딸 못 만나게 할 거야!
+l3_lv_05: A|Kristine, may sasabihin sana ako sa ’yo. Matagal ko na ’tong iniisip.|크리스틴, 너한테 할 말이 있어. 오랫동안 생각해 온 거야. → A|Kristine, may sasabihin sana ako sa ’yo. Matagal ko na ’tong iniisip.|크리스틴, 너한테 할 말이 있어. 오랫동안 생각해 왔어.
+l3_lv_07: B|Sakto! May pinsan ako, mabait at masipag. Ipapakilala kita.|딱이네! 내 사촌이 있는데 착하고 성실해. 소개해 줄게. → B|Sakto! May pinsan ako, mabait at masipag. Ipapakilala kita sa kanya.|딱이네! 내 사촌이 있는데 착하고 성실해. 소개해 줄게.
+l3_lv_09: B|Hindi, ang Tita mo. Ako, taga-kain lang dito.|아니, 집사람이 했지. 난 여기서 먹는 담당이야. → B|Hindi, ang Tita mo. Ako, tagakain lang dito.|아니, 집사람이 했지. 난 여기서 먹는 담당이야.
+l3_lv_10: B|Ang yabang mo! Sino’ng may sabing nagseselos ako?|잘난 척은! 누가 질투한대? → B|Ang yabang mo! Sinong may sabing nagseselos ako?|잘난 척은! 누가 질투한대?
+l3_lv_12: A|Hati tayo. Lunes hanggang Miyerkules ako, tapos ikaw na sa iba.|나누자. 월요일부터 수요일은 내가, 나머지는 네가. → A|Hati tayo. Lunes hanggang Miyerkules ako, tapos ikaw na sa natitirang araw.|나누자. 월요일부터 수요일은 내가, 나머지는 네가.
+l3_lv_14: A|Ella, paano sabihin sa Tagalog ’yung “보고 싶어”?|엘라, “보고 싶어”는 타갈로그어로 어떻게 말해? → A|Ella, paano sabihin sa Tagalog ang “보고 싶어”?|엘라, “보고 싶어”는 타갈로그어로 어떻게 말해?
+l3_lv_15: A|Sige, bawasan na lang natin ang bulaklak para may lechon.|좋아, 레촌이 있게 꽃을 줄이자. → A|Sige, bawasan na lang natin ang budget sa bulaklak para may pambili ng lechon.|좋아, 레촌 살 돈이 남게 꽃 예산을 줄이자.
+l3_fr_01: B|Meron. Ang matatalo, magpapa-softdrinks sa lahat.|있지. 지는 팀이 모두에게 탄산음료를 사. → B|Meron. Ang matatalo, magpapa-softdrinks sa lahat.|있지. 지는 팀이 모두에게 탄산음료를 쏘는 거야.
+l3_fr_03: A|May isa pa akong narinig. Bawal daw kantahin ang “My Way” dito?|하나 더 들은 게 있어. 여기서는 “마이 웨이”를 부르면 안 된다며? → A|May isa pa akong narinig. Bawal daw kumanta ng “My Way” dito?|하나 더 들은 게 있어. 여기서는 “마이 웨이”를 부르면 안 된다며?
+l3_fr_04: A|Papalitan ko, promise. Sabihin mo lang kung saan nabibili.|새로 사 줄게, 약속해. 어디서 파는지만 말해 줘. → A|Papalitan ko, promise. Sabihin mo lang kung saan mo binili.|새로 사 줄게, 약속해. 어디서 샀는지만 말해 줘.
+l3_fr_05: B|Hindi, iba ’yon. Sa trabaho, dapat on time. Sa gimik lang ganito.|아니, 그건 달라. 일은 제시간에 가야지. 놀 때만 이래. → B|Hindi, iba ’yon. Sa trabaho, dapat on time. Sa gimik lang ang ganito.|아니, 그건 달라. 일은 제시간에 가야지. 놀 때만 이렇지.
+l3_fr_05: A|Sige, tatandaan ko ’yan. Sa susunod, seven na rin ako darating.|알았어, 기억해 둘게. 다음에는 나도 7시에 올게. → A|Sige, tatandaan ko ’yan. Sa susunod, seven na rin ako pupunta.|알았어, 기억해 둘게. 다음에는 나도 7시에 올게.
+l3_fr_06: B|Hindi mo kailangang alam. Sumigaw ka lang kapag sumisigaw ang lahat.|알 필요 없어. 다들 소리 지를 때 같이 지르기만 하면 돼. → B|Hindi mo kailangang malaman. Sumigaw ka lang kapag sumisigaw ang lahat.|알 필요 없어. 다들 소리 지를 때 같이 지르기만 하면 돼.
+l3_fr_06: A|Wala akong pulang damit. Okay lang ba ang asul?|빨간 옷이 없는데. 파란색도 괜찮아? → A|Wala akong pulang damit. Okay lang ba kung asul?|빨간 옷이 없는데. 파란색도 괜찮아?
+l3_fr_07: B|Pero ’yon ang pinakamaganda kong kuha! Ang payat ko roon.|근데 그게 내가 제일 잘 나온 사진이야! 거기서 나 날씬해 보여. → B|Pero ’yon ang pinakamaganda kong kuha! Ang payat ko roon.|근데 그게 내가 제일 잘 나온 사진이야! 거기서 나 날씬하게 나왔어.
+l3_fr_07: A|Ilan ba ang close friends mo sa list?|친한 친구 목록에 몇 명이나 있는데? → A|Ilan ba ang nasa close friends list mo?|친한 친구 목록에 몇 명이나 있는데?
+l3_fr_08: A|Siyam na araw po? Hindi po ba kayo inaantok?|아홉 날이요? 안 졸리세요? → A|Siyam na araw po? Hindi po ba kayo inaantok?|9일 내내요? 안 졸리세요?
+l3_fr_08: B|Sa bisperas ng Pasko, sabay-sabay kumakain ang buong pamilya pagsapit ng hatinggabi.|크리스마스 전날 밤, 자정이 되면 온 가족이 다 같이 식사를 해. → B|Sa bisperas ng Pasko, sabay-sabay na kumakain ang buong pamilya pagsapit ng hatinggabi.|크리스마스 전날 밤, 자정이 되면 온 가족이 다 같이 식사를 해.
+l3_fr_08: B|Dito, walang natutulog! May hamon, keso de bola, at spaghetti na matamis.|여기서는 아무도 안 자! 햄, 케소 데 볼라, 달콤한 스파게티가 있어. → B|Dito, walang natutulog! May hamon, keso de bola, at matamis na spaghetti.|여기서는 아무도 안 자! 햄, 케소 데 볼라, 달콤한 스파게티가 있어.
