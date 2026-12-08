@@ -1,0 +1,71 @@
+# 바로 문장(L0) — 형식: @id|이름|이모지 / 필리핀어|한글 독음|한국어 뜻
+@greet|인사·기본|👋
+Kumusta ka?|꾸무스따 까|잘 지내요? (안녕하세요)
+Mabuti naman.|마부띠 나만|잘 지내요
+Magandang umaga po.|마간당 우마가 뽀|좋은 아침입니다
+Magandang hapon po.|마간당 하뽄 뽀|안녕하세요 (오후 인사)
+Magandang gabi po.|마간당 가비 뽀|안녕하세요 (저녁 인사)
+Anong pangalan mo?|아농 빵알란 모|이름이 뭐예요?
+Ako si Minjun.|아꼬 시 민준|저는 민준이에요
+Taga-Korea ako.|따가 꼬레아 아꼬|저는 한국에서 왔어요
+Nice to meet you po.|나이스 투 밋 유 뽀|만나서 반가워요
+Ingat ka!|잉앗 까|조심히 가요
+Sige, mauna na ako.|시게 마우나 나 아꼬|그럼 먼저 갈게요
+@thanks|감사·사과|🙏
+Salamat po.|살라맛 뽀|고맙습니다
+Maraming salamat!|마라밍 살라맛|정말 고마워요
+Walang anuman.|왈랑 아누만|천만에요
+Pasensiya na po.|빠센샤 나 뽀|죄송합니다
+Sorry, na-late ako.|쏘리 날레이트 아꼬|미안해요, 늦었어요
+Okay lang.|오케이 랑|괜찮아요
+Excuse me po.|익스큐즈 미 뽀|실례합니다
+Pakiulit po.|빠끼울릿 뽀|다시 말해 주세요
+Pakisulat po.|빠끼술랏 뽀|적어 주세요
+Dahan-dahan lang po.|다한 다한 랑 뽀|천천히 말해 주세요
+@food|식당|🍽️
+May menu po ba?|마이 메뉴 뽀 바|메뉴 있어요?
+Isa pong adobo.|이사 뽕 아도보|아도보 하나 주세요
+Puwede na po bang mag-order?|뿌웨데 나 뽀 방 막 오더|주문해도 될까요?
+Tubig lang po.|뚜빅 랑 뽀|물만 주세요
+Walang yelo po.|왈랑 옐로 뽀|얼음 빼 주세요
+Ano ang masarap dito?|아노 앙 마사랍 디또|여기 뭐가 맛있어요?
+Hindi po ba maanghang?|힌디 뽀 바 마앙항|안 매워요?
+Ang sarap!|앙 사랍|맛있어요!
+Busog na ako.|부속 나 아꼬|배불러요
+Gutom na ako.|구똠 나 아꼬|배고파요
+Bill po.|빌 뽀|계산서 주세요
+Take out po.|떼이까웃 뽀|포장해 주세요
+@shop|쇼핑|🛍️
+Magkano po ito?|막까노 뽀 이또|이거 얼마예요?
+Ang mahal naman!|앙 마할 나만|너무 비싸요!
+May tawad po ba?|마이 따와드 뽀 바|깎아 줄 수 있어요?
+May mas malaki po ba?|마이 마스 말라끼 뽀 바|더 큰 거 있어요?
+May iba pong kulay?|마이 이방 꿀라이|다른 색 있어요?
+Kukunin ko na po ito.|꾸꾸닌 꼬 나 뽀 이또|이걸로 할게요
+Patingin po.|빠띵인 뽀|좀 보여 주세요
+Tumatanggap po ba kayo ng card?|뚜마땅갑 뽀 바 까요 낭 카드|카드 돼요?
+Wala po akong barya.|왈라 뽀 아꽁 바랴|잔돈이 없어요
+@transport|교통·길|🚕
+Saan po ang CR?|사안 뽀 앙 씨알|화장실이 어디예요?
+Paano pumunta sa Makati?|빠아노 뿌문따 사 마까띠|마카티에 어떻게 가요?
+Malayo po ba?|말라요 뽀 바|멀어요?
+Saan po ang sakayan?|사안 뽀 앙 사까얀|타는 곳이 어디예요?
+Bayad po.|바야드 뽀|요금 낼게요 (지프니에서)
+Para po!|빠라 뽀|세워 주세요! (내릴 때)
+Sa kanan po.|사 까난 뽀|오른쪽으로요
+Sa kaliwa po.|사 깔리와 뽀|왼쪽으로요
+Diretso lang po.|디렛쪼 랑 뽀|쭉 가 주세요
+Dito na lang po.|디또 나 랑 뽀|여기서 내려 주세요
+Magkano po hanggang airport?|막까노 뽀 항강 에어포트|공항까지 얼마예요?
+@react|대답·맞장구|💬
+Oo. / Opo.|오오 / 오뽀|네 (친구에게 / 공손하게)
+Hindi. / Hindi po.|힌디 / 힌디 뽀|아니요
+Sige.|시게|좋아요, 그래요
+Talaga?|딸라가|정말요?
+Hindi ko alam.|힌디 꼬 알람|몰라요
+Hindi ko maintindihan.|힌디 꼬 마인띤디한|이해가 안 돼요
+Sandali lang.|산달리 랑|잠깐만요
+Ayos lang ako.|아요스 랑 아꼬|저는 괜찮아요
+Tulong!|뚤롱|살려 주세요! (도와주세요!)
+Hindi ako marunong mag-Tagalog.|힌디 아꼬 마루농 막 따갈록|타갈로그어를 못해요
+Marunong ka bang mag-English?|마루농 까 방 막 잉글리시|영어 할 줄 아세요?

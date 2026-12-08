@@ -12,7 +12,7 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/embed_env.dart';
 
-/// 바로 문장 — 태국인이 가장 많이 쓰는 표현 모음.
+/// 바로 문장 — 필리핀에서 바로 쓰는 짧은 문장 모음(data/l0/phrases.txt).
 /// 카테고리 칩 + 큰 카드 + TTS. 여행·일상에서 바로 꺼내 쓰는 코너.
 class QuickPhrasesScreen extends StatefulWidget {
   const QuickPhrasesScreen({super.key});
@@ -60,7 +60,7 @@ class _QuickPhrasesScreenState extends State<QuickPhrasesScreen> {
 
   String get _modeLabel => switch (_mode) {
         StudyMode.all => tr('전체'),
-        StudyMode.hideTh => tr('태국어가림'),
+        StudyMode.hideTh => tr('필리핀어가림'),
         StudyMode.hideKo => tr('뜻가림'),
       };
 
@@ -102,7 +102,7 @@ class _QuickPhrasesScreenState extends State<QuickPhrasesScreen> {
             Text(tr('바로 문장'),
                 style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
-            Text('ประโยคใช้บ่อย',
+            Text('Mga Pangungusap',
                 style: TextStyle(fontSize: 10, letterSpacing: 2)),
           ],
         ),
