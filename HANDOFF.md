@@ -18,7 +18,7 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - Dart 패키지 `filipino_universe` · applicationId·번들 ID `com.talkverse.fil` · 폰 이름 「필리핀어유니버스」 · 로그인 client_id `fil`(통합 모드 `talkverse`) · 딥링크 `talkverse.fil://auth` · 저장 접두 `fil_` · 이용권 언어 `fil`, 상품 `lang_fil_*`(**스토어 미등록**).
 - Zealot 앱 이름 **「필리핀어유니버스」**. **빌드 1(0.1.0+1, 커밋 d0aa87a) https://apps.talkverse.uk/OfRup/1027 (2026-12-08)** — 내용은 태국어 그대로. PC 백업 `D:\OneDrive\app project\fil\fil-latest.apk`(크기 대조함), `~/talkverse/BUILD_DONE.tsv` 에 적음. 실제 기기에서 켜 보지는 않음.
 - 빌드: `flutter build apk --release --build-number=<이전+1>` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "필리핀어유니버스" -c "<한 줄>"` → PC 백업(scp) → BUILD_DONE.tsv → flutter clean(백업 뒤에).
-- **iOS: 서명 export 까지 끝, 업로드는 앱 레코드 대기**(12-08 15:07, 빌드 번호 2612081506, 번들 ID 가 포털에 등록됨). 업로드는 「Error Downloading App Information」으로 멈춤 = 앱 레코드 없음(정상). 사용자가 App Store Connect 에 앱 레코드(이름 필리핀어유니버스 · 한국어 · 번들 ID `com.talkverse.fil` · SKU `fil`)를 만들면 `bash tools/ios_release.sh --no-build` 로 업로드만. **그때까지 `build/` 를 지우지 않는다**(flutter clean 금지). IPA 백업 PC `D:\OneDrive\app project\filipino_universe\ios\`.
+- **iOS: TestFlight 업로드 끝**(12-08 15:18, 0.1.0 빌드 **2612081506**, 사용자가 앱 레코드를 만든 뒤 `bash tools/ios_release.sh --no-build`). 내용은 태국어 그대로 — 내부 시험용. IPA 백업 PC `D:\OneDrive\app project\filipino_universe\ios\`. 다음부터는 `bash tools/ios_release.sh`(다른 세션 xcodebuild 가 없을 때만).
 - 서명: 키 파일 없음 → M6 debug 키 폴백(`~/.android/debug.keystore`, Doppler `ANDROID_DEBUG_KEYSTORE_B64`). 서명 키는 새로 만들지 않는다.
 - 아이콘: `~/.venvs/img/bin/python ~/talkverse/branding/make_icon.py F --font /System/Library/Fonts/HelveticaNeue.ttc --index 10`(Filipino 의 F — Ñ 는 스페인어와 겹침). uk 의 ICON_SPEC 표에 fil 줄 추가를 알릴 것.
 - GitHub Actions 워크플로 없음(라오어가 뺀 그대로).
@@ -41,8 +41,11 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - uk 가 한 것: NOTICES · `~/talkverse/READY/fil.md` · 홈페이지(미배포, 카드 이름 타갈로그어) · 현황 아티팩트. ICON_SPEC 에는 줄을 넣지 않음 — 아이콘 값은 이 파일에(위).
 - 서버 `fil` 자리는 사용자가 uk 창에서 「배포해」 한 뒤(lo·km 과 함께 올려 둠). 통합 앱은 내용이 필리핀어가 되고 uk 판정이 난 뒤. 단독 앱 심사 제출은 사용자가 정한 순서가 올 때까지 하지 않는다.
 
+## 참고 자료 — 전자책 세션 전달(12-08, 사용자 지시 「앱 작업 때 참고」)
+- 필리핀어 교재 판독본 2권(B0856 입문서 174쪽 · B0857 회화책 264쪽)이 PC `E:\전자책\01_전자책_외국어\_판독본HTML\xx\` 에 있다. 파일 이름·가져오는 법은 `RELAY_from_ebook.md`(커밋 안 됨), 없으면 전자책 세션에 묻는다. 가져올 때는 저장소 밖(스크래치)에 둔다.
+- **소장 전자책이라 개인용** — 본문·예문을 저장소(공개)·앱에 그대로 넣지 않는다. 문법 순서·주제·표현 범위를 확인하는 데만 쓴다. `<span class="uncertain">` 은 판독이 불확실한 글자.
+
 ## 다음 할 일 (차례 — uk 가 라오어에 준 순서)
-1. iOS: 사용자가 앱 레코드를 만들면 `--no-build` 로 업로드.
 2. `~/talkverse/READY/fil.md` 9칸 채우기 · 태국어 내용이 보이는 메뉴 숨기기(uk 요청 — 사용자 지시를 받고).
 3. 내용 전환: ① 알파벳과 발음 ② L0 자주 쓰는 문장 ③ 절벽 낱말 약 1,500(말뭉치 → `~/corpus/fil/raw/`, 산출은 uz `tools/cliff/cliff_uz.py` 방식, 접사는 기본형으로 셈) ④ L1 회화(Claude 밑글 → Gemini 검수 — M4 Gemini 크롬은 다른 세션과 안 겹치는 포트, 사용자가 로그인) ⑤ 언어감각·문법 ⑥ 화면 문구의 「태국어」 ⑦ 음성은 맨 뒤.
 4. 출시국 43개국(`~/talkverse/LAUNCH_COUNTRIES.md`): 필리핀은 동남아 11 에 들어 있다. 첫 출시는 한국.
