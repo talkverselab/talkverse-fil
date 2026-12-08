@@ -141,7 +141,7 @@ B|Tama po! Ang sweet n’yo naman, sir. Kinikilig ako!|맞아요! 손님 참 다
 A|Salamat po. May discount po ba kung kukuha ako ulit sa susunod na buwan?|고맙습니다. 다음 달에 또 사면 할인이 되나요?
 B|Buwan-buwan po? Naku sir, gagawin ko na kayong suki!|매달이요? 아이고 손님, 단골로 모실게요!
 +|Para kanino po?|누구한테 주실 거예요?|선물 받을 사람을 물을 때
-+|Hindi po ako sigurado.|잘 모르겠어요.|확신이 없을 때
++|Hindi po ako sigurado kung …|…인지 잘 모르겠어요|확신이 없을 때
 +|Tama po ba?|맞나요?|내 말이 맞는지 확인할 때
 @l3_lv_09|Tito Ramon|부모님과의 저녁|여자 친구 집 식탁. {name}이 여자 친구 아버지와 저녁을 먹으며 질문을 받는다.
 A|Ang sarap po ng kare-kare, Tito. Kayo po ba ang nagluto?|카레카레가 정말 맛있어요, 아버님. 직접 만드셨어요?
@@ -158,7 +158,7 @@ A|Ano po ’yon, Tito?|뭔가요, 아버님?
 B|Marunong ka bang kumanta? Kasi may videoke tayo pagkatapos kumain.|노래할 줄 아나? 밥 먹고 나서 노래방 기계 할 거거든.
 A|Naku po. Hindi po ako magaling, pero susubukan ko.|아이고. 잘은 못하지만 해 보겠습니다.
 B|Ayos! Sa pamilyang ’to, hindi kailangang magaling. Kailangan lang malakas ang loob!|좋아! 이 집안에서는 잘할 필요 없어. 배짱만 있으면 돼!
-+|Pareho pala tayo.|우리 같네요.|상대와 같은 점을 발견했을 때
++|Pareho po pala tayo.|저랑 같으시네요.|상대와 같은 점을 발견했을 때
 +|Naiintindihan ko po.|알겠습니다.|상대 말을 이해했다고 할 때
 +|Susubukan ko.|해 볼게요.|자신은 없지만 시도하겠다고 할 때
 @l3_lv_10|Nicole|질투|카페. {name}이 여자 동료와 찍은 사진을 올린 뒤 여자 친구 니콜을 만난다.
@@ -248,13 +248,13 @@ A|Oo, kaya nga natatakot na akong pumunta sa bahay n’yo.|응, 그래서 이제
 B|Loko! Sige, last na. Ano sa Korean ang “gutom na ako”?|바보! 자, 마지막. “구톰 나 아코”는 한국어로 뭐야?
 A|“배고파.” Bakit, gutom ka na ba?|“배고파.” 왜, 배고파?
 B|Oo, kanina pa! ’Yan talaga ang pinakaimportanteng salita sa kahit anong wika.|응, 아까부터! 그게 어느 나라 말에서든 제일 중요한 말이야.
-+|Paano sabihin sa Tagalog ang …?|…은 타갈로그어로 어떻게 말해?|낱말이나 표현을 물을 때
++|Paano sabihin sa Tagalog ’yung …?|…은 타갈로그어로 어떻게 말해?|낱말이나 표현을 물을 때
 +|Kaya mo ’yan.|넌 할 수 있어.|상대를 북돋울 때
 +|Tama ba ang bigkas ko?|내 발음 맞아?|발음을 확인받을 때
 @l3_lv_15|Grace|결혼식 준비 이야기|집 식탁. {name}과 약혼자 그레이스가 결혼식 손님 명단과 대부·대모를 정한다.
 A|Grace, ilan na ba ang nasa listahan natin ng bisita?|그레이스, 우리 손님 명단에 지금 몇 명이야?
-B|Dalawandaan na, hindi pa kasama ang mga pinsan ko sa probinsya.|벌써 200명인데, 시골 사촌들은 아직 안 넣었어.
-A|Dalawandaan? Akala ko maliit lang na kasal ang gusto natin.|200명? 우리는 작은 결혼식을 원하는 줄 알았는데.
+B|Two hundred na, hindi pa kasama ang mga pinsan ko sa probinsya.|벌써 200명인데, 시골 사촌들은 아직 안 넣었어.
+A|Two hundred? Akala ko maliit lang na kasal ang gusto natin.|200명? 우리는 작은 결혼식을 원하는 줄 알았는데.
 B|Maliit na ’yan dito! Kapag hindi mo inimbita ang isang tita, magtatampo ang buong angkan.|여기서는 그게 작은 거야! 이모 한 분만 안 불러도 온 집안이 서운해해.
 A|Ganoon pala. E ang mga ninong at ninang, ilan ang kailangan?|그렇구나. 그럼 대부랑 대모는 몇 분이 필요해?
 B|Gusto ni Mama, anim na pares. Mga boss at kaibigan nila ni Papa.|엄마는 여섯 쌍을 원하셔. 엄마 아빠의 상사랑 친구분들.
@@ -339,7 +339,7 @@ B|Ay oo, huwag ’yon! May nag-aaway raw dahil sa kantang ’yon.|아 맞아, �
 A|Sige, “Buwan” na lang. Simulan mo, susunod ako.|좋아, “부완”으로 하자. 네가 시작해, 내가 따라갈게.
 B|Ayan na! Mga kapitbahay, makinig kayo, may Koreano tayong kakanta!|자, 간다! 이웃 여러분, 들어 보세요, 한국 사람이 노래합니다!
 +|Sige na nga.|알았어, 그럴게.|마지못해 받아들일 때
-+|Hindi ko kabisado.|못 외웠어.|외우지 못했다고 할 때
++|Hindi ko kabisado ang …|…을 못 외웠어|외우지 못했다고 할 때
 +|Huwag mong pansinin ’yon.|그건 신경 쓰지 마.|마음 쓰지 말라고 할 때
 @l3_fr_04|Rica|빌린 것을 잃어버렸어|카페. {name}이 친구 리카에게 빌린 우산을 잃어버리고 사실대로 말한다.
 A|Rica, may aaminin ako sa ’yo. Huwag ka sanang magalit.|리카, 너한테 고백할 게 있어. 화내지 않았으면 해.
@@ -360,7 +360,7 @@ B|Oo! Kaya quits na tayo. Pero tuloy pa rin ’yung libre mong tanghalian, ha!|�
 +|Sayang naman.|아깝다.|잃거나 놓쳐서 아쉬울 때
 +|Quits na tayo.|우리 비긴 거야.|서로 주고받은 게 같아졌을 때
 @l3_fr_05|Dennis|필리핀 시간|식당 앞. 약속은 저녁 6시였는데 7시가 되도록 {name} 혼자 기다린다. 친구 데니스가 드디어 온다.
-A|Dennis, alas-siyete na! Six ang usapan natin, ’di ba?|데니스, 벌써 7시야! 우리 6시에 만나기로 했잖아?
+A|Dennis, seven na! Six ang usapan natin, ’di ba?|데니스, 벌써 7시야! 우리 6시에 만나기로 했잖아?
 B|Relax ka lang, maaga pa nga ako. Wala pa ’yung iba, o.|진정해, 난 오히려 일찍 온 거야. 봐, 다른 애들은 아직 안 왔잖아.
 A|Maaga? Isang oras na akong nakatayo rito!|일찍? 나 여기 한 시간째 서 있었어!
 B|Hindi mo ba alam ang Filipino time? Kapag six ang usapan, seven dumarating ang tao.|필리핀 시간 몰라? 6시 약속이면 사람들은 7시에 와.
@@ -389,7 +389,7 @@ B|Sa Araneta, sa Cubao. Mag-MRT na lang tayo para iwas-traffic.|쿠바오에 있
 A|Sige. Magkano ba ang utang ko sa ’yo para sa ticket?|좋아. 표 값으로 내가 너한테 얼마 주면 돼?
 B|Libre na ’yan, bigay lang ng boss ko. Ikaw na lang sa pagkain.|그건 공짜야, 우리 사장님이 준 거라서. 넌 먹을 거나 사.
 A|Deal! Anong oras tayo magkikita?|좋아! 몇 시에 만날까?
-B|Alas-tres sa istasyon. At magsuot ka ng pula, kulay ’yon ng Ginebra.|3시에 역에서. 그리고 빨간색 입고 와, 히네브라 색이야.
+B|Three sa istasyon. At magsuot ka ng pula, kulay ’yon ng Ginebra.|3시에 역에서. 그리고 빨간색 입고 와, 히네브라 색이야.
 A|Wala akong pulang damit. Okay lang ba ang asul?|빨간 옷이 없는데. 파란색도 괜찮아?
 B|Huwag asul! Kulay ’yon ng kalaban. Baka hindi ka makalabas nang buhay sa Araneta!|파란색은 안 돼! 그건 상대 팀 색이야. 아라네타에서 살아서 못 나올지도 몰라!
 +|Sama ka?|같이 갈래?|함께 가자고 가볍게 물을 때
@@ -428,6 +428,150 @@ A|Hatinggabi po? Sa amin po, tulog na ang lahat sa oras na ’yon.|자정에요?
 B|Dito, walang natutulog! May hamon, keso de bola, at spaghetti na matamis.|여기서는 아무도 안 자! 햄, 케소 데 볼라, 달콤한 스파게티가 있어.
 A|Mukhang masarap po. Saan po kaya ako magpa-Pasko? Mag-isa lang po ako sa condo.|맛있겠어요. 저는 크리스마스를 어디서 보낼까요? 콘도에 혼자 있거든요.
 B|Anong mag-isa? Dito ka! Pero dapat makumpleto mo muna ang Simbang Gabi, gigisingin kita araw-araw!|혼자라니? 여기로 와! 근데 새벽 미사부터 다 채워야 해, 내가 매일 깨울 거야!
-+|Sana matupad.|이루어지면 좋겠어요.|남의 소원이 이루어지길 빌 때
++|Sana po matupad.|이루어지면 좋겠어요.|남의 소원이 이루어지길 빌 때
 +|Puwede po ba akong sumama?|저도 같이 가도 돼요?|따라가도 되는지 물을 때
-+|’Yon ang hinihintay ko!|그걸 기다렸어요!|바라던 것이 나왔을 때
++|’Yon po ang hinihintay ko!|그걸 기다렸어요!|바라던 것이 나왔을 때
+@l3_fr_09|Mylene|친구의 가게 개업|작은 밀크티 가게 개업 날. {name}이 친구 마일린을 축하하러 온다.
+A|Mylene, congrats! Sa wakas, bukas na ang tindahan mo!|마일린, 축하해! 드디어 네 가게가 문을 열었네!
+B|Salamat at nakarating ka! Kinakabahan ako, baka walang bumili.|와 줘서 고마워! 떨려, 아무도 안 살까 봐.
+A|Imposible ’yan. Ang ganda ng puwesto mo, katapat pa ng eskuwelahan.|그럴 리 없어. 자리도 좋고, 학교 바로 맞은편이잖아.
+B|Sana nga. Inutang ko pa sa kapatid ko ang puhunan dito.|그랬으면 좋겠다. 여기 밑천은 동생한테 빌린 거거든.
+A|Mababawi mo rin ’yan basta masarap ang tinda mo.|파는 게 맛있으면 금방 되찾을 거야.
+B|Tikman mo nga ’to, bagong flavor. Sabihin mo ang totoo, ha.|이거 맛 좀 봐, 새로운 맛이야. 솔직하게 말해 줘.
+A|Hmm, masarap! Pero medyo matamis para sa akin.|음, 맛있어! 근데 나한테는 조금 달아.
+B|Ganyan talaga ang gusto ng mga Pinoy. Pero puwede kong bawasan ang asukal kung gusto mo.|필리핀 사람들은 원래 그런 걸 좋아해. 근데 원하면 설탕을 줄여 줄 수 있어.
+A|Bakit pala may mga barya sa sahig sa may pintuan?|그런데 문 쪽 바닥에 왜 동전이 있어?
+B|Pampasuwerte ’yan. Naghahagis kami ng barya para pumasok daw ang pera.|복 들어오라고 그러는 거야. 돈이 들어오라고 동전을 던져.
+A|Ah, may ganyan din sa amin, pero baboy naman ang gamit namin.|아, 우리도 그런 게 있는데, 우리는 돼지를 써.
+B|Baboy? Buhay na baboy sa loob ng tindahan?|돼지? 가게 안에 살아 있는 돼지를?
+A|Hindi, ulo lang ng baboy na nakangiti!|아니, 웃고 있는 돼지머리만!
+B|Nakakatakot naman! Sige, bumili ka na lang ng sampung milk tea, ’yon na ang pampasuwerte mo sa akin!|무섭다! 됐고, 밀크티 열 잔이나 사 줘, 그게 네가 나한테 주는 복이야!
++|Sa wakas!|드디어!|오래 기다린 일이 이루어졌을 때
++|Sana nga.|그랬으면 좋겠다.|상대의 좋은 말이 맞기를 바랄 때
++|Sabihin mo ang totoo.|솔직하게 말해 줘.|진짜 생각을 듣고 싶을 때
+@l3_fr_10|Jun-jun|시눌룩 축제|세부 시내 거리. 1월 축제 행렬 한가운데서 {name}이 세부 친구 준준과 구경한다.
+A|Jun-jun, ang ingay! Hindi kita marinig sa lakas ng tambol!|준준, 너무 시끄러워! 북소리가 커서 네 말이 안 들려!
+B|Ganyan talaga ang Sinulog! Sumigaw ka rin ng “Pit Señor!”|시눌룩은 원래 이래! 너도 “핏 세뇨르!”라고 외쳐!
+A|Pit Señor! Ano bang ibig sabihin n’on?|핏 세뇨르! 그게 무슨 뜻이야?
+B|Panawagan ’yon sa Santo Niño. Para sa kanya ang pistang ’to.|아기 예수님께 올리는 외침이야. 이 축제가 그분을 위한 거거든.
+A|Ang gaganda ng mga damit ng mananayaw. Gaano katagal silang nag-ensayo?|춤추는 사람들 옷이 정말 예쁘다. 얼마나 오래 연습했대?
+B|Mga tatlong buwan. ’Yung pinsan ko, kasali sa grupong ’yan.|석 달쯤. 내 사촌도 저 팀에 있어.
+A|Talaga? Bakit paulit-ulit ang hakbang nila, dalawa paabante tapos isa paatras?|정말? 왜 발걸음이 계속 똑같아, 두 걸음 앞으로 갔다가 한 걸음 뒤로?
+B|Ginagaya raw n’on ang agos ng ilog. “Sulog” ang tawag sa agos sa Cebuano.|강물의 흐름을 흉내 낸 거래. 세부아노로 흐름을 “술록”이라고 해.
+A|Ah, kaya pala Sinulog. Teka, nag-Cebuano ka ba kanina sa tindera?|아, 그래서 시눌룩이구나. 잠깐, 아까 가게 아주머니한테 세부아노로 말한 거야?
+B|Oo, Bisaya ang salita namin dito. Iba sa Tagalog na inaaral mo.|응, 여기서는 비사야 말을 써. 네가 배우는 타갈로그어랑은 달라.
+A|Naku, ibig sabihin kailangan ko pang mag-aral ng isa pang wika?|아이고, 그럼 나 말을 하나 더 배워야 한다는 거야?
+B|Huwag kang mag-alala, naiintindihan naman namin ang Tagalog.|걱정 마, 우리도 타갈로그어는 알아들어.
+A|Buti naman. Paano ba sabihin ang “salamat” sa Bisaya?|다행이다. “고마워”는 비사야 말로 어떻게 해?
+B|“Salamat” din! Kita mo, marunong ka na palang mag-Bisaya!|똑같이 “살라맛”이야! 봐, 너 벌써 비사야 말 할 줄 아네!
++|Ano bang ibig sabihin n’on?|그게 무슨 뜻이야?|말뜻을 물을 때
++|Ganyan talaga.|원래 그래.|으레 그런 것이라고 할 때
++|Buti naman.|다행이다.|걱정이 풀렸을 때
+@l3_fr_11|Bogs|빌려준 돈 이야기|동네 구멍가게 앞. {name}이 석 달 전에 돈을 빌려 간 친구 복스와 마주친다.
+A|Bogs! Ang tagal nating hindi nagkita. Saan ka ba nagtatago?|복스! 오랜만이다. 어디 숨어 있었어?
+B|Ha? Hindi ako nagtatago! Busy lang sa trabaho.|응? 숨긴 누가 숨어! 그냥 일이 바빴어.
+A|Ganoon ba? May itatanong sana ako, pero nahihiya ako.|그래? 물어볼 게 있는데 좀 민망하네.
+B|Alam ko na ’yan. Tungkol sa utang ko, ’di ba?|뭔지 알아. 내 빚 얘기지?
+A|Oo sana. Kailangan ko kasi ng pambayad sa upa ngayong buwan.|응, 그게. 이번 달 월세 낼 돈이 필요해서.
+B|Pasensya na talaga, pare. Na-delay kasi ang sahod namin.|정말 미안하다, 친구. 우리 월급이 늦어져서.
+A|Naiintindihan ko. Pero tatlong buwan na kasi, at two thousand din ’yon.|이해해. 근데 벌써 석 달이고, 2천 페소나 되니까.
+B|Babayaran kita sa katapusan, promise. Kahit kalahati muna.|월말에 갚을게, 약속해. 우선 절반이라도.
+A|Sige, okay na sa akin ang kalahati. Ayoko lang masira ang pagkakaibigan natin dahil sa pera.|좋아, 절반이면 됐어. 돈 때문에 우리 우정이 깨지는 게 싫을 뿐이야.
+B|Ako rin. Kaya nga hindi kita matingnan nang diretso, nahihiya ako.|나도. 그래서 네 얼굴을 똑바로 못 본 거야, 부끄러워서.
+A|Huwag ka nang mahiya. Sabihin mo lang kung kailan mo talaga kaya.|이제 부끄러워하지 마. 진짜 언제 되는지만 말해 줘.
+B|Salamat sa pag-intindi. Ang bait mo talaga, kaya ikaw ang paborito kong kaibigan.|이해해 줘서 고마워. 넌 정말 착해, 그래서 내가 널 제일 좋아하는 거야.
+A|Naku, bakit parang may kasunod pa ’yang sinasabi mo?|아이고, 왜 그 말 뒤에 뭐가 더 있을 것 같지?
+B|Wala naman… pero baka puwedeng makahiram ulit ng five hundred? Isasabay ko na lang sa katapusan!|없어… 근데 혹시 500페소만 또 빌릴 수 있을까? 월말에 같이 갚을게!
++|Ang tagal nating hindi nagkita.|오랜만이다.|오래 못 본 사람을 만났을 때
++|Pasensya na talaga.|정말 미안해.|진심으로 사과할 때
++|Babayaran kita.|갚을게.|빌린 돈을 갚겠다고 할 때
+@l3_fr_12|Ate Lyn|왜 다들 잘 웃어요|태풍이 지나간 다음 날, 무릎까지 물이 찬 골목. 이웃 린이 웃으며 {name}에게 손을 흔든다.
+A|Ate Lyn, baha pa rin sa atin! Bakit nakangiti pa kayo?|린 언니, 우리 동네 아직 물에 잠겼어요! 근데 왜 웃고 계세요?
+B|E ano pang magagawa natin? Kung iiyak ako, hindi naman huhupa ang tubig.|그럼 뭘 어쩌겠어? 내가 운다고 물이 빠지는 것도 아닌데.
+A|Pero nabasa po ang mga gamit n’yo, ’di ba?|그래도 살림살이가 다 젖었잖아요?
+B|Oo, pati ’yung ref. Pero buhay kaming lahat, ’yon ang mahalaga.|응, 냉장고까지. 근데 우리 다 살아 있잖아, 그게 중요한 거야.
+A|Humahanga po ako sa inyo. Kung ako ’yan, baka umiyak na ako.|정말 대단하세요. 저 같으면 벌써 울었을 거예요.
+B|Sanay na kami. Taon-taon may bagyo, kaya natuto na kaming tumawa.|우린 익숙해. 해마다 태풍이 오니까 웃는 법을 배운 거지.
+A|Lagi ko pong naririnig ang “bahala na.” Ano po ba talaga ang ibig sabihin n’on?|“바할라 나”라는 말을 늘 듣는데요. 그게 정확히 무슨 뜻이에요?
+B|Ibig sabihin, ginawa mo na ang kaya mo, kaya ipaubaya mo na ang iba sa Diyos.|할 수 있는 건 다 했으니, 나머지는 하느님께 맡긴다는 뜻이야.
+A|Hindi po ba ’yon parang pagsuko?|그건 포기하는 것 같은 거 아니에요?
+B|Hindi. Lakas ng loob ’yon. Tuloy ka pa rin kahit hindi mo alam ang mangyayari.|아니. 그건 용기야. 무슨 일이 생길지 몰라도 계속 가는 거지.
+A|Ang ganda po ng paliwanag n’yo. May maitutulong po ba ako sa paglilinis?|설명이 참 좋네요. 청소하는 데 제가 도울 게 있을까요?
+B|Salamat! Pakibuhat na lang ’yung mga upuan sa taas.|고마워! 그럼 저 의자들 좀 위층으로 옮겨 줘.
+A|Sige po. Teka, bakit po may mga batang lumalangoy sa kalye?|네. 잠깐, 왜 길에서 애들이 헤엄치고 있어요?
+B|Ayan ang mga anak ko! Sabi nila, libre raw ang swimming pool ngayon!|저게 우리 애들이야! 오늘은 수영장이 공짜라네!
++|E ano pang magagawa natin?|그럼 뭘 어쩌겠어?|어쩔 수 없는 일을 받아들일 때
++|’Yon ang mahalaga.|그게 중요한 거야.|가장 중요한 점을 짚을 때
++|May maitutulong po ba ako?|제가 도울 게 있을까요?|도움을 주겠다고 나설 때
+@l3_fr_13|Father Rey|세례식과 어른의 덕담|성당 마당. {name}이 친구 아기의 세례식에서 대부가 되고, 신부님과 이야기한다.
+A|Father, magandang umaga po. Ako po ang isa sa mga ninong ng bata.|신부님, 안녕하세요. 저는 아기의 대부 가운데 한 사람이에요.
+B|Magandang umaga, iho. Unang beses mo bang maging ninong?|좋은 아침이네, 젊은이. 대부가 되는 건 처음인가?
+A|Opo, kaya hindi ko po alam kung ano ang dapat kong gawin.|네, 그래서 제가 뭘 해야 하는지 모르겠어요.
+B|Simple lang. Hahawakan mo ang kandila at sasagot ka kapag tinanong kita.|간단하네. 초를 들고 있다가 내가 물으면 대답하면 돼.
+A|Hindi po ako Katoliko, Father. Okay lang po ba ’yon?|저는 가톨릭 신자가 아닌데요, 신부님. 괜찮을까요?
+B|Puwede kang maging saksi. Ang mahalaga, handa kang gabayan ang bata.|증인이 될 수는 있네. 중요한 건 아이를 이끌어 줄 마음이 있느냐야.
+A|Handa po ako. Ano po bang tungkulin ng ninong pagkatapos ng binyag?|준비됐습니다. 세례식이 끝난 뒤에 대부는 무슨 일을 하나요?
+B|Pangalawang magulang ka niya. Kapag may problema siya paglaki, nandiyan ka dapat.|자네는 그 아이의 두 번째 부모야. 커서 아이에게 문제가 생기면 곁에 있어 줘야 해.
+A|Mabigat po palang responsibilidad. Akala ko po, regalo lang tuwing Pasko.|책임이 무겁네요. 저는 크리스마스마다 선물만 주면 되는 줄 알았어요.
+B|Maraming ganyan ang akala! Kaya may mga ninong na nagtatago tuwing Disyembre.|그렇게 아는 사람이 많지! 그래서 12월마다 숨는 대부들이 있다네.
+A|Hindi po ako magtatago, Father. Pangako po.|저는 안 숨을게요, 신부님. 약속해요.
+B|Mabuti. Pagpalain ka nawa ng Diyos, at sana lumaking mabait ang inaanak mo.|좋아. 하느님의 축복이 있기를, 그리고 대자가 착하게 자라기를 바라네.
+A|Salamat po. May payo po ba kayo sa isang bagong ninong?|감사합니다. 처음 대부가 된 사람에게 해 주실 조언이 있나요?
+B|Meron. Mag-ipon ka na ngayon pa lang, dahil pagdating ng Pasko, hahanapin ka ng lahat ng inaanak mo!|있지. 지금부터 돈을 모아 두게, 크리스마스가 되면 대자들이 다 자네를 찾을 테니!
++|Unang beses mo ba?|처음이야?|처음 해 보는 일인지 물을 때
++|Okay lang po ba ’yon?|그래도 괜찮을까요?|해도 되는지 조심스럽게 물을 때
++|Pangako po.|약속해요.|다짐할 때
+@l3_fr_14|Tatay Ador|시골 친구 집 방문|바탕가스의 시골 마을. {name}이 친구의 고향 집에 가서 친구 아버지를 만난다.
+A|Magandang hapon po, Tatay. Ako po si {name}, kaibigan ni Noel sa Maynila.|안녕하세요, 아버님. 저는 {name}이에요, 마닐라에서 노엘의 친구예요.
+B|Ala e, ikaw pala ’yon! Tuloy ka, pasensya ka na sa bahay namin, maliit laang.|아이고, 자네가 그 사람이구먼! 들어와, 집이 작아서 미안하네.
+A|Ang ganda nga po rito. Ang sariwa ng hangin, hindi katulad sa Maynila.|여기 정말 좋은데요. 공기가 맑아요, 마닐라랑 달라요.
+B|Ganyan talaga sa probinsya. Tahimik, walang traffic, pero mahina ang signal.|시골은 원래 그렇지. 조용하고 차도 안 막히는데, 전화 신호가 약해.
+A|Okay lang po ’yon. Sa inyo po ba ang mga manok sa bakuran?|괜찮아요. 마당에 있는 닭들은 아버님 거예요?
+B|Oo, pati ’yung kambing at mga puno ng niyog. Gusto mo ba ng buko?|그럼, 염소랑 코코넛 나무도. 어린 코코넛 먹어 볼 텐가?
+A|Opo, kung hindi po abala. Paano n’yo po kinukuha ’yon sa taas?|네, 번거롭지 않으시다면요. 저 위에 있는 걸 어떻게 따세요?
+B|Aakyatin ko. Animnapu na ako, pero kaya ko pa ’yan.|내가 올라가지. 예순이지만 아직 그 정도는 해.
+A|Naku, mag-ingat po kayo! Baka po mahulog kayo.|아이고, 조심하세요! 떨어지시면 어떡해요.
+B|Huwag kang mag-alala, limampung taon ko na ’tong ginagawa.|걱정 말게, 이걸 한 지가 50년이야.
+A|Ang galing n’yo po! Puwede ko po bang subukang umakyat?|대단하세요! 저도 한번 올라가 봐도 돼요?
+B|Sige, subukan mo. Pero maghubad ka muna ng sapatos.|그래, 해 보게. 근데 신발부터 벗어.
+A|Tatay, isang metro pa lang po, pagod na ako. Hindi ko po kaya.|아버님, 이제 1미터인데 벌써 힘들어요. 못 하겠어요.
+B|Bumaba ka na at baka ikaw pa ang mahulog! Dito, ang bisita, taga-inom lang ng buko!|그만 내려오게, 자네가 떨어지겠어! 여기서 손님은 코코넛 물이나 마시면 되는 거야!
++|Tuloy ka.|들어와.|손님을 집에 들일 때
++|Kung hindi po abala.|번거롭지 않으시다면요.|호의를 조심스럽게 받을 때
++|Mag-ingat po kayo!|조심하세요!|위험해 보일 때 어른에게
+@l3_fr_15|Kuya Bert|장례 예절|회사 동료의 아버지가 돌아가신 날 저녁. {name}이 선배 베르트에게 밤샘 조문에 가는 법을 묻는다.
+A|Kuya Bert, pupunta ka ba sa lamay ng tatay ni Dina mamaya?|베르트 형, 이따 디나 아버님 장례 밤샘에 갈 거예요?
+B|Oo, pagkatapos ng trabaho. Sasama ka ba?|응, 일 끝나고. 같이 갈래?
+A|Gusto ko sana, pero hindi ko alam ang dapat gawin. Ayokong magkamali.|가고는 싶은데, 뭘 해야 하는지 몰라서요. 실수하고 싶지 않아요.
+B|Hindi naman mahirap. Lalapit ka lang kay Dina at sasabihin mong “Nakikiramay ako.”|어렵지 않아. 디나한테 다가가서 “삼가 조의를 표해요”라고 하면 돼.
+A|“Nakikiramay ako.” May kailangan ba akong dalhin?|“나키키라마이 아코.” 가져가야 할 게 있어요?
+B|Abuloy. Ilagay mo sa sobre kahit magkano, tulong ’yon sa pamilya.|부조금. 얼마든 봉투에 넣어, 가족에게 도움이 되는 거야.
+A|Anong kulay ng damit ang dapat kong isuot? Itim ba?|무슨 색 옷을 입어야 해요? 검은색이요?
+B|Itim o puti, basta huwag pula. Simple lang ang isuot mo.|검은색이나 흰색, 빨간색만 아니면 돼. 수수하게 입어.
+A|Bakit daw may naglalaro ng baraha at nagkukuwentuhan sa lamay?|그런데 밤샘하는 데서 왜 카드놀이를 하고 수다를 떤다는 거예요?
+B|Para hindi antukin ang nagbabantay. Ilang gabi kasing binabantayan ang patay.|지키는 사람이 졸지 않게 하려고. 고인 곁을 며칠 밤이나 지키거든.
+A|Ah, kaya pala maingay. Akala ko dapat tahimik lang ang lahat.|아, 그래서 시끌벅적하군요. 다들 조용히 있어야 하는 줄 알았어요.
+B|Mas gusto ng pamilya na maraming tao. Hindi sila nag-iisa sa lungkot nila.|가족은 사람이 많은 걸 더 좋아해. 슬픔 속에 혼자가 아니니까.
+A|Ang ganda naman ng kaugaliang ’yon. May iba pa ba akong dapat tandaan?|참 좋은 풍습이네요. 또 기억해야 할 게 있어요?
+B|Isa pa: pag-uwi mo, huwag kang didiretso sa bahay. Magkape muna tayo sa labas, “pagpag” ang tawag d’on.|하나 더, 돌아갈 때 집으로 곧장 가면 안 돼. 밖에서 커피부터 마시자, 그걸 “팍팍”이라고 해.
++|Nakikiramay ako.|삼가 조의를 표합니다.|상을 당한 사람에게
++|Ayokong magkamali.|실수하고 싶지 않아요.|조심하고 싶을 때
++|May kailangan ba akong dalhin?|가져가야 할 게 있어요?|준비물을 물을 때
+@l3_fr_16|Joy|10년 뒤의 우리|건물 옥상, 밤. {name}과 오랜 친구 조이가 마닐라 야경을 보며 앞날을 이야기한다.
+A|Joy, naisip mo na ba kung nasaan ka sampung taon mula ngayon?|조이, 지금부터 10년 뒤에 네가 어디 있을지 생각해 본 적 있어?
+B|Madalas. Sana may sarili na akong bahay, kahit maliit lang.|자주. 작더라도 내 집이 있었으면 좋겠어.
+A|Dito pa rin sa Maynila, o sa probinsya n’yo?|여전히 여기 마닐라에, 아니면 너희 고향에?
+B|Sa probinsya sana, malapit sa dagat. Pagod na ako sa traffic.|고향이면 좋겠어, 바다 가까이. 차 막히는 데 지쳤어.
+A|Ako naman, hindi ko alam kung nandito pa ako o nasa Korea na.|나는 여기 계속 있을지 한국에 가 있을지 모르겠어.
+B|Huwag ka munang umalis! Sino na lang ang kasama kong kumain ng isaw?|아직 가지 마! 그럼 난 누구랑 이사우를 먹어?
+A|Kahit umalis ako, babalik-balik pa rin ako rito. Pangalawang bayan ko na ’to.|떠나더라도 계속 여기 다시 올 거야. 여긴 이제 내 두 번째 고향이니까.
+B|Talaga? Ano bang pinakamami-miss mo kung sakaling umalis ka?|정말? 만약 떠난다면 뭐가 제일 그리울 것 같아?
+A|Ang mga tao. Kahit hindi mo kakilala, ngingitian ka at tatanungin kung kumain ka na.|사람들. 모르는 사이여도 웃어 주고 밥 먹었냐고 물어봐 주잖아.
+B|Naks, parang Pinoy ka na talagang magsalita.|오, 말하는 게 이제 진짜 필리핀 사람 같다.
+A|Dahil sa ’yo ’yan. Ikaw ang nagturo sa akin mula sa “Magandang umaga.”|그건 네 덕분이야. “마간당 우마가”부터 네가 가르쳐 줬잖아.
+B|Tapos ngayon, mas malalim pa ang Tagalog mo kaysa sa akin!|그런데 지금은 네 타갈로그어가 나보다 더 깊어!
+A|Mangako tayo. Sampung taon mula ngayon, magkikita ulit tayo rito sa rooftop na ’to.|우리 약속하자. 10년 뒤에 이 옥상에서 다시 만나기로.
+B|Sige, pangako! Pero sana may elevator na sa building na ’to, hindi ko na kayang umakyat ng walong palapag!|좋아, 약속! 근데 그때는 이 건물에 엘리베이터가 있었으면 좋겠다, 8층은 이제 못 올라와!
++|Naisip mo na ba kung …?|…일지 생각해 본 적 있어?|앞날이나 가정을 물을 때
++|Dahil sa ’yo ’yan.|그건 네 덕분이야.|공을 상대에게 돌릴 때
++|Mangako tayo.|우리 약속하자.|함께 다짐하자고 할 때

@@ -29,3 +29,10 @@ l1_sh_09 줄 3: Gusto ko sanang pumunta sa Intramuros.|인트라무로스에 가
 l1_sh_09 줄 6: Alas-diyes? Para hindi pa mainit.|열 시? 아직 안 더울 때. → Alas-diyes? Para hindi pa masyadong mainit.|열 시? 아직 너무 덥지 않을 때.
 l1_sh_10 B 이름: Tito Ben → Kuya Ben
 l1_sh_10 줄 7: Salamat po. Pero ’pag mabilis, hindi ko na maintindihan.|고마워요. 근데 빠르면 못 알아들어요. → Salamat po. Pero ’pag mabilis, hindi ko na naiintindihan.|고마워요. 근데 빠르면 못 알아들어요.
+l1_sh_11: A|Ang mahal naman po. Wala na bang tawad?|너무 비싸요. 좀 안 깎아 줘요? → A|Ang mahal naman po. Wala na po bang tawad?|너무 비싸요. 좀 안 깎아 줘요?
+l1_sh_11: +|Wala na bang tawad?|안 깎아 줘요?|값을 깎을 때 → +|Wala na po bang tawad?|안 깎아 줘요?|값을 깎을 때
+l1_sh_13: A|Ayan, bayad na po.|자, 냈어요. → A|Ayan, bayad na po.|자, 결제했어요.
+l1_sh_14: B|Okay po… paano po ang spelling?|네… 철자가 어떻게 되죠? → B|Okay po… paano po i-spell?|네… 철자가 어떻게 되죠?
+l1_sh_15: B|Meron. Anong kulay ang gusto mo?|있어. 무슨 색 좋아해? → B|Meron. Anong kulay ang gusto mo?|있어. 무슨 색으로 할래?
+l1_sh_15: B|Ay, ubos na ang asul. Itim, gusto mo?|어머, 파란색은 다 나갔어. 검은색 어때? → B|Ay, ubos na ang asul. Gusto mo ng itim?|어머, 파란색은 다 나갔어. 검은색은 어때?
+l1_sh_15: B|Sige, doon ang fitting room.|그럼, 피팅룸은 저기야. → B|Sige, doon sa fitting room.|그럼, 피팅룸은 저기야.
