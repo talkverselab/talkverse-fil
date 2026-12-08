@@ -98,3 +98,4 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 
 - **(20:20) iOS 빌드 3 올림** — TestFlight 0.1.0 빌드 2612082000.
 - **(20:20) 낱말 한국어 뜻 1차(Sonnet, 검토 전)**: `data/cliff/fil_lemma_ko.tsv`(순위·기본형·품사·뜻·비고, 1,447줄). 비고 없음 923 + 뜻갈림 19 = 942(구간 누계 L0A 68 · L0B 99 · L1 238 · L2 615 · L3 942). 외래 325 · 조각 162 · 묶음의심 6 · 고유 4 · 불확실 6. **손볼 것**: ① 「외래」에 스페인어에서 들어와 필리핀어가 된 말(regalo·grupo·impormasyon·militar)까지 들어감 — 영어 그대로인 것(dad·online·restaurant)만 빼고 나머지는 살린다 ② 「조각」 가운데 활용형(ayusin·huminto·naintindihan·manonood)은 `tools/cliff/lemma_fil.py` 의 FIX 에 어근(ayos·hinto·intindi·nood)을 넣어 다시 묶는다 ③ 묶음의심 6개(tayo·kita·lalim·tili·lawa·atay)는 lemma_fil.py 에서 가른다. 이 손질 뒤에야 가르칠 낱말 수가 정해진다(지금 어림 1,100~1,250) — 사용자에게 L3 끝 순위를 다시 여쭐 것(2,500 까지로는 1,500 에 못 미침).
+- **(21:40) 뜻풀이 번역 L3 나머지 10개 언어(ja·vi·th·hi·lo·km·my·kk·uz·mn) 합침** — 회화 뜻풀이 2,937항목이 20개 언어 모두 `data/i18n/content_tr/<코드>/newconv_l{1,2,3}.json` 에 있음. status 는 줄 수·한글 남음·{name} 만 보므로 lo·km·my 는 원어민 확인 권함. 서버 올리기(pack_content --upload)는 여전히 승인 대기.
