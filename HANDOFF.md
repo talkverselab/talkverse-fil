@@ -81,3 +81,6 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - `build/` 가 도중에 통째로 지워진 일이 있어(원인 모름) 작업 파일은 `.work/`(gitignore)로 옮겼다.
 - **서버 fil 자리 생김(uk 18:5x)**: 로그인 앱 등록(client fil)·상품 lang_fil·이용권. script/fil·art/fil 은 올리면 생긴다. 올리기 전 도구 PREFIX(script/th)와 앱 주소를 th → fil 로 바꿀 것 — 아직 안 바꿈.
 - 사용자에게 여쭌 채 답 없는 것: L3 끝을 순위 2,500(기본형 1,447개)으로 둘지.
+
+- **(12-08 19:55) 회화 150편 확정** — `review/l1.txt`(40)·`l2.txt`(30)·`l3.txt`(80, tr·lf·lv·fr·wk 차례). 고친 줄은 `review/l*_changes.txt`(196줄). Gemini 지적과 원문을 나란히 보는 도구 `tools/newconv_show.py`. 번역: L1·L2 는 20개 언어 끝(`data/i18n/content_tr/<코드>/newconv_l1.json`·`_l2.json`), L3 1,722항목은 Sonnet 2개가 도는 중 — 끝나면 `newconv_work.py merge <코드>` 20번 → 커밋. lo·km·my 번역은 담당이 원어민 확인을 권함.
+- **다음**: 회화를 앱 자료로 바꾸기(to_app — lo/uz 것 참고)·회화 메뉴 열기(`fil_ready` 에 dialogue)·앱 주소 th → fil·서버 올리기 → 새 빌드. L0 문장, 낱말 1,500 뜻풀이(→ 번역), 문법·언어감각, 화면 문구. Gemini 크롬(M4 9273)은 L0 문장 검수까지 쓰고 끈다.
