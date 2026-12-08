@@ -182,3 +182,303 @@ B|Hindi ’yan masikip, fit lang! Bagay sa ’yo!|그건 끼는 게 아니라 �
 +|May … po ba nito?|이거 … 있어요?|다른 크기·색이 있는지 물을 때
 +|Puwede ko po bang isukat?|입어 봐도 돼요?|옷을 입어 보고 싶을 때
 +|Bagay sa ’yo!|잘 어울려!|옷이나 머리가 어울린다고 할 때
+@l1_sh_16|Pharmacist|약국에서|약국. {name}이 머리가 아파서 약을 산다.
+A|Ate, may gamot po ba kayo sa sakit ng ulo?|저기요, 두통약 있어요?
+B|Meron po. Kailan pa po sumasakit?|있어요. 언제부터 아프셨어요?
+A|Kaninang umaga pa po.|오늘 아침부터요.
+B|May lagnat po ba kayo?|열도 있으세요?
+A|Wala naman po. Puyat lang siguro ako.|없어요. 그냥 잠을 못 자서 그런가 봐요.
+B|Ito po, isang tableta pagkatapos kumain.|여기요, 식후에 한 알이요.
+A|Salamat po. Magkano po?|감사합니다. 얼마예요?
+B|Ten pesos lang po. Pero ang totoong gamot diyan, tulog!|10페소예요. 근데 진짜 약은 잠이에요!
++|May gamot po ba kayo sa …?|… 약 있어요?|약국에서 약을 찾을 때
++|Kailan pa?|언제부터요?|언제 시작됐는지 물을 때
++|Puyat lang ako.|잠을 못 자서 그래요.|피곤한 까닭을 말할 때
+@l1_sh_17|Receptionist|호텔 체크인|호텔 프런트. {name}이 예약한 방에 체크인한다.
+A|Good afternoon po. May reservation po ako.|안녕하세요. 예약했어요.
+B|Good afternoon po! Ano pong pangalan n’yo?|안녕하세요! 성함이요?
+A|{name} po. Dalawang gabi.|{name}이요. 이틀 밤이요.
+B|Okay na po. Puwede pong makita ang ID n’yo?|여기 있네요. 신분증 볼 수 있을까요?
+A|Ito po ang passport ko.|여기 제 여권이요.
+B|Salamat po. Room 305 po kayo, sa third floor.|감사합니다. 305호, 3층이에요.
+A|May almusal po ba?|아침 식사 있어요?
+B|Meron po, six to ten. Pero mas masarap po ang lugaw sa kanto!|있어요, 6시부터 10시요. 근데 모퉁이 죽집이 더 맛있어요!
++|May reservation po ako.|예약했어요.|호텔·식당에 도착했을 때
++|Ito po ang … ko.|여기 제 …이요.|무언가를 내밀 때
++|May almusal po ba?|아침 식사 있어요?|숙소에 아침이 나오는지 물을 때
+@l1_sh_18|Kuya Dodong|버스표 사기|버스 터미널 매표소. {name}이 바기오행 표를 산다.
+A|Kuya, isang ticket po papuntang Baguio.|저기요, 바기오 가는 표 한 장이요.
+B|Anong oras po? May eight o’clock at ten o’clock.|몇 시요? 8시랑 10시 있어요.
+A|’Yung eight o’clock po. Ilang oras po ang biyahe?|8시 걸로요. 몇 시간 걸려요?
+B|Mga limang oras po, kung walang traffic.|5시간쯤요, 안 막히면요.
+A|May CR po ba sa bus?|버스에 화장실 있어요?
+B|Wala po, pero may stopover.|없어요, 근데 휴게소에 서요.
+A|Sige po. Magkano po?|네. 얼마예요?
+B|Seven-fifty po. Magdala kayo ng jacket, sobrang lamig ng aircon!|750이에요. 겉옷 챙기세요, 에어컨이 엄청 추워요!
++|Isang ticket po papuntang …|… 가는 표 한 장이요.|표를 살 때
++|Ilang oras po ang biyahe?|몇 시간 걸려요?|가는 데 걸리는 시간을 물을 때
++|Kung walang traffic.|안 막히면요.|길 사정에 달렸다고 할 때
+@l1_sh_19|Jem|길을 잃었어|전화. {name}이 친구 집을 찾아가다 길을 잃는다.
+A|Hello, Jem? Naliligaw yata ako.|여보세요, 젬? 나 길 잃은 것 같아.
+B|Ha? Nasaan ka na ba?|응? 지금 어딘데?
+A|Hindi ko alam. May malaking simbahan dito.|모르겠어. 여기 큰 성당이 있어.
+B|Ang daming simbahan dito! Ano pa ang nakikita mo?|성당이 얼마나 많은데! 또 뭐 보여?
+A|May Jollibee sa tapat.|맞은편에 졸리비 있어.
+B|Mas marami pang Jollibee kaysa sa simbahan!|졸리비는 성당보다 더 많아!
+A|Anong gagawin ko?|나 어떡해?
+B|I-send mo na lang ang location mo. Susunduin kita.|그냥 위치 보내. 데리러 갈게.
++|Naliligaw yata ako.|길 잃은 것 같아.|길을 못 찾을 때
++|Hindi ko alam.|모르겠어.|모른다고 할 때
++|Susunduin kita.|데리러 갈게.|마중 나가겠다고 할 때
+@l1_sh_20|Nico|더워 죽겠어|길거리. 한낮에 {name}과 친구 니코가 걷는다.
+A|Grabe, ang init ngayon!|와, 오늘 진짜 덥다!
+B|Oo nga, e. Parang oven sa labas.|그러게. 밖이 오븐 같아.
+A|Ganito ba talaga kainit dito?|여기 원래 이렇게 더워?
+B|Tuwing summer, oo. Mas mainit pa sa April.|여름엔 그래. 4월엔 더 더워.
+A|Hala! Hindi ko na kaya.|헉! 나 못 버텨.
+B|Tara, halo-halo tayo.|가자, 할로할로 먹자.
+A|Sige! Saan may masarap?|좋아! 맛있는 데 어디야?
+B|Sa mall. Hindi dahil sa halo-halo, dahil sa aircon!|몰. 할로할로 때문이 아니라 에어컨 때문에!
++|Ang init!|덥다!|더울 때
++|Oo nga, e.|그러게.|상대 말에 맞장구칠 때
++|Hindi ko na kaya.|더는 못 버텨.|힘들어서 못 견딜 때
+@l1_sh_21|Tita Cora|가족사진|친구 집 거실. {name}이 벽에 걸린 사진을 보고 친구 어머니에게 묻는다.
+A|Tita, sino po ’to sa picture?|아주머니, 사진 속 이분 누구예요?
+B|’Yan ang panganay ko, si Marco.|그게 우리 첫째, 마르코야.
+A|Nasaan na po siya ngayon?|지금 어디 있어요?
+B|Nasa Dubai. Nurse siya roon.|두바이에. 거기서 간호사야.
+A|Ilan po ang anak n’yo?|자녀가 몇이세요?
+B|Apat. Ikaw, ilan kayong magkakapatid?|넷. 너는 형제가 몇이야?
+A|Dalawa lang po kami. Ako po ang panganay.|둘뿐이에요. 제가 첫째예요.
+B|Dalawa lang? Ang tahimik siguro ng bahay n’yo!|둘뿐이야? 집이 참 조용하겠네!
++|Sino po ’to?|이분 누구예요?|사진이나 사람을 가리키며 물을 때
++|Ilan kayong magkakapatid?|형제가 몇이야?|가족 이야기를 할 때
++|Ako po ang panganay.|제가 첫째예요.|형제 가운데 맏이라고 할 때
+@l1_sh_22|Kim|요즘 왜 이렇게 웃어|사무실. 동료 킴이 휴대폰을 보며 계속 웃는다.
+A|Uy, Kim, bakit ang saya mo ngayon?|야, 킴, 오늘 왜 이렇게 기분 좋아?
+B|Wala lang. Masaya lang ako.|그냥. 그냥 기분 좋아.
+A|Weh? Kanina ka pa nakangiti sa phone mo.|에이? 아까부터 폰 보면서 웃던데.
+B|Hindi, a! May nakakatawa lang.|아니거든! 그냥 웃긴 게 있어서.
+A|Sino ’yang ka-chat mo?|채팅하는 사람 누구야?
+B|Wala! Kaibigan lang.|없어! 그냥 친구야.
+A|Kaibigan lang? Namumula ka, o!|그냥 친구? 너 얼굴 빨개졌어!
+B|Mainit lang kasi!|더워서 그래!
++|Wala lang.|그냥.|별 까닭이 없다고 할 때
++|Hindi, a!|아니거든!|세게 아니라고 할 때
++|Kaibigan lang.|그냥 친구야.|사귀는 사이가 아니라고 할 때
+@l1_sh_23|Andrea|옆자리 책 읽는 사람|카페. {name}이 빈자리를 찾다가 책 읽는 사람 옆에 앉는다.
+A|Excuse me, may nakaupo ba rito?|실례합니다, 여기 자리 있어요?
+B|Wala. Sige, upo ka.|없어요. 앉으세요.
+A|Salamat. Uy, nabasa ko rin ’yang librong ’yan!|고마워요. 어, 그 책 저도 읽었어요!
+B|Talaga? Nagustuhan mo ba?|정말요? 재미있었어요?
+A|Oo, lalo na ’yung ending.|네, 특히 결말이요.
+B|Teka, huwag mong sabihin! Nasa gitna pa lang ako.|잠깐, 말하지 마요! 아직 중간이에요.
+A|Ay, sorry! Wala akong sinabi.|앗, 미안해요! 아무 말 안 했어요.
+B|Pero… masaya ba o malungkot? Isa lang!|근데… 해피엔딩이에요, 새드엔딩이에요? 하나만요!
++|May nakaupo ba rito?|여기 자리 있어요?|빈자리인지 물을 때
++|Nagustuhan mo ba?|마음에 들었어?|어땠는지 물을 때
++|Huwag mong sabihin!|말하지 마!|듣고 싶지 않을 때
+@l1_sh_24|Liza|출근 첫날|사무실. {name}의 첫 출근 날, 옆자리 동료가 맞아 준다.
+A|Good morning po. Ako po si {name}, bagong empleyado.|안녕하세요. 저는 {name}이고, 신입입니다.
+B|Ay, ikaw pala ’yon! Ako si Liza. Welcome!|아, 그게 너구나! 난 리사야. 환영해!
+A|Salamat po. Saan po ako uupo?|감사합니다. 저는 어디 앉아요?
+B|Dito, sa tabi ko. Huwag ka nang mag-po, magkaedad lang tayo.|여기, 내 옆. 존댓말 안 해도 돼, 우리 또래잖아.
+A|Sige. Medyo kinakabahan ako.|알았어. 나 좀 긴장돼.
+B|Okay lang ’yan. Mababait ang mga tao rito.|괜찮아. 여기 사람들 다 착해.
+A|Buti naman. Anong oras ang lunch?|다행이다. 점심은 몇 시야?
+B|Twelve. First day mo pa lang, lunch na agad ang iniisip mo!|12시. 첫날인데 벌써 점심 생각이야!
++|Saan po ako uupo?|저는 어디 앉아요?|자리를 물을 때
++|Kinakabahan ako.|긴장돼.|떨릴 때
++|Okay lang ’yan.|괜찮아.|달래 줄 때
+@l1_sh_25|Renz|프린터가 안 돼|사무실. {name}이 프린터 앞에서 쩔쩔맨다.
+A|Renz, patulong naman. Ayaw gumana ng printer.|렌즈, 좀 도와줘. 프린터가 안 돼.
+B|Na naman? Anong nangyari?|또? 어떻게 된 건데?
+A|Hindi ko alam. Pinindot ko lang ’to.|몰라. 이것만 눌렀어.
+B|May papel ba?|종이 있어?
+A|Meron. Kakalagay ko lang.|있어. 방금 넣었어.
+B|Naka-on ba?|켜져 있어?
+A|Siyempre naman… ay.|당연하지… 앗.
+B|Sabi ko na nga ba!|내 그럴 줄 알았어!
++|Patulong naman.|좀 도와줘.|가볍게 도움을 청할 때
++|Ayaw gumana ng …|…이 안 돼.|기계가 말을 안 들을 때
++|Sabi ko na nga ba!|내 그럴 줄 알았어!|짐작이 맞았을 때
+@l1_sh_26|Jess|내일 내 생일이야|학교 식당. {name}이 친구를 생일잔치에 부른다.
+A|Jess, birthday ko bukas!|제스, 나 내일 생일이야!
+B|Uy, talaga? Happy birthday in advance!|오, 진짜? 생일 미리 축하해!
+A|Salamat! May handaan sa bahay. Punta ka, ha?|고마워! 집에서 잔치해. 올 거지?
+B|Siyempre! Anong oras?|당연하지! 몇 시?
+A|Mga six ng gabi.|저녁 6시쯤.
+B|Sige. Anong dadalhin ko?|알았어. 뭐 가져갈까?
+A|Wala na, sarili mo lang.|됐어, 몸만 와.
+B|Ayos! May pansit ba? Para humaba ang buhay mo!|좋아! 판싯 있어? 오래 살아야지!
++|Punta ka, ha?|올 거지?|오라고 부를 때
++|Anong dadalhin ko?|뭐 가져갈까?|초대받았을 때
++|Sarili mo lang.|몸만 와.|아무것도 안 가져와도 된다고 할 때
+@l1_sh_27|Migs|어디쯤 왔어|전화. 약속 시간이 지났는데 친구 믹스가 안 온다.
+A|Hello, Migs? Nasaan ka na?|여보세요, 믹스? 어디야?
+B|Malapit na ako! On the way na.|거의 다 왔어! 가는 중이야.
+A|Kanina mo pa sinasabi ’yan.|아까부터 그 말만 하잖아.
+B|Totoo na ’to! Five minutes na lang.|이번엔 진짜야! 5분이면 돼.
+A|Nasaan ka ba talaga?|진짜 어딘데?
+B|E… sa bahay pa. Pero nakabihis na ako!|음… 아직 집. 근데 옷은 다 입었어!
+A|Migs naman!|믹스, 진짜!
+B|Uy, at least, tapos na akong maligo!|야, 그래도 샤워는 끝났어!
++|Nasaan ka na?|어디야?|상대가 어디쯤인지 물을 때
++|Malapit na ako!|거의 다 왔어!|곧 도착한다고 할 때
++|On the way na.|가는 중이야.|출발했다고 할 때
+@l1_sh_28|Ma’am Tess|이 낱말 어떻게 읽어요|필리핀어 수업. {name}이 긴 낱말을 보고 선생님에게 묻는다.
+A|Ma’am, paano po basahin ’to?|선생님, 이거 어떻게 읽어요?
+B|“Nakakapagpabagabag.”|「나카카팍파바가박」.
+A|Ha? Ang haba po!|네? 너무 길어요!
+B|Dahan-dahan lang. Na-ka-ka-pag-pa-ba-ga-bag.|천천히. 나-카-카-팍-파-바-가-박.
+A|Ano po ang ibig sabihin nito?|이거 무슨 뜻이에요?
+B|“Nakakabahala.” Parang “worrying.”|「걱정스럽다」. worrying 같은 거야.
+A|Mas nakakabahala po ’yung salita mismo!|낱말 자체가 더 걱정스러워요!
+B|Huwag kang mag-alala, bihira naming gamitin ’yan.|걱정 마, 우리도 거의 안 써.
++|Paano po basahin ’to?|이거 어떻게 읽어요?|읽는 법을 물을 때
++|Ano po ang ibig sabihin nito?|이거 무슨 뜻이에요?|뜻을 물을 때
++|Huwag kang mag-alala.|걱정 마.|안심시킬 때
+@l1_sh_29|Ate Grace|전화번호 좀 알려 줘요|아파트 로비. {name}이 이웃에게 전화번호를 묻는다.
+A|Ate Grace, puwede ko po bang makuha ang number n’yo?|그레이스 언니, 전화번호 좀 알 수 있을까요?
+B|Oo naman. Para saan?|그럼. 뭐에 쓰게?
+A|Para sa group chat po ng mga kapitbahay.|이웃 단체 채팅방 때문에요.
+B|Ah, sige. Zero-nine-one-seven…|아, 그래. 공구일칠…
+A|Teka lang po, isusulat ko.|잠깐만요, 적을게요.
+B|May Viber ka ba? Doon na lang.|바이버 있어? 거기로 해.
+A|Wala po, pero may Messenger ako.|없어요, 근데 메신저는 있어요.
+B|Ayos! Lahat ng tsismis, nandoon!|좋아! 소문은 다 거기 있거든!
++|Puwede ko po bang makuha ang number n’yo?|전화번호 좀 알 수 있을까요?|연락처를 물을 때
++|Oo naman.|그럼.|흔쾌히 된다고 할 때
++|Para saan?|뭐에 쓰게?|쓰임을 물을 때
+@l1_sh_30|Teller|환전하기|환전소. {name}이 달러를 페소로 바꾼다.
+A|Good morning po. Magpapapalit po ako ng dollars.|안녕하세요. 달러 환전하려고요.
+B|Magkano po?|얼마요?
+A|Two hundred dollars po. Magkano po ang palitan ngayon?|200달러요. 오늘 환율이 얼마예요?
+B|Fifty-eight po ngayon.|오늘은 58이에요.
+A|Sige po. Ito po.|네. 여기요.
+B|Pakibilang na lang po.|세어 보세요.
+A|Tama po. Salamat!|맞아요. 감사합니다!
+B|Ingat po kayo sa daan, ang dami n’yong dala!|길에서 조심하세요, 많이 들고 계시니까!
++|Magpapapalit po ako ng …|… 환전하려고요.|돈을 바꿀 때
++|Magkano po ang palitan ngayon?|오늘 환율이 얼마예요?|환율을 물을 때
++|Pakibilang na lang po.|세어 보세요.|돈을 건네며 확인을 부탁할 때
+@l1_sh_31|Ate Merly|휴대폰 충전(로드)|사리사리 가게. {name}이 선불 요금을 충전한다.
+A|Ate, pa-load po.|언니, 충전해 주세요.
+B|Anong network? Globe o Smart?|무슨 통신사? 글로브, 스마트?
+A|Globe po. One hundred.|글로브요. 100이요.
+B|Anong number mo?|번호가 뭐야?
+A|Ay, hindi ko po kabisado. Sandali lang po.|아, 못 외웠어요. 잠시만요.
+B|Sariling number mo, hindi mo alam?|자기 번호를 몰라?
+A|Bago lang po kasi ang SIM ko.|유심이 새 거라서요.
+B|Ako nga, sampung taon na, hindi ko pa rin kabisado!|나도 10년 됐는데 아직 못 외웠어!
++|Pa-load po.|충전해 주세요.|가게에서 선불 요금을 충전할 때
++|Hindi ko po kabisado.|못 외웠어요.|외우지 못했다고 할 때
++|Sandali lang po.|잠시만요.|기다려 달라고 할 때
+@l1_sh_32|Aling Baby|소금 좀 빌려줘요|옆집 문 앞. 요리하던 {name}이 이웃집 문을 두드린다.
+A|Tao po! Aling Baby?|계세요! 베이비 아주머니?
+B|O, {name}! Ano ’yon?|어, {name}! 무슨 일이야?
+A|Puwede po bang makahingi ng kaunting asin?|소금 조금만 얻을 수 있을까요?
+B|Oo naman! Nagluluto ka?|그럼! 요리하니?
+A|Opo, mag-aadobo po sana ako.|네, 아도보 하려고요.
+B|Naku, may suka at toyo ka ba?|아이고, 식초랑 간장은 있니?
+A|Ay… wala rin po pala.|아… 그것도 없네요.
+B|Halika na, dito ka na lang kumain!|이리 와, 그냥 여기서 먹어!
++|Tao po!|계세요!|남의 집 문 앞에서 부를 때
++|Puwede po bang makahingi ng …?|… 좀 얻을 수 있을까요?|조금 나눠 달라고 할 때
++|Halika na!|이리 와!|가까이 오라고 부를 때
+@l1_sh_33|Kuya Guard|성당에 들어가도 돼요|오래된 성당 앞. {name}이 경비원에게 묻는다.
+A|Kuya, puwede po bang pumasok sa simbahan?|저기요, 성당에 들어가도 돼요?
+B|Puwede po, bukas po ’yan sa lahat.|그럼요, 누구에게나 열려 있어요.
+A|Kailangan po bang magbayad?|돈 내야 해요?
+B|Hindi po, libre lang.|아니요, 무료예요.
+A|Puwede po bang mag-picture sa loob?|안에서 사진 찍어도 돼요?
+B|Puwede po, basta walang flash at tahimik lang.|돼요, 플래시 없이 조용히만요.
+A|Sige po. Ang ganda po ng simbahan.|네. 성당이 참 아름다워요.
+B|Four hundred years na po ’yan. Mas matanda pa sa lola ko!|400년 됐어요. 우리 할머니보다도 나이 많아요!
++|Puwede po bang pumasok?|들어가도 돼요?|들어가도 되는지 물을 때
++|Kailangan po bang magbayad?|돈 내야 해요?|입장료가 있는지 물을 때
++|Libre lang.|무료예요.|돈을 안 받는다고 할 때
+@l1_sh_34|Sam|마닐라 베이의 노을|마닐라 베이 산책로. {name}과 친구 샘이 해 지는 것을 본다.
+A|Wow, ang ganda ng sunset!|와, 노을 예쁘다!
+B|Sabi sa ’yo, e. Pinakamaganda dito sa Manila Bay.|내가 그랬잖아. 여기 마닐라 베이가 제일 예뻐.
+A|Lagi ka bang pumupunta rito?|여기 자주 와?
+B|Oo, kapag stressed ako.|응, 스트레스받을 때.
+A|Picturan mo naman ako!|나 사진 좀 찍어 줘!
+B|Sige. One, two, three… Ay, nakapikit ka!|그래. 하나, 둘, 셋… 어, 눈 감았어!
+A|Isa pa!|한 번 더!
+B|Bilisan mo, lulubog na ang araw!|빨리 해, 해 다 진다!
++|Ang ganda ng …!|… 예쁘다!|보기 좋은 것에 감탄할 때
++|Picturan mo naman ako!|나 사진 좀 찍어 줘!|사진을 부탁할 때
++|Isa pa!|한 번 더!|다시 해 달라고 할 때
+@l1_sh_35|Manong Driver|지프니에서 내리기|지프니 안. {name}이 요금을 내고 내릴 곳을 말한다.
+A|Bayad po! Isa, sa Cubao.|요금이요! 한 명, 쿠바오까지.
+B|Saan galing?|어디서 탔어요?
+A|Sa Katipunan po.|카티푸난에서요.
+B|O, sukli. Paabot na lang po.|자, 거스름돈. 좀 전해 줘요.
+A|Salamat po. Malapit na po ba ang Cubao?|감사합니다. 쿠바오 다 와 가요?
+B|Dalawang kanto na lang.|두 블록만 더 가면 돼요.
+A|Para po! Dito na lang po ako.|세워 주세요! 여기서 내릴게요.
+B|Sa tabi lang po! Bawal dito, may pulis!|가에 세울게요! 여긴 안 돼요, 경찰 있어요!
++|Bayad po!|요금이요!|지프니에서 요금을 낼 때
++|Malapit na po ba ang …?|… 다 와 가요?|목적지가 가까운지 물을 때
++|Para po!|세워 주세요!|지프니에서 내리겠다고 할 때
+@l1_sh_36|Joey|배가 아파요|집. {name}이 배를 잡고 소파에 누워 있다. 같이 사는 친구가 묻는다.
+A|Aray, ang sakit ng tiyan ko.|아야, 배 아파.
+B|Ha? Anong kinain mo?|응? 뭐 먹었는데?
+A|Kwek-kwek at isaw sa kanto.|길모퉁이에서 퀙퀙이랑 이사우.
+B|Ilan ang kinain mo?|몇 개 먹었어?
+A|Mga sampung stick lang naman.|한 열 꼬치밖에 안 먹었어.
+B|Sampu?! Kaya naman pala!|열 개?! 그러니까 그렇지!
+A|Ang sarap kasi, e.|맛있었단 말이야.
+B|Uminom ka ng gamot. Tapos bukas, lima lang!|약 먹어. 그리고 내일은 다섯 개만!
++|Ang sakit ng … ko.|… 아파.|아픈 데를 말할 때
++|Anong kinain mo?|뭐 먹었어?|탈이 난 까닭을 물을 때
++|Uminom ka ng gamot.|약 먹어.|약을 먹으라고 할 때
+@l1_sh_37|Kuya Waiter|휴대폰을 두고 갔어요|식당. {name}이 두고 간 휴대폰을 찾으러 돌아온다.
+A|Kuya, naiwan ko po yata ’yung cellphone ko rito.|저기요, 여기 휴대폰을 두고 간 것 같아요.
+B|Anong kulay po?|무슨 색이에요?
+A|Itim po, may sticker na pusa sa likod.|검은색이고, 뒤에 고양이 스티커가 붙어 있어요.
+B|Saan po kayo nakaupo kanina?|아까 어디 앉으셨어요?
+A|Doon po, sa may bintana.|저기, 창가 쪽이요.
+B|Ito po ba?|이건가요?
+A|Opo! Maraming salamat po!|네! 정말 감사합니다!
+B|Walang anuman po. Nag-ring nga po, “Mama” ang tumatawag!|별말씀을요. 전화도 왔었어요, 「엄마」라고 뜨던데요!
++|Naiwan ko po ang … ko.|…을 두고 갔어요.|물건을 놓고 왔을 때
++|Maraming salamat po!|정말 감사합니다!|크게 고마울 때
++|Walang anuman.|별말씀을요.|고맙다는 말에 답할 때
+@l1_sh_38|Dan|내일 한국에 가|카페. {name}이 친구에게 한국에 다녀온다고 말한다.
+A|Dan, uuwi ako sa Korea bukas.|단, 나 내일 한국 가.
+B|Ha? Bakit biglaan?|뭐? 왜 갑자기?
+A|Bakasyon lang. Dalawang linggo.|그냥 휴가야. 2주.
+B|Ah, akala ko for good na.|아, 아주 가는 줄 알았네.
+A|Hindi! Babalik ako. Anong gusto mong pasalubong?|아니야! 돌아올 거야. 선물 뭐 사다 줄까?
+B|Kahit ano. Pero kung may Korean snacks…|아무거나. 근데 한국 과자가 있다면…
+A|Sige, dadalhan kita.|알았어, 사다 줄게.
+B|Mga sampung pack lang naman!|한 열 봉지만!
++|Uuwi ako sa …|나 …에 (돌아)가.|집·고향으로 간다고 할 때
++|Babalik ako.|돌아올게.|다시 온다고 할 때
++|Anong gusto mong pasalubong?|선물 뭐 사다 줄까?|여행 가기 전에 물을 때
+@l1_sh_39|Manong Boy|트라이시클 타기|동네 트라이시클 정류장. {name}이 처음으로 트라이시클을 탄다.
+A|Manong, sa palengke po. Magkano po?|아저씨, 시장까지요. 얼마예요?
+B|Fifty po, special.|50이요, 혼자 타시면.
+A|Ang mahal naman po. Thirty na lang po, puwede?|너무 비싸요. 30에 안 돼요?
+B|Sige na nga, forty. Ang taas na kasi ng gasolina.|그럼 40에. 기름값이 많이 올랐어요.
+A|Sige po. Dahan-dahan lang po, ha?|네. 천천히 가 주세요.
+B|Bakit po, takot kayo?|왜요, 무서워요?
+A|First time ko po kasing sumakay ng tricycle.|트라이시클은 처음 타 봐서요.
+B|Kapit lang po kayo! Mas mabilis ’to sa Grab!|꽉 잡으세요! 이게 그랩보다 빨라요!
++|Ang mahal naman po.|너무 비싸요.|값이 비싸다고 할 때
++|Sige na nga.|그래, 알았어.|마지못해 받아들일 때
++|First time ko po.|처음이에요.|처음 해 본다고 할 때
+@l1_sh_40|Trish|오랜만이야|쇼핑몰. {name}이 오랜만에 옛 반 친구를 만난다.
+A|Uy, Trish! Long time no see!|어, 트리시! 오랜만이야!
+B|{name}! Kumusta ka na?|{name}! 잘 지냈어?
+A|Okay naman. Ikaw, kumusta?|잘 지내. 너는 어때?
+B|Heto, busy sa trabaho. Uy, tumaba ka yata!|그냥, 일이 바빠. 너 살찐 것 같은데!
+A|Grabe ka naman! Kakakita pa lang natin, e.|너무하네! 이제 막 만났는데.
+B|Joke lang! Ibig sabihin, masaya ka rito.|농담이야! 여기서 행복하다는 뜻이지.
+A|Kasi naman, ang sarap ng pagkain dito.|응, 여기 음식이 맛있어서.
+B|Tara, kain tayo! Para tumaba ka pa!|가자, 먹으러! 더 찌게!
++|Kumusta ka na?|잘 지냈어?|오랜만에 만났을 때
++|Okay naman.|잘 지내.|안부에 답할 때
++|Joke lang!|농담이야!|장난이었다고 할 때

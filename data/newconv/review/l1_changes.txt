@@ -36,3 +36,40 @@ l1_sh_14: B|Okay po… paano po ang spelling?|네… 철자가 어떻게 되죠?
 l1_sh_15: B|Meron. Anong kulay ang gusto mo?|있어. 무슨 색 좋아해? → B|Meron. Anong kulay ang gusto mo?|있어. 무슨 색으로 할래?
 l1_sh_15: B|Ay, ubos na ang asul. Itim, gusto mo?|어머, 파란색은 다 나갔어. 검은색 어때? → B|Ay, ubos na ang asul. Gusto mo ng itim?|어머, 파란색은 다 나갔어. 검은색은 어때?
 l1_sh_15: B|Sige, doon ang fitting room.|그럼, 피팅룸은 저기야. → B|Sige, doon sa fitting room.|그럼, 피팅룸은 저기야.
+l1_sh_17: B|Good afternoon po! Ano pong pangalan?|안녕하세요! 성함이요? → B|Good afternoon po! Ano pong pangalan n’yo?|안녕하세요! 성함이요?
+l1_sh_17: B|Ayan po. Puwede pong makita ang ID n’yo?|여기 있네요. 신분증 볼 수 있을까요? → B|Okay na po. Puwede pong makita ang ID n’yo?|여기 있네요. 신분증 볼 수 있을까요?
+l1_sh_18: B|Anong oras po? May eight at ten.|몇 시요? 8시랑 10시 있어요. → B|Anong oras po? May eight o’clock at ten o’clock.|몇 시요? 8시랑 10시 있어요.
+l1_sh_18: A|’Yung eight po. Ilang oras po ang biyahe?|8시 걸로요. 몇 시간 걸려요? → A|’Yung eight o’clock po. Ilang oras po ang biyahe?|8시 걸로요. 몇 시간 걸려요?
+l1_sh_19: A|Ano’ng gagawin ko?|나 어떡해? → A|Anong gagawin ko?|나 어떡해?
+l1_sh_20: B|Tara, mag-halo-halo tayo.|가자, 할로할로 먹자. → B|Tara, halo-halo tayo.|가자, 할로할로 먹자.
+l1_sh_21: B|Nasa Dubai. Nurse siya doon.|두바이에. 거기서 간호사야. → B|Nasa Dubai. Nurse siya roon.|두바이에. 거기서 간호사야.
+l1_sh_23: A|Excuse me, may nakaupo ba dito?|실례합니다, 여기 자리 있어요? → A|Excuse me, may nakaupo ba rito?|실례합니다, 여기 자리 있어요?
+l1_sh_23: B|Pero… masaya ba o malungkot? Isa lang!|근데… 해피엔딩이에요, 슬퍼요? 하나만요! → B|Pero… masaya ba o malungkot? Isa lang!|근데… 해피엔딩이에요, 새드엔딩이에요? 하나만요!
+l1_sh_23: +|May nakaupo ba dito?|여기 자리 있어요?|빈자리인지 물을 때 → +|May nakaupo ba rito?|여기 자리 있어요?|빈자리인지 물을 때
+l1_sh_24: B|Okay lang ’yan. Mababait ang mga tao dito.|괜찮아. 여기 사람들 다 착해. → B|Okay lang ’yan. Mababait ang mga tao rito.|괜찮아. 여기 사람들 다 착해.
+l1_sh_25: B|Na naman? Ano’ng nangyari?|또? 어떻게 된 건데? → B|Na naman? Anong nangyari?|또? 어떻게 된 건데?
+l1_sh_26: B|Sige. Ano’ng dadalhin ko?|알았어. 뭐 가져갈까? → B|Sige. Anong dadalhin ko?|알았어. 뭐 가져갈까?
+l1_sh_26: +|Ano’ng dadalhin ko?|뭐 가져갈까?|초대받았을 때 → +|Anong dadalhin ko?|뭐 가져갈까?|초대받았을 때
+l1_sh_28: A|Ano po ang ibig sabihin?|무슨 뜻이에요? → A|Ano po ang ibig sabihin nito?|이거 무슨 뜻이에요?
+l1_sh_28: +|Ano po ang ibig sabihin?|무슨 뜻이에요?|뜻을 물을 때 → +|Ano po ang ibig sabihin nito?|이거 무슨 뜻이에요?|뜻을 물을 때
+l1_sh_30: A|Two hundred dollars po. Magkano po ang palit ngayon?|200달러요. 오늘 환율이 얼마예요? → A|Two hundred dollars po. Magkano po ang palitan ngayon?|200달러요. 오늘 환율이 얼마예요?
+l1_sh_30: +|Magkano po ang palit ngayon?|오늘 환율이 얼마예요?|환율을 물을 때 → +|Magkano po ang palitan ngayon?|오늘 환율이 얼마예요?|환율을 물을 때
+l1_sh_31: B|Ano’ng number mo?|번호가 뭐야? → B|Anong number mo?|번호가 뭐야?
+l1_sh_32: A|Opo, mag-a-adobo po sana ako.|네, 아도보 하려고요. → A|Opo, mag-aadobo po sana ako.|네, 아도보 하려고요.
+l1_sh_33: A|Sige po. Ang ganda po ng simbahan n’yo.|네. 성당이 참 아름다워요. → A|Sige po. Ang ganda po ng simbahan.|네. 성당이 참 아름다워요.
+l1_sh_34: B|Sabi sa ’yo, e. Pinakamaganda ’to sa Manila Bay.|내가 그랬잖아. 마닐라 베이가 제일 예뻐. → B|Sabi sa ’yo, e. Pinakamaganda dito sa Manila Bay.|내가 그랬잖아. 여기 마닐라 베이가 제일 예뻐.
+l1_sh_34: A|Lagi ka bang pumupunta dito?|여기 자주 와? → A|Lagi ka bang pumupunta rito?|여기 자주 와?
+l1_sh_34: A|Picture-an mo naman ako!|나 사진 좀 찍어 줘! → A|Picturan mo naman ako!|나 사진 좀 찍어 줘!
+l1_sh_34: +|Picture-an mo naman ako!|나 사진 좀 찍어 줘!|사진을 부탁할 때 → +|Picturan mo naman ako!|나 사진 좀 찍어 줘!|사진을 부탁할 때
+l1_sh_35: B|O, sukli. Paabot na lang.|자, 거스름돈. 좀 전해 줘요. → B|O, sukli. Paabot na lang po.|자, 거스름돈. 좀 전해 줘요.
+l1_sh_36: B|Ha? Ano’ng kinain mo?|응? 뭐 먹었는데? → B|Ha? Anong kinain mo?|응? 뭐 먹었는데?
+l1_sh_36: +|Ano’ng kinain mo?|뭐 먹었어?|탈이 난 까닭을 물을 때 → +|Anong kinain mo?|뭐 먹었어?|탈이 난 까닭을 물을 때
+l1_sh_37: A|Kuya, naiwan ko po yata ang cellphone ko dito.|저기요, 여기 휴대폰을 두고 간 것 같아요. → A|Kuya, naiwan ko po yata ’yung cellphone ko rito.|저기요, 여기 휴대폰을 두고 간 것 같아요.
+l1_sh_37: A|Itim po, may sticker na pusa sa likod.|검은색이고, 뒤에 고양이 스티커 있어요. → A|Itim po, may sticker na pusa sa likod.|검은색이고, 뒤에 고양이 스티커가 붙어 있어요.
+l1_sh_38: A|Hindi! Babalik ako. Ano’ng gusto mong pasalubong?|아니야! 돌아올 거야. 선물 뭐 사다 줄까? → A|Hindi! Babalik ako. Anong gusto mong pasalubong?|아니야! 돌아올 거야. 선물 뭐 사다 줄까?
+l1_sh_38: +|Ano’ng gusto mong pasalubong?|선물 뭐 사다 줄까?|여행 가기 전에 물을 때 → +|Anong gusto mong pasalubong?|선물 뭐 사다 줄까?|여행 가기 전에 물을 때
+l1_sh_39: A|Ang mahal naman po. Thirty na lang po?|너무 비싸요. 30에 안 돼요? → A|Ang mahal naman po. Thirty na lang po, puwede?|너무 비싸요. 30에 안 돼요?
+l1_sh_39: B|Sige na nga, forty. Ang taas na ng gasolina.|그럼 40에. 기름값이 많이 올랐어요. → B|Sige na nga, forty. Ang taas na kasi ng gasolina.|그럼 40에. 기름값이 많이 올랐어요.
+l1_sh_40: B|Heto, busy sa trabaho. Tumaba ka yata!|그냥, 일이 바빠. 너 살찐 것 같은데! → B|Heto, busy sa trabaho. Uy, tumaba ka yata!|그냥, 일이 바빠. 너 살찐 것 같은데!
+l1_sh_40: B|Joke lang! Ibig sabihin, masaya ka dito.|농담이야! 여기서 행복하다는 뜻이지. → B|Joke lang! Ibig sabihin, masaya ka rito.|농담이야! 여기서 행복하다는 뜻이지.
+l1_sh_40: A|Oo, kasi ang sarap ng pagkain dito.|응, 여기 음식이 맛있어서. → A|Kasi naman, ang sarap ng pagkain dito.|응, 여기 음식이 맛있어서.

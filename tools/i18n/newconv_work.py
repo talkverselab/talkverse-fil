@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """뜻풀이 번역 작업 조각 — 번역 담당이 번호만 보고 옮기게 하고, 끝난 조각을 검사해 원고로 합친다.
 
-  python3 tools/i18n/newconv_work.py split              # content_src/newconv.json(새 회화 150편) → build/tr_work_fil/src/<갈래>_NN.tsv (번호·한국어·필리핀어)
+  python3 tools/i18n/newconv_work.py split              # content_src/newconv.json(새 회화 150편) → .work/tr/src/<갈래>_NN.tsv (번호·한국어·필리핀어)
   python3 tools/i18n/newconv_work.py status <코드>      # 조각마다 끝남/어긋남
-  python3 tools/i18n/newconv_work.py merge <코드>       # build/tr_work_fil/<코드>/<갈래>_NN.tsv (번호·번역) → data/i18n/content_tr/<코드>/<갈래>.json
+  python3 tools/i18n/newconv_work.py merge <코드>       # .work/tr/<코드>/<갈래>_NN.tsv (번호·번역) → data/i18n/content_tr/<코드>/<갈래>.json
 
 글 안의 줄바꿈은 \\n, 탭은 공백으로 적는다. 검사: 번호가 빠짐없이 · 자리표({…})와 줄바꿈 수가 같음 · 한글이 남지 않음.
 어긋난 줄은 원고에 넣지 않고 알린다.
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / 'data/i18n/content_src'
-WORK = ROOT / 'build/tr_work_fil'
+WORK = ROOT / '.work/tr'
 AREAS = [a for a in ('newconv_l1', 'newconv_l2', 'newconv_l3') if (SRC / f'{a}.json').exists()]
 SIZE = 300
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
