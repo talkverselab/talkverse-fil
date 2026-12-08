@@ -1,0 +1,61 @@
+{
+ "basis": "spoken",
+ "decided": "2026-12-08 사용자 확정 — 구어 표, 끝 순위 80·127·348·1,238",
+ "segments": {
+  "L0A": {
+   "ranks": [
+    1,
+    80
+   ],
+   "forms": 80,
+   "excluded": 0,
+   "new_lemmas": 72,
+   "cum_lemmas": 72,
+   "cum_pct": 55.11
+  },
+  "L0B": {
+   "ranks": [
+    81,
+    127
+   ],
+   "forms": 47,
+   "excluded": 1,
+   "new_lemmas": 32,
+   "cum_lemmas": 104,
+   "cum_pct": 60.06
+  },
+  "L1": {
+   "ranks": [
+    128,
+    348
+   ],
+   "forms": 221,
+   "excluded": 2,
+   "new_lemmas": 149,
+   "cum_lemmas": 253,
+   "cum_pct": 70.0
+  },
+  "L2": {
+   "ranks": [
+    349,
+    1238
+   ],
+   "forms": 890,
+   "excluded": 30,
+   "new_lemmas": 555,
+   "cum_lemmas": 808,
+   "cum_pct": 80.01
+  },
+  "L3": {
+   "ranks": [
+    1239,
+    2500
+   ],
+   "forms": 1262,
+   "excluded": 156,
+   "new_lemmas": 639,
+   "cum_lemmas": 1447,
+   "cum_pct": 84.98
+  }
+ }
+}

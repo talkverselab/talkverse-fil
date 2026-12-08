@@ -52,7 +52,11 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - **빌드 2**(커밋 82e3aa0): 태국어 내용뿐인 메뉴 숨김 + 「알파벳과 발음」. 안드로이드 https://apps.talkverse.uk/OfRup/1044 · iOS TestFlight 2612081646. 메뉴를 여는 열쇠 표 = `lib/core/fil_ready.dart`(지금 `sound` 하나) — 메뉴 내용을 필리핀어로 바꿀 때마다 열쇠를 더한다.
 - **빈도표 v1(확정 전)**: `python3 tools/cliff/cliff_fil.py ~/corpus/fil/raw data/cliff` → `data/cliff/`(top2500 plain·balanced·spoken·web, summary). 말뭉치 `~/corpus/fil/raw`(구어 61만 줄·462만 낱말, 웹 85만 줄·1,566만 낱말 — 필리핀어 기능어가 둘 이상인 줄만). 누적 55·60·70·80% 끝 순위: 구어 80·127·348·1,238 / 반반 129·236·764·2,388. 상위 1,500 이 덮는 몫: 구어 81.4% · 반반 75.9%.
   - 웹 쪽은 상품·기계 글이 많아(produkto·ultrasonic·windows) **구어 표를 기준으로 삼는 것이 낫다** — 사용자 확정 전.
-  - `tools/cliff/flag_fil.py` → `fil_top2500_spoken_flag.csv`: 이름(tom·mary·seo …)·영어 낱말 후보 189개에 표시(지우지 않음, `fil_removed.json`). 접사 붙은 꼴(kumain·kinain)은 아직 따로 센다 — 기본형 묶기가 남았다.
+  - `tools/cliff/flag_fil.py` → `fil_top2500_spoken_flag.csv`: 이름(tom·mary·seo …)·영어 낱말 후보 189개에 표시(지우지 않음, `fil_removed.json`). 
+- **절벽구간 확정(사용자 12-08 「응」)**: 기준 = 구어 표, 끝 순위 **L0A 80 · L0B 127 · L1 348 · L2 1,238**(누적 55·60·70·80%). 기록 `data/cliff/fil_cliff.json`.
+- **기본형 묶기**: `python3 tools/cliff/lemma_fil.py ~/corpus/fil/raw data/cliff/fil_top2500_spoken_flag.csv data/cliff/fil_top2500_spoken_lemma.csv` — 이음말(-ng)·줄임·접사(앞·가운데·뒤·되풀이)를 떼고, 뗀 꼴이 말뭉치에 실제로 있을 때만 받는다. 규칙이 틀린 것은 도구 안 FIX·KEEP 에 손으로 적음(순위표를 읽으며 약 150개).
+  - 구간별 새 기본형: L0A 72 · L0B 32 · L1 149 · L2 555 → L2 까지 **808개**. 순위 2,500 까지 가면 **1,447개**(누적 85.0%) — 소수언어 범위 「약 1,500」과 맞아 **L3 끝을 2,500 위로 두는 안**(사용자 확정 전).
+  - 기본형은 아직 후보다: 뒤쪽 순위(1,500~2,500)는 읽어 보지 않았고, 한 어근에 뜻이 갈리는 꼴(kita 보다/수입, bukas 내일/열다, mahal 사랑/비싸다)은 한 덩어리로 묶여 있다. 뜻풀이를 붙일 때 가른다.
 - **L1 회화 10편 확정**: 밑글 `data/newconv/draft/l1.txt` → Gemini 검수(프롬프트 `python3 tools/newconv_prompt.py data/newconv/draft/l1.txt <첫> <끝>`, 보내기 `GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py <프롬프트> <저장>`, 답 `data/newconv/gemini/raw/`) → 확정 `data/newconv/review/l1.txt`, 고친 30곳 `review/l1_changes.txt`.
   - Gemini 가 되풀이해 짚은 것(다음 밑글부터 지킨다): 값·시간 숫자는 영어로(thirteen pesos·twenty minutes) · 모음 뒤는 rito/rin · 구어에서는 ang 을 뺀다(Ako na magbabayad) · 음식은 mag- 동사로(nag-adobo) · 처음 보는 기사는 Tito 가 아니라 Kuya/Manong.
   - `GEMINI_STABLE=4` 로 보내면 답이 중간에 끊긴다 → 8 로.
