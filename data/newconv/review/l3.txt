@@ -215,3 +215,219 @@ B|Sabi ko, bawal lumapit — pero ikaw yata ang nagustuhan niya!|가까이 가�
 +|Kinakabahan po ako.|저 떨려요.|긴장되거나 겁날 때
 +|Ano po ang mga bawal gawin?|하면 안 되는 게 뭐예요?|지켜야 할 것을 물을 때
 +|Huwag kang gagalaw.|움직이지 마.|가만히 있으라고 할 때
+@l3_tr_13|Trina|여행 계획 짜기|카페. {name}이 5월 휴가에 어디로 갈지 친구 트리나와 의논한다.
+A|Trina, may five days akong bakasyon sa Mayo. Saan kaya magandang pumunta?|트리나, 나 5월에 닷새 휴가 있어. 어디 가면 좋을까?
+B|Depende. Dagat ba ang gusto mo o bundok?|그때그때 다르지. 바다가 좋아, 산이 좋아?
+A|Dagat sana, pero ayoko ng masyadong maraming tao.|바다였으면 하는데, 사람 너무 많은 덴 싫어.
+B|E ’di huwag sa Boracay. Subukan mo ang Siquijor, tahimik doon.|그럼 보라카이는 가지 마. 시키호르 가 봐, 거기 조용해.
+A|Paano pumunta roon mula sa Maynila?|마닐라에서 거기 어떻게 가?
+B|Lipad ka pa-Dumaguete, tapos mag-barko ka, mga one hour lang.|두마게테까지 비행기 타고, 거기서 배로 한 시간쯤이야.
+A|Magkano kaya ang aabutin lahat-lahat?|다 해서 얼마쯤 들까?
+B|Kung magtitipid ka, kasya na ang fifteen thousand, kasama ang pamasahe.|아껴 쓰면 15,000페소면 충분해, 교통비까지 해서.
+A|Hindi na masama. Ligtas ba roon kahit mag-isa lang ako?|나쁘지 않네. 거기 혼자 가도 안전해?
+B|Ligtas naman. Pero bakit ka mag-iisa? Sama ako!|안전해. 근데 왜 혼자 가? 나도 갈래!
+A|Talaga? ’Di ba sabi mo wala ka nang leave?|진짜? 너 휴가 다 썼다고 하지 않았어?
+B|Gagawan ko ng paraan. Sasabihin ko, may sakit ang lola ko.|어떻게든 해 볼게. 할머니가 편찮으시다고 할 거야.
+A|Ilang beses na bang nagkasakit ang lola mo ngayong taon?|너희 할머니 올해 몇 번째 편찮으신 거야?
+B|Pang-apat na. Ang lakas pa rin niya, awa ng Diyos!|네 번째. 그래도 아직 정정하셔, 하느님 덕분에!
++|Saan kaya magandang pumunta?|어디 가면 좋을까?|갈 곳을 의논할 때
++|Magkano kaya ang aabutin lahat-lahat?|다 해서 얼마쯤 들까?|전체 비용을 가늠할 때
++|Gagawan ko ng paraan.|어떻게든 해 볼게.|방법을 찾아보겠다고 할 때
+@l3_tr_14|Ate Weng|기념 선물 사서 택배로 보내기|세부의 기념품 가게. {name}이 파살루봉(여행 선물)을 잔뜩 산다.
+A|Ate, ano po ang magandang pasalubong mula rito sa Cebu?|언니, 여기 세부에서 선물로 사 가기 좋은 게 뭐예요?
+B|Dried mangoes po ang pinakamabenta, saka otap at danggit.|말린 망고가 제일 잘 나가요, 그리고 오탑 과자랑 말린 생선 당깃이요.
+A|Hindi po ba masisira ang danggit kung dadalhin ko sa Korea?|당깃은 한국에 가져가도 안 상해요?
+B|Hindi po, tuyo naman ’yan. Ibabalot ko nang mabuti para hindi mangamoy.|안 상해요, 말린 거라서요. 냄새 안 나게 잘 싸 드릴게요.
+A|Sige po. Sampung dried mangoes at limang otap. May discount po ba kapag marami?|네. 말린 망고 열 개랑 오탑 다섯 개요. 많이 사면 깎아 주세요?
+B|Bibigyan ko po kayo ng isang libre. Okay na po ba ’yon?|하나 덤으로 드릴게요. 그럼 될까요?
+A|Ayos po! Kaso ang bigat nito. Puwede po bang ipadala na lang sa Maynila?|좋아요! 근데 이거 무겁네요. 그냥 마닐라로 부칠 수 있어요?
+B|Puwede po, may LBC diyan sa tapat. Dalawang araw lang, darating na.|돼요, 바로 맞은편에 택배점이 있어요. 이틀이면 도착해요.
+A|Mga magkano po kaya ang padala?|부치는 데 얼마쯤 들까요?
+B|Depende po sa timbang. Siguro mga three hundred ’yan.|무게에 따라 달라요. 아마 300페소쯤 나올 거예요.
+A|Sige po, ganoon na lang. Puwede n’yo po bang ilagay sa kahon?|네, 그렇게 할게요. 상자에 담아 주실 수 있어요?
+B|Opo, may kahon po kami. Lalagyan ko na rin ng tape.|네, 상자 있어요. 테이프도 붙여 드릴게요.
+A|Salamat po. Sana po hindi kainin ng kasama ko sa bahay bago ako makauwi.|고맙습니다. 제가 도착하기 전에 같이 사는 친구가 안 먹어야 할 텐데요.
+B|Kaya nga po may isang libre — para sa kanya ’yon!|그래서 하나 덤으로 드린 거예요 — 그건 그분 거예요!
++|Ano po ang magandang pasalubong?|선물로 뭐가 좋아요?|여행 선물을 추천받을 때
++|May discount po ba kapag marami?|많이 사면 깎아 주세요?|여러 개 살 때 흥정하는 말
++|Puwede po bang ipadala na lang sa …?|그냥 …로 부칠 수 있어요?|택배로 보내고 싶을 때
+@l3_tr_15|Dok Reyes|여행 중에 열이 나요|코론의 작은 병원. 여행 사흘째, {name}이 열이 나서 진료를 받는다.
+A|Dok, nilalagnat po ako mula kagabi, tapos masakit ang ulo ko.|선생님, 어젯밤부터 열이 나고 머리가 아파요.
+B|Ilang araw ka na rito sa Coron? Nakagat ka ba ng lamok?|코론에 온 지 며칠 됐어요? 모기에 물렸어요?
+A|Tatlong araw na po. Opo, marami pong kagat sa binti ko.|사흘 됐어요. 네, 다리에 물린 데가 많아요.
+B|Nagsusuka ka ba? Masakit ba ang mga kasukasuan mo?|토했어요? 관절은 아파요?
+A|Hindi naman po ako nagsusuka, pero masakit po ang buong katawan ko.|토하지는 않는데 온몸이 아파요.
+B|Thirty-eight point five ang lagnat mo. Magpa-blood test tayo para sigurado.|열이 38.5도예요. 확실하게 피 검사를 합시다.
+A|Dengue po kaya ito, Dok?|이거 뎅기열일까요, 선생님?
+B|Posible, pero puwede ring trangkaso lang. Malalaman natin mamaya.|그럴 수도 있는데 그냥 독감일 수도 있어요. 조금 있으면 알아요.
+A|Kailangan ko po bang ma-confine? May flight po kasi ako sa Biyernes.|입원해야 하나요? 금요일에 비행기가 있어서요.
+B|Hintayin muna natin ang resulta. Sa ngayon, uminom ka ng maraming tubig at paracetamol.|결과부터 기다려 봅시다. 일단 물 많이 마시고 해열제 드세요.
+A|Puwede pa po ba akong mag-island hopping bukas?|내일 섬 호핑은 가도 될까요?
+B|Naku, huwag muna. Magpahinga ka muna hangga’t may lagnat.|아이고, 아직 안 돼요. 열이 있는 동안은 쉬어요.
+A|Sayang naman po, bayad ko na ’yung tour.|아깝네요, 투어비 벌써 냈는데.
+B|Mas sayang kung sa ospital ka magbabakasyon. Ang isla, hindi aalis diyan!|병원에서 휴가를 보내면 더 아깝죠. 섬은 어디 안 가요!
++|Nilalagnat po ako.|열이 나요.|병원·약국에서 증상을 말할 때
++|Kailangan ko po bang …?|…해야 하나요?|꼭 해야 하는지 물을 때
++|Sayang naman!|아깝다!|놓쳐서 아쉬울 때
+@l3_tr_16|Miguel|여행에서 돌아와서|회사 휴게실. 팔라완에서 막 돌아온 {name}이 동료 미겔에게 여행 이야기를 한다.
+A|Miguel! Kababalik ko lang galing Palawan. Ang ganda pala talaga roon!|미겔! 나 팔라완에서 막 돌아왔어. 거기 진짜 예쁘더라!
+B|Sabi ko sa ’yo, e! Saan-saan ka nagpunta?|내가 그랬잖아! 어디 어디 갔어?
+A|Sa El Nido at Coron. Ang linaw ng tubig, kita mo hanggang ilalim.|엘니도랑 코론. 물이 얼마나 맑은지 바닥까지 다 보여.
+B|Ang itim mo na nga, o! Hindi ka ba nag-sunblock?|너 진짜 새까매졌다! 선크림 안 발랐어?
+A|Nag-sunblock ako, pero buong araw kasi kami sa bangka.|발랐는데, 하루 종일 배 위에 있었거든.
+B|Ano’ng pinakanagustuhan mo?|뭐가 제일 좋았어?
+A|’Yung mga tao. Kahit hindi nila ako kilala, inaalok nila ako ng pagkain.|사람들. 날 모르는데도 먹을 걸 권하더라.
+B|Ganyan talaga sa probinsya. E ’yung pinakamalala?|시골은 원래 그래. 그럼 제일 최악이었던 건?
+A|’Yung biyahe sa van. Six hours na paliko-liko, nahilo ako nang husto.|밴 타고 간 길. 여섯 시간 동안 꼬불꼬불해서 멀미가 심했어.
+B|Hay, kilala ko ’yang daan na ’yan. Nasuka ka ba?|아, 나 그 길 알아. 토했어?
+A|Muntik na. Buti na lang, binigyan ako ng kendi ng katabi ko.|할 뻔했어. 다행히 옆자리 사람이 사탕을 줬어.
+B|O, nasaan ang pasalubong ko?|자, 내 선물은 어디 있어?
+A|Heto, kasuy galing Palawan. Pero pasensiya na, nabawasan nang kaunti sa biyahe.|여기, 팔라완 캐슈너트. 근데 미안, 오는 길에 좀 줄었어.
+B|Kaunti? Kalahati na lang ’to! Akala ko ba kendi lang ang kailangan mo, ha?|좀? 반밖에 안 남았잖아! 너 사탕만 있으면 된다더니?
++|Kababalik ko lang galing …|…에서 막 돌아왔어|다녀온 곳을 말할 때
++|Ano’ng pinakanagustuhan mo?|뭐가 제일 좋았어?|가장 좋았던 것을 물을 때
++|Muntik na.|할 뻔했어.|아슬아슬하게 피했을 때
+@l3_lf_01|Ate Shiela|집 구하기|마닐라의 콘도. {name}이 광고에서 본 원룸을 중개인과 함께 보러 왔다.
+A|Ate Shiela, ito po ba ’yung studio na nasa ad?|실라 언니, 이게 광고에 나온 그 원룸이에요?
+B|Opo, twenty-two square meters, may sariling banyo at maliit na kusina.|네, 22제곱미터에 화장실이랑 작은 부엌이 딸려 있어요.
+A|Magkano po ang upa kada buwan?|한 달 월세가 얼마예요?
+B|Eighteen thousand po, hindi pa kasama ang kuryente at tubig.|18,000페소예요, 전기랑 수도는 따로고요.
+A|May association dues pa po ba bukod doon?|그거 말고 관리비도 있어요?
+B|Mayroon po, mga two thousand. Kasama na roon ang gym at pool.|있어요, 2,000페소쯤이요. 헬스장이랑 수영장 이용이 들어 있어요.
+A|Ilang buwan po ang deposit at advance?|보증금이랑 선불은 몇 달 치예요?
+B|Two months deposit, one month advance po. One year ang kontrata.|보증금 두 달, 선불 한 달 치예요. 계약은 1년이고요.
+A|Medyo mabigat po ’yon. Puwede po bang six months lang muna ang kontrata?|좀 부담되네요. 계약을 일단 여섯 달만 할 수 있을까요?
+B|Tatanungin ko po ang may-ari. Minsan pumapayag siya kapag mabait ang uupa.|집주인한테 물어볼게요. 세 드는 사람이 착하면 가끔 들어주세요.
+A|Mabait naman po ako! Maingay po ba rito sa gabi?|저 착해요! 여기 밤에 시끄러워요?
+B|Hindi naman po. Pero tuwing Sabado, may nagvi-videoke sa kabilang building.|아니요. 근데 토요일마다 옆 건물에서 노래방 기계를 틀어요.
+A|Hanggang anong oras po sila kumakanta?|몇 시까지 불러요?
+B|Hanggang alas-diyes lang po… ng umaga. Biro lang po! Hanggang alas-diyes ng gabi.|열 시까지만요… 아침 열 시요. 농담이에요! 밤 열 시까지요.
++|Magkano po ang upa kada buwan?|한 달 월세가 얼마예요?|집을 구할 때
++|Hindi pa kasama ang …|…은 따로예요|값에 안 들어 있는 것을 말할 때
++|Puwede po bang … lang muna?|일단 …만 할 수 있을까요?|조건을 줄여 달라고 할 때
+@l3_lf_02|Ate Bing|미용실에서|동네 미용실. {name}이 머리를 조금만 다듬으러 왔다.
+A|Ate, magpapagupit po sana ako. May bakante po ba ngayon?|언니, 머리 좀 자르려고요. 지금 자리 있어요?
+B|Mayroon po, upo kayo. Anong gupit ang gusto n’yo?|있어요, 앉으세요. 어떻게 잘라 드릴까요?
+A|Paikliin lang po nang kaunti, mga two inches. Huwag po masyadong maikli.|조금만 짧게요, 2인치쯤. 너무 짧게는 말고요.
+B|Sige po. Gusto n’yo rin bang magpa-shampoo muna?|네. 먼저 샴푸도 하실래요?
+A|Opo, sige po. Ang init po kasi sa labas, pawis na pawis ako.|네, 해 주세요. 밖이 너무 더워서 땀범벅이에요.
+B|Ang kapal ng buhok n’yo, ha. Babawasan ko rin ba ang kapal?|머리숱이 많으시네요. 숱도 좀 쳐 드릴까요?
+A|Sige po, para hindi mainit. Pero ’yung sa harap po, huwag n’yong gagalawin.|네, 덥지 않게요. 근데 앞머리는 건드리지 마세요.
+B|Okay po. Taga-saan po pala kayo? Ang galing n’yong mag-Tagalog.|네. 그런데 어디 분이세요? 타갈로그어 잘하시네요.
+A|Taga-Korea po. Dalawang taon na po ako rito.|한국 사람이에요. 여기 온 지 2년 됐어요.
+B|Ay, Korea! Mahilig ako sa K-drama. Kilala n’yo ba si Hyun Bin?|어머, 한국! 저 한국 드라마 좋아해요. 현빈 아세요?
+A|Kilala po, pero hindi po kami magkapitbahay.|알긴 아는데, 이웃사촌은 아니에요.
+B|Sayang! O, tingnan n’yo po sa salamin. Okay na po ba ang haba?|아쉽네요! 자, 거울 보세요. 길이 괜찮으세요?
+A|Ay… parang lampas po sa two inches ’to, ah.|어… 이거 2인치 넘은 것 같은데요.
+B|Two inches po ’yan… sa bawat gilid. Bagay naman po sa inyo!|2인치 맞아요… 양쪽에서 각각요. 그래도 잘 어울리세요!
++|Magpapagupit po sana ako.|머리 좀 자르려고요.|미용실·이발소에 들어가서
++|Huwag po masyadong maikli.|너무 짧게는 말고요.|원하는 정도를 말할 때
++|Okay na po ba ang haba?|길이 괜찮으세요?|길이가 맞는지 확인할 때
+@l3_lf_03|Aling Cora|전기 요금이 왜 이렇게 많이 나왔죠|하숙집 현관. 집주인 코라 아주머니가 이번 달 전기 요금 고지서를 건넨다.
+A|Aling Cora, dumating na po ba ang bill ng kuryente?|코라 아주머니, 전기 요금 고지서 나왔어요?
+B|Oo, heto. Three thousand two hundred ngayong buwan.|응, 여기. 이번 달은 3,200페소야.
+A|Ha? Bakit po ang laki? Two thousand lang po noong nakaraang buwan.|네? 왜 이렇게 많아요? 지난달엔 2,000페소밖에 안 나왔는데요.
+B|Tag-init na kasi. Baka buong gabing nakabukas ang aircon mo.|이제 여름이잖아. 밤새 에어컨 켜 놓은 거 아니니?
+A|Hindi naman po. Naka-timer po ’yon, three hours lang.|아니에요. 타이머 맞춰 놔서 세 시간만 켜요.
+B|Baka tumaas ang singil ng Meralco. Tingnan mo, nakasulat diyan.|전기 회사 요금이 올랐나 보다. 봐, 거기 적혀 있어.
+A|Oo nga po, tumaas ang rate. E ’yung tubig po, magkano?|정말 요금 단가가 올랐네요. 그럼 수도는 얼마예요?
+B|Four hundred, gaya ng dati.|400페소, 전이랑 똑같아.
+A|Saan po puwedeng magbayad? Sa inyo po ba o diretso sa Meralco?|어디에 내면 돼요? 아주머니께요, 아니면 전기 회사에 바로요?
+B|Sa akin na lang, isasabay ko sa bayad ko. O kaya sa GCash, kung gusto mo.|나한테 줘, 내 거 낼 때 같이 낼게. 아니면 지캐시로 보내도 되고.
+A|Sige po, ise-send ko na lang mamayang gabi pagkasuweldo.|네, 오늘 밤에 월급 들어오면 바로 보낼게요.
+B|Walang problema. Basta bago mag-due date, ha, baka maputulan tayo.|그래, 괜찮아. 납부일 전에만 내, 전기 끊길라.
+A|Opo. Simula po ngayon, electric fan na lang ang gagamitin ko.|네. 이제부터는 선풍기만 쓸게요.
+B|Sus, sinabi mo rin ’yan noong Abril! Tingnan natin kung hanggang kailan.|에이, 4월에도 그 말 했잖아! 언제까지 가나 보자.
++|Bakit po ang laki?|왜 이렇게 많아요?|요금·값이 생각보다 많을 때
++|Saan po puwedeng magbayad?|어디에 내면 돼요?|돈 낼 곳을 물을 때
++|Walang problema.|괜찮아. · 문제없어.|부탁을 편하게 받아 줄 때
+@l3_lf_04|Mang Rudy|옆집 노래방과 수탉|밤 열한 시, 옆집 대문 앞. {name}이 시끄러워서 잠을 못 자고 루디 아저씨를 찾아간다.
+A|Mang Rudy, magandang gabi po. Puwede po ba kayong makausap sandali?|루디 아저씨, 안녕하세요. 잠깐 말씀 좀 나눌 수 있을까요?
+B|O, {name}! Oo naman. Ano ’yon?|오, {name}! 그럼. 무슨 일이야?
+A|Pasensiya na po sa abala, pero tungkol po sana sa videoke n’yo.|번거롭게 해서 죄송한데요, 노래방 기계 얘기예요.
+B|Bakit, gusto mo bang kumanta? Halika, pasok!|왜, 노래하고 싶어? 이리 와, 들어와!
+A|Hindi po, salamat. May pasok po kasi ako bukas nang maaga, at hindi po ako makatulog.|아니에요, 감사합니다. 내일 일찍 출근해야 하는데 잠을 못 자겠어요.
+B|Ay, ganoon ba? Malakas ba masyado?|아, 그래? 너무 시끄러워?
+A|Medyo po. Rinig na rinig po hanggang kuwarto ko.|좀 그래요. 제 방까지 아주 잘 들려요.
+B|Pasensiya ka na, birthday kasi ng kumpare ko. Hihinaan na namin.|미안하다, 내 친구 생일이라서. 소리 줄일게.
+A|Salamat po. At isa pa po sana — ’yung manok n’yo, tumitilaok nang alas-kuwatro ng madaling-araw.|고맙습니다. 그리고 하나만 더요 — 아저씨네 닭이 새벽 네 시에 울어요.
+B|Si Pacquiao? Naku, hindi ko na kayang pigilan ’yon. Ganyan talaga ang manok.|파퀴아오 말이야? 아이고, 그건 내가 못 말려. 닭은 원래 그래.
+A|Puwede po kayang ilipat siya sa kabilang gilid ng bahay?|집 반대쪽으로 옮겨 주실 수는 없을까요?
+B|Sige, susubukan ko. Pero sa kabila, si Aling Nena naman ang magrereklamo.|그래, 해 볼게. 근데 그쪽은 네나 아주머니가 뭐라 할 텐데.
+A|Hay. Sige po, bibili na lang ako ng earplugs.|휴. 알겠어요, 그냥 귀마개를 살게요.
+B|Tama ’yan! O kaya sumali ka na lang sa amin — walang tulog, pero masaya!|그게 좋겠다! 아니면 그냥 우리랑 같이 놀아 — 잠은 못 자도 재미있어!
++|Puwede po ba kayong makausap sandali?|잠깐 말씀 좀 나눌 수 있을까요?|어른에게 이야기를 꺼낼 때
++|Pasensiya na po sa abala.|번거롭게 해서 죄송해요.|부탁·불만을 말하기 전에
++|Hindi po ako makatulog.|잠을 못 자겠어요.|불편을 말할 때
+@l3_lf_05|Kuya Jomar|인터넷 설치|{name}의 집. 인터넷 설치 기사가 약속보다 늦게 도착했다.
+A|Kuya, kayo po ba ’yung magkakabit ng internet?|저기요, 인터넷 설치하러 오신 분이세요?
+B|Opo. Pasensiya na po, na-late kami. Saan n’yo po gustong ilagay ang router?|네. 늦어서 죄송합니다. 공유기는 어디에 놓을까요?
+A|Dito po sana sa sala, malapit sa mesa ko.|여기 거실, 제 책상 가까이면 좋겠어요.
+B|Puwede po, pero mahina ang signal sa kuwarto kapag sarado ang pinto.|되긴 하는데, 문 닫으면 방에서는 신호가 약해요.
+A|E saan po ang pinakamagandang puwesto?|그럼 어디가 제일 좋은 자리예요?
+B|Sa gitna po ng bahay, dito sa may pasilyo. Abot hanggang sala at kuwarto.|집 한가운데, 여기 복도 쪽이요. 거실이랑 방 다 닿아요.
+A|Sige po, diyan na lang. Gaano po kabilis ang plan ko?|네, 그럼 거기로요. 제 요금제는 얼마나 빨라요?
+B|Two hundred Mbps po. Sapat na ’yan sa video call at Netflix.|200메가예요. 화상 통화랑 넷플릭스엔 충분해요.
+A|Mabuti po. Nagwo-work from home po kasi ako, kaya bawal mawalan ng signal.|다행이네요. 제가 재택근무를 해서 끊기면 안 되거든요.
+B|Kapag nagkaproblema po, tawag lang kayo sa hotline o i-restart ang router.|문제 생기면 고객센터에 전화하시거나 공유기를 껐다 켜세요.
+A|Gaano po katagal bago dumating ang technician kapag may sira?|고장 나면 기사님이 오는 데 얼마나 걸려요?
+B|Sa totoo lang po… mga three to five days.|솔직히 말씀드리면… 사흘에서 닷새요.
+A|Five days? Paano po ang trabaho ko?|닷새요? 제 일은 어떡해요?
+B|Kaya po may kapihan sa kanto na malakas ang wifi. Doon po kami lahat nagre-report!|그래서 모퉁이에 와이파이 잘 터지는 커피숍이 있잖아요. 저희도 다 거기서 보고해요!
++|Saan po ang pinakamagandang puwesto?|어디가 제일 좋은 자리예요?|놓을 자리를 물을 때
++|Gaano po kabilis …?|…이 얼마나 빨라요?|빠르기를 물을 때
++|Sa totoo lang po, …|솔직히 말씀드리면 …|하기 어려운 말을 꺼낼 때
+@l3_lf_06|Ate Malou|세탁소에 빨래 맡기기|동네 빨래방. {name}이 내일 면접에 입을 셔츠가 든 빨래를 맡긴다.
+A|Ate, magpapalaba po ako. Magkano po ang isang kilo?|언니, 빨래 맡기려고요. 1킬로에 얼마예요?
+B|Thirty-five po per kilo, minimum na five kilos. Kasama na ang tupi.|1킬로에 35페소, 5킬로부터 받아요. 개는 것까지 포함이에요.
+A|Sige po. Mga six kilos siguro ’to. Kailan ko po makukuha?|네. 이거 6킬로쯤 될 거예요. 언제 찾을 수 있어요?
+B|Bukas po ng hapon, mga four.|내일 오후 네 시쯤이요.
+A|Puwede po bang mas maaga? May isusuot po kasi ako diyan para sa interview bukas ng umaga.|더 일찍은 안 될까요? 내일 아침 면접에 입을 옷이 거기 들어 있어서요.
+B|May rush po kami, dagdag na fifty. Makukuha n’yo mamayang seven ng gabi.|급행이 있어요, 50페소 추가예요. 오늘 저녁 일곱 시에 찾으실 수 있어요.
+A|Sige po, rush na lang. ’Yung puting polo po, pakihiwalay sa may kulay.|네, 그럼 급행으로요. 흰 셔츠는 색깔 옷이랑 따로 빨아 주세요.
+B|Opo, hinihiwalay po talaga namin. Gusto n’yo po bang plantsahin na rin?|네, 원래 따로 빨아요. 다림질도 해 드릴까요?
+A|Opo, ’yung polo lang po. Magkano po ang plantsa?|네, 셔츠만요. 다림질은 얼마예요?
+B|Twenty po isang piraso.|한 장에 20페소예요.
+A|Okay po. Ay, last time po pala, nawala ’yung isang medyas ko.|네. 아, 그런데 지난번에 양말 한 짝이 없어졌어요.
+B|Naku, pasensiya na po. Hahanapin ko po, baka napasama sa iba.|아이고, 죄송해요. 찾아볼게요, 다른 손님 빨래에 섞였나 봐요.
+A|Okay lang po. Kaso tatlo na pong medyas ko ang walang kapares.|괜찮아요. 근데 짝 없는 양말이 벌써 세 개예요.
+B|E ’di pagparesin na lang po natin sila — uso naman ngayon ang magkaiba!|그럼 그냥 걔네끼리 짝지어 줘요 — 요즘은 짝짝이가 유행이잖아요!
++|Magpapalaba po ako.|빨래 맡기려고요.|빨래방에서
++|Kailan ko po makukuha?|언제 찾을 수 있어요?|맡긴 것을 찾을 날을 물을 때
++|Puwede po bang mas maaga?|더 일찍은 안 될까요?|시간을 당겨 달라고 할 때
+@l3_lf_07|Aling Mila|시장에서 생선 사기|아침의 재래시장(팔렝케). {name}이 단골 생선 가게에서 밀크피시를 산다.
+A|Aling Mila, magkano po ang kilo ng bangus ngayon?|밀라 아주머니, 오늘 방우스 1킬로에 얼마예요?
+B|Two twenty, suki. Sariwa ’yan, kararating lang kaninang madaling-araw.|220페소야, 단골. 싱싱해, 오늘 새벽에 막 들어왔어.
+A|Ang mahal naman po! One eighty lang po noong isang linggo.|너무 비싸요! 지난주엔 180페소밖에 안 했잖아요.
+B|Tumaas kasi ang gasolina, kaya pati isda, tumaas.|기름값이 올라서 생선값도 올랐어.
+A|Puwede po bang two hundred na lang? Two kilos naman po ang kukunin ko.|그냥 200페소에 안 될까요? 2킬로나 살 건데요.
+B|Sige na nga, dahil suki kita. Lilinisin ko na ba?|그래 알았다, 단골이니까. 손질해 줄까?
+A|Opo, pakitanggal na rin po ang hasang at kaliskis.|네, 아가미랑 비늘도 떼어 주세요.
+B|Ano’ng lulutuin mo? Sinigang o prito?|뭐 해 먹을 거니? 시니강, 아니면 튀김?
+A|Sinigang po sana, pero hindi ko po alam kung anong gulay ang kailangan.|시니강을 하고 싶은데, 무슨 채소가 필요한지 모르겠어요.
+B|Kangkong, labanos, sitaw, at kamatis. Meron lahat diyan kay Aling Rosa sa tapat.|공심채, 무, 줄콩, 토마토. 맞은편 로사 아주머니네에 다 있어.
+A|Salamat po! Kayo po talaga ang nagtuturo sa aking magluto.|고맙습니다! 아주머니가 정말 제 요리 선생님이세요.
+B|Dapat lang! Sayang ang bangus ko kung hindi masarap ang luto mo.|당연하지! 네가 맛없게 만들면 내 방우스가 아깝잖아.
+A|Dadalhan ko po kayo bukas para matikman n’yo.|내일 맛보시라고 좀 갖다 드릴게요.
+B|Sige. Pero kapag maasim masyado, two fifty na ang bangus mo sa susunod!|그래. 근데 너무 시면 다음부터 네 방우스는 250페소다!
++|Ang mahal naman po!|너무 비싸요!|값이 비쌀 때 흥정을 여는 말
++|Puwede po bang … na lang?|그냥 …로 안 될까요?|값이나 조건을 제안할 때
++|Sige na nga.|그래, 알았다.|마지못해 들어줄 때
+@l3_lf_08|Ate Grace|정전이 됐어요|저녁의 아파트 복도. 갑자기 불이 나가 {name}이 옆집 그레이스 언니를 찾는다.
+A|Ate Grace, brownout po ba sa buong building o sa akin lang?|그레이스 언니, 건물 전체가 정전이에요, 아니면 저희 집만이에요?
+B|Sa buong barangay. May sumabog daw na transformer sa may kanto.|동네 전체야. 모퉁이에 있는 변압기가 터졌대.
+A|Naku. Hanggang anong oras po kaya ’to?|아이고. 이거 몇 시까지 갈까요?
+B|Sabi sa Facebook ng Meralco, mga three hours pa raw.|전기 회사 페이스북 보니까 세 시간쯤 더 걸린대.
+A|Three hours? Ang init pa naman po, tapos low batt na ang cellphone ko.|세 시간이요? 하필 이렇게 더운데, 휴대폰 배터리도 얼마 없어요.
+B|May power bank ako, hiramin mo muna. May kandila ka ba?|나 보조 배터리 있어, 일단 빌려 가. 초는 있어?
+A|Wala po. Flashlight lang po ng cellphone ang gamit ko.|없어요. 휴대폰 손전등만 쓰고 있어요.
+B|Heto, dalawang kandila. Ingat lang, huwag mong iiwang may sindi.|여기, 초 두 개. 조심하고, 불 켜 둔 채로 자리 비우지 마.
+A|Salamat po. ’Yung pagkain ko po sa ref, masisira po kaya?|고맙습니다. 냉장고에 있는 음식은 상할까요?
+B|Huwag mo lang bubuksan nang bubuksan ang ref, tatagal pa ’yan.|냉장고 문만 자꾸 열지 마, 그럼 좀 버텨.
+A|Sige po. Ano pong ginagawa n’yo kapag ganito?|네. 이럴 땐 뭐 하세요?
+B|Lumalabas kami sa hallway, nagkukuwentuhan. Halika, may pancit pa ako.|복도에 나와서 수다 떨어. 이리 와, 판싯 남은 거 있어.
+A|Talaga po? Ngayon ko lang po nakilala ang mga kapitbahay natin.|정말요? 우리 이웃분들을 오늘 처음 뵙네요.
+B|Kita mo, kailangan pa ng brownout para lumabas ka ng kuwarto mo!|봐, 정전이 돼야 네가 방에서 나오잖아!
++|Hanggang anong oras po kaya ’to?|이거 몇 시까지 갈까요?|언제 끝날지 궁금할 때
++|Hiramin mo muna.|일단 빌려 가.|물건을 빌려줄 때
++|Ngayon ko lang po nakilala …|…을 오늘 처음 뵙네요|처음 만났다고 할 때
