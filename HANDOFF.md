@@ -72,3 +72,12 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 
 ## VI_STANDARD 확인(기준 vi b4c72bf)
 바탕(태국어앱)이 맞춘 상태를 물려받음 — §1 L 표기 · §2 S1~S10 · §3 무료 S5 · §4 열람 기록(저장 키 `fil_`) · §5 음성은 코드 그대로. 내용이 필리핀어로 바뀔 때 §2 급 순서·§3 `curriculum` rev 를 다시 본다. §6 맞춤 회화 메뉴는 사용자 「응」 전이라 해당 없음.
+
+## 12-08 저녁 — 세 줄 동시 진행(uk 전달: 사용자 「회화도 덜끝났지 빨리해」「제미나이 검수까지」, 번역 12-14 대기 풂)
+- **밑글 150편 다 씀**: `data/newconv/draft/` l1(40편 × 8턴) · l2(30 × 12) · l3_a(여행 tr·생활 lf 32) · l3_b(연애 lv·친구 fr 32) · l3_c(일 wk 16), L3 는 14턴.
+- **Gemini 검수**: L1 40편 반영 끝(`review/l1.txt`, 고친 줄 `review/l1_changes.txt`). L2·L3 는 대기열 `bash tools/gemini_queue.sh '*' > .work/gemini_all.log`(prompts/ 에 있고 raw/ 에 없는 것을 한 건씩·60초 간격, BLOCKED·LOGOUT 이면 멈춤). 답이 오면 읽고 바꿈 목록(옛 글<TAB>새 글)을 만들어 `python3 tools/newconv_apply.py <밑글> <첫 id> <끝 id> <tsv> <단계>` 로 review 에 잇는다. L3 은 tr → lf → lv → fr → wk 차례로 `review/l3.txt` 에.
+- 검수에서 받아들이지 않은 것(일부러): 문장 끝 e → eh, n’yo → niyo, kakalagay → kalalagay(구어 그대로 둠). 받아들인 것: 모음 뒤 rito/roon, Ano’ng → Anong(L1 통일), palitan, picturan, mag-aadobo.
+- **뜻풀이 번역**: `python3 tools/i18n/newconv_extract.py`(확정본 → `data/i18n/content_src/newconv_<단계>.json`) → `tools/i18n/newconv_work.py split | status <코드> | merge <코드>`(조각 `.work/tr/src/`, 번역 `.work/tr/<코드>/`, 원고 `data/i18n/content_tr/<코드>/newconv_<단계>.json`), 지침 `data/i18n/NEWCONV_BRIEF.md`. 20개 = de en es fr hi id it ja kk km lo mn ms my nl pt th uz vi zh-Hant. L1(631항목)을 Sonnet 2개가 도는 중. **단계를 l1 → l2 → l3 차례로 뽑아야 번호가 안 밀린다.**
+- `build/` 가 도중에 통째로 지워진 일이 있어(원인 모름) 작업 파일은 `.work/`(gitignore)로 옮겼다.
+- **서버 fil 자리 생김(uk 18:5x)**: 로그인 앱 등록(client fil)·상품 lang_fil·이용권. script/fil·art/fil 은 올리면 생긴다. 올리기 전 도구 PREFIX(script/th)와 앱 주소를 th → fil 로 바꿀 것 — 아직 안 바꿈.
+- 사용자에게 여쭌 채 답 없는 것: L3 끝을 순위 2,500(기본형 1,447개)으로 둘지.
