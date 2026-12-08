@@ -56,6 +56,29 @@ pinoprotektahan:protekta poprotektahan:protekta pagkakaiba:iba kakaiba:iba kakai
 kaugnayan:ugnay ugnayan:ugnay lalake:lalaki hintayin:hintay nasa'n:nasaan sa'n:saan imbitahan:imbita dadaan:daan namamahala:bahala mamahala:bahala
 inasahan:asa lumalaki:laki tingnan:tingin niligtas:ligtas pinanganak:anak lilipad:lipad tinatago:tago'''.split()))
 KEEP |= set('ilong kamakailan ilegal ipinagmamalaki nagkataon pantalon babala'.split())
+# 12-08 뜻풀이 1차에서 「조각·묶음의심」으로 잡힌 것 — 활용형은 어근으로, 줄임꼴은 본디 낱말로, 뜻이 다른데 한데 묶인 것은 가른다.
+FIX.update(dict(x.split(':') for x in """
+magiging:maging naging:maging nagiging:maging pagiging:maging naiintindihan:intindi maintindihan:intindi naintindihan:intindi maiintindihan:intindi
+naaalala:alala maalala:alala nag-aalala:alala mag-alala:alala nag-alala:alala nagtatrabaho:trabaho magtatrabaho:trabaho darating:dating nakarating:dating
+makarating:dating ayusin:ayos pagkamatay:patay nagpakamatay:patay namamatay:patay pinili:pili pumili:pili piliin:pili nawalan:wala mawalan:wala mawawalan:wala
+hinihintay:hintay naghihintay:hintay maghihintay:hintay naghintay:hintay nakalipas:lipas lumipas:lipas lumipat:lipat lilipat:lipat ilipat:lipat manalo:panalo
+natagpuan:tagpo pinag-uusapan:usap pinag-usapan:usap makipag-usap:usap nahulog:hulog nabanggit:banggit binanggit:banggit sumali:sali nangako:pangako
+pagkakataong:pagkakataon itago:tago nagtatago:tago magtago:tago nakatago:tago tinutukoy:tukoy sumuko:suko susuko:suko sagutin:sagot gustong-gusto:gusto
+nilagay:lagay natutunan:tuto matuto:tuto nanonood:nood manood:nood panoorin:nood manonood:nood napanood:nood pinapanood:nood napagtanto:tanto
+nakakulong:kulong nakulong:kulong makulong:kulong makukulong:kulong nauunawaan:unawa maunawaan:unawa nagtataka:taka huminto:hinto niloloko:loko niloko:loko
+nakinig:kinig makikinig:kinig manahimik:tahimik itapon:tapon bumuo:buo linisin:linis naranasan:danas natuklasan:tuklas mapagkakatiwalaan:tiwala
+panatilihin:manatili manatili:manatili mananatili:manatili nanatili:manatili lumipad:lipad magmaneho:maneho nagmamaneho:maneho tumanggi:tanggi
+kinakabahan:kaba nakakaraan:nakaraan mamuhay:buhay lumangoy:langoy pakisabi:sabi nagsisisi:sisi sinisisi:sisi inaresto:aresto talunin:talo huminga:hinga
+ikinalulungkot:lungkot ngumiti:ngiti nami-miss:miss
+tumayo:tumayo nakatayo:tumayo ilalim:ilalim ikalawang:dalawa ikalawa:dalawa uli:ulit
+nakita:makita makita:makita nakikita:makita makikita:makita nakakita:makita nakitang:makita makakita:makita nakakakita:makita makitang:makita
+ipakita:makita ipapakita:makita nagpakita:makita ipinakita:makita magpakita:makita magkita:magkita nagkita:magkita magkikita:magkita makipagkita:magkita kumita:kumita
+kong:ko akong:ako mong:mo ring:din pong:po ngang:nga ding:din 'kong:ko mo'ng:mo ba'ng:ba na'ng:na sino'ng:sino isa't:isa ito'y:ito ko'y:ko ako'y:ako
+ba't:bakit 'tong:ito no'n:noon n'on:noon nun:noon nu'n:noon nya:niya n'ya:niya sayo:iyo sakin:akin dun:doon d'on:doon ro'n:doon d'yan:diyan
+gan'on:ganoon ganu'n:ganoon iyun:iyon yong:iyon yang:iyan kana:ka mayro'n:mayroon pa'no:paano 'tin:natin 'min:namin sa'tin:atin sa'min:amin 'no:ano ayoko:ayaw
+""".split()))
+# 낱말이 아닌 찌꺼기(낱글자·접사 조각) — lemma 를 비워 뒤 단계에서 뺀다
+DROP = set("g m s n b t k p d l de mag nag mang la lala th".split())
 PRE = ['nakakapag', 'makakapag', 'nakapag', 'makapag', 'nakaka', 'makaka', 'nagpapa', 'magpapa', 'nagpa', 'magpa', 'ipinag', 'ipina', 'pinaka', 'napaka',
        'pinag', 'pagka', 'naka', 'maka', 'pina', 'nag', 'mag', 'pag', 'ipa', 'nang', 'mang', 'pang', 'nam', 'mam', 'pam', 'nan', 'man', 'pan', 'na', 'ma', 'ka', 'pa', 'i']
 V = 'aeiou'
@@ -85,6 +108,7 @@ def cands(w):
 
 
 def lemma(w, ok):
+    if w in DROP: return '', 'drop'
     if w in FIX: return FIX[w], 'fix'
     if w in KEEP: return w, 'keep'
     if '-' in w and not w.startswith(('nag-', 'mag-', 'pag-', 'na-', 'ma-', 'i-', 'naka-', 'maka-', 'pang-', 'ka-', 'tag-')):
