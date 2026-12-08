@@ -115,3 +115,11 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - **빌드 5**(0.1.0+5): 안드로이드 https://apps.talkverse.uk/OfRup/1155 · PC 백업·BUILD_DONE 끝. iOS 올리는 중.
 - **다음**: 회화 한글 독음(rd) 규칙 → 회화·낱말에 채우기 · 문법·언어감각 · 화면 문구(「필리핀어가림」 등 새 문구는 20개 언어 번역에 아직 없음) · 화면 찍기 줄 · 음성은 맨 뒤 · Gemini 크롬(M4 9273) 끄기는 문법 검수까지 본 뒤.
 - **(23:40) 한글 독음**: `tools/rd_fil.py`(규칙: p·t·k = ㅃ·ㄸ·ㄲ, ng = 받침 ㅇ, 모음 사이 l = ㄹㄹ, tr·pr 은 뜨라·쁘라, siy·diy·tiy+모음 = 샤·쟈·쨔; 영어 낱말·이름은 로마자 그대로) → `python3 tools/rd_fil.py --fill` 로 회화 1,800턴과 낱말 1,129개의 rd 를 채움. 회화를 다시 확정하면(to_app) 이어서 --fill 을 돌릴 것. 서버 **rev 31**. 열쇠 표에 `reading`(프로필의 독음 표시). 한계: 강세·끊는 소리 없음, 목록에 없는 영어 낱말은 필리핀어식으로 읽힘(player → 쁠라예르) — ENG 목록(도구 안)에 더하면 됨. 낱말 독음·독음 설정은 다음 빌드(6)부터.
+
+## 12-09 00:00 — 문법 12과(빌드 6)
+- **문법**: 밑글 `data/grammar/lessons.txt`(형식 `@id|이모지|제목|부제|머리말` / `#꼴|이름|설명` / `필리핀어|한국어 뜻`) 12과·51항목·예문 102 → `python3 tools/grammar/to_app.py` → `assets/data/grammar/lessons.json`(독음은 rd_fil 규칙). Gemini 검수 `data/grammar/gemini/prompts|raw/g_00~02.md` 에서 33곳 반영. 받지 않은 것: 자연스럽지만 줄임꼴을 권한 것(Sa 'yo, Kain na tayo), 초보자용으로 줄인 설명을 길게 풀라는 것.
+- 화면: 태국어 어말조사 과는 `isFilReady('sfp')` 로 가림(`grammar_hub_screen.dart`), 문법 카드의 엠블럼·강조는 필리핀어 낱말을 찾음(`grammar_topic_screen.dart`). 열쇠 표에 `grammar`. 언어감각(sense_course.json)은 아직 태국어 — 가림.
+- 번역: 문법 230줄 × 20개 언어 → `data/i18n/content_tr/<코드>/grammar.json`. pack_content 가 newconv·words·phrases·grammar 를 실음(언어마다 문장 4,512). 서버 원고 **rev 32**.
+- ⚠ **Gemini 답이 첫 줄에서 끊기던 까닭**: 답이 화면에서 접혀 innerText 에 첫 문단만 잡혔다. `GEMINI_TEXTCONTENT=1`(gemini_send.py — 숨은 글까지 문단별로 읽음)을 주면 온전히 들어온다. 대기열은 `GEMINI_TEXTCONTENT=1 GQ_P=<prompts> GQ_R=<raw> bash tools/gemini_queue.sh '<무늬>'`. 앞 절의 「| 로 칸을 나누면 끊긴다」는 추측은 틀렸을 수 있다(같은 원인일 가능성).
+- **빌드 6**(0.1.0+6): 안드로이드 https://apps.talkverse.uk/OfRup/1168 · PC 백업·BUILD_DONE 끝. iOS 올리는 중(끝나면 flutter clean — 디스크 여유 26Gi 로 30 아래).
+- **다음**: 언어감각 익히기(sense_course.json 형식 보고 필리핀어로 — 회화 통째 외우기 10급) · 화면 문구(새 한국어 문구의 20개 언어 번역, 숨긴 메뉴 안쪽의 「태국어」) · 화면 찍기 줄 · 음성 · lo·km·my 원어민 확인.
