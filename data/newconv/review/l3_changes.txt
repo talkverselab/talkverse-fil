@@ -52,3 +52,30 @@ l3_fr_07: A|Ilan ba ang close friends mo sa list?|친한 친구 목록에 몇 �
 l3_fr_08: A|Siyam na araw po? Hindi po ba kayo inaantok?|아홉 날이요? 안 졸리세요? → A|Siyam na araw po? Hindi po ba kayo inaantok?|9일 내내요? 안 졸리세요?
 l3_fr_08: B|Sa bisperas ng Pasko, sabay-sabay kumakain ang buong pamilya pagsapit ng hatinggabi.|크리스마스 전날 밤, 자정이 되면 온 가족이 다 같이 식사를 해. → B|Sa bisperas ng Pasko, sabay-sabay na kumakain ang buong pamilya pagsapit ng hatinggabi.|크리스마스 전날 밤, 자정이 되면 온 가족이 다 같이 식사를 해.
 l3_fr_08: B|Dito, walang natutulog! May hamon, keso de bola, at spaghetti na matamis.|여기서는 아무도 안 자! 햄, 케소 데 볼라, 달콤한 스파게티가 있어. → B|Dito, walang natutulog! May hamon, keso de bola, at matamis na spaghetti.|여기서는 아무도 안 자! 햄, 케소 데 볼라, 달콤한 스파게티가 있어.
+l3_fr_10: A|Buti naman. Paano ba sabihin ang “salamat” sa Bisaya?|다행이다. “고마워”는 비사야 말로 어떻게 해? → A|Buti naman. Paano ba sabihin ang “thank you” sa Bisaya?|다행이다. “고마워”는 비사야 말로 어떻게 해?
+l3_fr_12: B|Salamat! Pakibuhat na lang ’yung mga upuan sa taas.|고마워! 그럼 저 의자들 좀 위층으로 옮겨 줘. → B|Salamat! Pakibuhat na lang ’yung mga upuan paakyat sa taas.|고마워! 그럼 저 의자들 좀 위층으로 옮겨 줘.
+l3_fr_13: B|Puwede kang maging saksi. Ang mahalaga, handa kang gabayan ang bata.|증인이 될 수는 있네. 중요한 건 아이를 이끌어 줄 마음이 있느냐야. → B|Puwede kang maging saksi. Ang mahalaga, handa kang gabayan ang bata.|증인이 될 수는 있네. 중요한 건 아이를 이끌어 줄 준비가 되어 있느냐야.
+l3_fr_13: A|Salamat po. May payo po ba kayo sa isang bagong ninong?|감사합니다. 처음 대부가 된 사람에게 해 주실 조언이 있나요? → A|Salamat po. May maipapayo po ba kayo sa isang bagong ninong?|감사합니다. 처음 대부가 된 사람에게 해 주실 조언이 있나요?
+l3_fr_15: A|Kuya Bert, pupunta ka ba sa lamay ng tatay ni Dina mamaya?|베르트 형, 이따 디나 아버님 장례 밤샘에 갈 거예요? → A|Kuya Bert, pupunta ka ba sa lamay ng tatay ni Dina mamaya?|베르트 형, 이따 디나 아버님 빈소에 갈 거예요?
+l3_fr_15: A|Bakit daw may naglalaro ng baraha at nagkukuwentuhan sa lamay?|그런데 밤샘하는 데서 왜 카드놀이를 하고 수다를 떤다는 거예요? → A|Bakit daw may naglalaro ng baraha at nagkukuwentuhan sa lamay?|그런데 빈소에서 왜 카드놀이를 하고 수다를 떤다는 거예요?
+l3_wk_02: A|Sige. Kung hindi nila maibigay ngayon, gagamitin ko na lang ’yung data last month.|그래. 오늘 못 준다고 하면 그냥 지난달 자료를 쓸게. → A|Sige. Kung hindi nila maibigay ngayon, gagamitin ko na lang ’yung data noong last month.|그래. 오늘 못 준다고 하면 그냥 지난달 자료를 쓸게.
+l3_wk_06: B|Hindi mo ba alam? Sweldo na ngayon!|몰라? 오늘 월급날이잖아! → B|Hindi mo ba alam? Sweldo na ngayon!|몰랐어? 오늘 월급날이잖아!
+l3_wk_06: A|Ano’ng gagawin mo sa sweldo mo?|월급으로 뭐 할 거야? → A|Anong gagawin mo sa sweldo mo?|월급으로 뭐 할 거야?
+l3_wk_06: +|Ano’ng gagawin mo sa …?|…으로 뭐 할 거야?|계획을 물을 때 → +|Anong gagawin mo sa …?|…으로 뭐 할 거야?|계획을 물을 때
+l3_wk_07: B|Tatlo, para sigurado. Minsan kasi may nagbabago sa huling minuto.|세 부, 혹시 모르니까. 막판에 뭐가 바뀔 때가 있거든. → B|Tatlo, para sigurado. Minsan kasi may nagbabago last minute.|세 부, 혹시 모르니까. 막판에 뭐가 바뀔 때가 있거든.
+l3_wk_08: B|Bakit ako magagalit? Noong unang taon ko, napadala ko sa kliyente ’yung listahan ko ng grocery!|내가 왜 화를 내요? 나는 입사 첫해에 고객한테 내 장보기 목록을 보냈는데! → B|Bakit ako magagalit? Noong unang taon ko, naipadala ko sa kliyente ’yung listahan ko ng grocery!|내가 왜 화를 내요? 나는 입사 첫해에 고객한테 내 장보기 목록을 보냈는데!
+l3_wk_09: A|Excuse me, alam mo ba kung saan ang mga libro tungkol sa kasaysayan ng Pilipinas?|저기, 필리핀 역사 책이 어디 있는지 알아? → A|Excuse me, alam mo ba kung saan ’yung mga libro tungkol sa kasaysayan ng Pilipinas?|저기, 필리핀 역사 책이 어디 있는지 알아?
+l3_wk_09: B|Malalim kasi ang Tagalog noon. Kung gusto mo, tulungan kita sa mga mahihirap na salita.|그때 타갈로그어는 말이 어려워서 그래. 원하면 어려운 낱말은 내가 도와줄게. → B|Malalim kasi ang Tagalog noon. Kung gusto mo, puwede kitang tulungan sa mga mahihirap na salita.|그때 타갈로그어는 말이 어려워서 그래. 원하면 어려운 낱말은 내가 도와줄게.
+l3_wk_10: A|Kat, bakit parang may tinatago ka? Ngiti ka nang ngiti.|캣, 왜 뭐 숨기는 것 같지? 계속 싱글벙글이네. → A|Kat, bakit parang may tinatago ka? Ngiti ka nang ngiti, a.|캣, 왜 뭐 숨기는 것 같지? 계속 싱글벙글이네.
+l3_wk_10: A|Pangako. Pero dapat may blowout ka!|약속해. 근데 한턱 쏴야지! → A|Pangako. Pero dapat may pa-blowout ka!|약속해. 근데 한턱 쏴야지!
+l3_wk_11: A|Sir, may balita po ako. Natapos ko na po ’yung librong ipinahiram n’yo!|선생님, 소식이 있어요. 빌려주신 책을 다 읽었어요! → A|Sir, may ibabalita po ako. Natapos ko na po ’yung librong ipinahiram n’yo!|선생님, 소식이 있어요. 빌려주신 책을 다 읽었어요!
+l3_wk_11: B|Alin ang pinakamahirap para sa ’yo?|어디가 제일 어려웠어요? → B|Aling bahagi ang pinakamahirap para sa ’yo?|어디가 제일 어려웠어요?
+l3_wk_11: B|Hindi, ha. Ano namang nagustuhan mo sa libro?|아니에요. 그럼 책에서 뭐가 좋았어요? → B|Hindi, a. Ano namang nagustuhan mo sa libro?|아니에요. 그럼 책에서 뭐가 좋았어요?
+l3_wk_12: A|Mang Rudy, magkano po kung magpapagawa kami ng two hundred na T-shirt?|루디 아저씨, 티셔츠 200장 맞추면 얼마예요? → A|Mang Rudy, magkano po kung magpapagawa kami ng two hundred T-shirts?|루디 아저씨, 티셔츠 200장 맞추면 얼마예요?
+l3_wk_12: B|Ang galing mong tumawad, ha! Sino’ng nagturo sa ’yo?|흥정 잘하네! 누가 가르쳐 줬어? → B|Ang galing mong tumawad, a! Sinong nagturo sa ’yo?|흥정 잘하네! 누가 가르쳐 줬어?
+l3_wk_12: B|Kaya pala! Sige na nga, one-fifty. Pero fifty percent ang down payment.|어쩐지! 알았어, 150. 대신 선금은 50퍼센트야. → B|Kaya pala! Sige na nga, one-fifty. Pero fifty percent down payment, ha.|어쩐지! 알았어, 150. 대신 선금은 50퍼센트야.
+l3_wk_13: B|Huwag mo nang purihin, baka lumakas pa. O, ano na’ng gagawin natin ngayon?|칭찬하지 마, 더 커질라. 자, 오늘 우리 뭐 해야 해? → B|Huwag mo nang purihin, baka lumakas pa. O, ano nang gagawin natin ngayon?|칭찬하지 마, 더 커질라. 자, 오늘 우리 뭐 해야 해?
+l3_wk_14: B|Ay, speaking of merienda… anong oras po ang break natin?|아, 간식 얘기가 나와서 말인데… 우리 쉬는 시간은 몇 시예요? → B|Ay, speaking of merienda… anong oras ang break natin?|아, 간식 얘기가 나와서 말인데… 우리 쉬는 시간은 몇 시야?
+l3_wk_16: B|Tingnan mo ngayon, nakakapagbiro ka na sa Tagalog. Ano’ng plano mo pagkatapos nito?|지금 봐요, 타갈로그어로 농담도 하잖아요. 이거 끝나면 계획이 뭐예요? → B|Tingnan mo ngayon, nakakapagbiro ka na sa Tagalog. Anong plano mo pagkatapos nito?|지금 봐요, 타갈로그어로 농담도 하잖아요. 이거 끝나면 계획이 뭐예요?
+l3_wk_16: A|Maliit lang po ito. Sulat po, at Tagalog ko po isinulat lahat.|작은 거예요. 편지인데, 전부 타갈로그어로 썼어요. → A|Maliit lang po ito. Sulat po, at sa Tagalog ko po isinulat lahat.|작은 거예요. 편지인데, 전부 타갈로그어로 썼어요.
+l3_wk_16: A|Huwag po muna, Ma’am! Nahihiya po ako kapag nandito pa ako.|지금은 안 돼요! 제가 여기 있을 때 읽으시면 부끄러워요. → A|Huwag po muna, Ma’am! Nahihiya po ako habang nandito pa ako.|지금은 안 돼요! 제가 여기 있을 때 읽으시면 부끄러워요.
