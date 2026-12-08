@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_10",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "시눌룩 축제",
+ "emoji": "🍻",
+ "scene": "세부 시내 거리. 1월 축제 행렬 한가운데서 {name}이 세부 친구 준준과 구경한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jun-jun"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ano bang ibig sabihin n’on?",
+  "Ganyan talaga.",
+  "Buti naman."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Jun-jun, ang ingay! Hindi kita marinig sa lakas ng tambol!",
+   "rd": "",
+   "ko": "준준, 너무 시끄러워! 북소리가 커서 네 말이 안 들려!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ganyan talaga ang Sinulog! Sumigaw ka rin ng “Pit Señor!”",
+   "rd": "",
+   "ko": "시눌룩은 원래 이래! 너도 “핏 세뇨르!”라고 외쳐!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Pit Señor! Ano bang ibig sabihin n’on?",
+   "rd": "",
+   "ko": "핏 세뇨르! 그게 무슨 뜻이야?",
+   "note": "Ano bang ibig sabihin n’on? = 그게 무슨 뜻이야? · 말뜻을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Panawagan ’yon sa Santo Niño. Para sa kanya ang pistang ’to.",
+   "rd": "",
+   "ko": "아기 예수님께 올리는 외침이야. 이 축제가 그분을 위한 거거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ang gaganda ng mga damit ng mananayaw. Gaano katagal silang nag-ensayo?",
+   "rd": "",
+   "ko": "춤추는 사람들 옷이 정말 예쁘다. 얼마나 오래 연습했대?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Mga tatlong buwan. ’Yung pinsan ko, kasali sa grupong ’yan.",
+   "rd": "",
+   "ko": "석 달쯤. 내 사촌도 저 팀에 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Talaga? Bakit paulit-ulit ang hakbang nila, dalawa paabante tapos isa paatras?",
+   "rd": "",
+   "ko": "정말? 왜 발걸음이 계속 똑같아, 두 걸음 앞으로 갔다가 한 걸음 뒤로?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ginagaya raw n’on ang agos ng ilog. “Sulog” ang tawag sa agos sa Cebuano.",
+   "rd": "",
+   "ko": "강물의 흐름을 흉내 낸 거래. 세부아노로 흐름을 “술록”이라고 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ah, kaya pala Sinulog. Teka, nag-Cebuano ka ba kanina sa tindera?",
+   "rd": "",
+   "ko": "아, 그래서 시눌룩이구나. 잠깐, 아까 가게 아주머니한테 세부아노로 말한 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo, Bisaya ang salita namin dito. Iba sa Tagalog na inaaral mo.",
+   "rd": "",
+   "ko": "응, 여기서는 비사야 말을 써. 네가 배우는 타갈로그어랑은 달라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Naku, ibig sabihin kailangan ko pang mag-aral ng isa pang wika?",
+   "rd": "",
+   "ko": "아이고, 그럼 나 말을 하나 더 배워야 한다는 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Huwag kang mag-alala, naiintindihan naman namin ang Tagalog.",
+   "rd": "",
+   "ko": "걱정 마, 우리도 타갈로그어는 알아들어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Buti naman. Paano ba sabihin ang “thank you” sa Bisaya?",
+   "rd": "",
+   "ko": "다행이다. “고마워”는 비사야 말로 어떻게 해?",
+   "note": "Buti naman. = 다행이다. · 걱정이 풀렸을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "“Salamat” din! Kita mo, marunong ka na palang mag-Bisaya!",
+   "rd": "",
+   "ko": "똑같이 “살라맛”이야! 봐, 너 벌써 비사야 말 할 줄 아네!",
+   "note": "Ganyan talaga. = 원래 그래. · 으레 그런 것이라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

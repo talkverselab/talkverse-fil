@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_02",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "미용실에서",
+ "emoji": "🏠",
+ "scene": "동네 미용실. {name}이 머리를 조금만 다듬으러 왔다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Bing"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Magpapagupit po sana ako.",
+  "Huwag po masyadong maikli.",
+  "Okay na po ba ang haba?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, magpapagupit po sana ako. May bakante po ba ngayon?",
+   "rd": "",
+   "ko": "언니, 머리 좀 자르려고요. 지금 자리 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Mayroon po, upo kayo. Anong gupit ang gusto n’yo?",
+   "rd": "",
+   "ko": "있어요, 앉으세요. 어떻게 잘라 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Paikliin lang po nang kaunti, mga two inches. Huwag po masyadong maikli.",
+   "rd": "",
+   "ko": "조금만 짧게요, 2인치쯤. 너무 짧게는 말고요.",
+   "note": "Huwag po masyadong maikli. = 너무 짧게는 말고요. · 원하는 정도를 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sige po. Gusto n’yo rin bang magpa-shampoo muna?",
+   "rd": "",
+   "ko": "네. 먼저 샴푸도 하실래요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Opo, sige po. Ang init po kasi sa labas, pawis na pawis ako.",
+   "rd": "",
+   "ko": "네, 해 주세요. 밖이 너무 더워서 땀범벅이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ang kapal ng buhok n’yo, ha. Babawasan ko rin ba ang kapal?",
+   "rd": "",
+   "ko": "머리숱이 많으시네요. 숱도 좀 쳐 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po, para hindi mainit. Pero ’yung sa harap po, huwag n’yong gagalawin.",
+   "rd": "",
+   "ko": "네, 덥지 않게요. 근데 앞머리는 건드리지 마세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Okay po. Taga-saan po pala kayo? Ang galing n’yong mag-Tagalog.",
+   "rd": "",
+   "ko": "네. 그런데 어디 분이세요? 타갈로그어 잘하시네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Taga-Korea po. Dalawang taon na po ako rito.",
+   "rd": "",
+   "ko": "한국 사람이에요. 여기 온 지 2년 됐어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ay, Korea! Mahilig ako sa K-drama. Kilala n’yo ba si Hyun Bin?",
+   "rd": "",
+   "ko": "어머, 한국! 저 한국 드라마 좋아해요. 현빈 아세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Kilala po, pero hindi po kami magkapitbahay.",
+   "rd": "",
+   "ko": "알긴 아는데, 이웃사촌은 아니에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sayang! O, tingnan n’yo po sa salamin. Okay na po ba ang haba?",
+   "rd": "",
+   "ko": "아쉽네요! 자, 거울 보세요. 길이 괜찮으세요?",
+   "note": "Okay na po ba ang haba? = 길이 괜찮으세요? · 길이가 맞는지 확인할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ay… parang lampas po sa two inches ’to, ah.",
+   "rd": "",
+   "ko": "어… 이거 2인치 넘은 것 같은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Two inches po ’yan… sa bawat gilid. Bagay naman po sa inyo!",
+   "rd": "",
+   "ko": "2인치 맞아요… 양쪽에서 각각요. 그래도 잘 어울리세요!",
+   "note": "Magpapagupit po sana ako. = 머리 좀 자르려고요. · 미용실·이발소에 들어가서",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_01",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "입사 면접",
+ "emoji": "💼",
+ "scene": "마카티의 사무실 회의실. {name}이 마케팅 회사 면접을 본다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ma’am Liza"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sa tingin ko po, …",
+  "Tama ka diyan.",
+  "Kailan ka puwedeng magsimula?"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Good morning po, Ma’am. Ako po si {name}.",
+   "rd": "",
+   "ko": "안녕하세요. 저는 {name}입니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Good morning! Upo ka. Kumusta ang biyahe mo papunta rito?",
+   "rd": "",
+   "ko": "안녕하세요! 앉으세요. 여기 오는 길은 어땠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Medyo traffic po, kaya umalis ako nang maaga para hindi ma-late.",
+   "rd": "",
+   "ko": "좀 막혀서요, 늦지 않으려고 일찍 나왔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Magaling. Sige, sabihin mo sa akin, bakit gusto mong magtrabaho rito?",
+   "rd": "",
+   "ko": "잘했네요. 자, 말해 봐요, 왜 여기서 일하고 싶어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Kasi po gusto kong gamitin ang natutunan ko sa marketing, at gusto ko ring matuto mula sa mga Pilipino.",
+   "rd": "",
+   "ko": "마케팅에서 배운 걸 써 보고 싶고, 필리핀 사람들한테도 배우고 싶어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Nakikita ko sa resume mo na dalawang taon ka nang nandito. Bakit ka nag-aral ng Tagalog?",
+   "rd": "",
+   "ko": "이력서 보니까 여기 온 지 2년 됐네요. 타갈로그어는 왜 배웠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sa tingin ko po, mas madaling makipagtrabaho kung naiintindihan ko ang mga katrabaho ko.",
+   "rd": "",
+   "ko": "제 생각엔, 동료들 말을 알아들으면 같이 일하기가 더 쉬울 것 같아서요.",
+   "note": "Sa tingin ko po, … = 제 생각에는 … · 자기 의견을 공손하게 꺼낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Tama ka diyan. Ano naman ang kahinaan mo?",
+   "rd": "",
+   "ko": "맞는 말이에요. 그럼 약점은 뭐예요?",
+   "note": "Tama ka diyan. = 그 말이 맞아요. · 상대 말에 동의할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Minsan po, masyado akong mabagal kasi gusto kong perpekto ang lahat.",
+   "rd": "",
+   "ko": "가끔 너무 느려요, 뭐든 완벽하게 하고 싶어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "At paano mo inaayos ’yon?",
+   "rd": "",
+   "ko": "그건 어떻게 고치고 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Gumagawa po ako ng listahan at naglalagay ng deadline sa bawat gawain.",
+   "rd": "",
+   "ko": "목록을 만들고 일마다 마감을 정해 둬요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Okay. Kung matatanggap ka, kailan ka puwedeng magsimula?",
+   "rd": "",
+   "ko": "좋아요. 붙으면 언제부터 일할 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Kahit bukas po! Pero mas okay po siguro sa Lunes, para makapaglaba muna ako.",
+   "rd": "",
+   "ko": "내일이라도요! 근데 월요일이 더 좋을 것 같아요, 빨래부터 좀 하게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ha ha! Honest ka, gusto ko ’yan. Tatawagan ka namin sa Biyernes.",
+   "rd": "",
+   "ko": "하하! 솔직하네요, 마음에 들어요. 금요일에 전화할게요.",
+   "note": "Kailan ka puwedeng magsimula? = 언제부터 시작할 수 있어요? · 일을 시작할 수 있는 날을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

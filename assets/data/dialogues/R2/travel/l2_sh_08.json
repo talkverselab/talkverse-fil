@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_08",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "공항 가는 그랩",
+ "emoji": "🛺",
+ "scene": "그랩(호출 택시) 안. 공항으로 가는 길에 기사 아저씨가 이것저것 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Manong Rudy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Aabot po kaya tayo?",
+  "Kayo na po ang bahala.",
+  "Matagal na po."
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, sa NAIA Terminal 3 po tayo.",
+   "rd": "",
+   "ko": "기사님, 나이아 3터미널로 가 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sige po. Anong oras po ang flight n’yo?",
+   "rd": "",
+   "ko": "네. 비행기가 몇 시예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Alas-otso po ng gabi. Aabot po kaya tayo?",
+   "rd": "",
+   "ko": "저녁 8시요. 시간 맞출 수 있을까요?",
+   "note": "Aabot po kaya tayo? = 시간 맞출 수 있을까요? · 늦지 않을지 걱정될 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Aabot po ’yan. Mag-Skyway na lang tayo para mabilis.",
+   "rd": "",
+   "ko": "맞출 수 있어요. 빨리 가게 스카이웨이로 가죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige po, kayo na po ang bahala.",
+   "rd": "",
+   "ko": "네, 알아서 해 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Uuwi na po ba kayo sa inyo?",
+   "rd": "",
+   "ko": "고향으로 돌아가시는 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Hindi po, magbabakasyon lang po sa Cebu.",
+   "rd": "",
+   "ko": "아니요, 세부로 휴가 가는 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ay, ang ganda roon! Taga-Cebu po ang misis ko.",
+   "rd": "",
+   "ko": "아, 거기 좋죠! 우리 집사람이 세부 사람이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Talaga po? Ano pong masarap kainin doon?",
+   "rd": "",
+   "ko": "정말요? 거기선 뭐가 맛있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Lechon po! Pinakamasarap sa buong Pilipinas.",
+   "rd": "",
+   "ko": "레촌이요! 필리핀 전체에서 제일 맛있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po, titikman ko. Kayo po, kailan kayo huling umuwi sa Cebu?",
+   "rd": "",
+   "ko": "네, 먹어 볼게요. 기사님은 세부에 마지막으로 언제 가셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Matagal na po. Kasi ’pag umuuwi kami, ako pa rin ang driver!",
+   "rd": "",
+   "ko": "오래됐죠. 가면 거기서도 내가 운전해야 하거든요!",
+   "note": "Kayo na po ang bahala. = 알아서 해 주세요. · 상대에게 맡길 때(공손하게)\nMatagal na po. = 오래됐어요. · 한 지 오래됐다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

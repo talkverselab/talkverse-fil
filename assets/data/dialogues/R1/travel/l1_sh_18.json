@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_18",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "버스표 사기",
+ "emoji": "🛺",
+ "scene": "버스 터미널 매표소. {name}이 바기오행 표를 산다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Dodong"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Isang ticket po papuntang …",
+  "Ilang oras po ang biyahe?",
+  "Kung walang traffic."
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, isang ticket po papuntang Baguio.",
+   "rd": "",
+   "ko": "저기요, 바기오 가는 표 한 장이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Anong oras po? May eight o’clock at ten o’clock.",
+   "rd": "",
+   "ko": "몇 시요? 8시랑 10시 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "’Yung eight o’clock po. Ilang oras po ang biyahe?",
+   "rd": "",
+   "ko": "8시 걸로요. 몇 시간 걸려요?",
+   "note": "Ilang oras po ang biyahe? = 몇 시간 걸려요? · 가는 데 걸리는 시간을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Mga limang oras po, kung walang traffic.",
+   "rd": "",
+   "ko": "5시간쯤요, 안 막히면요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "May CR po ba sa bus?",
+   "rd": "",
+   "ko": "버스에 화장실 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Wala po, pero may stopover.",
+   "rd": "",
+   "ko": "없어요, 근데 휴게소에 서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po. Magkano po?",
+   "rd": "",
+   "ko": "네. 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Seven-fifty po. Magdala kayo ng jacket, sobrang lamig ng aircon!",
+   "rd": "",
+   "ko": "750이에요. 겉옷 챙기세요, 에어컨이 엄청 추워요!",
+   "note": "Isang ticket po papuntang … = … 가는 표 한 장이요. · 표를 살 때\nKung walang traffic. = 안 막히면요. · 길 사정에 달렸다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

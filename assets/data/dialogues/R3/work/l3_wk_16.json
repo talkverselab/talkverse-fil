@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_16",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "마지막 수업",
+ "emoji": "💼",
+ "scene": "어학원 교실. 필리핀어 과정의 마지막 날, {name}이 크루스 선생님과 인사한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ginang Cruz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Hindi po ako makapaniwala.",
+  "Parang kahapon lang.",
+  "Hindi mo na kailangang mag-abala!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ma’am Cruz, hindi po ako makapaniwala na huling klase na natin ngayon.",
+   "rd": "",
+   "ko": "선생님, 오늘이 마지막 수업이라는 게 안 믿겨요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ako rin. Parang kahapon lang, “Magandang umaga” lang ang alam mo.",
+   "rd": "",
+   "ko": "나도요. “Magandang umaga”밖에 모르던 게 엊그제 같은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Opo, at mali pa po ang bigkas ko noon!",
+   "rd": "",
+   "ko": "네, 그것도 그땐 발음이 틀렸었죠!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Tingnan mo ngayon, nakakapagbiro ka na sa Tagalog. Anong plano mo pagkatapos nito?",
+   "rd": "",
+   "ko": "지금 봐요, 타갈로그어로 농담도 하잖아요. 이거 끝나면 계획이 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Magtatrabaho po ako rito sa Maynila. Gusto ko pong gamitin araw-araw ang natutunan ko.",
+   "rd": "",
+   "ko": "여기 마닐라에서 일할 거예요. 배운 걸 매일 쓰고 싶어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Maganda ’yan. Huwag kang titigil sa pagbabasa, ha, kahit busy ka na.",
+   "rd": "",
+   "ko": "좋네요. 바빠져도 읽기는 그만두지 말아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Opo, pangako. Ma’am, may gusto po sana akong ibigay sa inyo.",
+   "rd": "",
+   "ko": "네, 약속할게요. 선생님, 드리고 싶은 게 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Naku, hindi mo na kailangang mag-abala!",
+   "rd": "",
+   "ko": "아이고, 이런 거 안 챙겨도 되는데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Maliit lang po ito. Sulat po, at sa Tagalog ko po isinulat lahat.",
+   "rd": "",
+   "ko": "작은 거예요. 편지인데, 전부 타갈로그어로 썼어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Talaga? Babasahin ko ’to mamaya… ay, hindi, ngayon na!",
+   "rd": "",
+   "ko": "정말요? 이따 읽을게요… 아니, 지금 읽을래요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Huwag po muna, Ma’am! Nahihiya po ako habang nandito pa ako.",
+   "rd": "",
+   "ko": "지금은 안 돼요! 제가 여기 있을 때 읽으시면 부끄러워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sige na nga. Pero kung may maling grammar, ibabalik ko ’to na may pulang marka!",
+   "rd": "",
+   "ko": "알았어요. 근데 문법이 틀렸으면 빨간 펜으로 고쳐서 돌려줄 거예요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Kahit sa huling araw po, may assignment pa rin?",
+   "rd": "",
+   "ko": "마지막 날까지 숙제가 있는 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Siyempre! Hindi natatapos ang pag-aaral. Pero ikaw ang paborito kong estudyante… huwag mong sasabihin sa iba!",
+   "rd": "",
+   "ko": "당연하죠! 배움엔 끝이 없어요. 그래도 내가 제일 아끼는 학생은 {name}이에요… 다른 애들한테는 말하지 말아요!",
+   "note": "Hindi po ako makapaniwala. = 믿기지 않아요. · 놀랍거나 실감이 안 날 때\nParang kahapon lang. = 엊그제 같아. · 시간이 빨리 갔다고 할 때\nHindi mo na kailangang mag-abala! = 이런 거 안 챙겨도 되는데! · 선물이나 호의를 받을 때 사양하는 말",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_29",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "연휴에 바다 갈까",
+ "emoji": "🛺",
+ "scene": "카페. {name}과 친구 믹스가 연휴 여행을 계획한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Migs"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May plano ka na?",
+  "Ilang oras ang biyahe?",
+  "Depende sa …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Migs, long weekend sa susunod na linggo. May plano ka na?",
+   "rd": "",
+   "ko": "믹스, 다음 주 연휴잖아. 계획 있어?",
+   "note": "May plano ka na? = 계획 있어? · 쉬는 날 계획을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Wala pa. Gusto kong mag-beach. Ikaw?",
+   "rd": "",
+   "ko": "아직. 바다 가고 싶어. 너는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ako rin! Saan kaya maganda? Boracay?",
+   "rd": "",
+   "ko": "나도! 어디가 좋을까? 보라카이?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Mahal ang pamasahe ngayon. Mag-La Union na lang tayo, bus lang.",
+   "rd": "",
+   "ko": "지금은 교통비가 비싸. 라우니온으로 하자, 버스로 가면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ilang oras ang biyahe?",
+   "rd": "",
+   "ko": "가는 데 몇 시간 걸려?",
+   "note": "Ilang oras ang biyahe? = 가는 데 몇 시간 걸려? · 이동 시간을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Mga lima o anim, depende sa traffic.",
+   "rd": "",
+   "ko": "다섯, 여섯 시간쯤, 길 막히는 거에 따라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Okay lang. Magkano kaya ang budget?",
+   "rd": "",
+   "ko": "괜찮아. 예산은 얼마나 들까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Mga five thousand siguro, kasama na ang matutuluyan at pagkain.",
+   "rd": "",
+   "ko": "아마 5,000페소쯤, 숙소랑 밥까지 다 해서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Kaya ’yan. Marunong ka bang mag-surf?",
+   "rd": "",
+   "ko": "그 정도면 돼. 너 서핑할 줄 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi, pero may nagtuturo doon. Subukan natin!",
+   "rd": "",
+   "ko": "아니, 근데 거기 가르쳐 주는 사람 있어. 해 보자!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige! Sino ang magbu-book ng bus?",
+   "rd": "",
+   "ko": "좋아! 버스는 누가 예매해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ikaw na. Ako na ang bahala… sa pag-picture.",
+   "rd": "",
+   "ko": "네가 해. 나는… 사진 담당할게.",
+   "note": "Depende sa … = …에 따라 달라 · 조건에 따라 다르다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

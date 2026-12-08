@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_19",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "에드사에 갇혔어",
+ "emoji": "🛺",
+ "scene": "전화. 버스에 갇힌 {name}이 식당에서 기다리는 친구 캣에게 전화한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kat"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Male-late ako.",
+  "Saan ka na banda?",
+  "Kahit ano, basta …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kat, sorry, male-late ako. Nasa EDSA pa ako.",
+   "rd": "",
+   "ko": "캣, 미안, 나 늦을 것 같아. 아직 에드사야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Na naman? Saan ka na banda?",
+   "rd": "",
+   "ko": "또? 어디쯤이야?",
+   "note": "Saan ka na banda? = 어디쯤이야? · 오고 있는 사람의 위치를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sa Ortigas pa lang. Hindi gumagalaw ang bus.",
+   "rd": "",
+   "ko": "이제 오르티가스. 버스가 꼼짝도 안 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Naku, rush hour kasi. Bakit hindi ka nag-MRT?",
+   "rd": "",
+   "ko": "아이고, 러시아워잖아. 왜 MRT 안 탔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sira raw ang MRT kanina.",
+   "rd": "",
+   "ko": "아까 MRT 고장 났대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Grabe. Mga anong oras ka makakarating?",
+   "rd": "",
+   "ko": "대박. 몇 시쯤 도착할 것 같아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Hindi ko alam. Baka isang oras pa.",
+   "rd": "",
+   "ko": "모르겠어. 한 시간은 더 걸릴지도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sige, mag-oorder na ako. Anong gusto mo?",
+   "rd": "",
+   "ko": "알았어, 먼저 시킬게. 뭐 먹을래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Kahit ano, basta may kanin. Gutom na gutom na ako.",
+   "rd": "",
+   "ko": "아무거나, 밥만 있으면 돼. 배고파 죽겠어.",
+   "note": "Kahit ano, basta … = 아무거나, …만 있으면 · 조건 하나만 달고 맡길 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Okay. Ingat ka, ha. Huwag kang bababa sa gitna ng EDSA.",
+   "rd": "",
+   "ko": "오케이. 조심해. 에드사 한가운데서 내리지 말고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Mas mabilis pa nga yata kung maglalakad ako.",
+   "rd": "",
+   "ko": "걸어가는 게 오히려 더 빠를 것 같은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Totoo ’yan. Naunahan ka na nga ng nagtitinda ng mani!",
+   "rd": "",
+   "ko": "맞아. 땅콩 장수가 벌써 너보다 앞서갔을걸!",
+   "note": "Male-late ako. = 나 늦을 것 같아. · 늦는다고 미리 알릴 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

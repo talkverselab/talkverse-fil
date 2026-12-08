@@ -179,7 +179,7 @@ class _CardText extends StatelessWidget {
                 // 앞면에 한국어 뜻 — 무엇을 말할지 알고 태국어로(사용자 지시 2026-11-04 "한국말로 보여줘야지")
                 Text(LearnerPrefs.fill(t.ko, ko: true), textAlign: TextAlign.center, style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: AppColors.khram, height: 1.4)),
                 const SizedBox(height: 12),
-                Text(tr('이 말을 태국어로 해 보세요'), style: const TextStyle(fontSize: 12, color: AppColors.thongDeep)),
+                Text(tr('이 말을 필리핀어로 해 보세요'), style: const TextStyle(fontSize: 12, color: AppColors.thongDeep)),
                 const SizedBox(height: 4),
                 Text(tr('탭해서 확인'), style: const TextStyle(fontSize: 11, color: AppColors.thongDeep, letterSpacing: 2)),
               ]),

@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_07",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "시장에서 생선 사기",
+ "emoji": "🏠",
+ "scene": "아침의 재래시장(팔렝케). {name}이 단골 생선 가게에서 밀크피시를 산다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aling Mila"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ang mahal naman po!",
+  "Puwede po bang … na lang?",
+  "Sige na nga."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Aling Mila, magkano po ang kilo ng bangus ngayon?",
+   "rd": "",
+   "ko": "밀라 아주머니, 오늘 방우스 1킬로에 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Two twenty, suki. Sariwa ’yan, kararating lang kaninang madaling-araw.",
+   "rd": "",
+   "ko": "220페소야, 단골. 싱싱해, 오늘 새벽에 막 들어왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ang mahal naman po! One eighty lang po noong isang linggo.",
+   "rd": "",
+   "ko": "너무 비싸요! 지난주엔 180페소밖에 안 했잖아요.",
+   "note": "Ang mahal naman po! = 너무 비싸요! · 값이 비쌀 때 흥정을 여는 말",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Tumaas kasi ang gasolina, kaya pati isda, tumaas.",
+   "rd": "",
+   "ko": "기름값이 올라서 생선값도 올랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Puwede po bang two hundred na lang? Two kilos naman po ang kukunin ko.",
+   "rd": "",
+   "ko": "그냥 200페소에 안 될까요? 2킬로나 살 건데요.",
+   "note": "Puwede po bang … na lang? = 그냥 …로 안 될까요? · 값이나 조건을 제안할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige na nga, dahil suki kita. Lilinisin ko na ba?",
+   "rd": "",
+   "ko": "그래 알았다, 단골이니까. 손질해 줄까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Opo, pakitanggal na rin po ang hasang at kaliskis.",
+   "rd": "",
+   "ko": "네, 아가미랑 비늘도 떼어 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ano’ng lulutuin mo? Sinigang o prito?",
+   "rd": "",
+   "ko": "뭐 해 먹을 거니? 시니강, 아니면 튀김?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sinigang po sana, pero hindi ko po alam kung anong gulay ang kailangan.",
+   "rd": "",
+   "ko": "시니강을 하고 싶은데, 무슨 채소가 필요한지 모르겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Kangkong, labanos, sitaw, at kamatis. Meron lahat diyan kay Aling Rosa sa tapat.",
+   "rd": "",
+   "ko": "공심채, 무, 줄콩, 토마토. 맞은편 로사 아주머니네에 다 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Salamat po! Kayo po talaga ang nagtuturo sa aking magluto.",
+   "rd": "",
+   "ko": "고맙습니다! 아주머니가 정말 제 요리 선생님이세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Dapat lang! Sayang ang bangus ko kung hindi masarap ang luto mo.",
+   "rd": "",
+   "ko": "당연하지! 네가 맛없게 만들면 내 방우스가 아깝잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Dadalhan ko po kayo bukas para matikman n’yo.",
+   "rd": "",
+   "ko": "내일 맛보시라고 좀 갖다 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sige. Pero kapag maasim masyado, two fifty na ang bangus mo sa susunod!",
+   "rd": "",
+   "ko": "그래. 근데 너무 시면 다음부터 네 방우스는 250페소다!",
+   "note": "Sige na nga. = 그래, 알았다. · 마지못해 들어줄 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

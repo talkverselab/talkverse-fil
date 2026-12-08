@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_08",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "비행기가 지연됐어요",
+ "emoji": "🛺",
+ "scene": "마닐라 공항 항공사 카운터. 세부행 비행기가 날씨 때문에 지연됐다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Miss Joan"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Mga anong oras po kaya …?",
+  "Aabot pa po kaya ako?",
+  "May bayad po ba kung …?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Miss, bakit po delayed ang flight papuntang Cebu?",
+   "rd": "",
+   "ko": "저기요, 세부 가는 비행기 왜 지연됐어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Pasensiya na po, masama po ang panahon sa Cebu kaya hindi pa makalipad.",
+   "rd": "",
+   "ko": "죄송합니다, 세부 날씨가 안 좋아서 아직 못 뜨고 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Mga anong oras po kaya kami makakaalis?",
+   "rd": "",
+   "ko": "몇 시쯤 출발할 수 있을까요?",
+   "note": "Mga anong oras po kaya …? = 몇 시쯤 …할까요? · 대강의 시간을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Wala pa pong eksaktong oras. Mag-a-announce po kami maya-maya.",
+   "rd": "",
+   "ko": "아직 정확한 시간은 없어요. 조금 있다 안내 방송 할 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "May sasakyan po kasi akong barko nang six. Aabot pa po kaya ako?",
+   "rd": "",
+   "ko": "여섯 시에 탈 배가 있거든요. 시간 맞출 수 있을까요?",
+   "note": "Aabot pa po kaya ako? = 시간 맞출 수 있을까요? · 늦지 않을지 걱정될 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Mahirap pong sabihin. Gusto n’yo po bang ilipat ko kayo sa flight bukas ng umaga?",
+   "rd": "",
+   "ko": "말씀드리기 어려워요. 내일 아침 비행기로 옮겨 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "May bayad po ba kung magpapalipat ako?",
+   "rd": "",
+   "ko": "옮기면 돈 내야 해요?",
+   "note": "May bayad po ba kung …? = …하면 돈 내야 해요? · 추가 요금이 있는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Wala po, dahil panahon ang dahilan. Libre po ang rebooking.",
+   "rd": "",
+   "ko": "아니요, 날씨 때문이라서요. 변경은 무료예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "E paano po ’yung hotel ko ngayong gabi sa Cebu? Bayad na po ’yon.",
+   "rd": "",
+   "ko": "그럼 오늘 밤 세부 호텔은 어떡해요? 벌써 돈 냈는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "’Yun po, kailangan n’yong kausapin ang hotel. Hindi po namin sagot ’yon.",
+   "rd": "",
+   "ko": "그건 호텔이랑 얘기하셔야 해요. 저희가 책임질 수 있는 부분이 아니라서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Hay. Sige po, maghihintay na lang muna ako ng isang oras.",
+   "rd": "",
+   "ko": "휴. 알겠어요, 일단 한 시간만 더 기다려 볼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sige po. Heto po ang meal voucher habang naghihintay kayo.",
+   "rd": "",
+   "ko": "네. 기다리시는 동안 쓰실 식사 쿠폰 여기 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ay, salamat po! Saan po puwedeng gamitin ’to?",
+   "rd": "",
+   "ko": "아, 고맙습니다! 이거 어디서 쓸 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sa lahat po ng kainan dito… maliban po sa mga mahal.",
+   "rd": "",
+   "ko": "여기 식당 다 돼요… 비싼 데만 빼고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_03",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "전기 요금이 왜 이렇게 많이 나왔죠",
+ "emoji": "🏠",
+ "scene": "하숙집 현관. 집주인 코라 아주머니가 이번 달 전기 요금 고지서를 건넨다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aling Cora"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Bakit po ang laki?",
+  "Saan po puwedeng magbayad?",
+  "Walang problema."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Aling Cora, dumating na po ba ang bill ng kuryente?",
+   "rd": "",
+   "ko": "코라 아주머니, 전기 요금 고지서 나왔어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, heto. Three thousand two hundred ngayong buwan.",
+   "rd": "",
+   "ko": "응, 여기. 이번 달은 3,200페소야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ha? Bakit po ang laki? Two thousand lang po noong nakaraang buwan.",
+   "rd": "",
+   "ko": "네? 왜 이렇게 많아요? 지난달엔 2,000페소밖에 안 나왔는데요.",
+   "note": "Bakit po ang laki? = 왜 이렇게 많아요? · 요금·값이 생각보다 많을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Tag-init na kasi. Baka buong gabing nakabukas ang aircon mo.",
+   "rd": "",
+   "ko": "이제 여름이잖아. 밤새 에어컨 켜 놓은 거 아니니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi naman po. Naka-timer po ’yon, three hours lang.",
+   "rd": "",
+   "ko": "아니에요. 타이머 맞춰 놔서 세 시간만 켜요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Baka tumaas ang singil ng Meralco. Tingnan mo, nakasulat diyan.",
+   "rd": "",
+   "ko": "전기 회사 요금이 올랐나 보다. 봐, 거기 적혀 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Oo nga po, tumaas ang rate. E ’yung tubig po, magkano?",
+   "rd": "",
+   "ko": "정말 요금 단가가 올랐네요. 그럼 수도는 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Four hundred, gaya ng dati.",
+   "rd": "",
+   "ko": "400페소, 전이랑 똑같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Saan po puwedeng magbayad? Sa inyo po ba o diretso sa Meralco?",
+   "rd": "",
+   "ko": "어디에 내면 돼요? 아주머니께요, 아니면 전기 회사에 바로요?",
+   "note": "Saan po puwedeng magbayad? = 어디에 내면 돼요? · 돈 낼 곳을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sa akin na lang, isasabay ko sa bayad ko. O kaya sa GCash, kung gusto mo.",
+   "rd": "",
+   "ko": "나한테 줘, 내 거 낼 때 같이 낼게. 아니면 지캐시로 보내도 되고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po, ise-send ko na lang mamayang gabi pagkasuweldo.",
+   "rd": "",
+   "ko": "네, 오늘 밤에 월급 들어오면 바로 보낼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Walang problema. Basta bago mag-due date, ha, baka maputulan tayo.",
+   "rd": "",
+   "ko": "그래, 괜찮아. 납부일 전에만 내, 전기 끊길라.",
+   "note": "Walang problema. = 괜찮아. · 문제없어. · 부탁을 편하게 받아 줄 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Opo. Simula po ngayon, electric fan na lang ang gagamitin ko.",
+   "rd": "",
+   "ko": "네. 이제부터는 선풍기만 쓸게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sus, sinabi mo rin ’yan noong Abril! Tingnan natin kung hanggang kailan.",
+   "rd": "",
+   "ko": "에이, 4월에도 그 말 했잖아! 언제까지 가나 보자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

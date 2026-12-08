@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_11",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "빌려준 돈 이야기",
+ "emoji": "🍻",
+ "scene": "동네 구멍가게 앞. {name}이 석 달 전에 돈을 빌려 간 친구 복스와 마주친다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bogs"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ang tagal nating hindi nagkita.",
+  "Pasensya na talaga.",
+  "Babayaran kita."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Bogs! Ang tagal nating hindi nagkita. Saan ka ba nagtatago?",
+   "rd": "",
+   "ko": "복스! 오랜만이다. 어디 숨어 있었어?",
+   "note": "Ang tagal nating hindi nagkita. = 오랜만이다. · 오래 못 본 사람을 만났을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ha? Hindi ako nagtatago! Busy lang sa trabaho.",
+   "rd": "",
+   "ko": "응? 숨긴 누가 숨어! 그냥 일이 바빴어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ganoon ba? May itatanong sana ako, pero nahihiya ako.",
+   "rd": "",
+   "ko": "그래? 물어볼 게 있는데 좀 민망하네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Alam ko na ’yan. Tungkol sa utang ko, ’di ba?",
+   "rd": "",
+   "ko": "뭔지 알아. 내 빚 얘기지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Oo sana. Kailangan ko kasi ng pambayad sa upa ngayong buwan.",
+   "rd": "",
+   "ko": "응, 그게. 이번 달 월세 낼 돈이 필요해서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Pasensya na talaga, pare. Na-delay kasi ang sahod namin.",
+   "rd": "",
+   "ko": "정말 미안하다, 친구. 우리 월급이 늦어져서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Naiintindihan ko. Pero tatlong buwan na kasi, at two thousand din ’yon.",
+   "rd": "",
+   "ko": "이해해. 근데 벌써 석 달이고, 2천 페소나 되니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Babayaran kita sa katapusan, promise. Kahit kalahati muna.",
+   "rd": "",
+   "ko": "월말에 갚을게, 약속해. 우선 절반이라도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige, okay na sa akin ang kalahati. Ayoko lang masira ang pagkakaibigan natin dahil sa pera.",
+   "rd": "",
+   "ko": "좋아, 절반이면 됐어. 돈 때문에 우리 우정이 깨지는 게 싫을 뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ako rin. Kaya nga hindi kita matingnan nang diretso, nahihiya ako.",
+   "rd": "",
+   "ko": "나도. 그래서 네 얼굴을 똑바로 못 본 거야, 부끄러워서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Huwag ka nang mahiya. Sabihin mo lang kung kailan mo talaga kaya.",
+   "rd": "",
+   "ko": "이제 부끄러워하지 마. 진짜 언제 되는지만 말해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Salamat sa pag-intindi. Ang bait mo talaga, kaya ikaw ang paborito kong kaibigan.",
+   "rd": "",
+   "ko": "이해해 줘서 고마워. 넌 정말 착해, 그래서 내가 널 제일 좋아하는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Naku, bakit parang may kasunod pa ’yang sinasabi mo?",
+   "rd": "",
+   "ko": "아이고, 왜 그 말 뒤에 뭐가 더 있을 것 같지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Wala naman… pero baka puwedeng makahiram ulit ng five hundred? Isasabay ko na lang sa katapusan!",
+   "rd": "",
+   "ko": "없어… 근데 혹시 500페소만 또 빌릴 수 있을까? 월말에 같이 갚을게!",
+   "note": "Pasensya na talaga. = 정말 미안해. · 진심으로 사과할 때\nBabayaran kita. = 갚을게. · 빌린 돈을 갚겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

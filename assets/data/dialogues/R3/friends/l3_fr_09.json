@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_09",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구의 가게 개업",
+ "emoji": "🍻",
+ "scene": "작은 밀크티 가게 개업 날. {name}이 친구 마일린을 축하하러 온다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mylene"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sa wakas!",
+  "Sana nga.",
+  "Sabihin mo ang totoo."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Mylene, congrats! Sa wakas, bukas na ang tindahan mo!",
+   "rd": "",
+   "ko": "마일린, 축하해! 드디어 네 가게가 문을 열었네!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Salamat at nakarating ka! Kinakabahan ako, baka walang bumili.",
+   "rd": "",
+   "ko": "와 줘서 고마워! 떨려, 아무도 안 살까 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Imposible ’yan. Ang ganda ng puwesto mo, katapat pa ng eskuwelahan.",
+   "rd": "",
+   "ko": "그럴 리 없어. 자리도 좋고, 학교 바로 맞은편이잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sana nga. Inutang ko pa sa kapatid ko ang puhunan dito.",
+   "rd": "",
+   "ko": "그랬으면 좋겠다. 여기 밑천은 동생한테 빌린 거거든.",
+   "note": "Sana nga. = 그랬으면 좋겠다. · 상대의 좋은 말이 맞기를 바랄 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Mababawi mo rin ’yan basta masarap ang tinda mo.",
+   "rd": "",
+   "ko": "파는 게 맛있으면 금방 되찾을 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Tikman mo nga ’to, bagong flavor. Sabihin mo ang totoo, ha.",
+   "rd": "",
+   "ko": "이거 맛 좀 봐, 새로운 맛이야. 솔직하게 말해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Hmm, masarap! Pero medyo matamis para sa akin.",
+   "rd": "",
+   "ko": "음, 맛있어! 근데 나한테는 조금 달아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ganyan talaga ang gusto ng mga Pinoy. Pero puwede kong bawasan ang asukal kung gusto mo.",
+   "rd": "",
+   "ko": "필리핀 사람들은 원래 그런 걸 좋아해. 근데 원하면 설탕을 줄여 줄 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Bakit pala may mga barya sa sahig sa may pintuan?",
+   "rd": "",
+   "ko": "그런데 문 쪽 바닥에 왜 동전이 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Pampasuwerte ’yan. Naghahagis kami ng barya para pumasok daw ang pera.",
+   "rd": "",
+   "ko": "복 들어오라고 그러는 거야. 돈이 들어오라고 동전을 던져.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ah, may ganyan din sa amin, pero baboy naman ang gamit namin.",
+   "rd": "",
+   "ko": "아, 우리도 그런 게 있는데, 우리는 돼지를 써.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Baboy? Buhay na baboy sa loob ng tindahan?",
+   "rd": "",
+   "ko": "돼지? 가게 안에 살아 있는 돼지를?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Hindi, ulo lang ng baboy na nakangiti!",
+   "rd": "",
+   "ko": "아니, 웃고 있는 돼지머리만!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Nakakatakot naman! Sige, bumili ka na lang ng sampung milk tea, ’yon na ang pampasuwerte mo sa akin!",
+   "rd": "",
+   "ko": "무섭다! 됐고, 밀크티 열 잔이나 사 줘, 그게 네가 나한테 주는 복이야!",
+   "note": "Sa wakas! = 드디어! · 오래 기다린 일이 이루어졌을 때\nSabihin mo ang totoo. = 솔직하게 말해 줘. · 진짜 생각을 듣고 싶을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

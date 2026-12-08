@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_03",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "섬 호핑 투어",
+ "emoji": "🛺",
+ "scene": "팔라완 엘니도 해변의 투어 접수대. {name}이 내일 섬 호핑 투어를 알아본다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Dodong"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Kasama na rin po ba ang …?",
+  "Paano po kung …?",
+  "Magpapalista na ako."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, magkano po ang island hopping, ’yung Tour A?",
+   "rd": "",
+   "ko": "저기요, 섬 호핑 얼마예요, 투어 A요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "One thousand four hundred po bawat tao, kasama na ang tanghalian.",
+   "rd": "",
+   "ko": "한 사람에 1,400페소예요, 점심 포함이고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kasama na rin po ba ang snorkel at life vest?",
+   "rd": "",
+   "ko": "스노클이랑 구명조끼도 포함이에요?",
+   "note": "Kasama na rin po ba ang …? = …도 포함이에요? · 값에 무엇이 들어 있는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Life vest po, oo. ’Yung snorkel, one hundred ang renta.",
+   "rd": "",
+   "ko": "구명조끼는 포함이에요. 스노클은 빌리는 데 100페소예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ilang isla po ang pupuntahan natin?",
+   "rd": "",
+   "ko": "섬은 몇 군데 가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Lima po, kasama ang Big Lagoon. Doon po pinakamagandang mag-kayak.",
+   "rd": "",
+   "ko": "다섯 군데요, 빅 라군도 가요. 카약 타기엔 거기가 제일 좋아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Paano po kung umulan bukas? Ibabalik n’yo po ba ang bayad?",
+   "rd": "",
+   "ko": "내일 비 오면 어떻게 돼요? 돈은 돌려주세요?",
+   "note": "Paano po kung …? = …하면 어떻게 돼요? · 만약의 경우를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kapag kinansela ng coast guard, ibabalik po namin nang buo.",
+   "rd": "",
+   "ko": "해안 경비대가 취소시키면 전액 돌려드려요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ayos. Hindi po ako masyadong marunong lumangoy, okay lang po ba?",
+   "rd": "",
+   "ko": "좋네요. 제가 수영을 잘 못하는데, 괜찮을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Okay lang po, basta suot n’yo ang life vest. Babantayan ko po kayo.",
+   "rd": "",
+   "ko": "괜찮아요, 구명조끼만 입고 계시면요. 제가 지켜볼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po, magpapalista na ako. Anong oras po ang alis?",
+   "rd": "",
+   "ko": "네, 이름 올릴게요. 몇 시에 출발해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Eight thirty po sa beach. Huwag po kayong male-late, ha, hindi naghihintay ang bangka.",
+   "rd": "",
+   "ko": "여덟 시 반에 해변에서요. 늦지 마세요, 배는 안 기다려 줘요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Opo. Ay, may mga pating po ba doon?",
+   "rd": "",
+   "ko": "네. 아, 거기 상어 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Wala po. Pero ’yung mga isda, mahilig kumagat ng… tinapay n’yo!",
+   "rd": "",
+   "ko": "없어요. 근데 물고기들이 잘 물어요… 손님 빵을요!",
+   "note": "Magpapalista na ako. = 이름 올릴게요. · 신청하겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

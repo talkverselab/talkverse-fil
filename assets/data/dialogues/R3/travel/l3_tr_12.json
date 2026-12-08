@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_12",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "고래상어와 헤엄치기",
+ "emoji": "🛺",
+ "scene": "돈솔 앞바다의 배 위. {name}이 고래상어를 보러 물에 들어가기 직전이다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Migs"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Kinakabahan po ako.",
+  "Ano po ang mga bawal gawin?",
+  "Huwag kang gagalaw."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya Migs, kinakabahan po ako. Gaano po kalaki ang butanding?",
+   "rd": "",
+   "ko": "믹스 형, 저 떨려요. 고래상어가 얼마나 커요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Mga kasinlaki ng bus. Pero mabait ’yan, plankton lang ang kinakain.",
+   "rd": "",
+   "ko": "버스만 해. 근데 순해, 플랑크톤만 먹어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sigurado po kayong hindi ako kakainin?",
+   "rd": "",
+   "ko": "저 안 잡아먹는 거 확실해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sigurado. Mas takot pa ’yan sa ’yo kaysa ikaw sa kanya.",
+   "rd": "",
+   "ko": "확실해. 네가 걔를 무서워하는 것보다 걔가 널 더 무서워해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ano po ang mga bawal gawin sa tubig?",
+   "rd": "",
+   "ko": "물에서 하면 안 되는 게 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Bawal hawakan, bawal mag-flash, at dapat four meters ang layo mo.",
+   "rd": "",
+   "ko": "만지면 안 되고, 플래시 터뜨리면 안 되고, 4미터는 떨어져 있어야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "E paano po kung siya ang lumapit sa akin?",
+   "rd": "",
+   "ko": "그럼 걔가 저한테 다가오면 어떡해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Huwag kang gagalaw. Hayaan mo lang siyang dumaan.",
+   "rd": "",
+   "ko": "움직이지 마. 그냥 지나가게 둬.",
+   "note": "Huwag kang gagalaw. = 움직이지 마. · 가만히 있으라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Okay po. Ilang minuto po tayo sa tubig?",
+   "rd": "",
+   "ko": "네. 물에 몇 분 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Thirty minutes lang, para hindi ma-stress ang mga butanding.",
+   "rd": "",
+   "ko": "30분만, 고래상어들이 스트레스 안 받게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Mabuti naman po at inaalagaan n’yo sila.",
+   "rd": "",
+   "ko": "잘 보살펴 주셔서 다행이네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Siyempre, sila ang bumubuhay sa bayan namin. O, handa ka na? Talon!",
+   "rd": "",
+   "ko": "당연하지, 쟤들이 우리 동네를 먹여 살리는데. 자, 준비됐어? 뛰어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Teka po, teka! … Wow, nandiyan na siya sa ilalim ko!",
+   "rd": "",
+   "ko": "잠깐만요, 잠깐! … 와, 벌써 제 밑에 와 있어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sabi ko, bawal lumapit — pero ikaw yata ang nagustuhan niya!",
+   "rd": "",
+   "ko": "가까이 가면 안 된다고 했는데 — 걔가 네가 마음에 들었나 봐!",
+   "note": "Kinakabahan po ako. = 저 떨려요. · 긴장되거나 겁날 때\nAno po ang mga bawal gawin? = 하면 안 되는 게 뭐예요? · 지켜야 할 것을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

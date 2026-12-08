@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_06",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "장거리 연애",
+ "emoji": "💕",
+ "scene": "영상 통화. 여자 친구 재스민은 두바이에서 간호사로 일하고, {name}은 마닐라에 있다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jasmine"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Miss na miss na kita.",
+  "Kumusta ang …?",
+  "Susunduin kita."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hello, mahal! Naririnig mo ba ako? Putol-putol ka.",
+   "rd": "",
+   "ko": "여보세요, 자기야! 내 말 들려? 자꾸 끊겨.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, naririnig na kita. Mahina kasi ang wifi dito sa dorm.",
+   "rd": "",
+   "ko": "응, 이제 들려. 여기 기숙사 와이파이가 약해서 그래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kumusta ang duty mo? Mukhang pagod na pagod ka.",
+   "rd": "",
+   "ko": "근무는 어땠어? 엄청 피곤해 보여.",
+   "note": "Kumusta ang …? = …은 어땠어? · 안부나 하루 일을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Twelve hours akong nakatayo. Pero okay lang, nakita naman kita.",
+   "rd": "",
+   "ko": "12시간을 서 있었어. 근데 괜찮아, 널 봤으니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Miss na miss na kita. Ilang buwan pa bago ka makauwi?",
+   "rd": "",
+   "ko": "너무 보고 싶어. 집에 오려면 몇 달 더 남았지?",
+   "note": "Miss na miss na kita. = 너무 보고 싶어. · 멀리 있는 사람이 그리울 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Apat na buwan pa. Sa December, kung papayagan ako ng ospital.",
+   "rd": "",
+   "ko": "아직 4개월. 병원에서 허락해 주면 12월에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ang tagal pa. Minsan nalulungkot ako kapag mag-isa akong kumakain.",
+   "rd": "",
+   "ko": "아직 멀었네. 가끔 혼자 밥 먹을 때면 쓸쓸해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ako rin. Kaya nga tumatawag ako tuwing hapunan mo.",
+   "rd": "",
+   "ko": "나도. 그래서 네 저녁 시간마다 전화하는 거잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Salamat, ha. Kahit antok ka na, tumatawag ka pa rin.",
+   "rd": "",
+   "ko": "고마워. 졸린데도 이렇게 전화해 줘서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Siyempre. Para sa atin naman ’tong pagtatrabaho ko rito.",
+   "rd": "",
+   "ko": "당연하지. 내가 여기서 일하는 것도 우리를 위해서잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Pagbalik mo, susunduin kita sa airport. May dala akong bulaklak.",
+   "rd": "",
+   "ko": "네가 돌아오면 공항으로 마중 갈게. 꽃도 들고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Huwag na bulaklak. Jollibee na lang, ’yung Chickenjoy!",
+   "rd": "",
+   "ko": "꽃은 됐어. 졸리비로 해, 치킨조이!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ha? Mas gusto mo pa ang manok kaysa sa bulaklak?",
+   "rd": "",
+   "ko": "응? 꽃보다 닭이 더 좋아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Mahal, isang taon na akong walang Chickenjoy. Ikaw, araw-araw kitang nakikita sa video call!",
+   "rd": "",
+   "ko": "자기야, 나 치킨조이 못 먹은 지 1년이야. 넌 영상 통화로 매일 보잖아!",
+   "note": "Susunduin kita. = 마중 갈게. · 데리러 가겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

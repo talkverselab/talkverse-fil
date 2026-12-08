@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_09",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "대학교 도서관에서",
+ "emoji": "💼",
+ "scene": "대학 도서관. {name}이 자료를 찾다가 옆자리 학생 니코에게 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nico"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Alam mo ba kung saan ’yung …?",
+  "Kung gusto mo, …",
+  "Sa totoo lang, …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Excuse me, alam mo ba kung saan ’yung mga libro tungkol sa kasaysayan ng Pilipinas?",
+   "rd": "",
+   "ko": "저기, 필리핀 역사 책이 어디 있는지 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sa third floor, sa kaliwa pagkaakyat mo ng hagdan.",
+   "rd": "",
+   "ko": "3층, 계단 올라가서 왼쪽.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Salamat. Puwede bang iuwi ’yung mga libro doon?",
+   "rd": "",
+   "ko": "고마워. 거기 책은 집에 가져가도 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "’Yung iba, oo. Pero ’yung may pulang sticker, dito lang puwedeng basahin.",
+   "rd": "",
+   "ko": "일부는 돼. 근데 빨간 스티커 붙은 건 여기서만 읽을 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ilang araw puwedeng hiramin?",
+   "rd": "",
+   "ko": "며칠 빌릴 수 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "One week, tapos puwede mong i-renew online kung walang ibang naghihintay.",
+   "rd": "",
+   "ko": "일주일, 기다리는 사람 없으면 온라인으로 연장할 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kailangan ko pa ba ng library card kahit exchange student lang ako?",
+   "rd": "",
+   "ko": "교환 학생이어도 도서관 카드가 필요해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Hindi na, ID mo lang ang kailangan. Ano bang sinusulat mo?",
+   "rd": "",
+   "ko": "아니, 학생증만 있으면 돼. 뭐 쓰는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Paper tungkol sa People Power. Kaso ang hirap basahin ng mga lumang diyaryo.",
+   "rd": "",
+   "ko": "피플 파워에 대한 과제. 근데 옛날 신문은 읽기가 너무 어려워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Malalim kasi ang Tagalog noon. Kung gusto mo, puwede kitang tulungan sa mga mahihirap na salita.",
+   "rd": "",
+   "ko": "그때 타갈로그어는 말이 어려워서 그래. 원하면 어려운 낱말은 내가 도와줄게.",
+   "note": "Kung gusto mo, … = 원하면 … · 도움이나 제안을 내밀 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Talaga? Hindi ba nakakaabala sa pag-aaral mo?",
+   "rd": "",
+   "ko": "진짜? 네 공부에 방해되는 거 아니야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi naman. Sa totoo lang, naghahanap ako ng dahilan para hindi mag-aral ng math.",
+   "rd": "",
+   "ko": "전혀. 사실은 수학 공부 안 할 핑계를 찾고 있었어.",
+   "note": "Sa totoo lang, … = 사실은 … · 속마음을 털어놓을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ha ha! Sige, tulungan mo ako sa Tagalog, tutulungan kita sa math.",
+   "rd": "",
+   "ko": "하하! 좋아, 넌 내 타갈로그어를 돕고, 난 네 수학을 도울게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ay, huwag na! Mas gusto ko pa ’yung mga lumang diyaryo!",
+   "rd": "",
+   "ko": "아, 됐어! 차라리 옛날 신문이 더 좋아!",
+   "note": "Alam mo ba kung saan ’yung …? = …이 어디 있는지 알아? · 위치를 아는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

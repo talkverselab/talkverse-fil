@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_15",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "셔츠 사기",
+ "emoji": "🏠",
+ "scene": "옷 노점. {name}이 티셔츠를 고른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Vangie"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May … po ba nito?",
+  "Puwede ko po bang isukat?",
+  "Bagay sa ’yo!"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, may large po ba nito?",
+   "rd": "",
+   "ko": "언니, 이거 라지 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Meron. Anong kulay ang gusto mo?",
+   "rd": "",
+   "ko": "있어. 무슨 색으로 할래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "’Yung asul po sana.",
+   "rd": "",
+   "ko": "파란색이면 좋겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ay, ubos na ang asul. Gusto mo ng itim?",
+   "rd": "",
+   "ko": "어머, 파란색은 다 나갔어. 검은색은 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Puwede ko po bang isukat?",
+   "rd": "",
+   "ko": "입어 봐도 돼요?",
+   "note": "Puwede ko po bang isukat? = 입어 봐도 돼요? · 옷을 입어 보고 싶을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige, doon sa fitting room.",
+   "rd": "",
+   "ko": "그럼, 피팅룸은 저기야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ate, medyo masikip po.",
+   "rd": "",
+   "ko": "언니, 좀 끼는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Hindi ’yan masikip, fit lang! Bagay sa ’yo!",
+   "rd": "",
+   "ko": "그건 끼는 게 아니라 딱 맞는 거야! 잘 어울려!",
+   "note": "May … po ba nito? = 이거 … 있어요? · 다른 크기·색이 있는지 물을 때\nBagay sa ’yo! = 잘 어울려! · 옷이나 머리가 어울린다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

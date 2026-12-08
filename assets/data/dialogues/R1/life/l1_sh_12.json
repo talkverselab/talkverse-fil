@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_12",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "식당에서 주문하기",
+ "emoji": "🏠",
+ "scene": "동네 식당. {name}이 종업원에게 주문한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Ramil"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Pa-order po.",
+  "Tubig na lang po.",
+  "Buti naman."
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, pa-order po.",
+   "rd": "",
+   "ko": "저기요, 주문할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sige po. Ano pong order n’yo?",
+   "rd": "",
+   "ko": "네. 뭐 주문하시겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Isang sinigang na baboy at dalawang kanin po.",
+   "rd": "",
+   "ko": "돼지고기 시니강 하나랑 밥 둘이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Drinks po?",
+   "rd": "",
+   "ko": "음료는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Tubig na lang po. Maanghang ba ang sinigang?",
+   "rd": "",
+   "ko": "그냥 물이요. 시니강 매워요?",
+   "note": "Tubig na lang po. = 그냥 물이요. · 간단한 쪽을 고를 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Hindi po, maasim lang.",
+   "rd": "",
+   "ko": "아니요, 시기만 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ay, buti naman. Hindi ako sanay sa maanghang.",
+   "rd": "",
+   "ko": "아, 다행이다. 매운 거 잘 못 먹어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Koreano po kayo, tapos ayaw n’yo ng maanghang?",
+   "rd": "",
+   "ko": "한국 분인데 매운 걸 싫어하세요?",
+   "note": "Pa-order po. = 주문할게요. · 식당에서 종업원을 부를 때\nButi naman. = 다행이다. · 마음이 놓일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

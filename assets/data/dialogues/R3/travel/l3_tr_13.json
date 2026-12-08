@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_13",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "여행 계획 짜기",
+ "emoji": "🛺",
+ "scene": "카페. {name}이 5월 휴가에 어디로 갈지 친구 트리나와 의논한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Trina"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Saan kaya magandang pumunta?",
+  "Magkano kaya ang aabutin lahat-lahat?",
+  "Gagawan ko ng paraan."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Trina, may five days akong bakasyon sa Mayo. Saan kaya magandang pumunta?",
+   "rd": "",
+   "ko": "트리나, 나 5월에 닷새 휴가 있어. 어디 가면 좋을까?",
+   "note": "Saan kaya magandang pumunta? = 어디 가면 좋을까? · 갈 곳을 의논할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Depende. Dagat ba ang gusto mo o bundok?",
+   "rd": "",
+   "ko": "그때그때 다르지. 바다가 좋아, 산이 좋아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Dagat sana, pero ayoko ng masyadong maraming tao.",
+   "rd": "",
+   "ko": "바다였으면 하는데, 사람 너무 많은 덴 싫어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "E ’di huwag sa Boracay. Subukan mo ang Siquijor, tahimik doon.",
+   "rd": "",
+   "ko": "그럼 보라카이는 가지 마. 시키호르 가 봐, 거기 조용해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Paano pumunta roon mula sa Maynila?",
+   "rd": "",
+   "ko": "마닐라에서 거기 어떻게 가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Lipad ka pa-Dumaguete, tapos mag-barko ka, mga one hour lang.",
+   "rd": "",
+   "ko": "두마게테까지 비행기 타고, 거기서 배로 한 시간쯤이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Magkano kaya ang aabutin lahat-lahat?",
+   "rd": "",
+   "ko": "다 해서 얼마쯤 들까?",
+   "note": "Magkano kaya ang aabutin lahat-lahat? = 다 해서 얼마쯤 들까? · 전체 비용을 가늠할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kung magtitipid ka, kasya na ang fifteen thousand, kasama ang pamasahe.",
+   "rd": "",
+   "ko": "아껴 쓰면 15,000페소면 충분해, 교통비까지 해서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hindi na masama. Ligtas ba roon kahit mag-isa lang ako?",
+   "rd": "",
+   "ko": "나쁘지 않네. 거기 혼자 가도 안전해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ligtas naman. Pero bakit ka mag-iisa? Sama ako!",
+   "rd": "",
+   "ko": "안전해. 근데 왜 혼자 가? 나도 갈래!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Talaga? ’Di ba sabi mo wala ka nang leave?",
+   "rd": "",
+   "ko": "진짜? 너 휴가 다 썼다고 하지 않았어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Gagawan ko ng paraan. Sasabihin ko, may sakit ang lola ko.",
+   "rd": "",
+   "ko": "어떻게든 해 볼게. 할머니가 편찮으시다고 할 거야.",
+   "note": "Gagawan ko ng paraan. = 어떻게든 해 볼게. · 방법을 찾아보겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ilang beses na bang nagkasakit ang lola mo ngayong taon?",
+   "rd": "",
+   "ko": "너희 할머니 올해 몇 번째 편찮으신 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Pang-apat na. Ang lakas pa rin niya, awa ng Diyos!",
+   "rd": "",
+   "ko": "네 번째. 그래도 아직 정정하셔, 하느님 덕분에!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

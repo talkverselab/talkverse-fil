@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_11",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "망고 흥정",
+ "emoji": "💼",
+ "scene": "팔렝케(재래시장). {name}이 과일 가게에서 망고를 산다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Rosa"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Wala na po bang tawad?",
+  "… na lang.",
+  "Suki na kita."
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, magkano po ang mangga?",
+   "rd": "",
+   "ko": "언니, 망고 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "One-fifty ang kilo. Matamis ’yan!",
+   "rd": "",
+   "ko": "킬로에 150. 그거 달아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ang mahal naman po. Wala na po bang tawad?",
+   "rd": "",
+   "ko": "너무 비싸요. 좀 안 깎아 줘요?",
+   "note": "Wala na po bang tawad? = 안 깎아 줘요? · 값을 깎을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sige, one-forty na lang. Suki na kita.",
+   "rd": "",
+   "ko": "그래, 140에 줄게. 이제 단골이니까.",
+   "note": "Suki na kita. = 이제 단골이야. · 가게 주인이 자주 오는 손님에게",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Salamat po! Dalawang kilo po.",
+   "rd": "",
+   "ko": "고맙습니다! 2킬로 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ayan. Dinagdagan ko pa ng isa.",
+   "rd": "",
+   "ko": "자. 하나 더 넣었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Wow, ang bait n’yo po!",
+   "rd": "",
+   "ko": "와, 정말 친절하세요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Basta bumalik ka bukas, ha!",
+   "rd": "",
+   "ko": "대신 내일 또 와야 해!",
+   "note": "… na lang. = …로 할게요. · 한발 물러서 정할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_26",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "내일 내 생일이야",
+ "emoji": "💼",
+ "scene": "학교 식당. {name}이 친구를 생일잔치에 부른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jess"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Punta ka, ha?",
+  "Anong dadalhin ko?",
+  "Sarili mo lang."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Jess, birthday ko bukas!",
+   "rd": "",
+   "ko": "제스, 나 내일 생일이야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Uy, talaga? Happy birthday in advance!",
+   "rd": "",
+   "ko": "오, 진짜? 생일 미리 축하해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Salamat! May handaan sa bahay. Punta ka, ha?",
+   "rd": "",
+   "ko": "고마워! 집에서 잔치해. 올 거지?",
+   "note": "Punta ka, ha? = 올 거지? · 오라고 부를 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Siyempre! Anong oras?",
+   "rd": "",
+   "ko": "당연하지! 몇 시?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Mga six ng gabi.",
+   "rd": "",
+   "ko": "저녁 6시쯤.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige. Anong dadalhin ko?",
+   "rd": "",
+   "ko": "알았어. 뭐 가져갈까?",
+   "note": "Anong dadalhin ko? = 뭐 가져갈까? · 초대받았을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Wala na, sarili mo lang.",
+   "rd": "",
+   "ko": "됐어, 몸만 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ayos! May pansit ba? Para humaba ang buhay mo!",
+   "rd": "",
+   "ko": "좋아! 판싯 있어? 오래 살아야지!",
+   "note": "Sarili mo lang. = 몸만 와. · 아무것도 안 가져와도 된다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

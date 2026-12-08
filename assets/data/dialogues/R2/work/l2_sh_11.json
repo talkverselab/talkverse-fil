@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_11",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "이모 생일잔치",
+ "emoji": "💼",
+ "scene": "친구네 집. 친구 이모의 생일잔치에 {name}이 초대받아 간다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tita Malou"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Buti nakarating ka!",
+  "Nag-abala ka pa!",
+  "Busog na po ako."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Tita Malou, happy birthday po!",
+   "rd": "",
+   "ko": "말루 이모, 생신 축하드려요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Uy, {name}! Salamat, buti nakarating ka! Pasok, pasok.",
+   "rd": "",
+   "ko": "어머, {name}! 고마워, 와 줘서 다행이다! 들어와, 들어와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "May dala po akong cake para sa inyo.",
+   "rd": "",
+   "ko": "케이크 가져왔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Naku, nag-abala ka pa! Kumain ka na, ang daming handa.",
+   "rd": "",
+   "ko": "아이고, 뭘 이런 걸 다! 어서 먹어, 음식 많이 차렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Wow, ang dami nga po! Kayo po ba ang nagluto lahat?",
+   "rd": "",
+   "ko": "와, 진짜 많네요! 이모가 다 하셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Oo, pati ’yung spaghetti. Tikman mo, matamis ’to.",
+   "rd": "",
+   "ko": "그럼, 스파게티까지. 먹어 봐, 달콤해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Matamis po ang spaghetti?",
+   "rd": "",
+   "ko": "스파게티가 달아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Siyempre! Ganyan talaga ang spaghetti ng Pinoy.",
+   "rd": "",
+   "ko": "당연하지! 필리핀 스파게티는 그래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hmm… masarap po pala!",
+   "rd": "",
+   "ko": "음… 맛있네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sabi ko sa ’yo, e. Kuha ka pa ng lumpia.",
+   "rd": "",
+   "ko": "내가 그랬잖아. 룸삐아도 더 가져가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Busog na po ako, Tita.",
+   "rd": "",
+   "ko": "이모, 저 배불러요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Busog? Hindi puwede ’yan. May pabaon pa ako sa ’yo mamaya!",
+   "rd": "",
+   "ko": "배불러? 그건 안 되지. 이따 싸 줄 것도 있는데!",
+   "note": "Buti nakarating ka! = 와 줘서 다행이야! · 손님을 반길 때\nNag-abala ka pa! = 뭘 이런 걸 다! · 선물을 받고 고마워할 때\nBusog na po ako. = 배불러요. · 더 못 먹겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

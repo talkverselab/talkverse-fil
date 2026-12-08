@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_16",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "10년 뒤의 우리",
+ "emoji": "🍻",
+ "scene": "건물 옥상, 밤. {name}과 오랜 친구 조이가 마닐라 야경을 보며 앞날을 이야기한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Joy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Naisip mo na ba kung …?",
+  "Dahil sa ’yo ’yan.",
+  "Mangako tayo."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Joy, naisip mo na ba kung nasaan ka sampung taon mula ngayon?",
+   "rd": "",
+   "ko": "조이, 지금부터 10년 뒤에 네가 어디 있을지 생각해 본 적 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Madalas. Sana may sarili na akong bahay, kahit maliit lang.",
+   "rd": "",
+   "ko": "자주. 작더라도 내 집이 있었으면 좋겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Dito pa rin sa Maynila, o sa probinsya n’yo?",
+   "rd": "",
+   "ko": "여전히 여기 마닐라에, 아니면 너희 고향에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sa probinsya sana, malapit sa dagat. Pagod na ako sa traffic.",
+   "rd": "",
+   "ko": "고향이면 좋겠어, 바다 가까이. 차 막히는 데 지쳤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ako naman, hindi ko alam kung nandito pa ako o nasa Korea na.",
+   "rd": "",
+   "ko": "나는 여기 계속 있을지 한국에 가 있을지 모르겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Huwag ka munang umalis! Sino na lang ang kasama kong kumain ng isaw?",
+   "rd": "",
+   "ko": "아직 가지 마! 그럼 난 누구랑 이사우를 먹어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kahit umalis ako, babalik-balik pa rin ako rito. Pangalawang bayan ko na ’to.",
+   "rd": "",
+   "ko": "떠나더라도 계속 여기 다시 올 거야. 여긴 이제 내 두 번째 고향이니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Talaga? Ano bang pinakamami-miss mo kung sakaling umalis ka?",
+   "rd": "",
+   "ko": "정말? 만약 떠난다면 뭐가 제일 그리울 것 같아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ang mga tao. Kahit hindi mo kakilala, ngingitian ka at tatanungin kung kumain ka na.",
+   "rd": "",
+   "ko": "사람들. 모르는 사이여도 웃어 주고 밥 먹었냐고 물어봐 주잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Naks, parang Pinoy ka na talagang magsalita.",
+   "rd": "",
+   "ko": "오, 말하는 게 이제 진짜 필리핀 사람 같다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Dahil sa ’yo ’yan. Ikaw ang nagturo sa akin mula sa “Magandang umaga.”",
+   "rd": "",
+   "ko": "그건 네 덕분이야. “마간당 우마가”부터 네가 가르쳐 줬잖아.",
+   "note": "Dahil sa ’yo ’yan. = 그건 네 덕분이야. · 공을 상대에게 돌릴 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Tapos ngayon, mas malalim pa ang Tagalog mo kaysa sa akin!",
+   "rd": "",
+   "ko": "그런데 지금은 네 타갈로그어가 나보다 더 깊어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Mangako tayo. Sampung taon mula ngayon, magkikita ulit tayo rito sa rooftop na ’to.",
+   "rd": "",
+   "ko": "우리 약속하자. 10년 뒤에 이 옥상에서 다시 만나기로.",
+   "note": "Mangako tayo. = 우리 약속하자. · 함께 다짐하자고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sige, pangako! Pero sana may elevator na sa building na ’to, hindi ko na kayang umakyat ng walong palapag!",
+   "rd": "",
+   "ko": "좋아, 약속! 근데 그때는 이 건물에 엘리베이터가 있었으면 좋겠다, 8층은 이제 못 올라와!",
+   "note": "Naisip mo na ba kung …? = …일지 생각해 본 적 있어? · 앞날이나 가정을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_17",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "호텔 체크인",
+ "emoji": "🛺",
+ "scene": "호텔 프런트. {name}이 예약한 방에 체크인한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Receptionist"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May reservation po ako.",
+  "Ito po ang … ko.",
+  "May almusal po ba?"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Good afternoon po. May reservation po ako.",
+   "rd": "",
+   "ko": "안녕하세요. 예약했어요.",
+   "note": "May reservation po ako. = 예약했어요. · 호텔·식당에 도착했을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Good afternoon po! Ano pong pangalan n’yo?",
+   "rd": "",
+   "ko": "안녕하세요! 성함이요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "{name} po. Dalawang gabi.",
+   "rd": "",
+   "ko": "{name}이요. 이틀 밤이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Okay na po. Puwede pong makita ang ID n’yo?",
+   "rd": "",
+   "ko": "여기 있네요. 신분증 볼 수 있을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ito po ang passport ko.",
+   "rd": "",
+   "ko": "여기 제 여권이요.",
+   "note": "Ito po ang … ko. = 여기 제 …이요. · 무언가를 내밀 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Salamat po. Room 305 po kayo, sa third floor.",
+   "rd": "",
+   "ko": "감사합니다. 305호, 3층이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "May almusal po ba?",
+   "rd": "",
+   "ko": "아침 식사 있어요?",
+   "note": "May almusal po ba? = 아침 식사 있어요? · 숙소에 아침이 나오는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Meron po, six to ten. Pero mas masarap po ang lugaw sa kanto!",
+   "rd": "",
+   "ko": "있어요, 6시부터 10시요. 근데 모퉁이 죽집이 더 맛있어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

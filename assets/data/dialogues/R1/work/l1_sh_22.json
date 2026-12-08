@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_22",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "요즘 왜 이렇게 웃어",
+ "emoji": "💼",
+ "scene": "사무실. 동료 킴이 휴대폰을 보며 계속 웃는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kim"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Wala lang.",
+  "Hindi, a!",
+  "Kaibigan lang."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Uy, Kim, bakit ang saya mo ngayon?",
+   "rd": "",
+   "ko": "야, 킴, 오늘 왜 이렇게 기분 좋아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Wala lang. Masaya lang ako.",
+   "rd": "",
+   "ko": "그냥. 그냥 기분 좋아.",
+   "note": "Wala lang. = 그냥. · 별 까닭이 없다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Weh? Kanina ka pa nakangiti sa phone mo.",
+   "rd": "",
+   "ko": "에이? 아까부터 폰 보면서 웃던데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hindi, a! May nakakatawa lang.",
+   "rd": "",
+   "ko": "아니거든! 그냥 웃긴 게 있어서.",
+   "note": "Hindi, a! = 아니거든! · 세게 아니라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sino ’yang ka-chat mo?",
+   "rd": "",
+   "ko": "채팅하는 사람 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Wala! Kaibigan lang.",
+   "rd": "",
+   "ko": "없어! 그냥 친구야.",
+   "note": "Kaibigan lang. = 그냥 친구야. · 사귀는 사이가 아니라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kaibigan lang? Namumula ka, o!",
+   "rd": "",
+   "ko": "그냥 친구? 너 얼굴 빨개졌어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Mainit lang kasi!",
+   "rd": "",
+   "ko": "더워서 그래!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

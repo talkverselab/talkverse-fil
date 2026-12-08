@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_10",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "질투",
+ "emoji": "💕",
+ "scene": "카페. {name}이 여자 동료와 찍은 사진을 올린 뒤 여자 친구 니콜을 만난다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nicole"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May problema ba?",
+  "Nagtatanong lang.",
+  "Ibig sabihin, …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Nicole, bakit ang tahimik mo? May problema ba?",
+   "rd": "",
+   "ko": "니콜, 왜 이렇게 조용해? 무슨 문제 있어?",
+   "note": "May problema ba? = 무슨 문제 있어? · 상대 기분이 안 좋아 보일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Wala. Sino nga pala ’yung kasama mo sa picture kagabi?",
+   "rd": "",
+   "ko": "아니. 그런데 어젯밤 사진에 같이 있던 사람은 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ah, si Joanna ’yon. Katrabaho ko lang, birthday niya kasi.",
+   "rd": "",
+   "ko": "아, 조애나야. 그냥 회사 동료야, 생일이었거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Katrabaho lang? Bakit ang lapit n’yo sa isa’t isa?",
+   "rd": "",
+   "ko": "그냥 동료? 근데 왜 그렇게 둘이 붙어 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sampu kami sa picture! Masikip lang talaga ’yung mesa.",
+   "rd": "",
+   "ko": "사진에 열 명이 있었어! 테이블이 정말 좁았을 뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Hmm. Bakit hindi mo sinabi na may party pala kayo?",
+   "rd": "",
+   "ko": "흠. 회식이 있다는 걸 왜 말 안 했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Biglaan lang kasi. Pero tama ka, dapat nag-text ako sa ’yo.",
+   "rd": "",
+   "ko": "갑자기 잡혀서. 그래도 네 말이 맞아, 문자를 했어야 했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Hindi naman ako nagseselos, ha. Nagtatanong lang.",
+   "rd": "",
+   "ko": "나 질투하는 거 아니야. 그냥 물어보는 거야.",
+   "note": "Nagtatanong lang. = 그냥 물어보는 거야. · 따지는 게 아니라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Okay lang kahit magselos ka. Ibig sabihin, mahal mo ako.",
+   "rd": "",
+   "ko": "질투해도 괜찮아. 날 사랑한다는 뜻이니까.",
+   "note": "Ibig sabihin, … = 그 말은 …라는 뜻이야 · 뜻을 풀어 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ang yabang mo! Sinong may sabing nagseselos ako?",
+   "rd": "",
+   "ko": "잘난 척은! 누가 질투한대?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige, hindi na. Sa susunod, isasama na lang kita para makilala mo sila.",
+   "rd": "",
+   "ko": "알았어, 아닌 걸로. 다음에는 네가 그 사람들을 알 수 있게 같이 데려갈게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Talaga? Kahit sa mga party ng opisina n’yo?",
+   "rd": "",
+   "ko": "진짜? 너희 회사 회식에도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Oo naman. Ipagmamalaki pa kita sa kanila.",
+   "rd": "",
+   "ko": "당연하지. 사람들한테 자랑까지 할 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sige na nga. Pero i-delete mo muna ’yung picture… biro lang, i-crop mo na lang!",
+   "rd": "",
+   "ko": "알았어. 근데 그 사진부터 지워… 농담이야, 그냥 잘라 내!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

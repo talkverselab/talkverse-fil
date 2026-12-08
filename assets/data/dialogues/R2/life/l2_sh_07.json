@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_07",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "첫 저녁 약속",
+ "emoji": "🏠",
+ "scene": "식당. 얼마 전에 알게 된 안드레아와 {name}의 첫 저녁 식사.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Andrea"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Kararating ko lang.",
+  "Oo nga pala!",
+  "Subukan natin …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hi, Andrea! Kanina ka pa ba?",
+   "rd": "",
+   "ko": "안녕, 안드레아! 오래 기다렸어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hindi, kararating ko lang din.",
+   "rd": "",
+   "ko": "아니, 나도 방금 왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Buti naman. Ang ganda ng lugar na ’to, ’no?",
+   "rd": "",
+   "ko": "다행이다. 여기 분위기 좋다, 그치?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Oo nga. Paano mo nalaman ’to?",
+   "rd": "",
+   "ko": "그러게. 여기 어떻게 알았어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ni-recommend ng officemate ko. Anong gusto mong kainin?",
+   "rd": "",
+   "ko": "회사 동료가 추천해 줬어. 뭐 먹고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ikaw, ano bang gusto mo? Kumakain ka ba ng maanghang?",
+   "rd": "",
+   "ko": "너는 뭐 좋아해? 매운 거 먹어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Oo naman! Koreano ako, e.",
+   "rd": "",
+   "ko": "당연하지! 나 한국 사람이잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ay, oo nga pala! Subukan natin ’yung Bicol Express.",
+   "rd": "",
+   "ko": "아, 맞다! 비콜 익스프레스 먹어 보자.",
+   "note": "Subukan natin … = … 해 보자 · 같이 한번 해 보자고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige. Madalas ka bang kumain sa labas?",
+   "rd": "",
+   "ko": "좋아. 밖에서 자주 먹어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Minsan lang. Mas gusto ko ’yung luto ng nanay ko.",
+   "rd": "",
+   "ko": "가끔만. 난 우리 엄마가 해 준 게 더 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Talaga? Sana matikman ko rin ’yon.",
+   "rd": "",
+   "ko": "진짜? 나도 한번 먹어 보고 싶다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Uy, first date pa lang, gusto mo nang makilala ang nanay ko?",
+   "rd": "",
+   "ko": "야, 이제 첫 데이트인데 벌써 우리 엄마를 만나겠다고?",
+   "note": "Kararating ko lang. = 방금 왔어. · 막 도착했다고 할 때\nOo nga pala! = 아, 맞다! · 잊고 있던 것이 떠올랐을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

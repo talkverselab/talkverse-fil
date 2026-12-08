@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_18",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "태풍이 온대요",
+ "emoji": "🏠",
+ "scene": "집 앞. 태풍 소식을 들은 {name}이 집주인 아주머니에게 준비할 것을 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aling Susan"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Totoo po bang …?",
+  "Ano pong ibig sabihin ng …?",
+  "Walang pasok."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Aling Susan, totoo po bang may bagyo bukas?",
+   "rd": "",
+   "ko": "수산 아주머니, 내일 태풍 온다는 게 정말이에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, signal number two raw dito sa Maynila.",
+   "rd": "",
+   "ko": "응, 마닐라는 경보 2단계래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ano pong ibig sabihin ng signal number two?",
+   "rd": "",
+   "ko": "경보 2단계가 무슨 뜻이에요?",
+   "note": "Ano pong ibig sabihin ng …? = …이 무슨 뜻이에요? · 모르는 말의 뜻을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Malakas ang hangin. Walang pasok bukas, sigurado.",
+   "rd": "",
+   "ko": "바람이 세다는 거야. 내일은 틀림없이 다 쉬어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ano pong dapat kong ihanda?",
+   "rd": "",
+   "ko": "뭘 준비해야 해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Kandila, flashlight, at tubig. Baka mag-brownout.",
+   "rd": "",
+   "ko": "초, 손전등, 물. 정전될 수도 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po. Icha-charge ko na rin po ang phone ko.",
+   "rd": "",
+   "ko": "네. 폰도 충전해 둘게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Tama. At bumili ka na ng pagkain ngayon pa lang.",
+   "rd": "",
+   "ko": "맞아. 그리고 먹을 건 지금 미리 사 둬.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ano pong bibilhin ko? De-lata po?",
+   "rd": "",
+   "ko": "뭘 살까요? 통조림이요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "De-lata, instant noodles, tinapay. ’Yung hindi na kailangang lutuin.",
+   "rd": "",
+   "ko": "통조림, 라면, 빵. 요리 안 해도 되는 걸로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "May instant noodles po ako, isang kahon. Galing Korea.",
+   "rd": "",
+   "ko": "라면은 있어요, 한 상자요. 한국에서 온 거요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Isang kahon? E ’di sa ’yo na kami pupunta ’pag bumagyo!",
+   "rd": "",
+   "ko": "한 상자? 그럼 태풍 오면 우리가 너희 집으로 가야겠네!",
+   "note": "Totoo po bang …? = …이 정말이에요? · 들은 소식이 맞는지 확인할 때\nWalang pasok. = 학교·회사가 쉬어. · 휴교·휴무라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

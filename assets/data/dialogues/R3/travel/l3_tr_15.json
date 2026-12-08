@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_15",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "여행 중에 열이 나요",
+ "emoji": "🛺",
+ "scene": "코론의 작은 병원. 여행 사흘째, {name}이 열이 나서 진료를 받는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dok Reyes"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Nilalagnat po ako.",
+  "Kailangan ko po bang …?",
+  "Sayang naman!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Dok, nilalagnat po ako mula kagabi, tapos masakit ang ulo ko.",
+   "rd": "",
+   "ko": "선생님, 어젯밤부터 열이 나고 머리가 아파요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ilang araw ka na rito sa Coron? Nakagat ka ba ng lamok?",
+   "rd": "",
+   "ko": "코론에 온 지 며칠 됐어요? 모기에 물렸어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Tatlong araw na po. Opo, marami pong kagat sa binti ko.",
+   "rd": "",
+   "ko": "사흘 됐어요. 네, 다리에 물린 데가 많아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Nagsusuka ka ba? Masakit ba ang mga kasukasuan mo?",
+   "rd": "",
+   "ko": "토했어요? 관절은 아파요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi naman po ako nagsusuka, pero masakit po ang buong katawan ko.",
+   "rd": "",
+   "ko": "토하지는 않는데 온몸이 아파요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Thirty-eight point five ang lagnat mo. Magpa-blood test tayo para sigurado.",
+   "rd": "",
+   "ko": "열이 38.5도예요. 확실하게 피 검사를 합시다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Dengue po kaya ito, Dok?",
+   "rd": "",
+   "ko": "이거 뎅기열일까요, 선생님?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Posible, pero puwede ring trangkaso lang. Malalaman natin mamaya.",
+   "rd": "",
+   "ko": "그럴 수도 있는데 그냥 독감일 수도 있어요. 조금 있으면 알아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Kailangan ko po bang ma-confine? May flight po kasi ako sa Biyernes.",
+   "rd": "",
+   "ko": "입원해야 하나요? 금요일에 비행기가 있어서요.",
+   "note": "Kailangan ko po bang …? = …해야 하나요? · 꼭 해야 하는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hintayin muna natin ang resulta. Sa ngayon, uminom ka ng maraming tubig at paracetamol.",
+   "rd": "",
+   "ko": "결과부터 기다려 봅시다. 일단 물 많이 마시고 해열제 드세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Puwede pa po ba akong mag-island hopping bukas?",
+   "rd": "",
+   "ko": "내일 섬 호핑은 가도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Naku, huwag muna. Magpahinga ka muna hangga’t may lagnat.",
+   "rd": "",
+   "ko": "아이고, 아직 안 돼요. 열이 있는 동안은 쉬어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Sayang naman po, bayad ko na ’yung tour.",
+   "rd": "",
+   "ko": "아깝네요, 투어비 벌써 냈는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Mas sayang kung sa ospital ka magbabakasyon. Ang isla, hindi aalis diyan!",
+   "rd": "",
+   "ko": "병원에서 휴가를 보내면 더 아깝죠. 섬은 어디 안 가요!",
+   "note": "Nilalagnat po ako. = 열이 나요. · 병원·약국에서 증상을 말할 때\nSayang naman! = 아깝다! · 놓쳐서 아쉬울 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

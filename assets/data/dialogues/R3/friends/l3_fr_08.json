@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_08",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "크리스마스 새벽 미사와 노체 부에나",
+ "emoji": "🍻",
+ "scene": "12월, 친구 집. 친구 어머니 루스가 {name}에게 새벽 미사와 크리스마스이브 식사를 이야기한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nanay Luz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sana po matupad.",
+  "Puwede po ba akong sumama?",
+  "’Yon po ang hinihintay ko!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Nanay Luz, bakit po gising na kayo nang alas-tres ng umaga?",
+   "rd": "",
+   "ko": "루스 어머니, 왜 새벽 3시에 벌써 일어나 계세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Simbang Gabi kasi, anak. Siyam na umaga kaming nagsisimba bago mag-Pasko.",
+   "rd": "",
+   "ko": "새벽 미사 때문이지, 얘야. 크리스마스 전에 아홉 번 아침마다 미사에 가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Siyam na araw po? Hindi po ba kayo inaantok?",
+   "rd": "",
+   "ko": "9일 내내요? 안 졸리세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Inaantok, siyempre! Pero kapag nakumpleto mo raw, matutupad ang hiling mo.",
+   "rd": "",
+   "ko": "졸리지, 당연히! 근데 다 채우면 소원이 이루어진다고 하거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Talaga po? Ano pong hiling n’yo ngayong taon?",
+   "rd": "",
+   "ko": "정말요? 올해 소원은 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sana makauwi ang panganay ko galing Canada. Limang taon na siyang hindi nakakauwi.",
+   "rd": "",
+   "ko": "우리 큰애가 캐나다에서 집에 올 수 있으면 좋겠어. 5년째 못 오고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sana po matupad. Puwede po ba akong sumama sa inyo bukas?",
+   "rd": "",
+   "ko": "이루어지면 좋겠네요. 내일 저도 같이 가도 돼요?",
+   "note": "Sana po matupad. = 이루어지면 좋겠어요. · 남의 소원이 이루어지길 빌 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Oo naman! Pagkatapos ng misa, kakain tayo ng bibingka at puto bumbong sa labas ng simbahan.",
+   "rd": "",
+   "ko": "그럼! 미사 끝나고 성당 밖에서 비빙카랑 푸토 붐봉을 먹자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "’Yon po ang hinihintay ko! E ang Noche Buena po, ano po ’yon?",
+   "rd": "",
+   "ko": "그걸 기다렸어요! 그럼 노체 부에나는 뭐예요?",
+   "note": "’Yon po ang hinihintay ko! = 그걸 기다렸어요! · 바라던 것이 나왔을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sa bisperas ng Pasko, sabay-sabay na kumakain ang buong pamilya pagsapit ng hatinggabi.",
+   "rd": "",
+   "ko": "크리스마스 전날 밤, 자정이 되면 온 가족이 다 같이 식사를 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Hatinggabi po? Sa amin po, tulog na ang lahat sa oras na ’yon.",
+   "rd": "",
+   "ko": "자정에요? 저희는 그 시간이면 다 자요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Dito, walang natutulog! May hamon, keso de bola, at matamis na spaghetti.",
+   "rd": "",
+   "ko": "여기서는 아무도 안 자! 햄, 케소 데 볼라, 달콤한 스파게티가 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Mukhang masarap po. Saan po kaya ako magpa-Pasko? Mag-isa lang po ako sa condo.",
+   "rd": "",
+   "ko": "맛있겠어요. 저는 크리스마스를 어디서 보낼까요? 콘도에 혼자 있거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Anong mag-isa? Dito ka! Pero dapat makumpleto mo muna ang Simbang Gabi, gigisingin kita araw-araw!",
+   "rd": "",
+   "ko": "혼자라니? 여기로 와! 근데 새벽 미사부터 다 채워야 해, 내가 매일 깨울 거야!",
+   "note": "Puwede po ba akong sumama? = 저도 같이 가도 돼요? · 따라가도 되는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

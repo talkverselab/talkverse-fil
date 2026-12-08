@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_12",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "약국에서 감기약 사기",
+ "emoji": "🏠",
+ "scene": "동네 약국. {name}이 기침과 콧물 때문에 약을 사러 왔다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Karen"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May gamot po ba kayo para sa …?",
+  "Nakakaantok po ba?",
+  "Ilang araw ko po iinumin?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, may gamot po ba kayo para sa ubo at sipon?",
+   "rd": "",
+   "ko": "언니, 기침이랑 콧물에 듣는 약 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Mayroon po. May plema po ba ang ubo n’yo o tuyo?",
+   "rd": "",
+   "ko": "있어요. 가래가 있는 기침이에요, 마른기침이에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "May plema po, tapos barado ang ilong ko mula kahapon.",
+   "rd": "",
+   "ko": "가래가 있고요, 어제부터 코가 막혔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "May lagnat po ba kayo?",
+   "rd": "",
+   "ko": "열은 있으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Wala naman po. Medyo masakit lang ang lalamunan.",
+   "rd": "",
+   "ko": "없어요. 목만 조금 아파요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ito po, para sa plema, three times a day pagkatapos kumain. Ito naman po sa sipon.",
+   "rd": "",
+   "ko": "이건 가래약이에요, 하루 세 번 식후에 드세요. 이건 콧물약이고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Nakakaantok po ba ’yung para sa sipon? May trabaho po kasi ako.",
+   "rd": "",
+   "ko": "콧물약은 먹으면 졸려요? 일을 해야 해서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Medyo po. May non-drowsy kami, pero mas mahal nang kaunti.",
+   "rd": "",
+   "ko": "조금요. 안 졸린 약도 있는데 좀 더 비싸요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "’Yung non-drowsy na lang po. Ilang araw ko po iinumin?",
+   "rd": "",
+   "ko": "그럼 안 졸린 걸로 주세요. 며칠 먹어야 해요?",
+   "note": "Ilang araw ko po iinumin? = 며칠 먹어야 해요? · 약 먹는 기간을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Five days po. Kapag hindi pa gumaling, magpatingin na po kayo sa doktor.",
+   "rd": "",
+   "ko": "닷새요. 그래도 안 나으면 병원에 가 보세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po. May lozenges din po ba kayo para sa lalamunan?",
+   "rd": "",
+   "ko": "네. 목에 좋은 사탕도 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Mayroon po. Lahat-lahat, two hundred eighty po.",
+   "rd": "",
+   "ko": "있어요. 다 해서 280페소예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Heto po. Sabi po ng kapitbahay ko, kalamansi at luya lang daw ang katapat nito.",
+   "rd": "",
+   "ko": "여기요. 이웃 분이 그러는데, 이건 칼라만시랑 생강이면 낫는대요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Tama po siya! Pero huwag n’yong sabihin sa boss ko, mawawalan kami ng benta.",
+   "rd": "",
+   "ko": "그분 말이 맞아요! 근데 저희 사장님한텐 말하지 마세요, 약이 안 팔려요.",
+   "note": "May gamot po ba kayo para sa …? = …에 듣는 약 있어요? · 약국에서 약을 찾을 때\nNakakaantok po ba? = 먹으면 졸려요? · 약의 부작용을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

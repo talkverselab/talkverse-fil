@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_08",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "정전이 됐어요",
+ "emoji": "🏠",
+ "scene": "저녁의 아파트 복도. 갑자기 불이 나가 {name}이 옆집 그레이스 언니를 찾는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Grace"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Hanggang anong oras po kaya ’to?",
+  "Hiramin mo muna.",
+  "Ngayon ko lang po nakilala …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate Grace, brownout po ba sa buong building o sa akin lang?",
+   "rd": "",
+   "ko": "그레이스 언니, 건물 전체가 정전이에요, 아니면 저희 집만이에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sa buong barangay. May sumabog daw na transformer sa may kanto.",
+   "rd": "",
+   "ko": "동네 전체야. 모퉁이에 있는 변압기가 터졌대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Naku. Hanggang anong oras po kaya ’to?",
+   "rd": "",
+   "ko": "아이고. 이거 몇 시까지 갈까요?",
+   "note": "Hanggang anong oras po kaya ’to? = 이거 몇 시까지 갈까요? · 언제 끝날지 궁금할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sabi sa Facebook ng Meralco, mga three hours pa raw.",
+   "rd": "",
+   "ko": "전기 회사 페이스북 보니까 세 시간쯤 더 걸린대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Three hours? Ang init pa naman po, tapos low batt na ang cellphone ko.",
+   "rd": "",
+   "ko": "세 시간이요? 하필 이렇게 더운데, 휴대폰 배터리도 얼마 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "May power bank ako, hiramin mo muna. May kandila ka ba?",
+   "rd": "",
+   "ko": "나 보조 배터리 있어, 일단 빌려 가. 초는 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Wala po. Flashlight lang po ng cellphone ang gamit ko.",
+   "rd": "",
+   "ko": "없어요. 휴대폰 손전등만 쓰고 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Heto, dalawang kandila. Ingat lang, huwag mong iiwang may sindi.",
+   "rd": "",
+   "ko": "여기, 초 두 개. 조심하고, 불 켜 둔 채로 자리 비우지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Salamat po. ’Yung pagkain ko po sa ref, masisira po kaya?",
+   "rd": "",
+   "ko": "고맙습니다. 냉장고에 있는 음식은 상할까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Huwag mo lang bubuksan nang bubuksan ang ref, tatagal pa ’yan.",
+   "rd": "",
+   "ko": "냉장고 문만 자꾸 열지 마, 그럼 좀 버텨.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po. Ano pong ginagawa n’yo kapag ganito?",
+   "rd": "",
+   "ko": "네. 이럴 땐 뭐 하세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Lumalabas kami sa hallway, nagkukuwentuhan. Halika, may pancit pa ako.",
+   "rd": "",
+   "ko": "복도에 나와서 수다 떨어. 이리 와, 판싯 남은 거 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Talaga po? Ngayon ko lang po nakilala ang mga kapitbahay natin.",
+   "rd": "",
+   "ko": "정말요? 우리 이웃분들을 오늘 처음 뵙네요.",
+   "note": "Ngayon ko lang po nakilala … = …을 오늘 처음 뵙네요 · 처음 만났다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Kita mo, kailangan pa ng brownout para lumabas ka ng kuwarto mo!",
+   "rd": "",
+   "ko": "봐, 정전이 돼야 네가 방에서 나오잖아!",
+   "note": "Hiramin mo muna. = 일단 빌려 가. · 물건을 빌려줄 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

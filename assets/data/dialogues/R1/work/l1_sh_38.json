@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_38",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "내일 한국에 가",
+ "emoji": "💼",
+ "scene": "카페. {name}이 친구에게 한국에 다녀온다고 말한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dan"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Uuwi ako sa …",
+  "Babalik ako.",
+  "Anong gusto mong pasalubong?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Dan, uuwi ako sa Korea bukas.",
+   "rd": "",
+   "ko": "단, 나 내일 한국 가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ha? Bakit biglaan?",
+   "rd": "",
+   "ko": "뭐? 왜 갑자기?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Bakasyon lang. Dalawang linggo.",
+   "rd": "",
+   "ko": "그냥 휴가야. 2주.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ah, akala ko for good na.",
+   "rd": "",
+   "ko": "아, 아주 가는 줄 알았네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi! Babalik ako. Anong gusto mong pasalubong?",
+   "rd": "",
+   "ko": "아니야! 돌아올 거야. 선물 뭐 사다 줄까?",
+   "note": "Babalik ako. = 돌아올게. · 다시 온다고 할 때\nAnong gusto mong pasalubong? = 선물 뭐 사다 줄까? · 여행 가기 전에 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Kahit ano. Pero kung may Korean snacks…",
+   "rd": "",
+   "ko": "아무거나. 근데 한국 과자가 있다면…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige, dadalhan kita.",
+   "rd": "",
+   "ko": "알았어, 사다 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Mga sampung pack lang naman!",
+   "rd": "",
+   "ko": "한 열 봉지만!",
+   "note": "Uuwi ako sa … = 나 …에 (돌아)가. · 집·고향으로 간다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

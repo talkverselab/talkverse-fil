@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_08",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "기념일 선물",
+ "emoji": "💕",
+ "scene": "쇼핑몰 꽃집. {name}이 사귄 지 한 달 되는 날 선물을 고른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Dodong"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Para kanino po?",
+  "Hindi po ako sigurado kung …",
+  "Tama po ba?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, magkano po ’yung bouquet na may pulang rosas?",
+   "rd": "",
+   "ko": "아저씨, 빨간 장미 들어간 꽃다발은 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Eight hundred po ’yan, sir. Para kanino po ba?",
+   "rd": "",
+   "ko": "그건 800페소입니다, 손님. 누구한테 주실 건가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sa girlfriend ko po. Monthsary kasi namin bukas.",
+   "rd": "",
+   "ko": "여자 친구요. 내일이 사귄 지 한 달 되는 날이거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ay, unang monthsary? Dapat espesyal ’yan, sir!",
+   "rd": "",
+   "ko": "아, 첫 한 달 기념일이요? 그럼 특별해야죠, 손님!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Opo, pero hindi po ako sigurado kung anong kulay ang gusto niya.",
+   "rd": "",
+   "ko": "네, 근데 무슨 색을 좋아하는지 잘 모르겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Kung hindi kayo sigurado, pink na lang. Halos lahat ng babae, gusto ’yan.",
+   "rd": "",
+   "ko": "잘 모르시면 분홍으로 하세요. 여자분들은 거의 다 좋아해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po. Puwede po bang lagyan ng maliit na card?",
+   "rd": "",
+   "ko": "그럴게요. 작은 카드도 넣을 수 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Puwede po, libre na ’yon. Ano pong isusulat natin?",
+   "rd": "",
+   "ko": "그럼요, 그건 무료예요. 뭐라고 쓸까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sa Tagalog po sana, pero hindi ko alam kung tama ang grammar ko.",
+   "rd": "",
+   "ko": "타갈로그어로 쓰고 싶은데, 제 문법이 맞는지 모르겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sabihin n’yo lang po, tutulungan ko kayo.",
+   "rd": "",
+   "ko": "말씀만 하세요, 도와 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "“Salamat sa isang buwan. Sana tumagal pa tayo.” Tama po ba?",
+   "rd": "",
+   "ko": "“한 달 동안 고마워. 우리 오래갔으면 좋겠어.” 맞나요?",
+   "note": "Tama po ba? = 맞나요? · 내 말이 맞는지 확인할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Tama po! Ang sweet n’yo naman, sir. Kinikilig ako!",
+   "rd": "",
+   "ko": "맞아요! 손님 참 다정하시네요. 제가 다 설레요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Salamat po. May discount po ba kung kukuha ako ulit sa susunod na buwan?",
+   "rd": "",
+   "ko": "고맙습니다. 다음 달에 또 사면 할인이 되나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Buwan-buwan po? Naku sir, gagawin ko na kayong suki!",
+   "rd": "",
+   "ko": "매달이요? 아이고 손님, 단골로 모실게요!",
+   "note": "Para kanino po? = 누구한테 주실 거예요? · 선물 받을 사람을 물을 때\nHindi po ako sigurado kung … = …인지 잘 모르겠어요 · 확신이 없을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

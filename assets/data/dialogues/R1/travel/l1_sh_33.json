@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_33",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "성당에 들어가도 돼요",
+ "emoji": "🛺",
+ "scene": "오래된 성당 앞. {name}이 경비원에게 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Guard"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede po bang pumasok?",
+  "Kailangan po bang magbayad?",
+  "Libre lang."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, puwede po bang pumasok sa simbahan?",
+   "rd": "",
+   "ko": "저기요, 성당에 들어가도 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Puwede po, bukas po ’yan sa lahat.",
+   "rd": "",
+   "ko": "그럼요, 누구에게나 열려 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kailangan po bang magbayad?",
+   "rd": "",
+   "ko": "돈 내야 해요?",
+   "note": "Kailangan po bang magbayad? = 돈 내야 해요? · 입장료가 있는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hindi po, libre lang.",
+   "rd": "",
+   "ko": "아니요, 무료예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Puwede po bang mag-picture sa loob?",
+   "rd": "",
+   "ko": "안에서 사진 찍어도 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Puwede po, basta walang flash at tahimik lang.",
+   "rd": "",
+   "ko": "돼요, 플래시 없이 조용히만요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po. Ang ganda po ng simbahan.",
+   "rd": "",
+   "ko": "네. 성당이 참 아름다워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Four hundred years na po ’yan. Mas matanda pa sa lola ko!",
+   "rd": "",
+   "ko": "400년 됐어요. 우리 할머니보다도 나이 많아요!",
+   "note": "Puwede po bang pumasok? = 들어가도 돼요? · 들어가도 되는지 물을 때\nLibre lang. = 무료예요. · 돈을 안 받는다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

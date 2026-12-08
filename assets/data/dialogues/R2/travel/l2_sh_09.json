@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_09",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "지프니 처음 타요",
+ "emoji": "🛺",
+ "scene": "지프니 안. 처음 타 본 {name}을 옆자리 승객이 도와준다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Liza"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Bayad po!",
+  "Para po!",
+  "Huwag kang mag-alala."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Bayad po! Isa lang, sa Cubao.",
+   "rd": "",
+   "ko": "요금이요! 한 명, 쿠바오까지요.",
+   "note": "Bayad po! = 요금이요! · 지프니에서 요금을 건넬 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Akin na, iaabot ko.",
+   "rd": "",
+   "ko": "이리 줘요, 내가 전해 줄게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Salamat po. Malayo pa po ba ang Cubao?",
+   "rd": "",
+   "ko": "고맙습니다. 쿠바오 아직 멀었어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Medyo. Mga apat na kanto pa. First time mo bang sumakay ng jeep?",
+   "rd": "",
+   "ko": "조금. 네 블록쯤 더 가요. 지프니 처음 타요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Opo. Medyo kinakabahan nga po ako.",
+   "rd": "",
+   "ko": "네. 사실 좀 긴장돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Huwag kang mag-alala. Sasabihan kita ’pag malapit na.",
+   "rd": "",
+   "ko": "걱정 마요. 다 오면 말해 줄게요.",
+   "note": "Huwag kang mag-alala. = 걱정 마. · 안심시킬 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Paano po ba bumaba? Wala pong bell.",
+   "rd": "",
+   "ko": "어떻게 내려요? 벨이 없는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sabihin mo lang, “Para po!” Tapos hihinto na ’yan.",
+   "rd": "",
+   "ko": "그냥 “빠라 뽀!” 하면 돼요. 그럼 서요.",
+   "note": "Para po! = 세워 주세요! · 지프니·트라이시클에서 내릴 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Para po? Ganoon lang po?",
+   "rd": "",
+   "ko": "빠라 뽀? 그게 다예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo, pero lakasan mo. Maingay kasi.",
+   "rd": "",
+   "ko": "응, 근데 크게 해요. 시끄러우니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "PARA PO!",
+   "rd": "",
+   "ko": "빠라 뽀!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Naku, hindi pa! Practice lang ’yon!",
+   "rd": "",
+   "ko": "아이고, 아직 아니야! 그건 그냥 연습이었어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

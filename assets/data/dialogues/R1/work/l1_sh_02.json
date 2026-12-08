@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_02",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "어, 너 여기 웬일이야",
+ "emoji": "💼",
+ "scene": "쇼핑몰 커피숍 줄. {name}이 친구 미카를 뜻밖에 만난다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mika"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ikaw pala!",
+  "Ako rin!",
+  "Sige!"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Uy, Mika! Ikaw pala!",
+   "rd": "",
+   "ko": "어, 미카! 너였구나!",
+   "note": "Ikaw pala! = 너였구나! · 아는 사람을 뜻밖에 알아봤을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "{name}! Anong ginagawa mo rito?",
+   "rd": "",
+   "ko": "{name}! 여기서 뭐 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Bibili lang ng kape. Ikaw?",
+   "rd": "",
+   "ko": "커피 사려고. 너는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ako rin! Nag-aaral ako sa taas.",
+   "rd": "",
+   "ko": "나도! 위층에서 공부하고 있었어.",
+   "note": "Ako rin! = 나도! · 같다고 맞장구칠 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Talaga? Sabay na tayo bumili.",
+   "rd": "",
+   "ko": "진짜? 같이 사자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige! Pero libre mo ako ng kape, ha?",
+   "rd": "",
+   "ko": "좋아! 대신 커피는 네가 사는 거다?",
+   "note": "Sige! = 좋아! · 좋다고 받을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ha? Bakit ako?",
+   "rd": "",
+   "ko": "응? 왜 내가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kasi ikaw ang nauna sa pila!",
+   "rd": "",
+   "ko": "네가 줄 앞에 있으니까!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

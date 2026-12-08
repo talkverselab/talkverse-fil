@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_14",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "휴대폰 화면이 깨졌어요",
+ "emoji": "🏠",
+ "scene": "그린힐스 상가의 휴대폰 수리 가게. {name}의 휴대폰 화면이 깨졌다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Arman"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Wala na po bang tawad?",
+  "Gaano po katagal gagawin?",
+  "Huwag kang mag-alala."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, nabasag po ang screen ng cellphone ko. Magkano po ang pagpapalit?",
+   "rd": "",
+   "ko": "저기요, 휴대폰 화면이 깨졌어요. 가는 데 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Patingin ng unit. Ah, ito… three thousand five hundred kung original, two thousand kung replacement.",
+   "rd": "",
+   "ko": "기계 좀 봐요. 아, 이거… 정품이면 3,500페소, 호환품이면 2,000페소.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Alin po ang mas matibay?",
+   "rd": "",
+   "ko": "어느 게 더 튼튼해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Siyempre ’yung original, at mas malinaw pa. ’Yung replacement, medyo madilim.",
+   "rd": "",
+   "ko": "당연히 정품이지, 화면도 더 선명하고. 호환품은 좀 어두워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ang mahal po ng original. Wala na po bang tawad?",
+   "rd": "",
+   "ko": "정품은 비싸네요. 더 못 깎아 주세요?",
+   "note": "Wala na po bang tawad? = 더 못 깎아 주세요? · 마지막으로 값을 깎을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Three thousand two hundred, last price. May three months warranty na ’yan.",
+   "rd": "",
+   "ko": "3,200페소, 더는 안 돼. 석 달 보증도 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po, ’yung original na. Gaano po katagal gagawin?",
+   "rd": "",
+   "ko": "네, 정품으로 할게요. 고치는 데 얼마나 걸려요?",
+   "note": "Gaano po katagal gagawin? = 고치는 데 얼마나 걸려요? · 수리 시간을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Mga one hour. Puwede kang mag-ikot-ikot muna.",
+   "rd": "",
+   "ko": "한 시간쯤. 그동안 좀 돌아다니다 와도 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hindi po ba mabubura ang mga picture at files ko?",
+   "rd": "",
+   "ko": "사진이랑 파일은 안 지워져요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi, screen lang ang papalitan. Pero mag-backup ka pa rin palagi.",
+   "rd": "",
+   "ko": "안 지워져, 화면만 가는 거야. 그래도 백업은 늘 해 둬.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Opo. Puwede ko po bang panoorin habang ginagawa n’yo?",
+   "rd": "",
+   "ko": "네. 고치시는 동안 옆에서 봐도 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Puwede. Wala ka bang tiwala sa akin?",
+   "rd": "",
+   "ko": "돼. 나 못 믿어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "May tiwala po! Kaso nandiyan po kasi ang lahat ng password ko.",
+   "rd": "",
+   "ko": "믿어요! 근데 거기에 제 비밀번호가 다 들어 있어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Huwag kang mag-alala. Sa dami ng cellphone dito, wala na akong oras manilip!",
+   "rd": "",
+   "ko": "걱정 마. 여기 휴대폰이 이렇게 많은데 내가 훔쳐볼 시간이 어디 있어!",
+   "note": "Huwag kang mag-alala. = 걱정 마. · 상대를 안심시킬 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

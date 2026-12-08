@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_13",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "쓰레기는 언제 버려요",
+ "emoji": "🏠",
+ "scene": "아파트 마당. {name}이 내놓은 쓰레기가 그대로 남아 있어 관리인에게 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Nestor"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Kailan po kinukuha ang basura?",
+  "Kaya po pala …",
+  "Saan ko ilalagay?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya Nestor, kailan po kinukuha ang basura dito?",
+   "rd": "",
+   "ko": "네스토르 형, 여기 쓰레기는 언제 가져가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Tuwing Lunes, Miyerkoles, at Biyernes, mga six ng umaga.",
+   "rd": "",
+   "ko": "월요일, 수요일, 금요일마다 아침 여섯 시쯤.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kaya po pala naiwan ’yung basura ko kahapon. Martes ko po inilabas.",
+   "rd": "",
+   "ko": "그래서 어제 제 쓰레기가 그대로 있었군요. 화요일에 내놨거든요.",
+   "note": "Kaya po pala … = 그래서 …였군요 · 까닭을 알고 납득할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Oo, at huwag mong ilalabas nang gabi, bubulatlatin ng mga pusa.",
+   "rd": "",
+   "ko": "응, 그리고 밤에는 내놓지 마, 고양이들이 다 헤집어 놔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Kailangan po bang ihiwalay ang nabubulok sa hindi?",
+   "rd": "",
+   "ko": "썩는 거랑 안 썩는 거 나눠야 해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Dapat. Kapag halo-halo, hindi kinukuha ng trak, at may multa pa sa barangay.",
+   "rd": "",
+   "ko": "그래야지. 섞여 있으면 차가 안 가져가고, 동사무소에서 벌금도 물려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Magkano po ang multa?",
+   "rd": "",
+   "ko": "벌금이 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Five hundred sa unang huli. Kaya pinaghihiwa-hiwalay talaga namin dito.",
+   "rd": "",
+   "ko": "처음 걸리면 500페소. 그래서 여기선 다들 꼭 나눠 버려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "E ’yung mga bote at karton po, saan ko ilalagay?",
+   "rd": "",
+   "ko": "그럼 병이랑 상자는 어디에 둬요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ibigay mo na lang kay Mang Tasyo, ’yung nagbobote-dyaryo. Dumadaan siya tuwing Sabado.",
+   "rd": "",
+   "ko": "타쇼 아저씨한테 줘, 고물 사 가는 분. 토요일마다 지나가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Binibili po ba niya ang mga ’yon?",
+   "rd": "",
+   "ko": "그걸 돈 주고 사 가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Oo, piso-piso lang, pero puwede nang pambili ng ice candy.",
+   "rd": "",
+   "ko": "응, 몇 페소밖에 안 되지만 아이스캔디 하나 값은 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Sige po. May sampung kahon po ako mula sa online shopping.",
+   "rd": "",
+   "ko": "네. 저 인터넷 쇼핑 상자가 열 개 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sampu? Naku, yayaman si Mang Tasyo sa ’yo!",
+   "rd": "",
+   "ko": "열 개? 아이고, 타쇼 아저씨가 네 덕에 부자 되겠다!",
+   "note": "Kailan po kinukuha ang basura? = 쓰레기는 언제 가져가요? · 쓰레기 버리는 날을 물을 때\nSaan ko ilalagay? = 어디에 둬요? · 물건 둘 곳을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

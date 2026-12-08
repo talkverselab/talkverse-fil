@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_28",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "밤새 한국 드라마",
+ "emoji": "💼",
+ "scene": "사무실 아침. 동료 그레이스가 졸린 얼굴로 출근했다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Grace"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Bakit parang puyat ka?",
+  "Hindi ko mapigilan!",
+  "Tama ba ang bigkas ko?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Grace, bakit parang puyat ka?",
+   "rd": "",
+   "ko": "그레이스, 왜 잠 못 잔 얼굴이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Nag-K-drama kasi ako kagabi. Hindi ko mapigilan!",
+   "rd": "",
+   "ko": "어젯밤에 한국 드라마 봤거든. 멈출 수가 없었어!",
+   "note": "Hindi ko mapigilan! = 멈출 수가 없어! · 참을 수 없이 빠져들었을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Anong pinanood mo?",
+   "rd": "",
+   "ko": "뭐 봤는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "’Yung bago, ’yung may doktor. Ang guwapo ng bida!",
+   "rd": "",
+   "ko": "새로 나온 거, 의사 나오는 거. 주인공 진짜 잘생겼어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ah, alam ko ’yon. Ilang episode ang natapos mo?",
+   "rd": "",
+   "ko": "아, 그거 알아. 몇 화까지 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Walo. Alas-tres na ako natulog.",
+   "rd": "",
+   "ko": "여덟 화. 새벽 3시에 잤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Walo?! May pasok pa tayo ngayon!",
+   "rd": "",
+   "ko": "여덟 화?! 오늘 출근인데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sulit naman. Uy, turuan mo naman ako ng Korean.",
+   "rd": "",
+   "ko": "그럴 만했어. 야, 나 한국어 좀 가르쳐 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige. Anong gusto mong matutunan?",
+   "rd": "",
+   "ko": "좋아. 뭐 배우고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "’Yung “saranghae.” Tama ba ang bigkas ko?",
+   "rd": "",
+   "ko": "“사랑해”. 내 발음 맞아?",
+   "note": "Tama ba ang bigkas ko? = 내 발음 맞아? · 발음을 확인받을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Tama! Pero kanino mo naman sasabihin ’yon?",
+   "rd": "",
+   "ko": "맞아! 근데 그걸 누구한테 말하려고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sa doktor sa K-drama, siyempre!",
+   "rd": "",
+   "ko": "드라마 속 의사한테지, 당연히!",
+   "note": "Bakit parang puyat ka? = 왜 잠 못 잔 얼굴이야? · 피곤해 보이는 사람에게 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

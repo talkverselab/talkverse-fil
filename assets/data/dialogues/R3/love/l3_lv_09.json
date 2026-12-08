@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_09",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "부모님과의 저녁",
+ "emoji": "💕",
+ "scene": "여자 친구 집 식탁. {name}이 여자 친구 아버지와 저녁을 먹으며 질문을 받는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tito Ramon"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Pareho po pala tayo.",
+  "Naiintindihan ko po.",
+  "Susubukan ko."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ang sarap po ng kare-kare, Tito. Kayo po ba ang nagluto?",
+   "rd": "",
+   "ko": "카레카레가 정말 맛있어요, 아버님. 직접 만드셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hindi, ang Tita mo. Ako, tagakain lang dito.",
+   "rd": "",
+   "ko": "아니, 집사람이 했지. 난 여기서 먹는 담당이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Pareho po pala tayo. Hindi rin po ako marunong magluto.",
+   "rd": "",
+   "ko": "저랑 같으시네요. 저도 요리를 못해요.",
+   "note": "Pareho po pala tayo. = 저랑 같으시네요. · 상대와 같은 점을 발견했을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hmm. E paano kung mag-asawa na kayo ng anak ko? Sino ang magluluto?",
+   "rd": "",
+   "ko": "흠. 그럼 우리 딸이랑 결혼하면? 누가 요리하나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Mag-aaral po ako, Tito. Nagsimula na nga po akong manood ng mga video.",
+   "rd": "",
+   "ko": "배우겠습니다, 아버님. 벌써 영상 보면서 시작했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Mabuti. May plano ka bang manatili rito, o babalik ka sa Korea?",
+   "rd": "",
+   "ko": "좋아. 여기 계속 있을 계획인가, 아니면 한국으로 돌아가나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Dito po muna ako. Kung aalis man po ako, pag-uusapan muna namin ni Carla.",
+   "rd": "",
+   "ko": "당분간은 여기 있을 거예요. 떠나게 되더라도 카를라랑 먼저 상의할 거고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Tama ’yan. Ayokong umiyak ang anak ko dahil sa ’yo.",
+   "rd": "",
+   "ko": "그래야지. 자네 때문에 우리 딸이 우는 건 싫네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Naiintindihan ko po. Aalagaan ko po siya hangga’t kaya ko.",
+   "rd": "",
+   "ko": "알겠습니다. 제가 할 수 있는 한 잘 돌볼게요.",
+   "note": "Naiintindihan ko po. = 알겠습니다. · 상대 말을 이해했다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sige. Isa pang tanong, at ito ang pinakamahalaga.",
+   "rd": "",
+   "ko": "좋아. 질문 하나 더, 이게 제일 중요해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ano po ’yon, Tito?",
+   "rd": "",
+   "ko": "뭔가요, 아버님?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Marunong ka bang kumanta? Kasi may videoke tayo pagkatapos kumain.",
+   "rd": "",
+   "ko": "노래할 줄 아나? 밥 먹고 나서 노래방 기계 할 거거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Naku po. Hindi po ako magaling, pero susubukan ko.",
+   "rd": "",
+   "ko": "아이고. 잘은 못하지만 해 보겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ayos! Sa pamilyang ’to, hindi kailangang magaling. Kailangan lang malakas ang loob!",
+   "rd": "",
+   "ko": "좋아! 이 집안에서는 잘할 필요 없어. 배짱만 있으면 돼!",
+   "note": "Susubukan ko. = 해 볼게요. · 자신은 없지만 시도하겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

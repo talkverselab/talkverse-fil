@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_02",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "방을 바꿔 주세요",
+ "emoji": "🛺",
+ "scene": "해변 호텔 프런트. {name}의 방 에어컨이 고장 나고 화장실에서 물이 샌다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Miss Carla"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May problema po sa …",
+  "Kung puwede po sana, …",
+  "Okay lang po, basta …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Miss, excuse me po. May problema po sa kuwarto ko.",
+   "rd": "",
+   "ko": "저기요, 실례합니다. 제 방에 문제가 있어요.",
+   "note": "May problema po sa … = …에 문제가 있어요 · 불편한 점을 알릴 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ano po ’yon? Paano po namin kayo matutulungan?",
+   "rd": "",
+   "ko": "무슨 일이세요? 어떻게 도와드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Hindi po gumagana ang aircon, tapos may tumutulo pa sa banyo.",
+   "rd": "",
+   "ko": "에어컨이 안 되고, 화장실에서 물도 새요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Naku, pasensiya na po. Ipapaayos po namin agad.",
+   "rd": "",
+   "ko": "아이고, 죄송합니다. 바로 고치라고 할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Kung puwede po sana, lumipat na lang ako sa ibang kuwarto.",
+   "rd": "",
+   "ko": "가능하면 그냥 다른 방으로 옮기고 싶어요.",
+   "note": "Kung puwede po sana, … = 가능하면 … · 조심스럽게 부탁할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sandali lang po, titingnan ko kung may bakante.",
+   "rd": "",
+   "ko": "잠시만요, 빈방이 있는지 볼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po. Mas gusto ko po sana ’yung tahimik, malayo sa kalsada.",
+   "rd": "",
+   "ko": "네. 조용한 방, 길에서 먼 쪽이면 좋겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "May isa po sa fifth floor, pero hindi po tanaw ang dagat.",
+   "rd": "",
+   "ko": "5층에 하나 있는데, 바다는 안 보여요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Okay lang po, basta malamig at walang tumutulo.",
+   "rd": "",
+   "ko": "괜찮아요, 시원하고 물만 안 새면 돼요.",
+   "note": "Okay lang po, basta … = 괜찮아요, …만 하면요 · 조건을 달아 받아들일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sige po. Wala po kayong babayarang dagdag.",
+   "rd": "",
+   "ko": "네. 추가 요금은 없습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Salamat po. Puwede po bang may magbuhat ng mga bagahe ko?",
+   "rd": "",
+   "ko": "고맙습니다. 짐 옮기는 걸 도와주실 분 있을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Opo, paaakyatin ko na po ang bellboy.",
+   "rd": "",
+   "ko": "네, 벨보이를 올려 보낼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ay, isa pa po — malakas po ba ang wifi doon?",
+   "rd": "",
+   "ko": "아, 하나만 더요 — 거기 와이파이 잘 터져요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Opo… sa hallway po, malakas na malakas!",
+   "rd": "",
+   "ko": "네… 복도에서는 아주 잘 터져요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

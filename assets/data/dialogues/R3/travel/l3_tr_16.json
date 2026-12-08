@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_16",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "여행에서 돌아와서",
+ "emoji": "🛺",
+ "scene": "회사 휴게실. 팔라완에서 막 돌아온 {name}이 동료 미겔에게 여행 이야기를 한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Miguel"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Kababalik ko lang galing …",
+  "Ano’ng pinakanagustuhan mo?",
+  "Muntik na."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Miguel! Kababalik ko lang galing Palawan. Ang ganda pala talaga roon!",
+   "rd": "",
+   "ko": "미겔! 나 팔라완에서 막 돌아왔어. 거기 진짜 예쁘더라!",
+   "note": "Kababalik ko lang galing … = …에서 막 돌아왔어 · 다녀온 곳을 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sabi ko sa ’yo, e! Saan-saan ka nagpunta?",
+   "rd": "",
+   "ko": "내가 그랬잖아! 어디 어디 갔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sa El Nido at Coron. Ang linaw ng tubig, kita mo hanggang ilalim.",
+   "rd": "",
+   "ko": "엘니도랑 코론. 물이 얼마나 맑은지 바닥까지 다 보여.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ang itim mo na nga, o! Hindi ka ba nag-sunblock?",
+   "rd": "",
+   "ko": "너 진짜 새까매졌다! 선크림 안 발랐어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Nag-sunblock ako, pero buong araw kasi kami sa bangka.",
+   "rd": "",
+   "ko": "발랐는데, 하루 종일 배 위에 있었거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ano’ng pinakanagustuhan mo?",
+   "rd": "",
+   "ko": "뭐가 제일 좋았어?",
+   "note": "Ano’ng pinakanagustuhan mo? = 뭐가 제일 좋았어? · 가장 좋았던 것을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "’Yung mga tao. Kahit hindi nila ako kilala, inaalok nila ako ng pagkain.",
+   "rd": "",
+   "ko": "사람들. 날 모르는데도 먹을 걸 권하더라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ganyan talaga sa probinsya. E ’yung pinakamalala?",
+   "rd": "",
+   "ko": "시골은 원래 그래. 그럼 제일 최악이었던 건?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "’Yung biyahe sa van. Six hours na paliko-liko, nahilo ako nang husto.",
+   "rd": "",
+   "ko": "밴 타고 간 길. 여섯 시간 동안 꼬불꼬불해서 멀미가 심했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hay, kilala ko ’yang daan na ’yan. Nasuka ka ba?",
+   "rd": "",
+   "ko": "아, 나 그 길 알아. 토했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Muntik na. Buti na lang, binigyan ako ng kendi ng katabi ko.",
+   "rd": "",
+   "ko": "할 뻔했어. 다행히 옆자리 사람이 사탕을 줬어.",
+   "note": "Muntik na. = 할 뻔했어. · 아슬아슬하게 피했을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "O, nasaan ang pasalubong ko?",
+   "rd": "",
+   "ko": "자, 내 선물은 어디 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Heto, kasuy galing Palawan. Pero pasensiya na, nabawasan nang kaunti sa biyahe.",
+   "rd": "",
+   "ko": "여기, 팔라완 캐슈너트. 근데 미안, 오는 길에 좀 줄었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Kaunti? Kalahati na lang ’to! Akala ko ba kendi lang ang kailangan mo, ha?",
+   "rd": "",
+   "ko": "좀? 반밖에 안 남았잖아! 너 사탕만 있으면 된다더니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

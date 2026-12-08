@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_07",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "소개 주선",
+ "emoji": "💕",
+ "scene": "사무실 탕비실. 선배 웽이 {name}에게 자기 사촌을 소개해 주려 한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Weng"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ipapakilala kita.",
+  "Huwag kang mag-alala.",
+  "Walang problema."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate Weng, bakit ganyan ang tingin mo sa akin?",
+   "rd": "",
+   "ko": "웽 선배, 왜 저를 그렇게 쳐다봐요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "May tanong ako. Single ka pa rin ba hanggang ngayon?",
+   "rd": "",
+   "ko": "물어볼 게 있어. 너 아직도 솔로야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Oo, Ate. Wala kasi akong oras makipagkilala sa ibang tao.",
+   "rd": "",
+   "ko": "네, 선배. 다른 사람 만날 시간이 없어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sakto! May pinsan ako, mabait at masipag. Ipapakilala kita sa kanya.",
+   "rd": "",
+   "ko": "딱이네! 내 사촌이 있는데 착하고 성실해. 소개해 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Naku, nakakahiya naman. Baka hindi niya ako magustuhan.",
+   "rd": "",
+   "ko": "아이고, 좀 그런데요. 그분이 저를 마음에 안 들어 할 수도 있잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Bakit naman hindi? Mabait ka, at marunong ka pang mag-Tagalog.",
+   "rd": "",
+   "ko": "왜 안 들어? 넌 착하고, 타갈로그어도 할 줄 아는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ano ba ang hilig niya? Para may mapag-usapan kami.",
+   "rd": "",
+   "ko": "그분은 뭘 좋아해요? 얘깃거리가 있어야 하니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Mahilig siyang mag-hiking at manood ng K-drama.",
+   "rd": "",
+   "ko": "등산하고 한국 드라마 보는 걸 좋아해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Talaga? Sana hindi niya ako ikumpara sa mga bida sa K-drama.",
+   "rd": "",
+   "ko": "정말요? 한국 드라마 주인공들이랑 비교하지만 않으면 좋겠네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Huwag kang mag-alala, hindi naman siya mapili.",
+   "rd": "",
+   "ko": "걱정 마, 걔 까다롭지 않아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige, Ate. Pero kung puwede, sumama ka muna sa unang kita namin.",
+   "rd": "",
+   "ko": "알겠어요, 선배. 근데 가능하면 첫 만남에는 같이 와 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Oo naman! Sa Sabado, magmerienda tayong tatlo.",
+   "rd": "",
+   "ko": "당연하지! 토요일에 셋이서 간식 먹자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Salamat, Ate. Ikaw na ang bahala sa akin.",
+   "rd": "",
+   "ko": "고마워요, 선배. 선배만 믿을게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Walang problema. Basta kapag kinasal kayo, ninang ako, ha!",
+   "rd": "",
+   "ko": "문제없어. 대신 너희 결혼하면 내가 대모다!",
+   "note": "Ipapakilala kita. = 소개해 줄게. · 누군가를 소개해 주겠다고 할 때\nHuwag kang mag-alala. = 걱정하지 마. · 상대를 안심시킬 때\nWalang problema. = 문제없어. · 부탁을 흔쾌히 받을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

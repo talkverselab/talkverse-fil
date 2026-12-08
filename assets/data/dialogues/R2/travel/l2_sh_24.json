@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_24",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "아도보 배우기",
+ "emoji": "🛺",
+ "scene": "친구네 부엌. {name}이 친구 어머니에게 아도보 만드는 법을 배운다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tita Linda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede n’yo po ba akong turuang …?",
+  "’Yun lang po?",
+  "Ganoon po pala."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Tita Linda, puwede n’yo po ba akong turuang magluto ng adobo?",
+   "rd": "",
+   "ko": "린다 이모, 아도보 만드는 법 좀 가르쳐 주실 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Aba, oo naman! Halika rito sa kusina.",
+   "rd": "",
+   "ko": "아이고, 그럼! 부엌으로 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ano pong mga kailangan?",
+   "rd": "",
+   "ko": "뭐가 필요해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Manok, toyo, suka, bawang, at paminta. ’Yun lang.",
+   "rd": "",
+   "ko": "닭고기, 간장, 식초, 마늘, 후추. 그게 다야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "’Yun lang po? Ang dali pala.",
+   "rd": "",
+   "ko": "그게 다예요? 쉽네요.",
+   "note": "’Yun lang po? = 그게 다예요? · 생각보다 간단해서 놀랐을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Madali, pero may sikreto. Huwag mong haluin pagkalagay ng suka.",
+   "rd": "",
+   "ko": "쉽지만 비결이 있어. 식초 넣고 나서 젓지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Bakit po?",
+   "rd": "",
+   "ko": "왜요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Para maluto muna ang suka. Kung hindi, maasim masyado.",
+   "rd": "",
+   "ko": "식초가 먼저 익어야 하거든. 안 그러면 너무 셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ah, ganoon po pala. Gaano po katagal lulutuin?",
+   "rd": "",
+   "ko": "아, 그렇군요. 얼마나 끓여요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Mga thirty minutes, hanggang sa lumambot ang manok.",
+   "rd": "",
+   "ko": "30분쯤, 닭이 부드러워질 때까지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ang bango na po! Puwede ko po bang tikman ulit?",
+   "rd": "",
+   "ko": "벌써 냄새 좋아요! 한 번 더 맛봐도 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sandali! Pangatlong tikim mo na ’yan. Mauubos na bago maluto!",
+   "rd": "",
+   "ko": "잠깐! 벌써 세 번째잖아. 익기도 전에 다 없어지겠다!",
+   "note": "Puwede n’yo po ba akong turuang …? = … 좀 가르쳐 주실 수 있어요? · 어른에게 가르쳐 달라고 부탁할 때\nGanoon po pala. = 그렇군요. · 설명을 듣고 알게 됐을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

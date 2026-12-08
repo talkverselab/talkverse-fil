@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_30",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "골목 농구 결승",
+ "emoji": "🛺",
+ "scene": "동네 골목. 길을 막고 농구 경기가 열린다. {name}과 이웃 친구 렉스.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rex"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Normal lang ’yan dito.",
+  "Kulang kami ng isa.",
+  "Ayos lang ’yan!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Rex, anong meron? Bakit sarado ang kalye?",
+   "rd": "",
+   "ko": "렉스, 무슨 일이야? 길을 왜 막아 놨어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "May liga ng basketball. Finals ngayon!",
+   "rd": "",
+   "ko": "농구 리그가 있어. 오늘 결승이야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sa gitna ng kalye?",
+   "rd": "",
+   "ko": "길 한가운데서?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Oo, dito ang court namin. Normal lang ’yan dito.",
+   "rd": "",
+   "ko": "응, 여기가 우리 코트야. 여기선 흔한 일이야.",
+   "note": "Normal lang ’yan dito. = 여기선 흔한 일이야. · 낯설어하는 사람에게 설명할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Paano ’yung mga kotse?",
+   "rd": "",
+   "ko": "차들은 어떡해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Iikot na lang sila. Alam na nila ’yan.",
+   "rd": "",
+   "ko": "돌아서 가지 뭐. 다들 알아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sino ang kalaban n’yo?",
+   "rd": "",
+   "ko": "상대는 누구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "’Yung kabilang kalye. Magaling sila, pero mas magaling kami.",
+   "rd": "",
+   "ko": "옆 골목 팀. 잘하는데, 우리가 더 잘해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Naglalaro ka rin ba?",
+   "rd": "",
+   "ko": "너도 뛰어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo, pero kulang kami ng isa. Marunong ka bang mag-basketball?",
+   "rd": "",
+   "ko": "응, 근데 한 명이 모자라. 너 농구할 줄 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Kaunti lang. Pero nakatsinelas lang ako.",
+   "rd": "",
+   "ko": "조금. 근데 나 슬리퍼 신었는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ayos lang ’yan! Lahat kami nakatsinelas!",
+   "rd": "",
+   "ko": "괜찮아! 우리 다 슬리퍼야!",
+   "note": "Kulang kami ng isa. = 한 명이 모자라. · 사람 수가 부족할 때\nAyos lang ’yan! = 괜찮아! · 문제없다고 안심시킬 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

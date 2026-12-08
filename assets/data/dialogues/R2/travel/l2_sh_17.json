@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_17",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "퇴근길 폭우",
+ "emoji": "🛺",
+ "scene": "사무실 로비. 퇴근하려는데 비가 쏟아진다. {name}과 동료 데니스.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dennis"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ang lakas ng ulan!",
+  "Ganyan talaga.",
+  "Paano na ako uuwi?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Dennis, uuwi ka na ba? Ang lakas ng ulan!",
+   "rd": "",
+   "ko": "데니스, 벌써 가? 비 엄청 와!",
+   "note": "Ang lakas ng ulan! = 비 엄청 와! · 비가 세게 올 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hindi pa. Hihintayin ko munang tumila.",
+   "rd": "",
+   "ko": "아직. 그치길 기다릴 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "May payong ka ba?",
+   "rd": "",
+   "ko": "우산 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Meron, pero sira. Ikaw?",
+   "rd": "",
+   "ko": "있는데 고장 났어. 너는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Naiwan ko sa bahay. Akala ko kasi maaraw.",
+   "rd": "",
+   "ko": "집에 두고 왔어. 맑을 줄 알았거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ganyan talaga dito. Maaraw sa umaga, bagyo sa hapon.",
+   "rd": "",
+   "ko": "여기는 원래 그래. 아침엔 맑고, 오후엔 태풍.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Baha na kaya sa España?",
+   "rd": "",
+   "ko": "에스파냐 길 벌써 물 찼을까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sigurado ’yan. Kaunting ulan lang, baha na doon.",
+   "rd": "",
+   "ko": "틀림없어. 거긴 비 조금만 와도 잠겨.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Paano na ako uuwi?",
+   "rd": "",
+   "ko": "나 이제 어떻게 가지?",
+   "note": "Paano na ako uuwi? = 나 이제 어떻게 가지? · 집에 갈 길이 막막할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Dito muna tayo. Magkape tayo sa baba.",
+   "rd": "",
+   "ko": "일단 여기 있자. 아래층에서 커피 마시자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige. Libre mo?",
+   "rd": "",
+   "ko": "좋아. 네가 사?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sira na nga ang payong ko, ako pa ang manlilibre?",
+   "rd": "",
+   "ko": "우산도 고장 났는데 커피까지 내가 사?",
+   "note": "Ganyan talaga. = 원래 그래. · 어쩔 수 없는 일이라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

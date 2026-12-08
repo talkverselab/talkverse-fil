@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_27",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "어디쯤 왔어",
+ "emoji": "🍻",
+ "scene": "전화. 약속 시간이 지났는데 친구 믹스가 안 온다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Migs"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Nasaan ka na?",
+  "Malapit na ako!",
+  "On the way na."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hello, Migs? Nasaan ka na?",
+   "rd": "",
+   "ko": "여보세요, 믹스? 어디야?",
+   "note": "Nasaan ka na? = 어디야? · 상대가 어디쯤인지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Malapit na ako! On the way na.",
+   "rd": "",
+   "ko": "거의 다 왔어! 가는 중이야.",
+   "note": "Malapit na ako! = 거의 다 왔어! · 곧 도착한다고 할 때\nOn the way na. = 가는 중이야. · 출발했다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kanina mo pa sinasabi ’yan.",
+   "rd": "",
+   "ko": "아까부터 그 말만 하잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Totoo na ’to! Five minutes na lang.",
+   "rd": "",
+   "ko": "이번엔 진짜야! 5분이면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Nasaan ka ba talaga?",
+   "rd": "",
+   "ko": "진짜 어딘데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "E… sa bahay pa. Pero nakabihis na ako!",
+   "rd": "",
+   "ko": "음… 아직 집. 근데 옷은 다 입었어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Migs naman!",
+   "rd": "",
+   "ko": "믹스, 진짜!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Uy, at least, tapos na akong maligo!",
+   "rd": "",
+   "ko": "야, 그래도 샤워는 끝났어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

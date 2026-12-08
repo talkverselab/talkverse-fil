@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_10",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "승진 소식",
+ "emoji": "💼",
+ "scene": "사무실 탕비실. 동료 캣이 뭔가 숨기는 얼굴로 들어온다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kat"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Deserve mo ’yan.",
+  "Kaya mo ’yan.",
+  "Nandito lang ako."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kat, bakit parang may tinatago ka? Ngiti ka nang ngiti, a.",
+   "rd": "",
+   "ko": "캣, 왜 뭐 숨기는 것 같지? 계속 싱글벙글이네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Huwag kang maingay, ha. Kinausap ako ni Boss kanina.",
+   "rd": "",
+   "ko": "조용히 해, 알았지. 아까 부장님이 나 부르셨어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Tungkol saan? May problema ba?",
+   "rd": "",
+   "ko": "무슨 일로? 문제 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Wala! Na-promote ako. Team leader na ako simula next month!",
+   "rd": "",
+   "ko": "아니! 나 승진했어. 다음 달부터 팀장이야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Wow, congrats! Deserve mo ’yan, ang sipag mo kaya.",
+   "rd": "",
+   "ko": "와, 축하해! 넌 그럴 만해, 얼마나 열심히 했는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Salamat! Pero kinakabahan ako, kasi hindi pa ako nakakahawak ng team.",
+   "rd": "",
+   "ko": "고마워! 근데 떨려, 팀을 맡아 본 적이 없어서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kaya mo ’yan. Ikaw nga ang laging tumutulong sa mga bago, ’di ba?",
+   "rd": "",
+   "ko": "넌 할 수 있어. 새로 온 사람들 늘 도와주는 게 너잖아, 안 그래?",
+   "note": "Kaya mo ’yan. = 넌 할 수 있어. · 용기를 북돋울 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Iba pa rin kapag ikaw na ang magdedesisyon.",
+   "rd": "",
+   "ko": "그래도 직접 결정을 내려야 하면 또 다르지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Kung kailangan mo ng tulong, nandito lang ako.",
+   "rd": "",
+   "ko": "도움 필요하면 나 여기 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Salamat talaga. Ikaw ang unang sinabihan ko, kaya huwag mo munang ikuwento sa iba.",
+   "rd": "",
+   "ko": "진짜 고마워. 너한테 제일 먼저 말한 거니까 아직 다른 사람한테는 얘기하지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Pangako. Pero dapat may pa-blowout ka!",
+   "rd": "",
+   "ko": "약속해. 근데 한턱 쏴야지!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Oo na, oo na. Libre ko ang lunch sa Friday.",
+   "rd": "",
+   "ko": "알았어, 알았어. 금요일 점심은 내가 살게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ayos! Sasabihin ko sa buong team… ay, secret nga pala.",
+   "rd": "",
+   "ko": "좋아! 팀 전체에 말할게… 아, 비밀이었지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ikaw talaga! Wala pa akong sweldo bilang leader, ubos na agad sa blowout!",
+   "rd": "",
+   "ko": "너 정말! 팀장 월급 받기도 전에 한턱내다 다 쓰겠네!",
+   "note": "Deserve mo ’yan. = 넌 그럴 자격이 있어. · 좋은 일이 생긴 사람을 축하할 때\nNandito lang ako. = 나 여기 있어. · 언제든 돕겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

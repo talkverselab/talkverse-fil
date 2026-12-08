@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_20",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "더워 죽겠어",
+ "emoji": "🛺",
+ "scene": "길거리. 한낮에 {name}과 친구 니코가 걷는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nico"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ang init!",
+  "Oo nga, e.",
+  "Hindi ko na kaya."
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Grabe, ang init ngayon!",
+   "rd": "",
+   "ko": "와, 오늘 진짜 덥다!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo nga, e. Parang oven sa labas.",
+   "rd": "",
+   "ko": "그러게. 밖이 오븐 같아.",
+   "note": "Oo nga, e. = 그러게. · 상대 말에 맞장구칠 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ganito ba talaga kainit dito?",
+   "rd": "",
+   "ko": "여기 원래 이렇게 더워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Tuwing summer, oo. Mas mainit pa sa April.",
+   "rd": "",
+   "ko": "여름엔 그래. 4월엔 더 더워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hala! Hindi ko na kaya.",
+   "rd": "",
+   "ko": "헉! 나 못 버텨.",
+   "note": "Hindi ko na kaya. = 더는 못 버텨. · 힘들어서 못 견딜 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Tara, halo-halo tayo.",
+   "rd": "",
+   "ko": "가자, 할로할로 먹자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige! Saan may masarap?",
+   "rd": "",
+   "ko": "좋아! 맛있는 데 어디야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sa mall. Hindi dahil sa halo-halo, dahil sa aircon!",
+   "rd": "",
+   "ko": "몰. 할로할로 때문이 아니라 에어컨 때문에!",
+   "note": "Ang init! = 덥다! · 더울 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

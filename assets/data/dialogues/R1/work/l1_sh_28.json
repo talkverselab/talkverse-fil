@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_28",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "이 낱말 어떻게 읽어요",
+ "emoji": "💼",
+ "scene": "필리핀어 수업. {name}이 긴 낱말을 보고 선생님에게 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ma’am Tess"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Paano po basahin ’to?",
+  "Ano po ang ibig sabihin nito?",
+  "Huwag kang mag-alala."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ma’am, paano po basahin ’to?",
+   "rd": "",
+   "ko": "선생님, 이거 어떻게 읽어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "“Nakakapagpabagabag.”",
+   "rd": "",
+   "ko": "「나카카팍파바가박」.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ha? Ang haba po!",
+   "rd": "",
+   "ko": "네? 너무 길어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Dahan-dahan lang. Na-ka-ka-pag-pa-ba-ga-bag.",
+   "rd": "",
+   "ko": "천천히. 나-카-카-팍-파-바-가-박.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ano po ang ibig sabihin nito?",
+   "rd": "",
+   "ko": "이거 무슨 뜻이에요?",
+   "note": "Ano po ang ibig sabihin nito? = 이거 무슨 뜻이에요? · 뜻을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "“Nakakabahala.” Parang “worrying.”",
+   "rd": "",
+   "ko": "「걱정스럽다」. worrying 같은 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Mas nakakabahala po ’yung salita mismo!",
+   "rd": "",
+   "ko": "낱말 자체가 더 걱정스러워요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Huwag kang mag-alala, bihira naming gamitin ’yan.",
+   "rd": "",
+   "ko": "걱정 마, 우리도 거의 안 써.",
+   "note": "Paano po basahin ’to? = 이거 어떻게 읽어요? · 읽는 법을 물을 때\nHuwag kang mag-alala. = 걱정 마. · 안심시킬 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

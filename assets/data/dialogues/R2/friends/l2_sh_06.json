@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_06",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "영화 볼까, 뭐 볼까",
+ "emoji": "🍻",
+ "scene": "메신저 통화. {name}과 친구 니코가 저녁에 볼 영화를 고른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nico"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Nood tayo ng sine.",
+  "Ayoko ng …",
+  "Kaya nga!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Nico, nood tayo ng sine mamaya.",
+   "rd": "",
+   "ko": "니코, 이따 영화 보자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sige! Anong panonoorin natin?",
+   "rd": "",
+   "ko": "좋아! 뭐 볼까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "May bagong horror. Maganda raw.",
+   "rd": "",
+   "ko": "새 공포 영화 있어. 재밌대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ayoko ng horror! Hindi ako makakatulog.",
+   "rd": "",
+   "ko": "공포는 싫어! 나 잠 못 자.",
+   "note": "Ayoko ng … = …은 싫어 · 싫다고 분명히 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "E ’di comedy na lang?",
+   "rd": "",
+   "ko": "그럼 코미디로 할까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Puwede. Pero Tagalog ’yon. Maiintindihan mo ba?",
+   "rd": "",
+   "ko": "괜찮지. 근데 그거 타갈로그어야. 알아듣겠어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kaya nga, para makapag-practice ako.",
+   "rd": "",
+   "ko": "그러니까, 연습하려고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Wow, ang sipag! Anong oras ang last full show?",
+   "rd": "",
+   "ko": "와, 열심이네! 마지막 회는 몇 시야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Nine-thirty. Kain muna tayo bago manood.",
+   "rd": "",
+   "ko": "9시 반. 보기 전에 밥부터 먹자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Okay. Ako na sa popcorn, ikaw sa ticket.",
+   "rd": "",
+   "ko": "오케이. 팝콘은 내가, 표는 네가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Teka, mas mahal ang ticket!",
+   "rd": "",
+   "ko": "잠깐, 표가 더 비싸잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Kaya nga ako sa popcorn!",
+   "rd": "",
+   "ko": "그러니까 내가 팝콘이지!",
+   "note": "Nood tayo ng sine. = 영화 보자. · 영화 보러 가자고 할 때\nKaya nga! = 그러니까! · 상대 말을 받아 맞다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

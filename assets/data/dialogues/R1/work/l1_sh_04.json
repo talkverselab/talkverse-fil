@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_04",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "이름이 뭐예요",
+ "emoji": "💼",
+ "scene": "친구 생일 파티. {name}이 처음 보는 사람과 이름을 주고받는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paolo"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ako si …",
+  "Weh?",
+  "Kaya pala!"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hi! Ako si {name}. Ikaw?",
+   "rd": "",
+   "ko": "안녕! 나는 {name}이야. 너는?",
+   "note": "Ako si … = 나는 …야 · 이름을 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Paolo. Kaibigan ka ni Carla?",
+   "rd": "",
+   "ko": "파올로. 카를라 친구야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Oo, sa klase kami nagkakilala.",
+   "rd": "",
+   "ko": "응, 수업에서 알게 됐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ah, sa Korean class?",
+   "rd": "",
+   "ko": "아, 한국어 반?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi, sa Tagalog class!",
+   "rd": "",
+   "ko": "아니, 타갈로그어 반!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Weh? Si Carla, nag-aaral ng Tagalog?",
+   "rd": "",
+   "ko": "에이? 카를라가 타갈로그어를 배워?",
+   "note": "Weh? = 에이, 진짜? · 믿기지 않을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Hindi siya estudyante. Teacher namin siya.",
+   "rd": "",
+   "ko": "걔는 학생이 아니고. 우리 선생님이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ay, kaya pala ang galing mo!",
+   "rd": "",
+   "ko": "아, 그래서 그렇게 잘하는구나!",
+   "note": "Kaya pala! = 어쩐지! · 이유를 알고 납득할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

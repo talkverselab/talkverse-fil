@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_05",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "회의에 늦었어",
+ "emoji": "💼",
+ "scene": "사무실 복도. 회의에 늦은 {name}이 동료 마크와 급히 이야기한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mark"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Bakit ngayon ka lang?",
+  "Akala ko …",
+  "Bilisan mo!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Mark! Nagsimula na ba ang meeting?",
+   "rd": "",
+   "ko": "마크! 회의 벌써 시작했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, kanina pa. Bakit ngayon ka lang?",
+   "rd": "",
+   "ko": "응, 아까 시작했어. 왜 이제 와?",
+   "note": "Bakit ngayon ka lang? = 왜 이제 와? · 늦게 온 사람에게 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Na-stuck ako sa MRT. Ang haba ng pila!",
+   "rd": "",
+   "ko": "MRT에서 발이 묶였어. 줄이 엄청 길었어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hinahanap ka na ni Ma’am Liza.",
+   "rd": "",
+   "ko": "리사 부장님이 너 찾고 계셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Naku, galit ba siya?",
+   "rd": "",
+   "ko": "아이고, 화나셨어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Hindi naman, pero ikaw ang unang magpe-present.",
+   "rd": "",
+   "ko": "그건 아닌데, 네가 첫 번째로 발표할 차례야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ano?! Akala ko si Paul ang una!",
+   "rd": "",
+   "ko": "뭐?! 폴이 먼저인 줄 알았는데!",
+   "note": "Akala ko … = …인 줄 알았는데 · 생각과 달랐을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Absent si Paul. Kaya ikaw na.",
+   "rd": "",
+   "ko": "폴 결근이야. 그래서 너야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Teka, nasaan ’yung laptop ko…",
+   "rd": "",
+   "ko": "잠깐, 내 노트북 어디 있지…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Bilisan mo! Pasok na tayo.",
+   "rd": "",
+   "ko": "빨리 해! 들어가자.",
+   "note": "Bilisan mo! = 빨리 해! · 서두르라고 재촉할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige, sige. Mukha ba akong pagod?",
+   "rd": "",
+   "ko": "알았어, 알았어. 나 피곤해 보여?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi. Mukha kang tumakbo mula Cubao!",
+   "rd": "",
+   "ko": "아니. 쿠바오에서부터 뛰어온 사람 같아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

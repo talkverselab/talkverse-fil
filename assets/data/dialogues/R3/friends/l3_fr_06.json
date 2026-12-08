@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_06",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "농구 보러 갈래",
+ "emoji": "🍻",
+ "scene": "메신저 통화. 친구 키코가 {name}에게 프로 농구 경기를 보러 가자고 한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kiko"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sama ka?",
+  "Gusto ko sana, pero …",
+  "Ikaw na lang sa pagkain."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hello, Kiko? Bakit ka napatawag?",
+   "rd": "",
+   "ko": "여보세요, 키코? 무슨 일로 전화했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "May dalawa akong ticket sa laro ng Ginebra sa Linggo. Sama ka?",
+   "rd": "",
+   "ko": "일요일 히네브라 경기 표가 두 장 있어. 같이 갈래?",
+   "note": "Sama ka? = 같이 갈래? · 함께 가자고 가볍게 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ginebra? ’Yun ba ’yung team na laging isinisigaw ng mga tao?",
+   "rd": "",
+   "ko": "히네브라? 사람들이 맨날 외치는 그 팀이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Oo! Pinakasikat na team dito. Kapag nanalo sila, masaya ang buong bansa.",
+   "rd": "",
+   "ko": "응! 여기서 제일 인기 있는 팀이야. 그 팀이 이기면 온 나라가 즐거워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Gusto ko sana, pero hindi ko alam ang mga pangalan ng player.",
+   "rd": "",
+   "ko": "가고는 싶은데, 선수 이름을 하나도 몰라.",
+   "note": "Gusto ko sana, pero … = 그러고는 싶은데 … · 하고 싶지만 걸리는 게 있을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Hindi mo kailangang malaman. Sumigaw ka lang kapag sumisigaw ang lahat.",
+   "rd": "",
+   "ko": "알 필요 없어. 다들 소리 지를 때 같이 지르기만 하면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Saan ba ang laro? Malayo ba sa atin?",
+   "rd": "",
+   "ko": "경기는 어디서 해? 우리 동네에서 멀어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sa Araneta, sa Cubao. Mag-MRT na lang tayo para iwas-traffic.",
+   "rd": "",
+   "ko": "쿠바오에 있는 아라네타에서. 차 막히는 거 피하게 MRT 타고 가자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige. Magkano ba ang utang ko sa ’yo para sa ticket?",
+   "rd": "",
+   "ko": "좋아. 표 값으로 내가 너한테 얼마 주면 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Libre na ’yan, bigay lang ng boss ko. Ikaw na lang sa pagkain.",
+   "rd": "",
+   "ko": "그건 공짜야, 우리 사장님이 준 거라서. 넌 먹을 거나 사.",
+   "note": "Ikaw na lang sa pagkain. = 넌 먹을 거나 사. · 비용을 나눠 맡을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Deal! Anong oras tayo magkikita?",
+   "rd": "",
+   "ko": "좋아! 몇 시에 만날까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Three sa istasyon. At magsuot ka ng pula, kulay ’yon ng Ginebra.",
+   "rd": "",
+   "ko": "3시에 역에서. 그리고 빨간색 입고 와, 히네브라 색이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Wala akong pulang damit. Okay lang ba kung asul?",
+   "rd": "",
+   "ko": "빨간 옷이 없는데. 파란색도 괜찮아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Huwag asul! Kulay ’yon ng kalaban. Baka hindi ka makalabas nang buhay sa Araneta!",
+   "rd": "",
+   "ko": "파란색은 안 돼! 그건 상대 팀 색이야. 아라네타에서 살아서 못 나올지도 몰라!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

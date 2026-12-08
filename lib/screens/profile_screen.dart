@@ -1,3 +1,4 @@
+import '../core/fil_ready.dart';
 import 'ui_lang_select_screen.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
@@ -147,6 +148,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   await openPane(context, (_) => const CourseDomainScreen());
                   if (mounted) setState(() {});
                 }),
+            if (isFilReady('reading')) // 한글 독음이 아직 없다
             _SettingItem(
                 icon: Icons.translate,
                 title: tr('독음 표시'),
@@ -155,6 +157,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   await KoReadingPrefs.switchShown(context);
                   if (mounted) setState(() {});
                 }),
+            if (isFilReady('thaifont')) // 태국 글자 글꼴 — 필리핀어는 로마자라 쓰지 않는다
             _SettingItem(
                 icon: Icons.font_download_outlined,
                 title: tr('태국어 글꼴'),
@@ -179,6 +182,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               )),
           const SizedBox(height: 8),
           _SettingsGroup(items: [
+            if (isFilReady('about')) // 절벽구간 설명이 태국어 말뭉치 기준이다
             _SettingItem(
                 icon: Icons.landscape_outlined,
                 title: tr('앱 소개'),
@@ -211,7 +215,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             _SettingItem(
                 icon: Icons.copyright,
                 title: tr('저작권'),
-                subtitle: tr('태국어유니버스 · 2026')),
+                subtitle: tr('필리핀어유니버스 · 2026')),
           ]),
           const SizedBox(height: 20),
           const SilkDivider(),
@@ -320,9 +324,6 @@ Future<void> _editLearner(BuildContext context) async {
             selected: {female},
             onSelectionChanged: (s) => set(() => female = s.first),
           ),
-          const SizedBox(height: 8),
-          Text(tr('성별에 따라 태국어 1인칭·어미(ผม/ฉัน · ครับ/ค่ะ)가 달라져요'),
-              style: const TextStyle(fontSize: 12, color: AppColors.khramLight)),
         ]),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('취소'))),

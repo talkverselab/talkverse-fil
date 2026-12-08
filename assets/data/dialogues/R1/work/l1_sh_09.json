@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_09",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "주말에 뭐 해?",
+ "emoji": "💼",
+ "scene": "학교 복도. 친구 카를로가 {name}에게 주말 계획을 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carlo"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May plano ka ba?",
+  "Sasama ako!",
+  "Anong oras?"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Carlo, may plano ka ba sa Sabado?",
+   "rd": "",
+   "ko": "카를로, 토요일에 계획 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Wala pa. Bakit?",
+   "rd": "",
+   "ko": "아직 없어. 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Gusto ko sanang pumunta ng Intramuros.",
+   "rd": "",
+   "ko": "인트라무로스에 가 보고 싶어서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ay, ang ganda doon! Sasama ako.",
+   "rd": "",
+   "ko": "오, 거기 예뻐! 나도 갈래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Talaga? Anong oras tayo magkikita?",
+   "rd": "",
+   "ko": "진짜? 몇 시에 만날까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Alas-diyes? Para hindi pa masyadong mainit.",
+   "rd": "",
+   "ko": "열 시? 아직 너무 덥지 않을 때.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige. Huwag kang male-late, ha!",
+   "rd": "",
+   "ko": "좋아. 늦지 마!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ako? Hindi ako si Gab!",
+   "rd": "",
+   "ko": "나? 난 갑이 아니야!",
+   "note": "May plano ka ba? = 계획 있어? · 약속을 잡기 전에 물을 때\nSasama ako! = 나도 갈래! · 같이 가겠다고 할 때\nAnong oras? = 몇 시? · 시간을 정할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

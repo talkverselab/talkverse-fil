@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_01",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "주말에 따가이따이 갈까",
+ "emoji": "💼",
+ "scene": "전화. {name}이 친구 트리시에게 일요일 나들이를 제안한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Trish"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Anong meron?",
+  "Game ako!",
+  "Sino pang kasama?"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hello, Trish? Busy ka ba ngayon?",
+   "rd": "",
+   "ko": "여보세요, 트리시? 지금 바빠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hindi naman. Bakit, anong meron?",
+   "rd": "",
+   "ko": "아니, 별로. 왜, 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "May gagawin ka ba sa Linggo?",
+   "rd": "",
+   "ko": "일요일에 할 일 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Wala pa naman. May naisip ka?",
+   "rd": "",
+   "ko": "아직 없어. 뭐 생각한 거 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Tara, Tagaytay tayo! Gusto kong makita ’yung Taal.",
+   "rd": "",
+   "ko": "따가이따이 가자! 따알 화산 보고 싶어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Uy, game ako diyan! Sino pang kasama?",
+   "rd": "",
+   "ko": "오, 나 콜! 또 누구 가?",
+   "note": "Sino pang kasama? = 또 누구 가? · 함께 가는 사람을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Tayong dalawa lang muna. May kotse ka, ’di ba?",
+   "rd": "",
+   "ko": "일단 우리 둘만. 너 차 있잖아, 그치?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ah, kaya pala ako ang tinawagan mo!",
+   "rd": "",
+   "ko": "아, 그래서 나한테 전화한 거구나!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hindi naman! Pero… ako na ang bahala sa gas.",
+   "rd": "",
+   "ko": "아니야! 근데… 기름값은 내가 낼게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sige, deal. Alis tayo nang maaga para walang traffic.",
+   "rd": "",
+   "ko": "좋아, 딜. 차 안 막히게 일찍 출발하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Anong oras? Mga six?",
+   "rd": "",
+   "ko": "몇 시? 여섯 시쯤?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Six?! Akala ko ba bakasyon ’to!",
+   "rd": "",
+   "ko": "여섯 시?! 이거 휴가 아니었어?",
+   "note": "Anong meron? = 무슨 일이야? · 왜 그러는지, 무슨 일이 있는지 물을 때\nGame ako! = 나 콜! · 제안에 기꺼이 하겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

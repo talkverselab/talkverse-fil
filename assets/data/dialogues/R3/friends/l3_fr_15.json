@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_15",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "장례 예절",
+ "emoji": "🍻",
+ "scene": "회사 동료의 아버지가 돌아가신 날 저녁. {name}이 선배 베르트에게 밤샘 조문에 가는 법을 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Bert"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Nakikiramay ako.",
+  "Ayokong magkamali.",
+  "May kailangan ba akong dalhin?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya Bert, pupunta ka ba sa lamay ng tatay ni Dina mamaya?",
+   "rd": "",
+   "ko": "베르트 형, 이따 디나 아버님 빈소에 갈 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, pagkatapos ng trabaho. Sasama ka ba?",
+   "rd": "",
+   "ko": "응, 일 끝나고. 같이 갈래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Gusto ko sana, pero hindi ko alam ang dapat gawin. Ayokong magkamali.",
+   "rd": "",
+   "ko": "가고는 싶은데, 뭘 해야 하는지 몰라서요. 실수하고 싶지 않아요.",
+   "note": "Ayokong magkamali. = 실수하고 싶지 않아요. · 조심하고 싶을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hindi naman mahirap. Lalapit ka lang kay Dina at sasabihin mong “Nakikiramay ako.”",
+   "rd": "",
+   "ko": "어렵지 않아. 디나한테 다가가서 “삼가 조의를 표해요”라고 하면 돼.",
+   "note": "Nakikiramay ako. = 삼가 조의를 표합니다. · 상을 당한 사람에게",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "“Nakikiramay ako.” May kailangan ba akong dalhin?",
+   "rd": "",
+   "ko": "“나키키라마이 아코.” 가져가야 할 게 있어요?",
+   "note": "May kailangan ba akong dalhin? = 가져가야 할 게 있어요? · 준비물을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Abuloy. Ilagay mo sa sobre kahit magkano, tulong ’yon sa pamilya.",
+   "rd": "",
+   "ko": "부조금. 얼마든 봉투에 넣어, 가족에게 도움이 되는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Anong kulay ng damit ang dapat kong isuot? Itim ba?",
+   "rd": "",
+   "ko": "무슨 색 옷을 입어야 해요? 검은색이요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Itim o puti, basta huwag pula. Simple lang ang isuot mo.",
+   "rd": "",
+   "ko": "검은색이나 흰색, 빨간색만 아니면 돼. 수수하게 입어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Bakit daw may naglalaro ng baraha at nagkukuwentuhan sa lamay?",
+   "rd": "",
+   "ko": "그런데 빈소에서 왜 카드놀이를 하고 수다를 떤다는 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Para hindi antukin ang nagbabantay. Ilang gabi kasing binabantayan ang patay.",
+   "rd": "",
+   "ko": "지키는 사람이 졸지 않게 하려고. 고인 곁을 며칠 밤이나 지키거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ah, kaya pala maingay. Akala ko dapat tahimik lang ang lahat.",
+   "rd": "",
+   "ko": "아, 그래서 시끌벅적하군요. 다들 조용히 있어야 하는 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Mas gusto ng pamilya na maraming tao. Hindi sila nag-iisa sa lungkot nila.",
+   "rd": "",
+   "ko": "가족은 사람이 많은 걸 더 좋아해. 슬픔 속에 혼자가 아니니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ang ganda naman ng kaugaliang ’yon. May iba pa ba akong dapat tandaan?",
+   "rd": "",
+   "ko": "참 좋은 풍습이네요. 또 기억해야 할 게 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Isa pa: pag-uwi mo, huwag kang didiretso sa bahay. Magkape muna tayo sa labas, “pagpag” ang tawag d’on.",
+   "rd": "",
+   "ko": "하나 더, 돌아갈 때 집으로 곧장 가면 안 돼. 밖에서 커피부터 마시자, 그걸 “팍팍”이라고 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

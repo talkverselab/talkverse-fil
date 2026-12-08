@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_12",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "동네 피에스타",
+ "emoji": "🍻",
+ "scene": "친구 동네 골목. 축제 날, {name}이 친구 동을 따라 구경한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dong"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede ba akong sumama?",
+  "Oo naman!",
+  "Kahit sino"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Dong, bakit ang daming tao sa kalye n’yo?",
+   "rd": "",
+   "ko": "동, 너희 동네 길에 왜 이렇게 사람이 많아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Fiesta kasi ngayon dito sa barangay namin!",
+   "rd": "",
+   "ko": "오늘 우리 바랑가이 축제거든!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kaya pala may banderitas. Ano bang ginagawa ’pag fiesta?",
+   "rd": "",
+   "ko": "그래서 깃발 장식이 있구나. 축제 땐 뭐 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Kainan, sayawan, tapos may prusisyon mamayang gabi.",
+   "rd": "",
+   "ko": "잔치 음식 먹고, 춤추고, 이따 밤엔 행렬도 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Puwede ba akong sumama?",
+   "rd": "",
+   "ko": "나도 같이 가도 돼?",
+   "note": "Puwede ba akong sumama? = 나도 같이 가도 돼? · 함께 가도 되는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Oo naman! Lahat welcome. Tara, kain muna tayo sa bahay.",
+   "rd": "",
+   "ko": "당연하지! 누구나 환영이야. 가자, 우리 집에서 밥부터 먹자.",
+   "note": "Oo naman! = 당연하지! · 흔쾌히 그렇다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Nakakahiya, hindi naman ako imbitado.",
+   "rd": "",
+   "ko": "민망한데, 초대받은 것도 아니고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Walang ganyan ’pag fiesta. Kahit sino, puwedeng kumain.",
+   "rd": "",
+   "ko": "축제 땐 그런 거 없어. 누구든 먹어도 돼.",
+   "note": "Kahit sino = 누구든 · 가리지 않는다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Talaga? Kahit hindi kakilala?",
+   "rd": "",
+   "ko": "진짜? 모르는 사람도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo! Kaya nga ang daming tao sa bahay namin ngayon.",
+   "rd": "",
+   "ko": "응! 그래서 지금 우리 집에 사람이 그렇게 많은 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Kilala mo ba silang lahat?",
+   "rd": "",
+   "ko": "다 아는 사람들이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi! Pero mukhang masaya naman sila.",
+   "rd": "",
+   "ko": "아니! 근데 다들 즐거워 보여.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

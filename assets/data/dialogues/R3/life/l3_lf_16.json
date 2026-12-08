@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_16",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "한국 음식 대접하기",
+ "emoji": "🏠",
+ "scene": "{name}의 집 문 앞. {name}이 한국 음식을 만들어 옆집 마리테스 아주머니에게 가져간다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tita Marites"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tikman n’yo po ito.",
+  "Ako po mismo ang gumawa.",
+  "Ituro mo sa akin."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Tita Marites, tikman n’yo po ito. Nagluto po ako ng Korean food.",
+   "rd": "",
+   "ko": "마리테스 아주머니, 이거 맛 좀 보세요. 제가 한국 음식을 만들었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Wow, ano ’to? Ang pula! Maanghang ba?",
+   "rd": "",
+   "ko": "와, 이게 뭐야? 빨갛네! 매워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Tteokbokki po ang tawag diyan. Medyo maanghang po, pero binawasan ko na ang sili.",
+   "rd": "",
+   "ko": "떡볶이라고 해요. 조금 매운데, 고추는 줄였어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hmm! Makunat pero masarap. Gawa saan ’tong puti?",
+   "rd": "",
+   "ko": "음! 쫄깃한데 맛있네. 이 하얀 건 뭐로 만든 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sa bigas po. Parang kakanin, pero hindi matamis.",
+   "rd": "",
+   "ko": "쌀로요. 필리핀 떡 같은 건데 달지는 않아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "E ito, kimchi ’to, ’di ba? Nakikita ko ’to sa K-drama.",
+   "rd": "",
+   "ko": "그럼 이건, 김치지? 한국 드라마에서 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Opo. Ako po mismo ang gumawa, kaya baka iba ang lasa sa nabibili.",
+   "rd": "",
+   "ko": "네. 제가 직접 담근 거라 파는 것과는 맛이 다를 수도 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Maasim-asim, parang atsara. Bagay ’to sa pritong isda!",
+   "rd": "",
+   "ko": "새콤한 게 아차라 같네. 이거 생선튀김이랑 잘 어울리겠다!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Subukan n’yo rin po itong japchae. Parang pancit po, pero matamis nang kaunti.",
+   "rd": "",
+   "ko": "이 잡채도 드셔 보세요. 판싯 같은데 조금 달아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ay, ito ang gusto ko! Paano mo ’to niluto? Ituro mo sa akin.",
+   "rd": "",
+   "ko": "어머, 난 이게 좋다! 이거 어떻게 만들었어? 나 좀 가르쳐 줘.",
+   "note": "Ituro mo sa akin. = 나 좀 가르쳐 줘. · 방법을 알려 달라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po, isusulat ko ang recipe. Madali lang po, basta may sesame oil.",
+   "rd": "",
+   "ko": "네, 레시피 적어 드릴게요. 참기름만 있으면 쉬워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Salamat, ha. Dahil diyan, dadalhan kita ng kare-kare bukas.",
+   "rd": "",
+   "ko": "고마워. 그 답례로 내일 카레카레 갖다줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Naku, salamat po! Paborito ko po ’yon.",
+   "rd": "",
+   "ko": "어머, 고맙습니다! 저 그거 제일 좋아해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Pero teka — may kanin ka ba? Paano natin kakainin ’to nang walang kanin?",
+   "rd": "",
+   "ko": "근데 잠깐 — 밥은 있어? 밥도 없이 이걸 어떻게 먹어?",
+   "note": "Tikman n’yo po ito. = 이거 맛 좀 보세요. · 음식을 권할 때\nAko po mismo ang gumawa. = 제가 직접 만들었어요. · 손수 만들었다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

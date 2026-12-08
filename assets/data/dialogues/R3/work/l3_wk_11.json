@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_11",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "필리핀어 책을 처음 다 읽었어요",
+ "emoji": "💼",
+ "scene": "어학원 교무실. {name}이 필리핀어로 된 책 한 권을 처음으로 끝까지 읽고 선생님을 찾아간다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ginoong Santos"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May ibabalita po ako.",
+  "Normal lang ’yon.",
+  "Akala ko po ako lang."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Sir, may ibabalita po ako. Natapos ko na po ’yung librong ipinahiram n’yo!",
+   "rd": "",
+   "ko": "선생님, 소식이 있어요. 빌려주신 책을 다 읽었어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Talaga? Buong libro? Ang galing! Gaano katagal mo binasa?",
+   "rd": "",
+   "ko": "정말요? 한 권 다? 대단해요! 읽는 데 얼마나 걸렸어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Halos dalawang buwan po. Mabagal po ako kasi lagi akong tumitingin sa diksiyonaryo.",
+   "rd": "",
+   "ko": "거의 두 달이요. 계속 사전을 찾아보느라 느렸어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Normal lang ’yon sa unang libro. Naintindihan mo ba ang kuwento?",
+   "rd": "",
+   "ko": "첫 책은 원래 그래요. 이야기는 이해했어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Opo, karamihan. Pero may mga bahagi po na kailangan kong basahin nang tatlong beses.",
+   "rd": "",
+   "ko": "네, 대부분은요. 근데 세 번씩 읽어야 하는 부분도 있었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Aling bahagi ang pinakamahirap para sa ’yo?",
+   "rd": "",
+   "ko": "어디가 제일 어려웠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "’Yung mga usapan po ng lola. Ang lalalim ng mga salita niya.",
+   "rd": "",
+   "ko": "할머니가 하는 말들이요. 낱말이 다 너무 어려워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Oo, lumang Tagalog kasi ang gamit niya. Kahit mga kabataang Pilipino, nahihirapan diyan.",
+   "rd": "",
+   "ko": "맞아요, 옛 타갈로그어를 쓰니까요. 필리핀 젊은이들도 그건 어려워해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ganoon po ba? Akala ko po ako lang ang hindi nakakaintindi.",
+   "rd": "",
+   "ko": "그래요? 저만 못 알아듣는 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi, a. Ano namang nagustuhan mo sa libro?",
+   "rd": "",
+   "ko": "아니에요. 그럼 책에서 뭐가 좋았어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "’Yung dulo po. Umiyak po ako sa jeep habang nagbabasa, tiningnan ako ng lahat.",
+   "rd": "",
+   "ko": "결말이요. 지프니에서 읽다가 울었는데, 다들 저를 쳐다봤어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ha ha! Ibig sabihin, naramdaman mo talaga ang kuwento. Handa ka na sa susunod na libro?",
+   "rd": "",
+   "ko": "하하! 이야기를 진짜로 느꼈다는 뜻이네요. 다음 책 읽을 준비 됐어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Opo! Basta po mas manipis nang kaunti.",
+   "rd": "",
+   "ko": "네! 조금만 더 얇은 걸로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Pasensiya na, ito ang susunod. Five hundred pages lang naman!",
+   "rd": "",
+   "ko": "미안하지만 다음은 이거예요. 500쪽밖에 안 돼요!",
+   "note": "May ibabalita po ako. = 소식이 있어요. · 알릴 일이 있을 때\nNormal lang ’yon. = 그건 당연한 거야. · 걱정할 일이 아니라고 달랠 때\nAkala ko po ako lang. = 저만 그런 줄 알았어요. · 남들도 같다는 걸 알고 안심할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

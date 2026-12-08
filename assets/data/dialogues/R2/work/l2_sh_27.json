@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_27",
+ "region": "R2",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "새벽 미사 심방 가비",
+ "emoji": "💼",
+ "scene": "12월 새벽, 셰어하우스. 일찍 일어난 룸메이트 조이를 {name}이 마주친다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Joy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sama ka?",
+  "Ano ’yung …?",
+  "Tara na!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Joy, bakit ang aga mong gising? Alas-kuwatro pa lang!",
+   "rd": "",
+   "ko": "조이, 왜 이렇게 일찍 일어났어? 아직 4시야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Magsisimbang-gabi ako. Sama ka?",
+   "rd": "",
+   "ko": "심방 가비 가려고. 같이 갈래?",
+   "note": "Sama ka? = 같이 갈래? · 같이 가자고 가볍게 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ano ’yung Simbang Gabi?",
+   "rd": "",
+   "ko": "심방 가비가 뭐야?",
+   "note": "Ano ’yung …? = …이 뭐야? · 모르는 것을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Misa tuwing madaling-araw, siyam na araw bago mag-Pasko.",
+   "rd": "",
+   "ko": "새벽마다 드리는 미사야, 크리스마스 전 아흐레 동안.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Siyam na araw? Araw-araw kang gigising nang ganito kaaga?",
+   "rd": "",
+   "ko": "아흐레? 매일 이렇게 일찍 일어난다고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Oo. ’Pag nakumpleto mo raw, matutupad ang wish mo.",
+   "rd": "",
+   "ko": "응. 다 채우면 소원이 이루어진대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Talaga? Anong wish mo?",
+   "rd": "",
+   "ko": "진짜? 네 소원은 뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sikreto! Tara na, may puto bumbong pa pagkatapos.",
+   "rd": "",
+   "ko": "비밀! 가자, 끝나면 뿌또 붐봉도 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ano naman ’yung puto bumbong?",
+   "rd": "",
+   "ko": "뿌또 붐봉은 또 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Kakanin na kulay ube. Masarap ’pag mainit.",
+   "rd": "",
+   "ko": "보라색 떡이야. 뜨거울 때 맛있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige, sasama na ako.",
+   "rd": "",
+   "ko": "좋아, 나도 갈게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Para sa misa o para sa puto bumbong?",
+   "rd": "",
+   "ko": "미사 때문이야, 뿌또 붐봉 때문이야?",
+   "note": "Tara na! = 가자! · 이제 출발하자고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

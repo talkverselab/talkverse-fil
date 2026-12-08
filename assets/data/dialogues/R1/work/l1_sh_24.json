@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_24",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "출근 첫날",
+ "emoji": "💼",
+ "scene": "사무실. {name}의 첫 출근 날, 옆자리 동료가 맞아 준다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Liza"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Saan po ako uupo?",
+  "Kinakabahan ako.",
+  "Okay lang ’yan."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Good morning po. Ako po si {name}, bagong empleyado.",
+   "rd": "",
+   "ko": "안녕하세요. 저는 {name}이고, 신입입니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ay, ikaw pala ’yon! Ako si Liza. Welcome!",
+   "rd": "",
+   "ko": "아, 그게 너구나! 난 리사야. 환영해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Salamat po. Saan po ako uupo?",
+   "rd": "",
+   "ko": "감사합니다. 저는 어디 앉아요?",
+   "note": "Saan po ako uupo? = 저는 어디 앉아요? · 자리를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Dito, sa tabi ko. Huwag ka nang mag-po, magkaedad lang tayo.",
+   "rd": "",
+   "ko": "여기, 내 옆. 존댓말 안 해도 돼, 우리 또래잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige. Medyo kinakabahan ako.",
+   "rd": "",
+   "ko": "알았어. 나 좀 긴장돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Okay lang ’yan. Mababait ang mga tao rito.",
+   "rd": "",
+   "ko": "괜찮아. 여기 사람들 다 착해.",
+   "note": "Okay lang ’yan. = 괜찮아. · 달래 줄 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Buti naman. Anong oras ang lunch?",
+   "rd": "",
+   "ko": "다행이다. 점심은 몇 시야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Twelve. First day mo pa lang, lunch na agad ang iniisip mo!",
+   "rd": "",
+   "ko": "12시. 첫날인데 벌써 점심 생각이야!",
+   "note": "Kinakabahan ako. = 긴장돼. · 떨릴 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

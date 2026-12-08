@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_11",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "바기오행 버스",
+ "emoji": "🛺",
+ "scene": "쿠바오 버스 터미널. {name}이 바기오 가는 버스를 찾다가 차장에게 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Rey"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ano po ang pagkakaiba?",
+  "Puwede po bang sa tabi ng bintana?",
+  "Totoo po ba?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, ito po ba ang bus papuntang Baguio?",
+   "rd": "",
+   "ko": "저기요, 이게 바기오 가는 버스예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, pero ordinary ’to. ’Yung aircon, sa kabilang lane.",
+   "rd": "",
+   "ko": "응, 근데 이건 일반 버스야. 에어컨 버스는 옆줄이고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ano po ang pagkakaiba, bukod sa aircon?",
+   "rd": "",
+   "ko": "에어컨 말고 뭐가 달라요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Mas mura ’to nang two hundred, pero mas maraming hinto.",
+   "rd": "",
+   "ko": "이게 200페소 싼데, 서는 데가 더 많아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Mga ilang oras po ang biyahe?",
+   "rd": "",
+   "ko": "몇 시간쯤 걸려요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Six to seven hours, depende sa traffic sa NLEX.",
+   "rd": "",
+   "ko": "여섯 시간에서 일곱 시간, NLEX 고속도로 막히는 거 봐서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ang tagal po pala. May hinto po ba para makapag-CR at makakain?",
+   "rd": "",
+   "ko": "꽤 오래 걸리네요. 화장실 가고 밥 먹게 서는 데 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Dalawa, sa Tarlac at sa may Sison. Tig-fifteen minutes.",
+   "rd": "",
+   "ko": "두 번, 타를락이랑 시손 근처에서. 15분씩.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige po, dito na lang ako. Puwede po bang sa tabi ng bintana?",
+   "rd": "",
+   "ko": "네, 그냥 이거 탈게요. 창가 자리에 앉아도 돼요?",
+   "note": "Puwede po bang sa tabi ng bintana? = 창가 자리로 해도 돼요? · 자리를 고를 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Puwede, marami pang bakante. Ilagay mo na lang sa taas ang bag mo.",
+   "rd": "",
+   "ko": "돼, 빈자리 아직 많아. 가방은 위에 올려 둬.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Malamig daw po sa Baguio ngayon. Totoo po ba?",
+   "rd": "",
+   "ko": "요즘 바기오 춥다던데, 진짜예요?",
+   "note": "Totoo po ba? = 진짜예요? · 들은 말을 확인할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Totoo. May dala ka bang jacket? Sa gabi, parang ref doon.",
+   "rd": "",
+   "ko": "진짜야. 겉옷 가져왔어? 밤엔 거기 냉장고 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Wala po, e. Akala ko po mainit sa buong Pilipinas.",
+   "rd": "",
+   "ko": "없어요. 필리핀은 어디나 더운 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ayos lang ’yan. Maraming ukay-ukay doon — fifty pesos, may jacket ka na!",
+   "rd": "",
+   "ko": "괜찮아. 거기 헌 옷 가게 많아 — 50페소면 겉옷 하나 생겨!",
+   "note": "Ano po ang pagkakaiba? = 뭐가 달라요? · 두 가지의 차이를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

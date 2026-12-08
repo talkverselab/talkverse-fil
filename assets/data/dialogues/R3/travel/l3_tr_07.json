@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_07",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "방카 배 타기",
+ "emoji": "🛺",
+ "scene": "작은 섬으로 건너가는 방카(날개 달린 나무배) 선착장. 파도가 조금 높다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mang Tonyo"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ligtas po bang …?",
+  "Ganyan talaga.",
+  "Suwerte ka."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Mang Tonyo, ligtas po bang tumawid ngayon? Parang malakas ang alon.",
+   "rd": "",
+   "ko": "토뇨 아저씨, 지금 건너가도 안전해요? 파도가 센 것 같은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Kaya pa ’yan. Sanay na ang bangka ko sa ganyang alon.",
+   "rd": "",
+   "ko": "그 정도는 괜찮아. 내 배는 그런 파도에 익숙해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Gaano po katagal bago tayo makarating sa isla?",
+   "rd": "",
+   "ko": "섬까지 얼마나 걸려요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Mga forty minutes, kung hindi tayo sasalubungin ng hangin.",
+   "rd": "",
+   "ko": "40분쯤, 맞바람만 안 불면.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Saan po ako dapat umupo para hindi ako mabasa?",
+   "rd": "",
+   "ko": "안 젖으려면 어디 앉아야 해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sa gitna ka. Pero mababasa ka pa rin nang kaunti, ganyan talaga.",
+   "rd": "",
+   "ko": "가운데 앉아. 그래도 조금은 젖어, 원래 그래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Okay lang po. Ito pong bag ko, saan ko ilalagay? May laptop po kasi sa loob.",
+   "rd": "",
+   "ko": "괜찮아요. 이 가방은 어디 둘까요? 안에 노트북이 있어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Akin na, ilalagay ko sa plastik sa ilalim ng upuan.",
+   "rd": "",
+   "ko": "이리 줘, 비닐에 싸서 자리 밑에 둘게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Salamat po. Medyo nahihilo po ako sa bangka, e.",
+   "rd": "",
+   "ko": "고맙습니다. 제가 배를 타면 멀미를 좀 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Tumingin ka lang sa malayo, huwag sa cellphone.",
+   "rd": "",
+   "ko": "먼 데를 봐, 휴대폰 보지 말고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po. Uy, tingnan n’yo po, may tumatalon! Dolphin po ba ’yon?",
+   "rd": "",
+   "ko": "네. 어, 저기 보세요, 뭐가 뛰어요! 저거 돌고래예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Oo, suwerte ka. Hindi ’yan nagpapakita araw-araw.",
+   "rd": "",
+   "ko": "응, 운 좋네. 쟤들 날마다 나오는 게 아니야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ang ganda! Nawala po bigla ang hilo ko.",
+   "rd": "",
+   "ko": "예쁘다! 멀미가 갑자기 싹 사라졌어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Kita mo na? Mas mabisa ang dolphin kaysa sa gamot!",
+   "rd": "",
+   "ko": "거봐. 약보다 돌고래가 더 잘 듣는다니까!",
+   "note": "Ligtas po bang …? = …해도 안전해요? · 안전한지 물을 때\nGanyan talaga. = 원래 그래. · 어쩔 수 없는 일이라고 할 때\nSuwerte ka. = 운 좋네. · 좋은 일이 생긴 사람에게",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

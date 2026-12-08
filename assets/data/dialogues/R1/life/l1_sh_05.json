@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "이거 얼마예요",
+ "emoji": "🏠",
+ "scene": "사리사리 가게(동네 구멍가게). {name}이 물과 과자를 산다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Joy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Pabili po ng …",
+  "Magkano lahat?",
+  "Wala po akong barya."
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, pabili po ng tubig.",
+   "rd": "",
+   "ko": "언니, 물 하나 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Malamig o hindi?",
+   "rd": "",
+   "ko": "찬 거, 아니면 그냥?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "’Yung malamig po. Tsaka isang chichirya.",
+   "rd": "",
+   "ko": "찬 걸로요. 그리고 과자 하나요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Alin dito? Marami kaming klase.",
+   "rd": "",
+   "ko": "여기 중에 어떤 거? 종류 많아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ito po. Magkano lahat?",
+   "rd": "",
+   "ko": "이거요. 다 해서 얼마예요?",
+   "note": "Magkano lahat? = 다 해서 얼마예요? · 계산할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Forty-five.",
+   "rd": "",
+   "ko": "45페소.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Wala po akong barya. Okay lang ba ang one hundred?",
+   "rd": "",
+   "ko": "잔돈이 없어요. 100페소 괜찮아요?",
+   "note": "Wala po akong barya. = 잔돈이 없어요. · 큰돈을 낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sige, may panukli ako. Balik ka ulit, ha!",
+   "rd": "",
+   "ko": "그래, 거스름돈 있어. 또 와!",
+   "note": "Pabili po ng … = …주세요 · 가게에서 물건을 달라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

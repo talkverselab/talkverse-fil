@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_06",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "지갑을 소매치기당했어요",
+ "emoji": "🛺",
+ "scene": "마닐라의 경찰서. {name}이 시장에서 지갑을 도둑맞고 신고하러 왔다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sir Ramos"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Magre-report po sana ako.",
+  "Sa tingin n’yo po, …?",
+  "Buti na lang, …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Sir, magre-report po sana ako. Nadukutan po ako ng wallet.",
+   "rd": "",
+   "ko": "저기요, 신고 좀 하려고요. 지갑을 소매치기당했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Saan po nangyari at mga anong oras?",
+   "rd": "",
+   "ko": "어디서, 몇 시쯤 그러셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sa Divisoria po, mga eleven kaninang umaga. Siksikan po kasi.",
+   "rd": "",
+   "ko": "디비소리아에서요, 오늘 오전 열한 시쯤이요. 사람이 너무 붐벼서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Nakita n’yo po ba kung sino ang kumuha?",
+   "rd": "",
+   "ko": "누가 가져갔는지 보셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi po. Napansin ko na lang na bukas na ang bag ko.",
+   "rd": "",
+   "ko": "아니요. 정신 차려 보니 가방이 열려 있었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ano-ano po ang laman ng wallet?",
+   "rd": "",
+   "ko": "지갑에 뭐가 들어 있었어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Mga two thousand pesos po, ATM card, at ’yung ID ko.",
+   "rd": "",
+   "ko": "2,000페소쯤이랑 현금 카드, 그리고 신분증이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Tawagan n’yo po agad ang bangko para ma-block ang card.",
+   "rd": "",
+   "ko": "바로 은행에 전화해서 카드를 정지시키세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Nagawa ko na po kanina. Kailangan ko po ng police report para sa embassy.",
+   "rd": "",
+   "ko": "아까 했어요. 대사관에 낼 경찰 확인서가 필요해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sige po, gagawan ko kayo. Pakisulat dito ang pangalan at address n’yo.",
+   "rd": "",
+   "ko": "네, 만들어 드릴게요. 여기에 이름이랑 주소 적어 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sa tingin n’yo po, may pag-asa pa bang maibalik?",
+   "rd": "",
+   "ko": "보시기에 되찾을 가망이 있을까요?",
+   "note": "Sa tingin n’yo po, …? = 보시기에 …? · 상대의 생각을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sa totoo lang po, mahirap. Pero minsan, ibinabalik ang mga ID.",
+   "rd": "",
+   "ko": "솔직히 어려워요. 그래도 신분증은 가끔 돌아와요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Buti na lang po, nasa hotel ang passport ko.",
+   "rd": "",
+   "ko": "다행히 여권은 호텔에 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Tama po ’yan. Sa susunod, sa harap n’yo ilagay ang bag — para kayong buntis, pero ligtas!",
+   "rd": "",
+   "ko": "잘하셨어요. 다음엔 가방을 앞으로 메세요 — 임신한 것 같아 보여도 안전해요!",
+   "note": "Magre-report po sana ako. = 신고 좀 하려고요. · 경찰서·창구에서 신고할 때\nButi na lang, … = 다행히 … · 나쁜 일 가운데 다행인 점을 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

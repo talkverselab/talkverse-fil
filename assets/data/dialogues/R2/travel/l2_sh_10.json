@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_10",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "트라이시클 흥정",
+ "emoji": "🛺",
+ "scene": "동네 트라이시클 정류장. 비 오는 날 {name}이 요금을 흥정한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Manong Boy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Magkano po hanggang sa …?",
+  "Dahan-dahan lang po.",
+  "Bago lang po kayo rito?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Manong, magkano po hanggang sa Mabini Street?",
+   "rd": "",
+   "ko": "아저씨, 마비니 거리까지 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Fifty po, special.",
+   "rd": "",
+   "ko": "50페소요, 혼자 타시면.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Fifty? Ang lapit lang po, e. Thirty na lang po.",
+   "rd": "",
+   "ko": "50이요? 가까운데요. 30페소에 해 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sige na, forty. Umuulan pa naman.",
+   "rd": "",
+   "ko": "그럼 40. 비도 오잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige po. Dahan-dahan lang po, ha. Madulas.",
+   "rd": "",
+   "ko": "네. 천천히 가 주세요. 미끄러워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Opo. Bago lang po kayo rito?",
+   "rd": "",
+   "ko": "네. 이 동네 온 지 얼마 안 됐어요?",
+   "note": "Bago lang po kayo rito? = 여기 온 지 얼마 안 됐어요? · 처음 보는 사람에게 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Opo, dalawang linggo pa lang.",
+   "rd": "",
+   "ko": "네, 이제 2주 됐어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kaya pala hindi ko pa kayo nakikita. Saan po kayo nagtatrabaho?",
+   "rd": "",
+   "ko": "그래서 못 뵀구나. 어디서 일하세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sa BGC po. Araw-araw po akong sumasakay dito papuntang MRT.",
+   "rd": "",
+   "ko": "BGC에서요. 매일 여기서 타고 MRT 가요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ah, e ’di ako na lang ang suki n’yo araw-araw!",
+   "rd": "",
+   "ko": "아, 그럼 매일 제가 단골 기사 하면 되겠네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po! Pero thirty na lang po, ha?",
+   "rd": "",
+   "ko": "좋아요! 대신 30페소로 해 주시는 거죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Naku, marunong na po talaga kayong tumawad!",
+   "rd": "",
+   "ko": "아이고, 이제 흥정도 진짜 잘하시네요!",
+   "note": "Magkano po hanggang sa …? = …까지 얼마예요? · 타기 전에 요금을 물을 때\nDahan-dahan lang po. = 천천히 가 주세요. · 조심히 몰아 달라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

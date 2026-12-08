@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_04",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "옆집 노래방과 수탉",
+ "emoji": "🏠",
+ "scene": "밤 열한 시, 옆집 대문 앞. {name}이 시끄러워서 잠을 못 자고 루디 아저씨를 찾아간다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mang Rudy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede po ba kayong makausap sandali?",
+  "Pasensiya na po sa abala.",
+  "Hindi po ako makatulog."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Mang Rudy, magandang gabi po. Puwede po ba kayong makausap sandali?",
+   "rd": "",
+   "ko": "루디 아저씨, 안녕하세요. 잠깐 말씀 좀 나눌 수 있을까요?",
+   "note": "Puwede po ba kayong makausap sandali? = 잠깐 말씀 좀 나눌 수 있을까요? · 어른에게 이야기를 꺼낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "O, {name}! Oo naman. Ano ’yon?",
+   "rd": "",
+   "ko": "오, {name}! 그럼. 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Pasensiya na po sa abala, pero tungkol po sana sa videoke n’yo.",
+   "rd": "",
+   "ko": "번거롭게 해서 죄송한데요, 노래방 기계 얘기예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Bakit, gusto mo bang kumanta? Halika, pasok!",
+   "rd": "",
+   "ko": "왜, 노래하고 싶어? 이리 와, 들어와!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi po, salamat. May pasok po kasi ako bukas nang maaga, at hindi po ako makatulog.",
+   "rd": "",
+   "ko": "아니에요, 감사합니다. 내일 일찍 출근해야 하는데 잠을 못 자겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ay, ganoon ba? Malakas ba masyado?",
+   "rd": "",
+   "ko": "아, 그래? 너무 시끄러워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Medyo po. Rinig na rinig po hanggang kuwarto ko.",
+   "rd": "",
+   "ko": "좀 그래요. 제 방까지 아주 잘 들려요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Pasensiya ka na, birthday kasi ng kumpare ko. Hihinaan na namin.",
+   "rd": "",
+   "ko": "미안하다, 내 친구 생일이라서. 소리 줄일게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Salamat po. At isa pa po sana — ’yung manok n’yo, tumitilaok nang alas-kuwatro ng madaling-araw.",
+   "rd": "",
+   "ko": "고맙습니다. 그리고 하나만 더요 — 아저씨네 닭이 새벽 네 시에 울어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Si Pacquiao? Naku, hindi ko na kayang pigilan ’yon. Ganyan talaga ang manok.",
+   "rd": "",
+   "ko": "파퀴아오 말이야? 아이고, 그건 내가 못 말려. 닭은 원래 그래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Puwede po kayang ilipat siya sa kabilang gilid ng bahay?",
+   "rd": "",
+   "ko": "집 반대쪽으로 옮겨 주실 수는 없을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sige, susubukan ko. Pero sa kabila, si Aling Nena naman ang magrereklamo.",
+   "rd": "",
+   "ko": "그래, 해 볼게. 근데 그쪽은 네나 아주머니가 뭐라 할 텐데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Hay. Sige po, bibili na lang ako ng earplugs.",
+   "rd": "",
+   "ko": "휴. 알겠어요, 그냥 귀마개를 살게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Tama ’yan! O kaya sumali ka na lang sa amin — walang tulog, pero masaya!",
+   "rd": "",
+   "ko": "그게 좋겠다! 아니면 그냥 우리랑 같이 놀아 — 잠은 못 자도 재미있어!",
+   "note": "Pasensiya na po sa abala. = 번거롭게 해서 죄송해요. · 부탁·불만을 말하기 전에\nHindi po ako makatulog. = 잠을 못 자겠어요. · 불편을 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

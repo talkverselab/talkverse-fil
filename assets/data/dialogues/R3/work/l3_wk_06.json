@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_06",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "월급날",
+ "emoji": "💼",
+ "scene": "사무실 휴게실. 월급날 아침, 동료 믹스가 들떠 있다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Migs"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Oo nga pala!",
+  "Anong gagawin mo sa …?",
+  "Sayang!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Migs, bakit ang saya mo ngayon?",
+   "rd": "",
+   "ko": "믹스, 오늘 왜 그렇게 신났어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hindi mo ba alam? Sweldo na ngayon!",
+   "rd": "",
+   "ko": "몰랐어? 오늘 월급날이잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ay, oo nga pala! Pumasok na ba sa account mo?",
+   "rd": "",
+   "ko": "아, 맞다! 통장에 들어왔어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Kaninang six pa! Tiningnan ko agad pagkagising ko.",
+   "rd": "",
+   "ko": "아침 여섯 시에 벌써! 눈 뜨자마자 확인했지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Anong gagawin mo sa sweldo mo?",
+   "rd": "",
+   "ko": "월급으로 뭐 할 거야?",
+   "note": "Anong gagawin mo sa …? = …으로 뭐 할 거야? · 계획을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Una, magpapadala ako sa nanay ko sa probinsya. Tapos bayad sa upa at kuryente.",
+   "rd": "",
+   "ko": "먼저 고향에 계신 엄마한테 보내 드리고. 그다음엔 월세랑 전기 요금.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ang bait mo namang anak. Magkano ang natitira sa ’yo pagkatapos?",
+   "rd": "",
+   "ko": "효자네. 그러고 나면 얼마나 남아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kaunti na lang, pero sapat para sa isang masarap na hapunan mamaya.",
+   "rd": "",
+   "ko": "얼마 안 남지, 그래도 이따 맛있는 저녁 한 끼는 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ako naman, gusto kong mag-ipon ngayong buwan para makauwi ako sa Pasko.",
+   "rd": "",
+   "ko": "나는 이번 달엔 돈을 모으고 싶어, 크리스마스에 집에 가려고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Maganda ’yan. Pero mahirap mag-ipon kapag may sale sa mall.",
+   "rd": "",
+   "ko": "좋네. 근데 쇼핑몰에서 세일하면 돈 모으기 힘들어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Kaya nga hindi ako dadaan sa mall ngayong linggo.",
+   "rd": "",
+   "ko": "그래서 이번 주엔 쇼핑몰 쪽으로 안 지나갈 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sayang! Yayayain pa naman sana kitang mag-samgyupsal mamaya.",
+   "rd": "",
+   "ko": "아깝다! 이따 삼겹살 먹자고 하려고 했는데.",
+   "note": "Sayang! = 아깝다! · 아쉬울 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Samgyupsal? Hmm… sa susunod na buwan na lang ako mag-iipon.",
+   "rd": "",
+   "ko": "삼겹살? 음… 돈은 그냥 다음 달부터 모을게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ha ha! ’Yan ang tinatawag naming “petsa de peligro” sa susunod na linggo!",
+   "rd": "",
+   "ko": "하하! 그러다 다음 주에 오는 게 우리가 말하는 “보릿고개”야!",
+   "note": "Oo nga pala! = 아, 맞다! · 잊고 있던 게 떠올랐을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

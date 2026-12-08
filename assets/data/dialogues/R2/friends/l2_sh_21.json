@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_21",
+ "region": "R2",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "옆집 비디오케",
+ "emoji": "🍻",
+ "scene": "집 앞. 옆집에서 노랫소리가 크게 들린다. {name}과 친구 조마르.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jomar"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sali tayo!",
+  "Hindi ako marunong …",
+  "Sige na nga."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Jomar, ano ’yung maingay sa kabila?",
+   "rd": "",
+   "ko": "조마르, 옆에서 나는 저 시끄러운 소리 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Videoke ’yan. May birthday sa kapitbahay.",
+   "rd": "",
+   "ko": "비디오케야. 이웃집 생일이래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Hanggang anong oras sila kakanta?",
+   "rd": "",
+   "ko": "몇 시까지 노래해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hanggang madaling-araw siguro. Tara, sali tayo!",
+   "rd": "",
+   "ko": "아마 새벽까지. 가자, 우리도 끼자!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ha? Hindi ako marunong kumanta.",
+   "rd": "",
+   "ko": "어? 나 노래 못해.",
+   "note": "Hindi ako marunong … = 나 … 못해 · 할 줄 모른다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Okay lang ’yan! Walang marunong doon.",
+   "rd": "",
+   "ko": "괜찮아! 거기 잘하는 사람 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Anong kakantahin ko? Wala akong alam na Tagalog song.",
+   "rd": "",
+   "ko": "뭘 불러? 타갈로그어 노래 아는 게 없는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "May English naman. O kaya K-pop, meron din!",
+   "rd": "",
+   "ko": "영어 노래도 있어. 아니면 K팝도 있어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige na nga. Pero isang kanta lang, ha.",
+   "rd": "",
+   "ko": "그래 알았어. 근데 한 곡만이다.",
+   "note": "Sige na nga. = 그래 알았어. · 마지못해 받아들일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo, isa lang. Ito, pindutin mo ’yung number.",
+   "rd": "",
+   "ko": "응, 한 곡만. 자, 번호 눌러.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Teka, bakit may score? Nakakahiya!",
+   "rd": "",
+   "ko": "잠깐, 왜 점수가 나와? 창피하게!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Huwag kang mag-alala. Kahit sintunado, ninety-five pa rin ’yan!",
+   "rd": "",
+   "ko": "걱정 마. 음치여도 95점은 나와!",
+   "note": "Sali tayo! = 우리도 끼자! · 같이 끼어들자고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

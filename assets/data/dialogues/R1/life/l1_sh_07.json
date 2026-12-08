@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_07",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "비 오는데 우산 있어?",
+ "emoji": "🏠",
+ "scene": "집 앞. 비가 오는데 {name}이 그냥 나가려고 한다. 하숙집 할머니가 부른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lola Ising"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Aalis na po ako.",
+  "Teka!",
+  "Naku!"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Lola, aalis na po ako.",
+   "rd": "",
+   "ko": "할머니, 저 나가요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Teka, umuulan! May payong ka ba?",
+   "rd": "",
+   "ko": "잠깐, 비 와! 우산 있니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Wala po. Pero malapit lang naman.",
+   "rd": "",
+   "ko": "없어요. 근데 가까워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Naku, lalakas pa ’yan. Dalhin mo ’to.",
+   "rd": "",
+   "ko": "아이고, 더 세질 거야. 이거 가져가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Salamat po, Lola!",
+   "rd": "",
+   "ko": "고마워요, 할머니!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "At magdala ka rin ng jacket. Malamig.",
+   "rd": "",
+   "ko": "그리고 겉옷도 챙겨. 추워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Lola, hindi naman po malamig sa Pilipinas!",
+   "rd": "",
+   "ko": "할머니, 필리핀은 안 추워요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kapag umuulan, malamig na sa akin!",
+   "rd": "",
+   "ko": "비 오면 나한텐 추운 거야!",
+   "note": "Aalis na po ako. = 다녀올게요. · 집을 나설 때\nTeka! = 잠깐! · 누군가를 멈춰 세울 때\nNaku! = 아이고! · 놀라거나 걱정할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

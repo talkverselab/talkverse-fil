@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_08",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "실수를 보고하기",
+ "emoji": "💼",
+ "scene": "팀장실. {name}이 고객에게 잘못된 견적서를 보낸 것을 털어놓는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sir Ramon"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May kailangan po akong sabihin sa inyo.",
+  "Hindi na po mauulit.",
+  "Mabuti at sinabi mo agad."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Sir Ramon, may kailangan po akong sabihin sa inyo. May nagawa po akong mali.",
+   "rd": "",
+   "ko": "팀장님, 드릴 말씀이 있어요. 제가 실수를 했습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sige, ano ’yon? Upo ka muna.",
+   "rd": "",
+   "ko": "그래, 뭔데요? 일단 앉아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Naipadala ko po sa kliyente ’yung lumang quotation, hindi ’yung bago.",
+   "rd": "",
+   "ko": "고객한테 새 견적서가 아니라 예전 견적서를 보냈어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Kailan mo naipadala?",
+   "rd": "",
+   "ko": "언제 보냈어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Kahapon po ng hapon. Ngayong umaga ko lang napansin.",
+   "rd": "",
+   "ko": "어제 오후에요. 오늘 아침에야 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Malaki ba ang pagkakaiba ng presyo?",
+   "rd": "",
+   "ko": "금액 차이가 커요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Mga ten percent po na mas mababa ’yung luma.",
+   "rd": "",
+   "ko": "예전 게 10퍼센트쯤 더 싸요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Hmm. Sumagot na ba ang kliyente?",
+   "rd": "",
+   "ko": "흠. 고객은 답했어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hindi pa po. Kaya gusto ko pong itanong kung puwede ko na silang tawagan para itama.",
+   "rd": "",
+   "ko": "아직요. 그래서 제가 전화해서 바로잡아도 되는지 여쭤보려고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo, tawagan mo agad. Humingi ka ng paumanhin at ipadala mo ’yung tama.",
+   "rd": "",
+   "ko": "응, 바로 전화해요. 사과하고 맞는 걸 보내요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Opo. Pasensiya na po talaga, Sir. Hindi na po mauulit.",
+   "rd": "",
+   "ko": "네. 정말 죄송합니다. 다시는 안 그러겠습니다.",
+   "note": "Hindi na po mauulit. = 다시는 안 그러겠습니다. · 잘못을 사과할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Okay lang. Mabuti at sinabi mo agad. Mas malaking problema kung itinago mo.",
+   "rd": "",
+   "ko": "괜찮아요. 바로 말해 줘서 다행이에요. 숨겼으면 더 큰 문제가 됐을 거예요.",
+   "note": "Mabuti at sinabi mo agad. = 바로 말해 줘서 다행이야. · 솔직하게 알린 것을 칭찬할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Salamat po. Akala ko po magagalit kayo.",
+   "rd": "",
+   "ko": "감사합니다. 화내실 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Bakit ako magagalit? Noong unang taon ko, naipadala ko sa kliyente ’yung listahan ko ng grocery!",
+   "rd": "",
+   "ko": "내가 왜 화를 내요? 나는 입사 첫해에 고객한테 내 장보기 목록을 보냈는데!",
+   "note": "May kailangan po akong sabihin sa inyo. = 드릴 말씀이 있습니다. · 어려운 이야기를 꺼낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

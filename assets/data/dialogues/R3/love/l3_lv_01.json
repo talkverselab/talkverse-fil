@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_01",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "영화 본 뒤 걷는 길",
+ "emoji": "💕",
+ "scene": "쇼핑몰 영화관 앞. {name}이 비앙카와 영화를 보고 나와 지프니 타는 데까지 같이 걷는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bianca"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Nagustuhan mo ba?",
+  "Masaya ako kapag kasama kita.",
+  "Kung okay lang sa ’yo, …"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Nagustuhan mo ba ’yung pelikula?",
+   "rd": "",
+   "ko": "영화 마음에 들었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo naman! Pero umiyak ako sa dulo, nakakahiya.",
+   "rd": "",
+   "ko": "당연하지! 근데 끝에 울어 버려서 창피해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Bakit ka mahihiya? Ako nga, muntik na ring umiyak.",
+   "rd": "",
+   "ko": "왜 창피해? 나도 거의 울 뻔했는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Weh? Nakita kita, natutulog ka sa gitna!",
+   "rd": "",
+   "ko": "에이? 내가 봤어, 너 중간에 자고 있었잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi ako natulog! Pumikit lang ako sandali kasi pagod ako sa trabaho.",
+   "rd": "",
+   "ko": "안 잤어! 일 때문에 피곤해서 잠깐 눈만 감은 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige na nga, naniniwala na ako.",
+   "rd": "",
+   "ko": "알았어, 믿어 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Gusto mo bang maglakad muna tayo bago ka umuwi?",
+   "rd": "",
+   "ko": "집에 가기 전에 좀 걸을래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sige, malamig naman ang hangin ngayong gabi.",
+   "rd": "",
+   "ko": "좋아, 오늘 밤은 바람도 시원하고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Alam mo, masaya ako kapag kasama kita.",
+   "rd": "",
+   "ko": "있잖아, 난 너랑 같이 있으면 즐거워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ako rin. Kahit tulog ka sa sinehan.",
+   "rd": "",
+   "ko": "나도. 네가 영화관에서 자더라도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Kung okay lang sa ’yo, labas ulit tayo sa Sabado?",
+   "rd": "",
+   "ko": "괜찮으면 토요일에 또 만날까?",
+   "note": "Kung okay lang sa ’yo, … = 괜찮으면 … · 조심스럽게 제안할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Depende. Anong panonoorin natin?",
+   "rd": "",
+   "ko": "글쎄. 뭐 볼 건데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Kahit ano, basta ikaw ang pipili.",
+   "rd": "",
+   "ko": "아무거나, 네가 고르기만 하면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sige, pero magkape ka muna bago tayo manood, ha!",
+   "rd": "",
+   "ko": "좋아, 대신 보기 전에 커피부터 마셔!",
+   "note": "Nagustuhan mo ba? = 마음에 들었어? · 본 것·먹은 것이 어땠는지 물을 때\nMasaya ako kapag kasama kita. = 너랑 있으면 즐거워. · 같이 있는 게 좋다고 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

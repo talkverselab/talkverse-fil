@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_05",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "고백",
+ "emoji": "💕",
+ "scene": "마닐라 베이 산책로. 해 질 무렵, {name}이 크리스틴에게 마음을 말한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kristine"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May sasabihin sana ako sa ’yo.",
+  "Seryoso ka ba?",
+  "Biro lang!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kristine, may sasabihin sana ako sa ’yo. Matagal ko na ’tong iniisip.",
+   "rd": "",
+   "ko": "크리스틴, 너한테 할 말이 있어. 오랫동안 생각해 왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ano ’yon? Bakit parang kinakabahan ka?",
+   "rd": "",
+   "ko": "뭔데? 왜 그렇게 긴장한 것 같아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kasi mahalaga ’to sa akin. Gusto kita, hindi lang bilang kaibigan.",
+   "rd": "",
+   "ko": "나한테 중요한 얘기라서. 나 너 좋아해, 그냥 친구로서가 아니라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Seryoso ka ba? Hindi ka nagbibiro?",
+   "rd": "",
+   "ko": "진심이야? 농담 아니고?",
+   "note": "Seryoso ka ba? = 진심이야? · 상대 말이 믿기지 않을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Seryoso ako. Kung papayag ka, gusto sana kitang ligawan.",
+   "rd": "",
+   "ko": "진심이야. 네가 허락하면 정식으로 구애하고 싶어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Wow, alam mo pala ’yung salitang ligaw!",
+   "rd": "",
+   "ko": "와, 너 리가우라는 말도 아는구나!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Oo, pinag-aralan ko talaga ’yan para sa ’yo.",
+   "rd": "",
+   "ko": "응, 너 때문에 그건 제대로 공부했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Nakakatuwa ka naman. Pero alam mo ba kung gaano katagal ang ligawan dito?",
+   "rd": "",
+   "ko": "너 참 귀엽다. 근데 여기서는 구애가 얼마나 오래 걸리는지 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hindi ko alam. Isang linggo?",
+   "rd": "",
+   "ko": "모르겠어. 일주일?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Isang linggo? Si Papa, dalawang taon niligawan si Mama!",
+   "rd": "",
+   "ko": "일주일? 우리 아빠는 엄마한테 2년을 구애했어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Dalawang taon? Okay lang, maghihintay ako kahit gaano katagal.",
+   "rd": "",
+   "ko": "2년? 괜찮아, 얼마가 걸려도 기다릴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Talaga? Kahit umulan, pupunta ka pa rin sa bahay?",
+   "rd": "",
+   "ko": "정말? 비가 와도 우리 집에 올 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Kahit bumaha pa sa España, pupuntahan kita.",
+   "rd": "",
+   "ko": "에스파냐 거리에 물이 차도 널 보러 갈게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Biro lang! Hindi ko kayang maghintay ng dalawang taon. Oo na.",
+   "rd": "",
+   "ko": "농담이야! 나도 2년은 못 기다려. 좋아.",
+   "note": "May sasabihin sana ako sa ’yo. = 너한테 할 말이 있어. · 중요한 이야기를 꺼낼 때\nBiro lang! = 농담이야! · 방금 한 말이 장난이었다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

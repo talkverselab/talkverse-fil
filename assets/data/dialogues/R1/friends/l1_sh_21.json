@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_21",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "가족사진",
+ "emoji": "🍻",
+ "scene": "친구 집 거실. {name}이 벽에 걸린 사진을 보고 친구 어머니에게 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tita Cora"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sino po ’to?",
+  "Ilan kayong magkakapatid?",
+  "Ako po ang panganay."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Tita, sino po ’to sa picture?",
+   "rd": "",
+   "ko": "아주머니, 사진 속 이분 누구예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "’Yan ang panganay ko, si Marco.",
+   "rd": "",
+   "ko": "그게 우리 첫째, 마르코야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Nasaan na po siya ngayon?",
+   "rd": "",
+   "ko": "지금 어디 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Nasa Dubai. Nurse siya roon.",
+   "rd": "",
+   "ko": "두바이에. 거기서 간호사야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ilan po ang anak n’yo?",
+   "rd": "",
+   "ko": "자녀가 몇이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Apat. Ikaw, ilan kayong magkakapatid?",
+   "rd": "",
+   "ko": "넷. 너는 형제가 몇이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Dalawa lang po kami. Ako po ang panganay.",
+   "rd": "",
+   "ko": "둘뿐이에요. 제가 첫째예요.",
+   "note": "Ako po ang panganay. = 제가 첫째예요. · 형제 가운데 맏이라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Dalawa lang? Ang tahimik siguro ng bahay n’yo!",
+   "rd": "",
+   "ko": "둘뿐이야? 집이 참 조용하겠네!",
+   "note": "Sino po ’to? = 이분 누구예요? · 사진이나 사람을 가리키며 물을 때\nIlan kayong magkakapatid? = 형제가 몇이야? · 가족 이야기를 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

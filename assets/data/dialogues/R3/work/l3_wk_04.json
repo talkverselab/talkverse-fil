@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_04",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "고객의 항의 전화",
+ "emoji": "💼",
+ "scene": "고객 지원 사무실. {name}이 화난 고객 레예스 씨의 전화를 받는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ginang Reyes"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ano po ang maitutulong ko?",
+  "Pasensiya na po sa abala.",
+  "Naiintindihan ko po."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Magandang hapon po, customer service. Ano po ang maitutulong ko?",
+   "rd": "",
+   "ko": "안녕하세요, 고객센터입니다. 무엇을 도와드릴까요?",
+   "note": "Ano po ang maitutulong ko? = 무엇을 도와드릴까요? · 손님·고객을 맞을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Tatlong araw na akong naghihintay sa order ko, wala pa rin hanggang ngayon!",
+   "rd": "",
+   "ko": "주문한 걸 사흘째 기다리는데 지금까지도 안 왔어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Pasensiya na po sa abala, Ma’am. Puwede ko po bang makuha ang order number n’yo?",
+   "rd": "",
+   "ko": "불편을 드려 죄송합니다. 주문 번호 좀 알려 주시겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sandali… four-seven-two-one. Ang sabi sa akin, darating daw kahapon.",
+   "rd": "",
+   "ko": "잠깐만요… 4721. 어제 온다고 했단 말이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Tinitingnan ko na po… Ayon po rito, na-delay sa warehouse dahil sa bagyo.",
+   "rd": "",
+   "ko": "지금 보고 있습니다… 여기 보니까 태풍 때문에 창고에서 늦어졌네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "E bakit walang nagsabi sa akin? Kailangan ko ’yon para sa birthday ng anak ko!",
+   "rd": "",
+   "ko": "그럼 왜 아무도 말을 안 해 줬어요? 우리 애 생일에 써야 한다고요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Naiintindihan ko po kung bakit kayo naiinis. Kailan po ang birthday?",
+   "rd": "",
+   "ko": "속상하신 거 충분히 이해합니다. 생일이 언제인가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sa Sabado na!",
+   "rd": "",
+   "ko": "이번 토요일이에요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige po, ipapa-rush ko po ito para dumating bago mag-Biyernes.",
+   "rd": "",
+   "ko": "알겠습니다, 금요일 전에 도착하게 급송으로 돌리겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sigurado ka ba? Baka mamaya, pangako na naman ’yan.",
+   "rd": "",
+   "ko": "확실해요? 또 말뿐인 거 아니에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Opo, at ite-text ko po kayo mismo kapag nakaalis na sa warehouse.",
+   "rd": "",
+   "ko": "네, 창고에서 출발하면 제가 직접 문자 드리겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sige. Ano nga ulit ang pangalan mo?",
+   "rd": "",
+   "ko": "그래요. 이름이 뭐라고 했죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "{name} po. Hindi po ako Pilipino, kaya pasensiya na kung may mali sa Tagalog ko.",
+   "rd": "",
+   "ko": "{name}입니다. 필리핀 사람이 아니라서, 제 타갈로그어가 틀렸으면 죄송해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ha? Hindi ka Pilipino? Naku, mas malinaw ka pang kausap kaysa sa asawa ko!",
+   "rd": "",
+   "ko": "네? 필리핀 사람이 아니에요? 아이고, 우리 남편보다 말이 더 잘 통하네!",
+   "note": "Pasensiya na po sa abala. = 불편을 드려 죄송합니다. · 폐를 끼쳐 사과할 때\nNaiintindihan ko po. = 이해합니다. · 상대의 사정이나 기분을 받아 줄 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

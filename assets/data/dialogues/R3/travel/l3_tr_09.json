@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_09",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "오토바이 바퀴가 펑크 났어요",
+ "emoji": "🛺",
+ "scene": "시아르가오 길가의 타이어 수리점. {name}이 빌린 오토바이 바퀴에 펑크가 났다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Boyet"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Kaya n’yo po bang …?",
+  "May hinahabol po kasi ako.",
+  "Tatandaan ko po."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, na-flat po ang gulong ng motor ko. Kaya n’yo po bang ayusin?",
+   "rd": "",
+   "ko": "저기요, 오토바이 바퀴가 펑크 났어요. 고칠 수 있으세요?",
+   "note": "Kaya n’yo po bang …? = …하실 수 있어요? · 해 줄 수 있는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Patingin nga. Ay, may pako. Kaya ’yan, vulcanize lang.",
+   "rd": "",
+   "ko": "어디 봐요. 아, 못이 박혔네. 돼요, 때우기만 하면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Gaano po katagal? May hinahabol po kasi akong sunset sa Cloud 9.",
+   "rd": "",
+   "ko": "얼마나 걸려요? 클라우드 나인에서 노을을 봐야 해서 급하거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Mga twenty minutes lang. Aabot ka pa.",
+   "rd": "",
+   "ko": "20분쯤이면 돼. 안 늦어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Magkano po ang aabutin?",
+   "rd": "",
+   "ko": "얼마나 들어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "One fifty lang. Pero luma na rin ’tong interior mo, dapat palitan.",
+   "rd": "",
+   "ko": "150페소밖에 안 해. 근데 안쪽 튜브도 낡아서 갈아야 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Nirentahan ko lang po ’to, e. Sasabihin ko na lang sa may-ari.",
+   "rd": "",
+   "ko": "이거 빌린 거라서요. 주인한테 말할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kanino mo nirentahan? Kay Aling Baby ba sa may kanto?",
+   "rd": "",
+   "ko": "누구한테 빌렸어? 모퉁이 베이비 아주머니한테?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Opo! Paano n’yo po nalaman?",
+   "rd": "",
+   "ko": "네! 어떻게 아셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Halos linggo-linggo, may turistang pumupunta rito dahil sa motor niya.",
+   "rd": "",
+   "ko": "거의 매주 그 아주머니 오토바이 때문에 여기 오는 관광객이 있거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ganoon po ba? Dapat po pala nag-check muna ako bago umalis.",
+   "rd": "",
+   "ko": "그래요? 출발하기 전에 먼저 살펴볼 걸 그랬네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Oo. Sa susunod, pisilin mo muna ang gulong bago ka magbayad.",
+   "rd": "",
+   "ko": "응. 다음엔 돈 내기 전에 바퀴부터 눌러 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Tatandaan ko po. O, tapos na po ba?",
+   "rd": "",
+   "ko": "기억할게요. 어, 벌써 끝났어요?",
+   "note": "Tatandaan ko po. = 기억할게요. · 조언을 받아들일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Tapos na. Sabihin mo kay Aling Baby, may komisyon dapat ako sa kanya!",
+   "rd": "",
+   "ko": "끝났어. 베이비 아주머니한테 전해, 나한테 수수료 줘야 한다고!",
+   "note": "May hinahabol po kasi ako. = 시간 맞춰 가야 할 데가 있어서요. · 급한 까닭을 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

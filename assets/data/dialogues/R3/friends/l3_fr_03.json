@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_03",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "비디오케",
+ "emoji": "🍻",
+ "scene": "친구 생일 파티, 집 마당에 빌린 노래방 기계. 친구 젠이 {name}에게 마이크를 내민다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jen"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sige na nga.",
+  "Hindi ko kabisado ang …",
+  "Huwag mong pansinin ’yon."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Jen, huwag ako! Hindi talaga ako marunong kumanta.",
+   "rd": "",
+   "ko": "젠, 나는 안 돼! 나 진짜 노래 못해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Walang ganyan dito! Lahat ng bisita, kailangang kumanta kahit isa.",
+   "rd": "",
+   "ko": "여기서 그런 건 없어! 손님은 다 한 곡은 불러야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Pero nakakahiya, ang gagaling n’yong lahat.",
+   "rd": "",
+   "ko": "그래도 창피한데, 다들 너무 잘하잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Walang nakikinig, promise. Busy ang lahat sa pagkain.",
+   "rd": "",
+   "ko": "아무도 안 들어, 진짜야. 다들 먹느라 바빠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige na nga. Pero anong kanta? Wala akong alam na Tagalog.",
+   "rd": "",
+   "ko": "알았어. 근데 무슨 노래? 나 타갈로그어 노래는 아는 게 없어.",
+   "note": "Sige na nga. = 알았어, 그럴게. · 마지못해 받아들일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Kahit English. O gusto mo, sabay tayo sa “Buwan”?",
+   "rd": "",
+   "ko": "영어 노래도 돼. 아니면 “부완”을 같이 부를래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Narinig ko na ’yan sa jeep, pero hindi ko kabisado ang lyrics.",
+   "rd": "",
+   "ko": "그건 지프니에서 들어 봤는데, 가사는 못 외워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "May lyrics naman sa screen. Sundan mo lang ’yung kulay.",
+   "rd": "",
+   "ko": "화면에 가사 나오잖아. 색깔만 따라가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Teka, bakit may score sa dulo? Baka zero ang makuha ko.",
+   "rd": "",
+   "ko": "잠깐, 왜 끝에 점수가 나와? 나 0점 받을지도 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Huwag mong pansinin ’yon. Minsan, kahit sintunado, ninety-five pa rin.",
+   "rd": "",
+   "ko": "그건 신경 쓰지 마. 가끔은 음치여도 95점이 나와.",
+   "note": "Huwag mong pansinin ’yon. = 그건 신경 쓰지 마. · 마음 쓰지 말라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "May isa pa akong narinig. Bawal daw kumanta ng “My Way” dito?",
+   "rd": "",
+   "ko": "하나 더 들은 게 있어. 여기서는 “마이 웨이”를 부르면 안 된다며?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ay oo, huwag ’yon! May nag-aaway raw dahil sa kantang ’yon.",
+   "rd": "",
+   "ko": "아 맞아, 그건 안 돼! 그 노래 때문에 싸움이 난다더라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Sige, “Buwan” na lang. Simulan mo, susunod ako.",
+   "rd": "",
+   "ko": "좋아, “부완”으로 하자. 네가 시작해, 내가 따라갈게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ayan na! Mga kapitbahay, makinig kayo, may Koreano tayong kakanta!",
+   "rd": "",
+   "ko": "자, 간다! 이웃 여러분, 들어 보세요, 한국 사람이 노래합니다!",
+   "note": "Hindi ko kabisado ang … = …을 못 외웠어 · 외우지 못했다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

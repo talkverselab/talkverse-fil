@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_14",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "카페에서 커피 주문",
+ "emoji": "🏠",
+ "scene": "카페 계산대. {name}이 커피를 주문한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Barista"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Isang … po.",
+  "Dito na lang po.",
+  "Ano pong pangalan n’yo?"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hi! Isang iced latte po.",
+   "rd": "",
+   "ko": "안녕하세요! 아이스 라테 하나요.",
+   "note": "Isang … po. = … 하나요. · 하나를 주문할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Anong size po?",
+   "rd": "",
+   "ko": "사이즈는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Medium lang po.",
+   "rd": "",
+   "ko": "미디엄이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Dine-in or take-out po?",
+   "rd": "",
+   "ko": "드시고 가세요, 포장이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Dito na lang po.",
+   "rd": "",
+   "ko": "여기서 먹을게요.",
+   "note": "Dito na lang po. = 여기서 먹을게요. · 매장에서 먹겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige po. Ano pong pangalan n’yo?",
+   "rd": "",
+   "ko": "네. 성함이 어떻게 되세요?",
+   "note": "Ano pong pangalan n’yo? = 성함이 어떻게 되세요? · 이름을 공손하게 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "{name} po.",
+   "rd": "",
+   "ko": "{name}이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Okay po… paano po i-spell?",
+   "rd": "",
+   "ko": "네… 철자가 어떻게 되죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

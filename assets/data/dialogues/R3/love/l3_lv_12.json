@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_12",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "같이 살까",
+ "emoji": "💕",
+ "scene": "{name}의 원룸. 여자 친구 샘과 월세 이야기를 하다가 같이 살자는 말이 나온다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sam"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Naisip ko lang, …",
+  "Hindi ganoon kadali ’yon.",
+  "Hati tayo."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Sam, tumaas na naman ang upa ko. Fifteen thousand na simula sa susunod na buwan.",
+   "rd": "",
+   "ko": "샘, 내 월세가 또 올랐어. 다음 달부터 만 오천 페소래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ang mahal! Ako rin, twelve thousand na, ang liit pa ng kuwarto ko.",
+   "rd": "",
+   "ko": "비싸다! 나도 이제 만 이천인데, 방은 또 얼마나 작은지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Naisip ko lang, paano kung magsama na lang tayo sa isang bahay?",
+   "rd": "",
+   "ko": "그냥 든 생각인데, 우리 한집에서 같이 살면 어떨까?",
+   "note": "Naisip ko lang, … = 그냥 든 생각인데 … · 가볍게 제안을 꺼낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ha? Seryoso ka ba, o nagtitipid ka lang?",
+   "rd": "",
+   "ko": "응? 진심이야, 아니면 돈 아끼려는 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Pareho! Pero mas gusto ko talagang kasama ka araw-araw.",
+   "rd": "",
+   "ko": "둘 다! 근데 매일 너랑 같이 있고 싶은 마음이 더 커.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Hindi ganoon kadali ’yon. Ano na lang ang sasabihin ng mga magulang ko?",
+   "rd": "",
+   "ko": "그게 그렇게 쉽지 않아. 우리 부모님이 뭐라고 하시겠어?",
+   "note": "Hindi ganoon kadali ’yon. = 그게 그렇게 쉽지 않아. · 현실적인 어려움을 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kung kailangan, kakausapin ko sila nang maayos.",
+   "rd": "",
+   "ko": "필요하면 내가 부모님께 잘 말씀드릴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Konserbatibo si Mama. Gusto niya, kasal muna bago magsama.",
+   "rd": "",
+   "ko": "우리 엄마는 보수적이야. 같이 살기 전에 결혼부터 하길 바라셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Naiintindihan ko. Ayoko namang magalit sila sa akin.",
+   "rd": "",
+   "ko": "이해해. 나도 부모님이 나한테 화내시는 건 싫어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Pero kung sakali, sino ang maghuhugas ng pinggan?",
+   "rd": "",
+   "ko": "근데 혹시 그렇게 된다면, 설거지는 누가 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ako na! Basta ikaw ang magluluto.",
+   "rd": "",
+   "ko": "내가 할게! 네가 요리만 해 주면.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "E ang maglalaba? Ang maglilinis ng banyo?",
+   "rd": "",
+   "ko": "그럼 빨래는? 화장실 청소는?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Hati tayo. Lunes hanggang Miyerkules ako, tapos ikaw na sa natitirang araw.",
+   "rd": "",
+   "ko": "나누자. 월요일부터 수요일은 내가, 나머지는 네가.",
+   "note": "Hati tayo. = 반씩 나누자. · 일이나 돈을 나눌 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Teka, apat na araw sa akin? Bago tayo magsama, mag-aral ka munang magbilang!",
+   "rd": "",
+   "ko": "잠깐, 나는 4일이야? 같이 살기 전에 숫자 세는 것부터 배워!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

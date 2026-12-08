@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_13",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "청혼 준비",
+ "emoji": "💕",
+ "scene": "카페. {name}이 여자 친구의 오빠 마르코에게 청혼 계획을 털어놓고 도움을 구한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marco"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May hihingin sana akong tulong.",
+  "Sigurado ka na ba?",
+  "Ako nang bahala."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya Marco, salamat at pumayag kang makipagkita. May hihingin sana akong tulong.",
+   "rd": "",
+   "ko": "마르코 형, 만나 줘서 고마워요. 부탁드릴 게 있어요.",
+   "note": "May hihingin sana akong tulong. = 부탁드릴 게 있어요. · 도움을 청할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ano ’yon? Mukhang seryoso ka ngayon.",
+   "rd": "",
+   "ko": "뭔데? 오늘은 진지해 보이네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Balak ko na pong mag-propose kay Anna sa birthday niya.",
+   "rd": "",
+   "ko": "안나 생일에 청혼하려고 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Wow! Sigurado ka na ba? Mabigat na desisyon ’yan.",
+   "rd": "",
+   "ko": "와! 확실한 거야? 그거 무거운 결정이야.",
+   "note": "Sigurado ka na ba? = 확실한 거야? · 결정을 다시 확인할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Siguradong-sigurado. Tatlong taon ko na siyang kilala, at siya lang ang gusto kong makasama.",
+   "rd": "",
+   "ko": "완전히 확실해요. 안나를 안 지 3년인데, 함께하고 싶은 사람은 안나뿐이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Mabuti kung ganoon. Ano bang maitutulong ko?",
+   "rd": "",
+   "ko": "그렇다면 다행이다. 내가 뭘 도와주면 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Gusto ko sanang nandoon ang buong pamilya n’yo. Puwede mo ba silang yayain nang hindi niya nalalaman?",
+   "rd": "",
+   "ko": "가족분들이 다 그 자리에 계셨으면 해요. 안나 모르게 불러 주실 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kaya ko ’yan. Sasabihin ko na lang na may handaan para kay Lola.",
+   "rd": "",
+   "ko": "그건 할 수 있지. 할머니를 위한 잔치가 있다고 하면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Salamat! Isa pa, alam mo ba kung anong size ng singsing niya?",
+   "rd": "",
+   "ko": "고마워요! 하나 더, 안나 반지 치수가 뭔지 아세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi ko alam, pero puwede kong tanungin si Mama.",
+   "rd": "",
+   "ko": "모르는데, 엄마한테 물어볼 수는 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sana hindi mahalata ni Anna. Mabilis pa naman siyang makahalata.",
+   "rd": "",
+   "ko": "안나가 눈치 못 채면 좋겠어요. 눈치가 엄청 빠르잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ako nang bahala. Magaling akong magtago ng sikreto.",
+   "rd": "",
+   "ko": "나한테 맡겨. 나 비밀 잘 지켜.",
+   "note": "Ako nang bahala. = 나한테 맡겨. · 일을 책임지겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Talaga? Sabi kasi ni Anna, ikaw raw ang pinakamadaldal sa pamilya.",
+   "rd": "",
+   "ko": "정말요? 안나 말로는 형이 가족 중에 제일 수다스럽다던데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ay… oo nga pala. Sige, hindi muna ako magsasalita hanggang birthday niya!",
+   "rd": "",
+   "ko": "아… 맞다. 좋아, 안나 생일까지는 아예 말을 안 할게!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

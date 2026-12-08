@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_05",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "야시장 길거리 음식",
+ "emoji": "🛺",
+ "scene": "저녁의 야시장. 친구 제사가 {name}에게 꼬치와 발룻을 권한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jessa"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Susubukan ko.",
+  "Sabi ko sa ’yo, e.",
+  "Hindi naman pala masama!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Jessa, ang daming tao rito! Ano ’yung iniihaw nila?",
+   "rd": "",
+   "ko": "제사, 여기 사람 엄청 많다! 저 굽는 건 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Isaw ’yan, bituka ng manok. Masarap ’yan, lalo na kapag may suka.",
+   "rd": "",
+   "ko": "그거 이사우야, 닭 창자. 맛있어, 식초 찍으면 더.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Bituka? Hindi ba ’yan nakakasakit ng tiyan?",
+   "rd": "",
+   "ko": "창자? 그거 먹고 배탈 안 나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hindi naman, basta bagong luto. Dito ako laging bumibili.",
+   "rd": "",
+   "ko": "안 나, 갓 구운 거면. 난 늘 여기서 사.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige, susubukan ko ang isa. Ano naman ’yung kulay orange?",
+   "rd": "",
+   "ko": "좋아, 하나 먹어 볼게. 저 주황색은 또 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Kwek-kwek, itlog ng pugo na may harina. Isawsaw mo sa suka.",
+   "rd": "",
+   "ko": "퀙퀙이야, 메추리알에 튀김옷 입힌 거. 식초에 찍어 먹어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Uy, masarap nga! Mas gusto ko ’to kaysa sa isaw.",
+   "rd": "",
+   "ko": "오, 진짜 맛있네! 난 이사우보다 이게 더 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sabi ko sa ’yo, e. O, heto, balut naman.",
+   "rd": "",
+   "ko": "내가 그랬잖아. 자, 여기, 이번엔 발룻.",
+   "note": "Sabi ko sa ’yo, e. = 내가 그랬잖아. · 내 말이 맞았을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Teka lang. ’Di ba ’yan ’yung itlog na may sisiw sa loob?",
+   "rd": "",
+   "ko": "잠깐만. 그거 안에 병아리 든 알 아니야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo. Kapag kinain mo ’yan, tunay ka nang Pinoy.",
+   "rd": "",
+   "ko": "맞아. 그거 먹으면 너도 진짜 필리핀 사람이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Hindi ko yata kaya. Puwede bang ’yung sabaw lang ang higupin ko?",
+   "rd": "",
+   "ko": "난 못 할 것 같아. 국물만 마시면 안 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi puwede! Kailangang buo. Pumikit ka na lang.",
+   "rd": "",
+   "ko": "안 돼! 통째로 먹어야지. 그냥 눈 감아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Sige na nga… Hmm. Hindi naman pala masama!",
+   "rd": "",
+   "ko": "알았어… 음. 생각보다 나쁘지 않네!",
+   "note": "Hindi naman pala masama! = 생각보다 나쁘지 않네! · 걱정했는데 괜찮을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "’Di ba? Isa pa? Ako na sa sisiw mo, ikaw sa sabaw.",
+   "rd": "",
+   "ko": "그치? 하나 더? 병아리는 내가 먹을게, 넌 국물 먹어.",
+   "note": "Susubukan ko. = 먹어 볼게. · 해 볼게. · 처음 해 보겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

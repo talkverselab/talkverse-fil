@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_14",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "은행에서 계좌 만들기",
+ "emoji": "🏠",
+ "scene": "은행 창구. {name}이 저축 계좌를 만든다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ms. Carla"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Gusto ko po sanang …",
+  "Ano pong kailangan?",
+  "Pasensya na po."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Good morning po. Gusto ko po sanang magbukas ng account.",
+   "rd": "",
+   "ko": "안녕하세요. 계좌를 만들고 싶은데요.",
+   "note": "Gusto ko po sanang … = …하고 싶은데요 · 부탁·용건을 공손하게 꺼낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Good morning po! Savings account po ba?",
+   "rd": "",
+   "ko": "안녕하세요! 저축 계좌요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Opo. Ano pong kailangan?",
+   "rd": "",
+   "ko": "네. 뭐가 필요해요?",
+   "note": "Ano pong kailangan? = 뭐가 필요해요? · 준비할 것을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Dalawang valid ID po at proof of address.",
+   "rd": "",
+   "ko": "유효한 신분증 두 개와 주소 증빙 서류요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Passport at ACR card po, puwede na po ba?",
+   "rd": "",
+   "ko": "여권이랑 외국인 등록증, 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Puwede po. Paki-fill out na lang po itong form.",
+   "rd": "",
+   "ko": "됩니다. 이 서류 좀 작성해 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po. Magkano po ang initial deposit?",
+   "rd": "",
+   "ko": "네. 처음에 얼마 넣어야 해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Two thousand po. May ATM card na rin po ’yan.",
+   "rd": "",
+   "ko": "2,000페소요. ATM 카드도 같이 나와요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Kailan ko po makukuha ang card?",
+   "rd": "",
+   "ko": "카드는 언제 받을 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Mga isang linggo po. Ite-text po namin kayo.",
+   "rd": "",
+   "ko": "일주일쯤이요. 문자 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Salamat po. Ah, pasensya na po, pangit ang sulat ko.",
+   "rd": "",
+   "ko": "고맙습니다. 아, 죄송해요, 제 글씨가 엉망이라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Okay lang po ’yan. Mas pangit pa po ang sulat ng mga doktor!",
+   "rd": "",
+   "ko": "괜찮아요. 의사 선생님들 글씨는 더 엉망이에요!",
+   "note": "Pasensya na po. = 죄송해요. · 가볍게 사과할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

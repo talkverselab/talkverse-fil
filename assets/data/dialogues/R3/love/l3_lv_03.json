@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_03",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "연애 상담",
+ "emoji": "💕",
+ "scene": "퇴근 뒤 맥줏집. {name}이 친한 친구 믹스에게 좋아하는 사람 이야기를 털어놓는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Migs"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sabi ko na nga ba!",
+  "Halata ba?",
+  "May point ka."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Migs, may itatanong sana ako sa ’yo. Tungkol kay Trisha.",
+   "rd": "",
+   "ko": "믹스, 너한테 물어볼 게 있어. 트리샤 얘기야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ayan na! Sabi ko na nga ba, may gusto ka sa kanya.",
+   "rd": "",
+   "ko": "드디어! 내가 그럴 줄 알았어, 너 걔 좋아하지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Halata ba? Akala ko hindi mo napapansin.",
+   "rd": "",
+   "ko": "티 나? 네가 모르는 줄 알았는데.",
+   "note": "Halata ba? = 티 나? · 속마음이 드러났는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Halatang-halata! Lagi kang nakangiti kapag dumadaan siya.",
+   "rd": "",
+   "ko": "엄청 티 나! 걔가 지나가면 넌 맨날 웃고 있잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ang problema, hindi ko alam kung paano ko sasabihin sa kanya.",
+   "rd": "",
+   "ko": "문제는, 걔한테 어떻게 말해야 할지 모르겠다는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Simple lang. Yayain mo muna siyang magkape.",
+   "rd": "",
+   "ko": "간단해. 일단 커피 마시자고 해 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Paano kung tumanggi siya? Nakakahiya, magkatrabaho pa naman kami.",
+   "rd": "",
+   "ko": "거절하면 어떡해? 창피하잖아, 같은 회사인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "E ’di at least alam mo na. Mas mahirap ’yung nag-iisip ka gabi-gabi.",
+   "rd": "",
+   "ko": "그럼 적어도 알게는 되잖아. 밤마다 고민하는 게 더 힘들지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "May point ka. Pero baka may boyfriend na siya.",
+   "rd": "",
+   "ko": "일리 있네. 근데 남자 친구가 있을지도 몰라.",
+   "note": "May point ka. = 일리 있네. · 상대 말이 맞다고 인정할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Wala. Tinanong ko na ’yung kaibigan niya last week.",
+   "rd": "",
+   "ko": "없어. 지난주에 걔 친구한테 벌써 물어봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ha? Bakit mo naman tinanong?",
+   "rd": "",
+   "ko": "응? 그걸 왜 물어봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Kasi alam kong hindi mo kayang magtanong!",
+   "rd": "",
+   "ko": "네가 못 물어볼 줄 아니까!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Salamat, pare. Sige, kakausapin ko siya bukas.",
+   "rd": "",
+   "ko": "고맙다, 친구. 좋아, 내일 걔한테 말 걸어 볼게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Bukas? Sinabi mo rin ’yan noong isang buwan!",
+   "rd": "",
+   "ko": "내일? 너 한 달 전에도 그렇게 말했어!",
+   "note": "Sabi ko na nga ba! = 내 그럴 줄 알았어! · 짐작한 대로였을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_15",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "로드 충전하기",
+ "emoji": "🏠",
+ "scene": "사리사리 가게. {name}이 휴대폰 선불 요금(로드)을 충전한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Efren"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May load po ba kayo?",
+  "’Yun na lang po.",
+  "Nakalimutan ko."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, may load po ba kayo?",
+   "rd": "",
+   "ko": "저기요, 로드 충전 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Meron. Anong network?",
+   "rd": "",
+   "ko": "돼요. 어느 통신사예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Globe po. One hundred po sana.",
+   "rd": "",
+   "ko": "글로브요. 100페소어치요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Regular load ba o may promo?",
+   "rd": "",
+   "ko": "그냥 충전이요, 아니면 프로모요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ano po ’yung promo?",
+   "rd": "",
+   "ko": "프로모가 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "’Yung may data. One week, ninety-nine lang.",
+   "rd": "",
+   "ko": "데이터 포함된 거요. 일주일에 99페소예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ay, ’yun na lang po. Lagi po akong nauubusan ng data.",
+   "rd": "",
+   "ko": "아, 그걸로 할게요. 맨날 데이터가 떨어져서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sige. Anong number mo?",
+   "rd": "",
+   "ko": "그래요. 번호가 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Zero-nine-one-seven… teka po, nakalimutan ko.",
+   "rd": "",
+   "ko": "공구일칠… 잠깐만요, 까먹었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi mo alam ang sarili mong number?",
+   "rd": "",
+   "ko": "자기 번호를 몰라요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Bago lang po kasi ang SIM ko. Ayan po, nasa phone ko.",
+   "rd": "",
+   "ko": "유심을 새로 사서요. 여기요, 폰에 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "O, pumasok na. Sa susunod, isulat mo sa kamay mo!",
+   "rd": "",
+   "ko": "자, 들어갔어요. 다음엔 손에 적어 와요!",
+   "note": "May load po ba kayo? = 로드 충전 돼요? · 가게에서 선불 충전을 부탁할 때\n’Yun na lang po. = 그걸로 할게요. · 고르기를 끝낼 때\nNakalimutan ko. = 까먹었어요. · 기억이 안 날 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

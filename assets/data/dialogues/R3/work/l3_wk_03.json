@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_03",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "의견이 다를 때",
+ "emoji": "💼",
+ "scene": "회의실. 팀장 데니스가 새 광고 안을 내놓았는데 {name}의 생각은 다르다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sir Dennis"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede po ba akong magsabi ng opinyon ko?",
+  "Baka puwede pong …",
+  "May punto ka."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Sir Dennis, puwede po ba akong magsabi ng opinyon ko?",
+   "rd": "",
+   "ko": "팀장님, 제 의견을 말씀드려도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo naman. Ano’ng iniisip mo?",
+   "rd": "",
+   "ko": "물론이죠. 무슨 생각이에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Maganda po ang idea n’yo, pero sa tingin ko masyadong mahaba ang video.",
+   "rd": "",
+   "ko": "아이디어는 좋은데요, 제 생각엔 영상이 너무 긴 것 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Mahaba? Two minutes lang naman ’yon.",
+   "rd": "",
+   "ko": "길다고? 2분밖에 안 되는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Opo, pero karamihan ng tao, nanonood lang sa cellphone habang nasa biyahe.",
+   "rd": "",
+   "ko": "네, 근데 대부분 사람들은 이동하면서 휴대폰으로만 보잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Hmm. So ano’ng suggestion mo?",
+   "rd": "",
+   "ko": "흠. 그래서 제안이 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Baka puwede pong gawing thirty seconds, tapos ilagay ang buong video sa website.",
+   "rd": "",
+   "ko": "30초로 줄이고, 전체 영상은 웹사이트에 올리면 어떨까요.",
+   "note": "Baka puwede pong … = …하면 어떨까요 · 조심스럽게 제안할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Pero kung maikli, hindi natin maipapaliwanag ang produkto.",
+   "rd": "",
+   "ko": "근데 짧으면 제품 설명을 다 못 하잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Naiintindihan ko po. Pero kung hindi nila tatapusin ang video, hindi rin nila malalaman.",
+   "rd": "",
+   "ko": "이해해요. 근데 영상을 끝까지 안 보면 그것도 어차피 모르잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "May punto ka. Sige, gawin natin pareho at tingnan natin kung alin ang mas maraming views.",
+   "rd": "",
+   "ko": "일리가 있네. 좋아, 둘 다 만들어서 어느 쪽 조회 수가 많은지 보죠.",
+   "note": "May punto ka. = 일리가 있네. · 상대 말을 인정할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Salamat po sa pakikinig, Sir.",
+   "rd": "",
+   "ko": "들어 주셔서 감사합니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Wala ’yon. Mas gusto ko ’yung nagsasabi ng totoo kaysa ’yung oo lang nang oo.",
+   "rd": "",
+   "ko": "별말을. 난 무조건 네네 하는 사람보다 솔직하게 말하는 사람이 좋아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "E ’di sasabihin ko na rin po… medyo luma na ’yung font sa logo natin.",
+   "rd": "",
+   "ko": "그럼 이것도 말씀드릴게요… 우리 로고 글꼴이 좀 낡았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Uy, teka lang! Isa-isa lang, ako ang pumili niyan!",
+   "rd": "",
+   "ko": "어이, 잠깐만! 하나씩만 합시다, 그거 내가 고른 거예요!",
+   "note": "Puwede po ba akong magsabi ng opinyon ko? = 제 의견을 말해도 될까요? · 윗사람 앞에서 다른 생각을 꺼낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

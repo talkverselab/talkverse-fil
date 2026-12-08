@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_15",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "계약 연장 면담",
+ "emoji": "💼",
+ "scene": "인사팀 사무실. 계약이 다음 달에 끝나는 {name}이 인사 담당 테스와 면담한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ma’am Tess"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May gusto po sana akong itanong.",
+  "Posible po bang …?",
+  "Huwag kang mag-alala."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ma’am Tess, tinawag n’yo raw po ako?",
+   "rd": "",
+   "ko": "부르셨다고 들었는데요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, upo ka. Pag-uusapan natin ang kontrata mo, kasi matatapos na sa susunod na buwan.",
+   "rd": "",
+   "ko": "네, 앉아요. 계약 얘기를 좀 하려고요, 다음 달에 끝나니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Opo. Sa totoo lang po, iniisip ko rin ’yan nitong mga nakaraang araw.",
+   "rd": "",
+   "ko": "네. 사실 저도 요 며칠 그 생각을 하고 있었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Gusto ka naming manatili. Masaya ang team mo sa trabaho mo.",
+   "rd": "",
+   "ko": "우리는 {name} 씨가 계속 있어 주면 좋겠어요. 팀에서도 일하는 걸 좋아하고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Salamat po. Gusto ko rin pong magpatuloy, pero may gusto po sana akong itanong.",
+   "rd": "",
+   "ko": "감사합니다. 저도 계속 일하고 싶은데, 여쭤보고 싶은 게 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige, ano ’yon?",
+   "rd": "",
+   "ko": "그래요, 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Posible po bang pag-usapan ang sweldo? Tumaas na po kasi ang upa ko.",
+   "rd": "",
+   "ko": "급여를 의논할 수 있을까요? 월세가 올라서요.",
+   "note": "Posible po bang …? = …이 가능할까요? · 어려운 부탁을 공손하게 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Naiintindihan ko. Puwede kaming magbigay ng ten percent na increase.",
+   "rd": "",
+   "ko": "이해해요. 10퍼센트 인상은 해 줄 수 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Salamat po. Paano naman po ang visa ko? Ang kompanya pa rin po ba ang mag-aasikaso?",
+   "rd": "",
+   "ko": "감사합니다. 그럼 제 비자는요? 그것도 계속 회사에서 처리해 주나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo, kami pa rin. Kailangan mo lang ibigay ang passport mo bago matapos ang buwan.",
+   "rd": "",
+   "ko": "네, 계속 우리가 해요. 이달 말 전에 여권만 주면 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ilang taon po ang bagong kontrata?",
+   "rd": "",
+   "ko": "새 계약은 몇 년인가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Dalawang taon. Kung okay sa ’yo, puwede mo nang pirmahan ngayon.",
+   "rd": "",
+   "ko": "2년이요. 괜찮으면 지금 서명해도 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Puwede ko po bang basahin muna sa bahay? Mabagal pa po akong magbasa ng pormal na Tagalog.",
+   "rd": "",
+   "ko": "집에서 먼저 읽어 봐도 될까요? 격식 있는 타갈로그어는 아직 읽는 게 느려서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Oo naman. Pero huwag kang mag-alala, English ang kontrata!",
+   "rd": "",
+   "ko": "물론이죠. 근데 걱정 마요, 계약서는 영어예요!",
+   "note": "May gusto po sana akong itanong. = 여쭤보고 싶은 게 있어요. · 조심스럽게 질문을 꺼낼 때\nHuwag kang mag-alala. = 걱정하지 마. · 안심시킬 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_04",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "빌린 것을 잃어버렸어",
+ "emoji": "🍻",
+ "scene": "카페. {name}이 친구 리카에게 빌린 우산을 잃어버리고 사실대로 말한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rica"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May aaminin ako sa ’yo.",
+  "Sayang naman.",
+  "Quits na tayo."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Rica, may aaminin ako sa ’yo. Huwag ka sanang magalit.",
+   "rd": "",
+   "ko": "리카, 너한테 고백할 게 있어. 화내지 않았으면 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Naku, kinakabahan ako. Ano ’yon?",
+   "rd": "",
+   "ko": "아이고, 불안하네. 뭔데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "’Yung payong na hiniram ko sa ’yo noong Lunes, naiwan ko sa bus.",
+   "rd": "",
+   "ko": "월요일에 너한테 빌린 우산, 버스에 두고 내렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "’Yung kulay dilaw? Regalo pa naman ’yon ng nanay ko!",
+   "rd": "",
+   "ko": "노란색 그거? 그거 우리 엄마가 선물로 준 건데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sorry talaga. Bumalik ako sa terminal, pero wala na raw.",
+   "rd": "",
+   "ko": "정말 미안해. 터미널에 다시 가 봤는데 이미 없대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sayang naman. Matagal ko na ring gamit ’yon.",
+   "rd": "",
+   "ko": "아깝다. 나도 그거 오래 썼는데.",
+   "note": "Sayang naman. = 아깝다. · 잃거나 놓쳐서 아쉬울 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Papalitan ko, promise. Sabihin mo lang kung saan mo binili.",
+   "rd": "",
+   "ko": "새로 사 줄게, 약속해. 어디서 샀는지만 말해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Huwag na, okay lang. Hindi mo naman sinasadya.",
+   "rd": "",
+   "ko": "됐어, 괜찮아. 일부러 그런 것도 아닌데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hindi puwede, nakokonsensya ako. Kahit ilibre man lang kita ng tanghalian.",
+   "rd": "",
+   "ko": "안 돼, 양심에 찔려. 점심이라도 살게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sige, kung mapilit ka. Pero may aaminin din ako sa ’yo.",
+   "rd": "",
+   "ko": "좋아, 그렇게까지 말한다면. 근데 나도 고백할 게 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ha? Ano naman ’yon?",
+   "rd": "",
+   "ko": "응? 그건 또 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "’Yung librong hiniram ko sa ’yo last year? Nabasa ng ulan, kumulubot na.",
+   "rd": "",
+   "ko": "작년에 내가 너한테 빌린 책 있지? 비에 젖어서 쭈글쭈글해졌어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "’Yung Korean novel ko? Kaya pala hindi mo isinasauli!",
+   "rd": "",
+   "ko": "내 한국 소설? 그래서 안 돌려줬구나!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Oo! Kaya quits na tayo. Pero tuloy pa rin ’yung libre mong tanghalian, ha!",
+   "rd": "",
+   "ko": "응! 그러니까 우리 비긴 거야. 근데 네가 사는 점심은 그대로다!",
+   "note": "May aaminin ako sa ’yo. = 너한테 고백할 게 있어. · 잘못을 털어놓을 때\nQuits na tayo. = 우리 비긴 거야. · 서로 주고받은 게 같아졌을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

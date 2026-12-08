@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_13",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "재택근무 하는 날",
+ "emoji": "💼",
+ "scene": "화상 회의. 재택근무 날 아침, {name}이 동료 아일린과 온라인으로 만난다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aileen"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Naririnig mo ba ako?",
+  "Ako na sa …",
+  "Ibig kong sabihin, …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Aileen, naririnig mo ba ako? Parang putol-putol ka.",
+   "rd": "",
+   "ko": "아일린, 내 말 들려? 너 소리가 뚝뚝 끊기는 것 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Oo, naririnig kita. Sandali, lilipat lang ako malapit sa router.",
+   "rd": "",
+   "ko": "응, 들려. 잠깐만, 공유기 가까이로 옮길게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ayan, malinaw na. Kumusta ang work from home mo?",
+   "rd": "",
+   "ko": "됐다, 이제 잘 들려. 재택근무는 어때?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Okay naman, kaso maingay dito. Nagka-karaoke ’yung kapitbahay kahit umaga pa lang.",
+   "rd": "",
+   "ko": "괜찮은데 여기가 시끄러워. 아침부터 이웃집이 노래방 기계를 틀어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ha ha, naririnig ko nga! Ang ganda ng boses niya, ha.",
+   "rd": "",
+   "ko": "하하, 진짜 들리네! 목소리는 좋은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Huwag mo nang purihin, baka lumakas pa. O, ano nang gagawin natin ngayon?",
+   "rd": "",
+   "ko": "칭찬하지 마, 더 커질라. 자, 오늘 우리 뭐 해야 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kailangan nating tapusin ’yung presentation bago mag-three. Ako na sa slides one to ten.",
+   "rd": "",
+   "ko": "세 시 전에 발표 자료를 끝내야 해. 슬라이드 1번부터 10번은 내가 할게.",
+   "note": "Ako na sa … = …은 내가 맡을게 · 일을 나눠 맡을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sige, sa akin na ’yung iba. I-share mo na lang ’yung file para sabay tayong mag-edit.",
+   "rd": "",
+   "ko": "그래, 나머지는 내가 할게. 같이 고칠 수 있게 파일만 공유해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Na-send ko na sa chat. Nakikita mo ba?",
+   "rd": "",
+   "ko": "채팅으로 보냈어. 보여?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Oo, nakuha ko na. Teka, bakit may pusa sa likod mo?",
+   "rd": "",
+   "ko": "응, 받았어. 잠깐, 네 뒤에 왜 고양이가 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ah, si Mingming ’yan. Gusto niyang umupo sa keyboard tuwing may meeting ako.",
+   "rd": "",
+   "ko": "아, 밍밍이야. 내가 회의할 때마다 키보드에 앉으려고 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ang cute! Mas gusto ko pa siyang ka-meeting kaysa kay Boss.",
+   "rd": "",
+   "ko": "귀여워! 부장님보다 얘랑 회의하는 게 더 좋겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Aileen… naka-on pa ’yung recording, at papanoorin ’to ni Boss mamaya.",
+   "rd": "",
+   "ko": "아일린… 지금 녹화 켜져 있어, 그리고 이따 부장님이 이거 보실 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ay! Ibig kong sabihin… pareho silang cute! Hi po, Boss!",
+   "rd": "",
+   "ko": "앗! 내 말은… 둘 다 귀엽다고요! 안녕하세요, 부장님!",
+   "note": "Naririnig mo ba ako? = 내 말 들려? · 통화·화상 회의에서 소리를 확인할 때\nIbig kong sabihin, … = 내 말은 … · 말을 바로잡거나 풀어 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

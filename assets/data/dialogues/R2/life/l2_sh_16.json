@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_16",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "미용실 예약",
+ "emoji": "🏠",
+ "scene": "전화. {name}이 미용실에 커트와 염색을 예약한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jhun"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede po bang magpa-schedule ng …?",
+  "Sandali lang po.",
+  "Kasama na ang …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hello po, puwede po bang magpa-schedule ng gupit?",
+   "rd": "",
+   "ko": "여보세요, 커트 예약할 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Puwede po. Kailan n’yo po gusto?",
+   "rd": "",
+   "ko": "네. 언제가 좋으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Bukas po sana, mga hapon.",
+   "rd": "",
+   "ko": "내일 오후쯤이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sandali lang po… Puno na po ang three. Puwede po ba ang five?",
+   "rd": "",
+   "ko": "잠시만요… 3시는 꽉 찼어요. 5시 괜찮으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige po, five. Magkano po ang gupit?",
+   "rd": "",
+   "ko": "네, 5시요. 커트는 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Two-fifty po, kasama na ang shampoo.",
+   "rd": "",
+   "ko": "250페소요, 샴푸 포함이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Okay po. Gusto ko rin po sanang magpakulay.",
+   "rd": "",
+   "ko": "네. 염색도 하고 싶은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Anong kulay po ang gusto n’yo?",
+   "rd": "",
+   "ko": "무슨 색으로요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Brown lang po, ’yung hindi masyadong halata.",
+   "rd": "",
+   "ko": "그냥 갈색이요, 너무 티 안 나는 걸로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Sige po. Ano pong pangalan n’yo?",
+   "rd": "",
+   "ko": "네. 성함이 어떻게 되세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "{name} po. Ay, sandali po, sino po ang maggugupit?",
+   "rd": "",
+   "ko": "{name}이요. 아, 잠깐만요, 누가 잘라 주세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ako po, si Jhun. Huwag po kayong mag-alala, ako rin ang gumugupit sa sarili ko!",
+   "rd": "",
+   "ko": "저요, 준이에요. 걱정 마세요, 제 머리도 제가 잘라요!",
+   "note": "Puwede po bang magpa-schedule ng …? = … 예약할 수 있어요? · 예약을 잡을 때\nSandali lang po. = 잠시만요. · 잠깐 기다려 달라고 할 때\nKasama na ang … = … 포함이에요 · 값에 들어 있다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

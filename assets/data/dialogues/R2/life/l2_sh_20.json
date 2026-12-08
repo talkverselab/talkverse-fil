@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_20",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "할머니의 가족사진",
+ "emoji": "🏠",
+ "scene": "하숙집 거실. {name}이 벽에 걸린 사진을 보고 할머니에게 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lola Caring"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sino po itong …?",
+  "Ilan kayong magkakapatid?",
+  "Buti naman po."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Lola, sino po itong nasa picture?",
+   "rd": "",
+   "ko": "할머니, 이 사진 속 사람은 누구예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "’Yan ang mga anak ko. Lima sila.",
+   "rd": "",
+   "ko": "내 자식들이야. 다섯이지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Lima po? Ang dami!",
+   "rd": "",
+   "ko": "다섯이요? 많네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Kaunti pa nga ’yan. Kami noon, sampung magkakapatid.",
+   "rd": "",
+   "ko": "그건 적은 거야. 우리 때는 형제가 열이었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Nasaan na po sila ngayon?",
+   "rd": "",
+   "ko": "지금은 다 어디 계세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "’Yung panganay, nasa Dubai. ’Yung bunso, nasa Canada.",
+   "rd": "",
+   "ko": "맏이는 두바이에, 막내는 캐나다에 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Malayo po pala. Hindi po ba kayo nalulungkot?",
+   "rd": "",
+   "ko": "멀리 계시네요. 외롭지 않으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Minsan. Pero tumatawag naman sila tuwing Linggo.",
+   "rd": "",
+   "ko": "가끔. 그래도 일요일마다 전화는 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Buti naman po. Ilan po ang apo n’yo?",
+   "rd": "",
+   "ko": "다행이네요. 손주는 몇 명이에요?",
+   "note": "Buti naman po. = 다행이네요. · 좋은 소식에 마음이 놓일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Labindalawa na! Ikaw, ilan kayong magkakapatid?",
+   "rd": "",
+   "ko": "벌써 열둘이야! 너는 형제가 몇이니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Dalawa lang po kami.",
+   "rd": "",
+   "ko": "저희는 둘뿐이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Dalawa lang? Kaya pala tahimik sa Korea!",
+   "rd": "",
+   "ko": "둘뿐이야? 그래서 한국이 조용하구나!",
+   "note": "Sino po itong …? = 이 …은 누구예요? · 사진 속 사람을 물을 때\nIlan kayong magkakapatid? = 형제가 몇이야? · 형제 수를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

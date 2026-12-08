@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_39",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "트라이시클 타기",
+ "emoji": "🛺",
+ "scene": "동네 트라이시클 정류장. {name}이 처음으로 트라이시클을 탄다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Manong Boy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ang mahal naman po.",
+  "Sige na nga.",
+  "First time ko po."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Manong, sa palengke po. Magkano po?",
+   "rd": "",
+   "ko": "아저씨, 시장까지요. 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Fifty po, special.",
+   "rd": "",
+   "ko": "50이요, 혼자 타시면.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ang mahal naman po. Thirty na lang po, puwede?",
+   "rd": "",
+   "ko": "너무 비싸요. 30에 안 돼요?",
+   "note": "Ang mahal naman po. = 너무 비싸요. · 값이 비싸다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sige na nga, forty. Ang taas na kasi ng gasolina.",
+   "rd": "",
+   "ko": "그럼 40에. 기름값이 많이 올랐어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige po. Dahan-dahan lang po, ha?",
+   "rd": "",
+   "ko": "네. 천천히 가 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Bakit po, takot kayo?",
+   "rd": "",
+   "ko": "왜요, 무서워요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "First time ko po kasing sumakay ng tricycle.",
+   "rd": "",
+   "ko": "트라이시클은 처음 타 봐서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Kapit lang po kayo! Mas mabilis ’to sa Grab!",
+   "rd": "",
+   "ko": "꽉 잡으세요! 이게 그랩보다 빨라요!",
+   "note": "Sige na nga. = 그래, 알았어. · 마지못해 받아들일 때\nFirst time ko po. = 처음이에요. · 처음 해 본다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

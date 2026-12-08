@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_10",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "선풍기가 고장 났어요",
+ "emoji": "🏠",
+ "scene": "동네 전파사. {name}이 돌지 않는 선풍기를 들고 왔다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mang Caloy"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede n’yo po bang tingnan …?",
+  "Mas mabuti po bang …?",
+  "Kailan ko po puwedeng balikan?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Mang Caloy, puwede n’yo po bang tingnan ’tong electric fan ko? Ayaw na pong umikot.",
+   "rd": "",
+   "ko": "칼로이 아저씨, 이 선풍기 좀 봐 주실 수 있어요? 이제 안 돌아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Kailan pa ’yan nasira?",
+   "rd": "",
+   "ko": "그거 언제부터 고장 났어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kahapon lang po. Umuugong po siya pero hindi umiikot.",
+   "rd": "",
+   "ko": "어제부터요. 윙 소리는 나는데 안 돌아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ah, baka capacitor lang. Mura lang ’yan kung ’yon ang sira.",
+   "rd": "",
+   "ko": "아, 콘덴서만 나간 걸 거야. 그게 고장이면 싸게 먹혀.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Magkano po kaya ang aabutin?",
+   "rd": "",
+   "ko": "얼마쯤 들까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Mga two fifty, kasama na ang labor. Pero kung motor ang sira, mas mahal.",
+   "rd": "",
+   "ko": "250페소쯤, 공임 포함해서. 근데 모터가 나간 거면 더 비싸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kung motor po, mas mabuti po bang bumili na lang ng bago?",
+   "rd": "",
+   "ko": "모터면 그냥 새로 사는 게 나을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Oo, halos kapresyo na rin ng bago. Sasabihin ko sa ’yo bago ko galawin.",
+   "rd": "",
+   "ko": "응, 새것 값이랑 거의 같아. 손대기 전에 말해 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige po. Kailan ko po puwedeng balikan?",
+   "rd": "",
+   "ko": "네. 언제 찾으러 오면 돼요?",
+   "note": "Kailan ko po puwedeng balikan? = 언제 찾으러 오면 돼요? · 맡긴 물건을 찾을 때를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Mamayang hapon, mga five. Iwan mo ang number mo.",
+   "rd": "",
+   "ko": "오늘 오후 다섯 시쯤. 전화번호 남기고 가.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Heto po. Sana po maayos, ang init po kasi sa kuwarto ko.",
+   "rd": "",
+   "ko": "여기요. 꼭 고쳐지면 좋겠어요, 제 방이 너무 더워서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Wala ka bang aircon?",
+   "rd": "",
+   "ko": "에어컨은 없어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Meron po, pero sira rin po. Iyon po sana ang susunod kong dadalhin.",
+   "rd": "",
+   "ko": "있는데 그것도 고장 났어요. 다음엔 그걸 가져오려고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Naku, dalhin mo na lahat! Bibigyan kita ng suki card.",
+   "rd": "",
+   "ko": "아이고, 다 가져와! 단골 카드 만들어 줄게.",
+   "note": "Puwede n’yo po bang tingnan …? = … 좀 봐 주실 수 있어요? · 고장 난 물건을 봐 달라고 할 때\nMas mabuti po bang …? = …하는 게 나을까요? · 어느 쪽이 나은지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

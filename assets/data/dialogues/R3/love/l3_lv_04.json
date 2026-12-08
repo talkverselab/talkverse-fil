@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_04",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "처음으로 다퉜어",
+ "emoji": "💕",
+ "scene": "전화 통화. {name}이 답장을 안 해서 여자 친구 안드레아가 화가 났다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Andrea"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Nagtatampo lang.",
+  "Hindi na mauulit.",
+  "Bati na tayo."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hello? Galit ka pa ba sa akin?",
+   "rd": "",
+   "ko": "여보세요? 아직 나한테 화났어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hindi ako galit. Nagtatampo lang.",
+   "rd": "",
+   "ko": "화난 거 아니야. 그냥 서운한 거야.",
+   "note": "Nagtatampo lang. = 그냥 서운한 거야. · 화는 아니지만 토라졌을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sorry na. Hindi ko talaga sinasadyang hindi mag-reply kahapon.",
+   "rd": "",
+   "ko": "미안해. 어제 답장 안 한 건 정말 일부러 그런 게 아니야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Buong araw akong naghintay. Kahit isang text, wala.",
+   "rd": "",
+   "ko": "하루 종일 기다렸어. 문자 하나도 없었잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Na-lowbat kasi ako, tapos naiwan ko pa ’yung charger sa opisina.",
+   "rd": "",
+   "ko": "배터리가 나갔는데, 충전기까지 사무실에 두고 왔거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sana sinabi mo man lang bago ka nawala.",
+   "rd": "",
+   "ko": "사라지기 전에 말이라도 해 주지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Tama ka. Dapat nagsabi ako agad. Hindi na mauulit.",
+   "rd": "",
+   "ko": "네 말이 맞아. 바로 말했어야 했어. 다시는 안 그럴게.",
+   "note": "Hindi na mauulit. = 다시는 안 그럴게. · 같은 잘못을 안 하겠다고 약속할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Nag-alala kasi ako. Akala ko may nangyari na sa ’yo.",
+   "rd": "",
+   "ko": "걱정했단 말이야. 너한테 무슨 일 생긴 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Pasensya na talaga. Paano ako makakabawi sa ’yo?",
+   "rd": "",
+   "ko": "정말 미안해. 어떻게 하면 만회할 수 있을까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hmm. Pag-iisipan ko muna.",
+   "rd": "",
+   "ko": "흠. 생각 좀 해 볼게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Kung gusto mo, dadalhan kita ng milk tea mamaya.",
+   "rd": "",
+   "ko": "원하면 이따가 밀크티 사다 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "’Yung large? May pearl?",
+   "rd": "",
+   "ko": "큰 걸로? 펄 넣어서?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Oo, large, maraming pearl, at less sugar gaya ng gusto mo.",
+   "rd": "",
+   "ko": "응, 큰 걸로, 펄 많이, 네가 좋아하는 대로 덜 달게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sige, bati na tayo. Pero i-charge mo muna ’yang cellphone mo!",
+   "rd": "",
+   "ko": "좋아, 화해하자. 근데 그 휴대폰부터 충전해!",
+   "note": "Bati na tayo. = 우리 화해하자. · 다툰 뒤 풀 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

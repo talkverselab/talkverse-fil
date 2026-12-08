@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_12",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "왜 다들 잘 웃어요",
+ "emoji": "🍻",
+ "scene": "태풍이 지나간 다음 날, 무릎까지 물이 찬 골목. 이웃 린이 웃으며 {name}에게 손을 흔든다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Lyn"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "E ano pang magagawa natin?",
+  "’Yon ang mahalaga.",
+  "May maitutulong po ba ako?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate Lyn, baha pa rin sa atin! Bakit nakangiti pa kayo?",
+   "rd": "",
+   "ko": "린 언니, 우리 동네 아직 물에 잠겼어요! 근데 왜 웃고 계세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "E ano pang magagawa natin? Kung iiyak ako, hindi naman huhupa ang tubig.",
+   "rd": "",
+   "ko": "그럼 뭘 어쩌겠어? 내가 운다고 물이 빠지는 것도 아닌데.",
+   "note": "E ano pang magagawa natin? = 그럼 뭘 어쩌겠어? · 어쩔 수 없는 일을 받아들일 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Pero nabasa po ang mga gamit n’yo, ’di ba?",
+   "rd": "",
+   "ko": "그래도 살림살이가 다 젖었잖아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Oo, pati ’yung ref. Pero buhay kaming lahat, ’yon ang mahalaga.",
+   "rd": "",
+   "ko": "응, 냉장고까지. 근데 우리 다 살아 있잖아, 그게 중요한 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Humahanga po ako sa inyo. Kung ako ’yan, baka umiyak na ako.",
+   "rd": "",
+   "ko": "정말 대단하세요. 저 같으면 벌써 울었을 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sanay na kami. Taon-taon may bagyo, kaya natuto na kaming tumawa.",
+   "rd": "",
+   "ko": "우린 익숙해. 해마다 태풍이 오니까 웃는 법을 배운 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Lagi ko pong naririnig ang “bahala na.” Ano po ba talaga ang ibig sabihin n’on?",
+   "rd": "",
+   "ko": "“바할라 나”라는 말을 늘 듣는데요. 그게 정확히 무슨 뜻이에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ibig sabihin, ginawa mo na ang kaya mo, kaya ipaubaya mo na ang iba sa Diyos.",
+   "rd": "",
+   "ko": "할 수 있는 건 다 했으니, 나머지는 하느님께 맡긴다는 뜻이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Hindi po ba ’yon parang pagsuko?",
+   "rd": "",
+   "ko": "그건 포기하는 것 같은 거 아니에요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi. Lakas ng loob ’yon. Tuloy ka pa rin kahit hindi mo alam ang mangyayari.",
+   "rd": "",
+   "ko": "아니. 그건 용기야. 무슨 일이 생길지 몰라도 계속 가는 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ang ganda po ng paliwanag n’yo. May maitutulong po ba ako sa paglilinis?",
+   "rd": "",
+   "ko": "설명이 참 좋네요. 청소하는 데 제가 도울 게 있을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Salamat! Pakibuhat na lang ’yung mga upuan paakyat sa taas.",
+   "rd": "",
+   "ko": "고마워! 그럼 저 의자들 좀 위층으로 옮겨 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Sige po. Teka, bakit po may mga batang lumalangoy sa kalye?",
+   "rd": "",
+   "ko": "네. 잠깐, 왜 길에서 애들이 헤엄치고 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ayan ang mga anak ko! Sabi nila, libre raw ang swimming pool ngayon!",
+   "rd": "",
+   "ko": "저게 우리 애들이야! 오늘은 수영장이 공짜라네!",
+   "note": "’Yon ang mahalaga. = 그게 중요한 거야. · 가장 중요한 점을 짚을 때\nMay maitutulong po ba ako? = 제가 도울 게 있을까요? · 도움을 주겠다고 나설 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

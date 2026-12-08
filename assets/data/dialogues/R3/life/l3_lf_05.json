@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_05",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "인터넷 설치",
+ "emoji": "🏠",
+ "scene": "{name}의 집. 인터넷 설치 기사가 약속보다 늦게 도착했다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Jomar"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Saan po ang pinakamagandang puwesto?",
+  "Gaano po kabilis …?",
+  "Sa totoo lang po, …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, kayo po ba ’yung magkakabit ng internet?",
+   "rd": "",
+   "ko": "저기요, 인터넷 설치하러 오신 분이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Opo. Pasensiya na po, na-late kami. Saan n’yo po gustong ilagay ang router?",
+   "rd": "",
+   "ko": "네. 늦어서 죄송합니다. 공유기는 어디에 놓을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Dito po sana sa sala, malapit sa mesa ko.",
+   "rd": "",
+   "ko": "여기 거실, 제 책상 가까이면 좋겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Puwede po, pero mahina ang signal sa kuwarto kapag sarado ang pinto.",
+   "rd": "",
+   "ko": "되긴 하는데, 문 닫으면 방에서는 신호가 약해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "E saan po ang pinakamagandang puwesto?",
+   "rd": "",
+   "ko": "그럼 어디가 제일 좋은 자리예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sa gitna po ng bahay, dito sa may pasilyo. Abot hanggang sala at kuwarto.",
+   "rd": "",
+   "ko": "집 한가운데, 여기 복도 쪽이요. 거실이랑 방 다 닿아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po, diyan na lang. Gaano po kabilis ang plan ko?",
+   "rd": "",
+   "ko": "네, 그럼 거기로요. 제 요금제는 얼마나 빨라요?",
+   "note": "Gaano po kabilis …? = …이 얼마나 빨라요? · 빠르기를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Two hundred Mbps po. Sapat na ’yan sa video call at Netflix.",
+   "rd": "",
+   "ko": "200메가예요. 화상 통화랑 넷플릭스엔 충분해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Mabuti po. Nagwo-work from home po kasi ako, kaya bawal mawalan ng signal.",
+   "rd": "",
+   "ko": "다행이네요. 제가 재택근무를 해서 끊기면 안 되거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Kapag nagkaproblema po, tawag lang kayo sa hotline o i-restart ang router.",
+   "rd": "",
+   "ko": "문제 생기면 고객센터에 전화하시거나 공유기를 껐다 켜세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Gaano po katagal bago dumating ang technician kapag may sira?",
+   "rd": "",
+   "ko": "고장 나면 기사님이 오는 데 얼마나 걸려요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sa totoo lang po… mga three to five days.",
+   "rd": "",
+   "ko": "솔직히 말씀드리면… 사흘에서 닷새요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Five days? Paano po ang trabaho ko?",
+   "rd": "",
+   "ko": "닷새요? 제 일은 어떡해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Kaya po may kapihan sa kanto na malakas ang wifi. Doon po kami lahat nagre-report!",
+   "rd": "",
+   "ko": "그래서 모퉁이에 와이파이 잘 터지는 커피숍이 있잖아요. 저희도 다 거기서 보고해요!",
+   "note": "Saan po ang pinakamagandang puwesto? = 어디가 제일 좋은 자리예요? · 놓을 자리를 물을 때\nSa totoo lang po, … = 솔직히 말씀드리면 … · 하기 어려운 말을 꺼낼 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

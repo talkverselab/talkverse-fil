@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_13",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "카린데리아에서 점심",
+ "emoji": "🏠",
+ "scene": "카린데리아(동네 밥집). {name}이 진열된 반찬을 보고 고른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Vangie"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ano pong ulam n’yo ngayon?",
+  "Dito na po.",
+  "Ang mura po!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, ano pong ulam n’yo ngayon?",
+   "rd": "",
+   "ko": "저기요, 오늘 반찬 뭐 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "May sinigang, adobo, pritong isda, at ginataang gulay.",
+   "rd": "",
+   "ko": "시니강, 아도보, 생선 튀김, 코코넛 채소 조림 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ano po ’yung ginataan?",
+   "rd": "",
+   "ko": "기나따안이 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Luto sa gata. Kalabasa at sitaw ’yan.",
+   "rd": "",
+   "ko": "코코넛 밀크로 끓인 거예요. 호박이랑 줄콩이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige po, isang ginataan at isang adobo. Tsaka isang kanin po.",
+   "rd": "",
+   "ko": "그럼 기나따안 하나, 아도보 하나요. 그리고 밥 하나요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Isang kanin lang? Kulang ’yan sa adobo ko!",
+   "rd": "",
+   "ko": "밥 한 공기만? 내 아도보랑 먹기엔 모자랄걸!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige po, dalawa na. May sabaw po ba?",
+   "rd": "",
+   "ko": "그럼 두 개 주세요. 국물 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Libre ang sabaw. Dito ka ba kakain o take-out?",
+   "rd": "",
+   "ko": "국물은 공짜예요. 여기서 먹어요, 포장해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Dito na po. Magkano po lahat?",
+   "rd": "",
+   "ko": "여기서 먹을게요. 다 해서 얼마예요?",
+   "note": "Dito na po. = 여기서 먹을게요. · 포장하지 않고 먹고 간다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "One-ten lang.",
+   "rd": "",
+   "ko": "110페소만 주면 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ang mura po! Ang sarap pa ng amoy.",
+   "rd": "",
+   "ko": "싸네요! 냄새도 좋고요.",
+   "note": "Ang mura po! = 싸네요! · 값이 싸서 놀랐을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hintayin mo ’pag natikman mo. Babalik-balikan mo ’to!",
+   "rd": "",
+   "ko": "먹어 보고 말해요. 자꾸 찾게 될걸!",
+   "note": "Ano pong ulam n’yo ngayon? = 오늘 반찬 뭐 있어요? · 밥집에서 메뉴를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

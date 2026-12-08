@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_26",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "피시볼 수레 앞에서",
+ "emoji": "🛺",
+ "scene": "길거리 피시볼 수레. {name}이 처음으로 길거리 간식을 먹어 본다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Bong"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ganito po ba?",
+  "Alin po ang masarap?",
+  "Titikman ko rin po."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, magkano po ang fishball?",
+   "rd": "",
+   "ko": "저기요, 피시볼 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Piso isa. Ikaw na ang tumusok.",
+   "rd": "",
+   "ko": "하나에 1페소. 직접 꽂아 먹어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ako po? Paano po?",
+   "rd": "",
+   "ko": "제가요? 어떻게요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Kuha ka ng stick, tapos tusukin mo sa kawali.",
+   "rd": "",
+   "ko": "꼬치 하나 집어서 팬에 있는 걸 찍어 먹어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ah, ganito po ba? Ang init!",
+   "rd": "",
+   "ko": "아, 이렇게요? 뜨거워요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Dahan-dahan lang. Tapos isawsaw mo sa sauce.",
+   "rd": "",
+   "ko": "천천히. 그다음에 소스에 찍어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Alin po ang masarap? Tatlo po ang sauce.",
+   "rd": "",
+   "ko": "어느 게 맛있어요? 소스가 세 가지네요.",
+   "note": "Alin po ang masarap? = 어느 게 맛있어요? · 추천을 부탁할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Matamis, maanghang, at suka. Paghaluin mo, mas masarap.",
+   "rd": "",
+   "ko": "달콤한 거, 매운 거, 식초. 섞으면 더 맛있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Mmm, ang sarap po! Ano po ’yung orange?",
+   "rd": "",
+   "ko": "음, 맛있어요! 저 주황색은 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Kwek-kwek ’yan. Itlog ng pugo.",
+   "rd": "",
+   "ko": "꿱꿱이에요. 메추리알.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Titikman ko rin po. Teka, nakailan na po ba ako?",
+   "rd": "",
+   "ko": "그것도 먹어 볼게요. 잠깐, 제가 몇 개 먹었죠?",
+   "note": "Titikman ko rin po. = 그것도 먹어 볼게요. · 새 음식을 먹어 보겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi ko rin alam. Honesty system tayo rito!",
+   "rd": "",
+   "ko": "나도 몰라요. 여긴 양심껏 내는 거예요!",
+   "note": "Ganito po ba? = 이렇게요? · 맞게 하고 있는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

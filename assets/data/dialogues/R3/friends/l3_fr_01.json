@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_01",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "농구 한판",
+ "emoji": "🍻",
+ "scene": "동네 골목 농구장. 저녁에 동네 청년들이 농구를 하다가 {name}을 부른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jopet"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Puwede ba akong sumali?",
+  "Katuwaan lang.",
+  "Galingan mo!"
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Pare, puwede ba akong sumali? Kulang yata kayo ng isa.",
+   "rd": "",
+   "ko": "친구, 나도 껴도 돼? 한 명 모자란 것 같은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sakto, kulang nga kami! Marunong ka bang mag-basketball?",
+   "rd": "",
+   "ko": "마침 잘됐다, 진짜 모자라! 농구 할 줄 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Kaunti lang. Noong high school pa ang huling laro ko.",
+   "rd": "",
+   "ko": "조금. 마지막으로 한 게 고등학교 때야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Okay lang ’yan, katuwaan lang naman ’to. Sa amin ka na.",
+   "rd": "",
+   "ko": "괜찮아, 그냥 재미로 하는 거니까. 우리 팀으로 와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige. Sino ang babantayan ko?",
+   "rd": "",
+   "ko": "좋아. 내가 누구를 막으면 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "’Yung naka-pula, si Bong. Mabagal ’yan, pero magaling tumira sa labas.",
+   "rd": "",
+   "ko": "빨간 옷 입은 애, 봉. 느린데 외곽 슛을 잘 쏴.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Bakit pala naka-tsinelas kayong lahat? Hindi ba kayo nadudulas?",
+   "rd": "",
+   "ko": "근데 왜 다들 슬리퍼를 신었어? 안 미끄러워?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sanay na kami. Mas mabilis pa nga kami kapag naka-tsinelas!",
+   "rd": "",
+   "ko": "익숙해졌어. 슬리퍼 신으면 오히려 더 빨라!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ako, naka-rubber shoes pa, pero baka ako pa ang matalo.",
+   "rd": "",
+   "ko": "나는 운동화까지 신었는데, 오히려 내가 질지도 모르겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Huwag kang kabahan. Kapag libre ka, ipapasa ko agad sa ’yo.",
+   "rd": "",
+   "ko": "긴장하지 마. 네가 비면 바로 패스할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Teka, ano bang pustahan dito? May pusta ba?",
+   "rd": "",
+   "ko": "잠깐, 여기 내기는 뭐야? 내기 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Meron. Ang matatalo, magpapa-softdrinks sa lahat.",
+   "rd": "",
+   "ko": "있지. 지는 팀이 모두에게 탄산음료를 쏘는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ganoon ba? E ’di kailangan talaga nating manalo.",
+   "rd": "",
+   "ko": "그래? 그럼 꼭 이겨야겠네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Oo, kaya galingan mo! Kasi kung matalo tayo, ikaw ang magbabayad, ikaw ang bago!",
+   "rd": "",
+   "ko": "응, 그러니까 잘해! 우리가 지면 네가 내는 거야, 네가 신입이니까!",
+   "note": "Puwede ba akong sumali? = 나도 껴도 돼? · 함께하고 싶을 때\nKatuwaan lang. = 그냥 재미로 하는 거야. · 진지한 게 아니라고 할 때\nGalingan mo! = 잘해 봐! · 상대를 응원할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

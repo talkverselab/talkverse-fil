@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_10",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "택시에서",
+ "emoji": "🛺",
+ "scene": "그랩(호출 택시) 안. {name}이 기사와 짧게 이야기한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Ben"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Dito na po ako nakatira.",
+  "Gaano na katagal?",
+  "Dahan-dahan lang."
+ ],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Good evening po. Sa Makati po.",
+   "rd": "",
+   "ko": "안녕하세요. 마카티로 가 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sige po. Turista po kayo?",
+   "rd": "",
+   "ko": "네. 관광객이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Hindi po. Dito na po ako nakatira.",
+   "rd": "",
+   "ko": "아니요. 여기 살아요.",
+   "note": "Dito na po ako nakatira. = 여기 살아요. · 어디 사는지 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Talaga po? Gaano na po katagal?",
+   "rd": "",
+   "ko": "그래요? 얼마나 됐어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Isang taon na po.",
+   "rd": "",
+   "ko": "1년 됐어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ang galing n’yo pong mag-Tagalog!",
+   "rd": "",
+   "ko": "타갈로그어 정말 잘하시네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Salamat po. Pero ’pag mabilis, hindi ko na naiintindihan.",
+   "rd": "",
+   "ko": "고마워요. 근데 빠르면 못 알아들어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ah, ganoon po ba? Sige po, dahan-dahan na lang ako… magmaneho.",
+   "rd": "",
+   "ko": "아, 그래요? 그럼 천천히 갈게요… 운전을요.",
+   "note": "Gaano na katagal? = 얼마나 됐어요? · 기간을 물을 때\nDahan-dahan lang. = 천천히요. · 천천히 해 달라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

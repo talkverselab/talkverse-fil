@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_30",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "환전하기",
+ "emoji": "🛺",
+ "scene": "환전소. {name}이 달러를 페소로 바꾼다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teller"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Magpapapalit po ako ng …",
+  "Magkano po ang palitan ngayon?",
+  "Pakibilang na lang po."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Good morning po. Magpapapalit po ako ng dollars.",
+   "rd": "",
+   "ko": "안녕하세요. 달러 환전하려고요.",
+   "note": "Magpapapalit po ako ng … = … 환전하려고요. · 돈을 바꿀 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Magkano po?",
+   "rd": "",
+   "ko": "얼마요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Two hundred dollars po. Magkano po ang palitan ngayon?",
+   "rd": "",
+   "ko": "200달러요. 오늘 환율이 얼마예요?",
+   "note": "Magkano po ang palitan ngayon? = 오늘 환율이 얼마예요? · 환율을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Fifty-eight po ngayon.",
+   "rd": "",
+   "ko": "오늘은 58이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige po. Ito po.",
+   "rd": "",
+   "ko": "네. 여기요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Pakibilang na lang po.",
+   "rd": "",
+   "ko": "세어 보세요.",
+   "note": "Pakibilang na lang po. = 세어 보세요. · 돈을 건네며 확인을 부탁할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Tama po. Salamat!",
+   "rd": "",
+   "ko": "맞아요. 감사합니다!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ingat po kayo sa daan, ang dami n’yong dala!",
+   "rd": "",
+   "ko": "길에서 조심하세요, 많이 들고 계시니까!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

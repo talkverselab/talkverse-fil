@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_25",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "월세 내는 날",
+ "emoji": "🏠",
+ "scene": "집주인 집 문 앞. {name}이 월세를 내면서 고장 난 곳을 말한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mang Tony"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "May sasabihin po sana ako.",
+  "Kailan pa?",
+  "Ipapaayos ko."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Mang Tony, magandang gabi po. Ito na po ang upa ko ngayong buwan.",
+   "rd": "",
+   "ko": "토니 아저씨, 안녕하세요. 이번 달 월세예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Uy, salamat. Ang aga mo, a! Sa a-singko pa naman ang due.",
+   "rd": "",
+   "ko": "오, 고마워. 빠르네! 5일까지인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Baka po kasi makalimutan ko. Ah, may sasabihin po sana ako.",
+   "rd": "",
+   "ko": "까먹을까 봐서요. 아, 드릴 말씀이 있는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ano ’yon? May problema ba sa kuwarto?",
+   "rd": "",
+   "ko": "뭔데? 방에 문제 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Tumutulo po kasi ang gripo sa banyo.",
+   "rd": "",
+   "ko": "화장실 수도꼭지에서 물이 새요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Kailan pa?",
+   "rd": "",
+   "ko": "언제부터?",
+   "note": "Kailan pa? = 언제부터? · 언제부터 그랬는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Mga tatlong araw na po. Maingay po sa gabi.",
+   "rd": "",
+   "ko": "한 사흘 됐어요. 밤에 시끄러워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sige, ipapaayos ko bukas. Nandiyan ka ba sa umaga?",
+   "rd": "",
+   "ko": "알았어, 내일 고치게 할게. 오전에 집에 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Wala po, may pasok ako. Pero puwede po kayong pumasok.",
+   "rd": "",
+   "ko": "아니요, 출근해요. 근데 들어오셔도 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "O sige. May iba pa bang sira?",
+   "rd": "",
+   "ko": "그래. 또 고장 난 데 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Wala na po. Ah, ’yung aircon po pala, medyo mahina.",
+   "rd": "",
+   "ko": "없어요. 아, 그러고 보니 에어컨이 좀 약해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Naku, kaya pala ang aga mong nagbayad!",
+   "rd": "",
+   "ko": "아이고, 그래서 월세를 일찍 냈구나!",
+   "note": "May sasabihin po sana ako. = 드릴 말씀이 있는데요. · 어려운 말을 꺼내기 전에\nIpapaayos ko. = 고치게 할게. · 사람을 불러 고치겠다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

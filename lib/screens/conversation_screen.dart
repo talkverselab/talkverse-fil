@@ -1,3 +1,4 @@
+import '../core/fil_ready.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -271,6 +272,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
             ],
           ),
           const SizedBox(height: 8),
+          if (isFilReady('chunk'))
           _HubCard(
             title: tr('청크 검색'),
             sub: tr('태국어·로마자·한국어로 실전 문장 검색'),

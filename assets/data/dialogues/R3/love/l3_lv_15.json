@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_15",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "결혼식 준비 이야기",
+ "emoji": "💕",
+ "scene": "집 식탁. {name}과 약혼자 그레이스가 결혼식 손님 명단과 대부·대모를 정한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Grace"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ganoon pala.",
+  "Para saan ba …?",
+  "Kasya ba sa budget?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Grace, ilan na ba ang nasa listahan natin ng bisita?",
+   "rd": "",
+   "ko": "그레이스, 우리 손님 명단에 지금 몇 명이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Two hundred na, hindi pa kasama ang mga pinsan ko sa probinsya.",
+   "rd": "",
+   "ko": "벌써 200명인데, 시골 사촌들은 아직 안 넣었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Two hundred? Akala ko maliit lang na kasal ang gusto natin.",
+   "rd": "",
+   "ko": "200명? 우리는 작은 결혼식을 원하는 줄 알았는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Maliit na ’yan dito! Kapag hindi mo inimbita ang isang tita, magtatampo ang buong angkan.",
+   "rd": "",
+   "ko": "여기서는 그게 작은 거야! 이모 한 분만 안 불러도 온 집안이 서운해해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Ganoon pala. E ang mga ninong at ninang, ilan ang kailangan?",
+   "rd": "",
+   "ko": "그렇구나. 그럼 대부랑 대모는 몇 분이 필요해?",
+   "note": "Ganoon pala. = 그렇구나. · 몰랐던 것을 알게 됐을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Gusto ni Mama, anim na pares. Mga boss at kaibigan nila ni Papa.",
+   "rd": "",
+   "ko": "엄마는 여섯 쌍을 원하셔. 엄마 아빠의 상사랑 친구분들.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Anim na pares? Sa Korea, wala kaming ganyan. Para saan ba sila?",
+   "rd": "",
+   "ko": "여섯 쌍? 한국에는 그런 게 없어. 그분들은 뭘 하는 거야?",
+   "note": "Para saan ba …? = …은 뭐 하는 거야? · 쓰임이나 까닭을 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sila ang gagabay sa atin bilang mag-asawa. At kadalasan, malaki rin ang regalo nila.",
+   "rd": "",
+   "ko": "부부가 된 우리를 이끌어 주시는 분들이야. 그리고 보통 선물도 크게 주셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ah, kaya pala anim ang gusto ni Mama mo!",
+   "rd": "",
+   "ko": "아, 그래서 너희 어머니가 여섯 쌍을 원하시는구나!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hoy, huwag mong sasabihin ’yan sa harap niya!",
+   "rd": "",
+   "ko": "야, 엄마 앞에서 그런 말 하지 마!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Biro lang. Paano naman ang pagkain? Kasya ba sa budget natin?",
+   "rd": "",
+   "ko": "농담이야. 음식은 어떡해? 우리 예산에 맞아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Kung may lechon, medyo lalampas tayo. Pero hindi puwedeng walang lechon.",
+   "rd": "",
+   "ko": "레촌이 있으면 좀 넘을 거야. 근데 레촌이 없을 수는 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Sige, bawasan na lang natin ang budget sa bulaklak para may pambili ng lechon.",
+   "rd": "",
+   "ko": "좋아, 레촌 살 돈이 남게 꽃 예산을 줄이자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ayan, kaya kita pakakasalan! Marunong ka nang mag-isip na parang Pinoy.",
+   "rd": "",
+   "ko": "그래, 이래서 내가 너랑 결혼하는 거야! 이제 필리핀 사람처럼 생각할 줄 아네.",
+   "note": "Kasya ba sa budget? = 예산에 맞아? · 돈이 충분한지 따질 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

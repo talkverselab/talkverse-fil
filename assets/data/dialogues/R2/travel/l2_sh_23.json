@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_23",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "택배 왔어요",
+ "emoji": "🛺",
+ "scene": "전화. 회사에 있는 {name}에게 택배 기사가 전화한다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jay"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Paki-iwan na lang po sa …",
+  "Puwede po bang GCash?",
+  "Ingat po sa biyahe!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Hello po?",
+   "rd": "",
+   "ko": "여보세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hello po, delivery po. Nandito na po ako sa labas ng building n’yo.",
+   "rd": "",
+   "ko": "여보세요, 택배입니다. 지금 건물 밖에 와 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ay, wala po ako sa bahay ngayon. Nasa opisina po ako.",
+   "rd": "",
+   "ko": "아, 지금 집에 없어요. 회사예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ganoon po ba? May puwede po bang tumanggap?",
+   "rd": "",
+   "ko": "그러세요? 대신 받아 주실 분 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Paki-iwan na lang po sa guard sa lobby.",
+   "rd": "",
+   "ko": "로비 경비원한테 맡겨 주세요.",
+   "note": "Paki-iwan na lang po sa … = …에 맡겨 주세요 · 물건을 두고 가 달라고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige po. COD po ito, three-fifty po.",
+   "rd": "",
+   "ko": "네. 착불이라 350페소예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Naku, oo nga pala. Puwede po bang GCash?",
+   "rd": "",
+   "ko": "아이고, 맞다. 지캐시로 돼요?",
+   "note": "Puwede po bang GCash? = 지캐시로 돼요? · 모바일 결제가 되는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Puwede po. Ite-text ko po ang number ko.",
+   "rd": "",
+   "ko": "됩니다. 제 번호 문자로 보낼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sige po, ise-send ko na agad. Ano po ulit ang pangalan n’yo?",
+   "rd": "",
+   "ko": "네, 바로 보낼게요. 성함이 뭐라고 하셨죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Jay po. Na-receive ko na po, salamat!",
+   "rd": "",
+   "ko": "제이요. 받았습니다, 감사합니다!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Salamat din po. Ingat po sa biyahe!",
+   "rd": "",
+   "ko": "저도 감사해요. 조심히 다니세요!",
+   "note": "Ingat po sa biyahe! = 조심히 다니세요! · 길 떠나는 사람에게 하는 인사",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Salamat po. Ah, tanong lang po… ano po bang laman nito? Ang bigat po kasi, e!",
+   "rd": "",
+   "ko": "감사합니다. 아, 하나만 여쭤볼게요… 이 안에 뭐가 들었어요? 엄청 무겁던데요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

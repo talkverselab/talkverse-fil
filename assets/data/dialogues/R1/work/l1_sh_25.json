@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_25",
+ "region": "R1",
+ "island": "work",
+ "kind": "short",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "프린터가 안 돼",
+ "emoji": "💼",
+ "scene": "사무실. {name}이 프린터 앞에서 쩔쩔맨다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Renz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Patulong naman.",
+  "Ayaw gumana ng …",
+  "Sabi ko na nga ba!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Renz, patulong naman. Ayaw gumana ng printer.",
+   "rd": "",
+   "ko": "렌즈, 좀 도와줘. 프린터가 안 돼.",
+   "note": "Ayaw gumana ng … = …이 안 돼. · 기계가 말을 안 들을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Na naman? Anong nangyari?",
+   "rd": "",
+   "ko": "또? 어떻게 된 건데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Hindi ko alam. Pinindot ko lang ’to.",
+   "rd": "",
+   "ko": "몰라. 이것만 눌렀어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "May papel ba?",
+   "rd": "",
+   "ko": "종이 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Meron. Kakalagay ko lang.",
+   "rd": "",
+   "ko": "있어. 방금 넣었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Naka-on ba?",
+   "rd": "",
+   "ko": "켜져 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Siyempre naman… ay.",
+   "rd": "",
+   "ko": "당연하지… 앗.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sabi ko na nga ba!",
+   "rd": "",
+   "ko": "내 그럴 줄 알았어!",
+   "note": "Patulong naman. = 좀 도와줘. · 가볍게 도움을 청할 때\nSabi ko na nga ba! = 내 그럴 줄 알았어! · 짐작이 맞았을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

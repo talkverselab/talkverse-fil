@@ -1,0 +1,164 @@
+{
+ "id": "l2_sh_22",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "배탈이 났어요",
+ "emoji": "🛺",
+ "scene": "동네 병원 진료실. {name}이 배가 아파 의사를 찾아간다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dok Reyes"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Masakit po ang tiyan ko.",
+  "Simula kahapon.",
+  "Tatlong beses isang araw."
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Dok, magandang hapon po.",
+   "rd": "",
+   "ko": "선생님, 안녕하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Magandang hapon. Ano pong nararamdaman n’yo?",
+   "rd": "",
+   "ko": "안녕하세요. 어디가 불편하세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Masakit po ang tiyan ko, simula kahapon.",
+   "rd": "",
+   "ko": "배가 아파요, 어제부터요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Nagsusuka ba kayo o nagtatae?",
+   "rd": "",
+   "ko": "토하거나 설사하세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Nagtatae po, tatlong beses na ngayong araw.",
+   "rd": "",
+   "ko": "설사해요, 오늘만 벌써 세 번이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ano pong kinain n’yo kahapon?",
+   "rd": "",
+   "ko": "어제 뭐 드셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Marami po… isaw, kwek-kwek, tsaka halo-halo.",
+   "rd": "",
+   "ko": "많이요… 이사우, 꿱꿱, 그리고 할로할로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ah, street food. Mukhang hindi pa sanay ang tiyan n’yo.",
+   "rd": "",
+   "ko": "아, 길거리 음식이네요. 배가 아직 적응이 안 된 것 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Malala po ba?",
+   "rd": "",
+   "ko": "심각한가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi naman. Uminom kayo ng maraming tubig at inumin n’yo itong gamot, tatlong beses isang araw.",
+   "rd": "",
+   "ko": "아니에요. 물 많이 드시고 이 약을 하루 세 번 드세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Salamat po, Dok. Kailan po ako puwedeng kumain ulit ng isaw?",
+   "rd": "",
+   "ko": "고맙습니다, 선생님. 이사우는 언제 다시 먹어도 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi pa nga kayo magaling, isaw na agad ang iniisip n’yo!",
+   "rd": "",
+   "ko": "아직 낫지도 않았는데 벌써 이사우 생각이에요!",
+   "note": "Masakit po ang tiyan ko. = 배가 아파요. · 아픈 곳을 말할 때\nSimula kahapon. = 어제부터요. · 언제부터인지 말할 때\nTatlong beses isang araw. = 하루 세 번. · 약 먹는 횟수를 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

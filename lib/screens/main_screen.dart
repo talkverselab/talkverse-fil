@@ -53,7 +53,7 @@ class _MainScreenState extends State<MainScreen> {
 
   static final List<Widget> _screens = [
     HomeScreen(),
-    LearnScreen(),
+    if (isFilReady('story')) LearnScreen(),
     ProgressScreen(),
     ProfileScreen(),
   ];
@@ -64,6 +64,7 @@ class _MainScreenState extends State<MainScreen> {
       selectedIcon: Icon(Icons.home),
       label: tr('홈'),
     ),
+    if (isFilReady('story'))
     NavigationDestination(
       icon: Icon(Icons.menu_book_outlined),
       selectedIcon: Icon(Icons.menu_book),
@@ -149,8 +150,10 @@ class _MainScreenState extends State<MainScreen> {
                         padding: const EdgeInsets.only(bottom: 16),
                         child: Builder(
                           builder: (context) => InkWell(
-                            onTap: () =>
-                                openPane(context, (_) => const AboutScreen()),
+                            onTap: !isFilReady('about')
+                                ? null
+                                : () => openPane(
+                                    context, (_) => const AboutScreen()),
                             borderRadius: BorderRadius.circular(8),
                             child: Padding(
                               padding: const EdgeInsets.symmetric(
@@ -340,9 +343,11 @@ class HomeScreen extends StatelessWidget {
                   // 토크버스 커리큘럼(전 언어 공통, 2026-11-22 사용자 지시) — 오늘 분량 카드
                   const CurriculumHomeCard(),
                   const SizedBox(height: 12),
-                  const _TodayMission(),
-                  const SizedBox(height: 12),
-                  const _TodayTasks(),
+                  if (isFilReady('story')) ...[
+                    const _TodayMission(),
+                    const SizedBox(height: 12),
+                    const _TodayTasks(),
+                  ],
                   const SizedBox(height: 22),
                   Row(
                     children: [
@@ -477,7 +482,7 @@ class _TodayMissionState extends State<_TodayMission> {
     return TodayMissionCard(
       level: EpisodeCatalog.shortName(meta.level),
       lessonTitle: '${EpisodeCatalog.shortName(meta.level)} · ${meta.title}',
-      lessonSubtitle: trf('{0} & 태국 친구 스토리 {1}', [
+      lessonSubtitle: trf('{0} & 필리핀 친구 스토리 {1}', [
         LearnerPrefs.name.value.isEmpty ? tr('나') : LearnerPrefs.name.value,
         meta.emoji,
       ]),
@@ -594,14 +599,14 @@ class _QuickMenuRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = <(String, String, bool, WidgetBuilder)>[
-      ('🎯', tr('내 코스'), true, (_) => const CourseScreen()),
-      ('⚡', tr('바로 문장'), false, (_) => const QuickPhrasesScreen()),
-      ('📖', tr('단어장'), false, (_) => const VocabHubScreen()),
+      if (isFilReady('course')) ('🎯', tr('내 코스'), true, (_) => const CourseScreen()),
+      if (isFilReady('l0')) ('⚡', tr('바로 문장'), false, (_) => const QuickPhrasesScreen()),
+      if (isFilReady('vocab')) ('📖', tr('단어장'), false, (_) => const VocabHubScreen()),
       ('💬', tr('회화'), false, (_) => const ConversationScreen()),
-      ('🎙️', tr('문장 말하기'), false, (_) => const SpeakingPracticeScreen()),
-      ('⌨️', tr('키보드연습'), false, (_) => const KeyboardPracticeScreen()),
-      ('🔍', tr('청크 검색'), false, (_) => const ChunkSearchScreen()),
-      ('🎴', tr('복습'), false, (_) => const FlashcardScreen()),
+      if (isFilReady('speak')) ('🎙️', tr('문장 말하기'), false, (_) => const SpeakingPracticeScreen()),
+      if (isFilReady('kbd')) ('⌨️', tr('키보드연습'), false, (_) => const KeyboardPracticeScreen()),
+      if (isFilReady('chunk')) ('🔍', tr('청크 검색'), false, (_) => const ChunkSearchScreen()),
+      if (isFilReady('review')) ('🎴', tr('복습'), false, (_) => const FlashcardScreen()),
     ];
     return SizedBox(
       height: 42,
@@ -722,7 +727,7 @@ class _MenuGrid extends StatelessWidget {
             ready: 'dialogue',
             label: tr('회화'),
             sub: 'Dialogue',
-            emblem: 'คุย',
+            emblem: 'Usap',
             color: AppColors.badges[0],
             builder: (_) => const ConversationScreen(),
           ),
@@ -990,7 +995,7 @@ class _LearnScreenState extends State<LearnScreen> {
   }
 
   Future<void> _loadLessons() async {
-    if (!isFilReady('dialogue')) return; // 회화가 필리핀어로 바뀔 때까지 비워 둔다
+    if (!isFilReady('story')) return; // 옛 스토리가 필리핀어로 바뀔 때까지 비워 둔다
     await EpisodeCatalog.instance.ensureLoaded();
     final turns = await appDb.select(appDb.turns).get();
     final progress = await appDb.select(appDb.userProgress).get();
@@ -1054,7 +1059,7 @@ class _LearnScreenState extends State<LearnScreen> {
         title: Text(tr('학습'), style: TextStyle(color: AppColors.khram)),
         centerTitle: true,
         actions: [
-          if (isFilReady('dialogue'))
+          if (isFilReady('story'))
             IconButton(
               icon: const Icon(Icons.search, color: AppColors.khram),
               onPressed: () =>
@@ -1065,7 +1070,7 @@ class _LearnScreenState extends State<LearnScreen> {
       body: Column(
         children: [
           const LaiThaiDivider(height: 10),
-          if (!isFilReady('dialogue'))
+          if (!isFilReady('story'))
             Padding(
               padding: const EdgeInsets.all(24),
               child: Text(

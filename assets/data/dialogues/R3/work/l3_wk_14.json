@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_14",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "인턴 가르치기",
+ "emoji": "💼",
+ "scene": "사무실. 일한 지 3년 된 {name}이 오늘 처음 온 인턴 비앙카에게 일을 알려 준다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bianca"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Okay lang ’yan.",
+  "Paano kung …?",
+  "Mas okay nang … kaysa …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Bianca, ’di ba? Ako si {name}. Ako ang magtuturo sa ’yo ngayong linggo.",
+   "rd": "",
+   "ko": "비앙카 맞지? 나는 {name}이야. 이번 주엔 내가 가르쳐 줄 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hello po! Pasensiya na po, medyo kinakabahan ako. First day ko po kasi.",
+   "rd": "",
+   "ko": "안녕하세요! 죄송해요, 좀 떨려요. 오늘이 첫날이라서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Okay lang ’yan, ganyan din ako noon. At huwag ka nang mag-“po” sa akin.",
+   "rd": "",
+   "ko": "괜찮아, 나도 예전에 그랬어. 그리고 나한테는 “po” 안 써도 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Sige po… ay, sige. Ano ang una kong gagawin?",
+   "rd": "",
+   "ko": "네… 아, 응. 제일 먼저 뭘 하면 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Una, ituturo ko sa ’yo kung paano gamitin ang system natin. Madali lang ’to.",
+   "rd": "",
+   "ko": "먼저 우리 시스템 쓰는 법을 알려 줄게. 이건 쉬워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Kailangan ko bang isulat lahat?",
+   "rd": "",
+   "ko": "다 적어야 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Mas mabuti, para hindi mo makalimutan. Dito mo ilalagay ang mga order araw-araw.",
+   "rd": "",
+   "ko": "적는 게 좋지, 안 잊어버리게. 매일 여기에 주문을 넣으면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Paano kung magkamali ako?",
+   "rd": "",
+   "ko": "내가 실수하면 어떡해?",
+   "note": "Paano kung …? = …하면 어떡해? · 걱정되는 경우를 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Sabihin mo lang agad sa akin. Lahat ng mali rito, puwedeng ayusin basta maaga mong sinabi.",
+   "rd": "",
+   "ko": "바로 나한테 말만 해. 여기서 생긴 실수는 일찍 말하기만 하면 다 고칠 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Okay. Puwede rin ba akong magtanong kahit busy ka?",
+   "rd": "",
+   "ko": "알았어. 네가 바빠도 물어봐도 돼?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Oo naman. Mas okay nang magtanong kaysa manghula.",
+   "rd": "",
+   "ko": "당연하지. 넘겨짚는 것보다 물어보는 게 나아.",
+   "note": "Mas okay nang … kaysa … = …보다 …하는 게 나아 · 둘을 견주어 권할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Salamat! Ang galing mong mag-Tagalog, parang dito ka lumaki.",
+   "rd": "",
+   "ko": "고마워! 타갈로그어 진짜 잘한다, 여기서 자란 사람 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Hindi, a. Tatlong taon pa lang ako rito. Dati, hindi ko alam ang ibig sabihin ng “merienda”.",
+   "rd": "",
+   "ko": "아니야. 여기 온 지 3년밖에 안 됐어. 예전엔 “merienda”가 무슨 뜻인지도 몰랐어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ay, speaking of merienda… anong oras ang break natin?",
+   "rd": "",
+   "ko": "아, 간식 얘기가 나와서 말인데… 우리 쉬는 시간은 몇 시야?",
+   "note": "Okay lang ’yan. = 괜찮아. · 긴장한 사람을 안심시킬 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

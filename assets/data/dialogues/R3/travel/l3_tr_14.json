@@ -1,0 +1,186 @@
+{
+ "id": "l3_tr_14",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "title": "기념 선물 사서 택배로 보내기",
+ "emoji": "🛺",
+ "scene": "세부의 기념품 가게. {name}이 파살루봉(여행 선물)을 잔뜩 산다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Weng"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ano po ang magandang pasalubong?",
+  "May discount po ba kapag marami?",
+  "Puwede po bang ipadala na lang sa …?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, ano po ang magandang pasalubong mula rito sa Cebu?",
+   "rd": "",
+   "ko": "언니, 여기 세부에서 선물로 사 가기 좋은 게 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Dried mangoes po ang pinakamabenta, saka otap at danggit.",
+   "rd": "",
+   "ko": "말린 망고가 제일 잘 나가요, 그리고 오탑 과자랑 말린 생선 당깃이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Hindi po ba masisira ang danggit kung dadalhin ko sa Korea?",
+   "rd": "",
+   "ko": "당깃은 한국에 가져가도 안 상해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hindi po, tuyo naman ’yan. Ibabalot ko nang mabuti para hindi mangamoy.",
+   "rd": "",
+   "ko": "안 상해요, 말린 거라서요. 냄새 안 나게 잘 싸 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sige po. Sampung dried mangoes at limang otap. May discount po ba kapag marami?",
+   "rd": "",
+   "ko": "네. 말린 망고 열 개랑 오탑 다섯 개요. 많이 사면 깎아 주세요?",
+   "note": "May discount po ba kapag marami? = 많이 사면 깎아 주세요? · 여러 개 살 때 흥정하는 말",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Bibigyan ko po kayo ng isang libre. Okay na po ba ’yon?",
+   "rd": "",
+   "ko": "하나 덤으로 드릴게요. 그럼 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ayos po! Kaso ang bigat nito. Puwede po bang ipadala na lang sa Maynila?",
+   "rd": "",
+   "ko": "좋아요! 근데 이거 무겁네요. 그냥 마닐라로 부칠 수 있어요?",
+   "note": "Puwede po bang ipadala na lang sa …? = 그냥 …로 부칠 수 있어요? · 택배로 보내고 싶을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Puwede po, may LBC diyan sa tapat. Dalawang araw lang, darating na.",
+   "rd": "",
+   "ko": "돼요, 바로 맞은편에 택배점이 있어요. 이틀이면 도착해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Mga magkano po kaya ang padala?",
+   "rd": "",
+   "ko": "부치는 데 얼마쯤 들까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Depende po sa timbang. Siguro mga three hundred ’yan.",
+   "rd": "",
+   "ko": "무게에 따라 달라요. 아마 300페소쯤 나올 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Sige po, ganoon na lang. Puwede n’yo po bang ilagay sa kahon?",
+   "rd": "",
+   "ko": "네, 그렇게 할게요. 상자에 담아 주실 수 있어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Opo, may kahon po kami. Lalagyan ko na rin ng tape.",
+   "rd": "",
+   "ko": "네, 상자 있어요. 테이프도 붙여 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Salamat po. Sana po hindi kainin ng kasama ko sa bahay bago ako makauwi.",
+   "rd": "",
+   "ko": "고맙습니다. 제가 도착하기 전에 같이 사는 친구가 안 먹어야 할 텐데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Kaya nga po may isang libre — para sa kanya ’yon!",
+   "rd": "",
+   "ko": "그래서 하나 덤으로 드린 거예요 — 그건 그분 거예요!",
+   "note": "Ano po ang magandang pasalubong? = 선물로 뭐가 좋아요? · 여행 선물을 추천받을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

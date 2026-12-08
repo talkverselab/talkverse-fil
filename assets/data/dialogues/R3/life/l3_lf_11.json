@@ -1,0 +1,186 @@
+{
+ "id": "l3_lf_11",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "헬스장 등록",
+ "emoji": "🏠",
+ "scene": "동네 헬스장 접수대. {name}이 살을 빼려고 등록을 알아본다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Coach Paulo"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Gusto ko po sanang mag-enroll.",
+  "May trial po ba muna?",
+  "Matagal na po akong hindi …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Coach, gusto ko po sanang mag-enroll. Magkano po ang membership?",
+   "rd": "",
+   "ko": "코치님, 등록하고 싶은데요. 회원권이 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "One thousand five hundred a month, unlimited na sa gym. Hiwalay ang Zumba.",
+   "rd": "",
+   "ko": "한 달에 1,500페소, 헬스장은 마음껏 쓸 수 있어. 줌바는 따로고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Magkano po kapag isasama ang Zumba?",
+   "rd": "",
+   "ko": "줌바까지 하면 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Dagdag na five hundred. Tuwing Martes at Huwebes ’yon, six ng gabi.",
+   "rd": "",
+   "ko": "500페소 추가. 화요일이랑 목요일마다 저녁 여섯 시야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "May trial po ba muna? Hindi po kasi ako sigurado kung kaya ko.",
+   "rd": "",
+   "ko": "먼저 체험해 볼 수 있어요? 제가 할 수 있을지 잘 모르겠어서요.",
+   "note": "May trial po ba muna? = 먼저 체험해 볼 수 있어요? · 해 보고 정하고 싶을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "May one-day pass, one fifty. Kung mag-e-enroll ka pagkatapos, ibabawas na ’yon.",
+   "rd": "",
+   "ko": "하루 이용권이 있어, 150페소. 그 뒤에 등록하면 그만큼 빼 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ayos po. Matagal na po akong hindi nag-e-exercise, e.",
+   "rd": "",
+   "ko": "좋네요. 제가 운동 안 한 지 오래됐거든요.",
+   "note": "Matagal na po akong hindi … = …안 한 지 오래됐어요 · 오랫동안 안 했다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Okay lang ’yan. Dahan-dahan lang muna tayo. Ano ba ang goal mo?",
+   "rd": "",
+   "ko": "괜찮아. 일단 천천히 하자. 목표가 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Magbawas po ng timbang. Ang sarap po kasi ng pagkain dito, tumaba ako.",
+   "rd": "",
+   "ko": "살 빼는 거요. 여기 음식이 너무 맛있어서 살쪘어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Lahat ng foreigner dito, ganyan ang sinasabi! Ilang kilo ang nadagdag?",
+   "rd": "",
+   "ko": "여기 외국인들은 다 그 말 하더라! 몇 킬로 쪘어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Five kilos po sa loob ng isang taon. Kanin po ang kalaban ko.",
+   "rd": "",
+   "ko": "1년 사이에 5킬로요. 밥이 제 적이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi mo kailangang iwasan ang kanin, bawasan lang. One cup, hindi three.",
+   "rd": "",
+   "ko": "밥을 끊을 필요는 없어, 줄이기만 해. 한 공기, 세 공기 말고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Three po talaga ang nakakain ko… Sige po, magsisimula na ako bukas.",
+   "rd": "",
+   "ko": "진짜 세 공기 먹는데요… 알겠어요, 내일부터 시작할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Bukas? Lahat sinasabi ’yan. Ngayon na — may Zumba in ten minutes!",
+   "rd": "",
+   "ko": "내일? 다들 그렇게 말해. 지금 해 — 10분 뒤에 줌바 있어!",
+   "note": "Gusto ko po sanang mag-enroll. = 등록하고 싶은데요. · 학원·헬스장에 등록할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

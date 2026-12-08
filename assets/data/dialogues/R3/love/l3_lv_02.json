@@ -1,0 +1,186 @@
+{
+ "id": "l3_lv_02",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "가족에게 소개하기",
+ "emoji": "💕",
+ "scene": "여자 친구 집 거실. {name}이 처음으로 여자 친구의 어머니를 만난다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tita Baby"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Mano po.",
+  "Nag-abala ka pa!",
+  "Tamang-tama!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Magandang gabi po, Tita. Mano po.",
+   "rd": "",
+   "ko": "안녕하세요, 어머니. 인사드릴게요.",
+   "note": "Mano po. = 손 인사 드릴게요. · 어른의 손등을 이마에 대며 인사할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ay, kaawaan ka ng Diyos. Marunong ka palang magmano!",
+   "rd": "",
+   "ko": "아이고, 복 받으렴. 손 인사를 할 줄 아네!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Opo, tinuruan po ako ni Liza bago kami pumunta rito.",
+   "rd": "",
+   "ko": "네, 여기 오기 전에 리사가 가르쳐 줬어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Mabuti naman. Umupo ka, huwag kang mahiya.",
+   "rd": "",
+   "ko": "잘했네. 앉아, 어려워하지 말고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Salamat po. May dala po akong kaunting prutas para sa inyo.",
+   "rd": "",
+   "ko": "감사합니다. 드리려고 과일을 조금 가져왔어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Naku, nag-abala ka pa! Ilang taon na kayo ni Liza?",
+   "rd": "",
+   "ko": "아이고, 뭘 이런 걸 다! 리사랑은 얼마나 됐니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Mag-iisang taon na po sa susunod na buwan.",
+   "rd": "",
+   "ko": "다음 달이면 1년이 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ganoon ba? Anong trabaho mo rito sa Pilipinas?",
+   "rd": "",
+   "ko": "그래? 필리핀에서는 무슨 일을 하니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Nagtuturo po ako ng Korean sa isang language school sa Ortigas.",
+   "rd": "",
+   "ko": "오르티가스에 있는 어학원에서 한국어를 가르쳐요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ah, teacher ka pala. Kumakain ka ba ng pagkaing Pinoy?",
+   "rd": "",
+   "ko": "아, 선생님이구나. 필리핀 음식은 먹니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Opo, paborito ko po ang sinigang, lalo na kapag maasim.",
+   "rd": "",
+   "ko": "네, 시니강을 제일 좋아해요, 특히 신맛이 강할 때요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Tamang-tama, sinigang ang niluto ko ngayong gabi!",
+   "rd": "",
+   "ko": "마침 잘됐다, 오늘 저녁에 시니강을 끓였거든!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Talaga po? Sinabi po ba ni Liza sa inyo?",
+   "rd": "",
+   "ko": "정말요? 리사가 말씀드렸나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Hindi. Pero kung hindi mo mauubos ang isang mangkok, hindi kita papayagan sa anak ko!",
+   "rd": "",
+   "ko": "아니. 근데 한 그릇을 다 못 비우면 우리 딸 못 만나게 할 거야!",
+   "note": "Nag-abala ka pa! = 뭘 이런 걸 다! · 선물을 받고 고마워할 때\nTamang-tama! = 마침 잘됐다! · 때나 상황이 딱 맞을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

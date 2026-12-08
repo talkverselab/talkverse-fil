@@ -1,0 +1,186 @@
+{
+ "id": "l3_wk_02",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "title": "마감이 내일이에요",
+ "emoji": "💼",
+ "scene": "사무실 저녁 여섯 시. {name}과 동료 트리시가 내일까지 낼 보고서를 붙잡고 있다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Trish"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tapos mo na ba?",
+  "Tawagan mo na lang kaya?",
+  "Mukhang …"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Trish, tapos mo na ba ’yung part mo sa report?",
+   "rd": "",
+   "ko": "트리시, 보고서 네 부분 다 했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Hindi pa. Kalahati pa lang, tapos bukas na ang deadline!",
+   "rd": "",
+   "ko": "아직. 겨우 절반인데 마감이 내일이야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Ako rin, e. Kulang pa ’yung data galing sa sales.",
+   "rd": "",
+   "ko": "나도 그래. 영업팀에서 올 자료가 아직 모자라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Nag-email ka na ba sa kanila?",
+   "rd": "",
+   "ko": "걔네한테 메일은 보냈어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Oo, kaninang umaga pa, pero wala pa silang sagot.",
+   "rd": "",
+   "ko": "응, 오늘 아침에 벌써, 근데 아직 답이 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Tawagan mo na lang kaya? Mas mabilis ’yon kaysa maghintay.",
+   "rd": "",
+   "ko": "그냥 전화해 보는 게 어때? 기다리는 것보다 그게 빨라.",
+   "note": "Tawagan mo na lang kaya? = 그냥 전화해 보는 게 어때? · 부드럽게 제안할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sige. Kung hindi nila maibigay ngayon, gagamitin ko na lang ’yung data noong last month.",
+   "rd": "",
+   "ko": "그래. 오늘 못 준다고 하면 그냥 지난달 자료를 쓸게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Okay lang ’yon, basta lagyan mo ng note para alam ni Boss.",
+   "rd": "",
+   "ko": "그건 괜찮아, 부장님이 아시게 메모만 달아 둬.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Mukhang mag-o-overtime tayo ngayong gabi.",
+   "rd": "",
+   "ko": "오늘 밤은 야근해야 할 것 같네.",
+   "note": "Mukhang … = … 할 것 같아 · 보이는 대로 짐작해 말할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Mukha nga. Pa-deliver na lang tayo ng pagkain?",
+   "rd": "",
+   "ko": "그러게. 그냥 밥 배달시킬까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Game! Ano’ng gusto mo, pizza o chicken?",
+   "rd": "",
+   "ko": "좋지! 뭐 먹을래, 피자 아니면 치킨?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Pareho! Kailangan natin ng lakas.",
+   "rd": "",
+   "ko": "둘 다! 우리 힘이 필요해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Teka, may email si Boss… Na-move daw ang deadline sa Friday!",
+   "rd": "",
+   "ko": "잠깐, 부장님 메일 왔어… 마감이 금요일로 미뤄졌대!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Talaga?! E ’di tuloy pa rin ang pizza, pero sa bahay ko na kakainin!",
+   "rd": "",
+   "ko": "진짜?! 그럼 피자는 그대로 시키고, 난 집에 가서 먹을래!",
+   "note": "Tapos mo na ba? = 다 했어? · 일이 끝났는지 물을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}
