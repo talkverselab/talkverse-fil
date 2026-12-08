@@ -95,7 +95,7 @@ A|Minsan? Last week, late ka rin.|가끔? 지난주에도 늦었잖아.
 B|Okay, okay. Ako na magbabayad.|알았어, 알았어. 내가 낼게.
 A|Talaga? Sige, pinapatawad na kita.|진짜? 좋아, 용서해 줄게.
 B|Ang bilis mo namang magpatawad!|용서 엄청 빠르네!
-+|Kanina pa ako dito!|아까부터 기다렸어!|오래 기다렸다고 할 때
++|Kanina pa ako rito!|아까부터 기다렸어!|오래 기다렸다고 할 때
 +|Grabe!|장난 아니야!|정도가 심할 때
 +|Ako na magbabayad.|내가 낼게.|계산을 맡겠다고 할 때
 @l1_sh_09|Carlo|주말에 뭐 해?|학교 복도. 친구 카를로가 {name}에게 주말 계획을 묻는다.
@@ -443,7 +443,7 @@ A|Doon po, sa may bintana.|저기, 창가 쪽이요.
 B|Ito po ba?|이건가요?
 A|Opo! Maraming salamat po!|네! 정말 감사합니다!
 B|Walang anuman po. Nag-ring nga po, “Mama” ang tumatawag!|별말씀을요. 전화도 왔었어요, 「엄마」라고 뜨던데요!
-+|Naiwan ko po ang … ko.|…을 두고 갔어요.|물건을 놓고 왔을 때
++|Naiwan ko po ’yung … ko.|…을 두고 갔어요.|물건을 놓고 왔을 때
 +|Maraming salamat po!|정말 감사합니다!|크게 고마울 때
 +|Walang anuman.|별말씀을요.|고맙다는 말에 답할 때
 @l1_sh_38|Dan|내일 한국에 가|카페. {name}이 친구에게 한국에 다녀온다고 말한다.

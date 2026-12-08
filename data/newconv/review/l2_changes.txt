@@ -1,0 +1,43 @@
+# Gemini 검수를 반영해 고친 줄 — 고치기 전 → 고친 뒤
+l2_sh_01: B|Six?! Akala ko ba bakasyon ’to!|여섯 시?! 이거 쉬러 가는 거 아니었어? → B|Six?! Akala ko ba bakasyon ’to!|여섯 시?! 이거 휴가 아니었어?
+l2_sh_02: A|Magandang hapon po. Bagong lipat lang po ako diyan sa kabila.|안녕하세요. 저 바로 옆집에 새로 이사 왔어요. → A|Magandang hapon po. Bagong lipat lang po ako dito sa kabila.|안녕하세요. 저 바로 옆집에 새로 이사 왔어요.
+l2_sh_02: B|Naku, kung may kailangan ka, kumatok ka lang, ha?|아이고, 필요한 거 있으면 문 두드려, 알았지? → B|Naku, kung may kailangan ka, kumatok ka lang, ha?|아이고, 필요한 거 있으면 언제든 문 두드려, 알았지?
+l2_sh_04: A|Magkano po ang kilo?|1킬로에 얼마예요? → A|Magkano po ang isang kilo?|1킬로에 얼마예요?
+l2_sh_04: A|Ang sarap po kasi ng mangga dito sa Pilipinas!|필리핀 망고가 너무 맛있어서요! → A|Ang sarap po kasi ng mangga rito sa Pilipinas!|필리핀 망고가 너무 맛있어서요!
+l2_sh_05: B|Oo, kanina pa. Bakit ngayon ka lang?|응, 아까. 왜 이제 와? → B|Oo, kanina pa. Bakit ngayon ka lang?|응, 아까 시작했어. 왜 이제 와?
+l2_sh_05: B|Hindi naman, pero ikaw ang unang magpe-present.|그건 아닌데, 네가 첫 번째 발표야. → B|Hindi naman, pero ikaw ang unang magpe-present.|그건 아닌데, 네가 첫 번째로 발표할 차례야.
+l2_sh_06: B|Sige! Anong papanoorin natin?|좋아! 뭐 볼까? → B|Sige! Anong panonoorin natin?|좋아! 뭐 볼까?
+l2_sh_08: B|Ay, ang ganda doon! Taga-Cebu po ang misis ko.|아, 거기 좋죠! 우리 집사람이 세부 사람이에요. → B|Ay, ang ganda roon! Taga-Cebu po ang misis ko.|아, 거기 좋죠! 우리 집사람이 세부 사람이에요.
+l2_sh_09: B|Naku, hindi pa! Practice lang sana ’yon!|아이고, 아직 아니야! 연습만 하라는 거였는데! → B|Naku, hindi pa! Practice lang ’yon!|아이고, 아직 아니야! 그건 그냥 연습이었어!
+l2_sh_10: B|Opo. Bago lang po kayo dito sa lugar?|네. 이 동네 온 지 얼마 안 됐어요? → B|Opo. Bago lang po kayo rito?|네. 이 동네 온 지 얼마 안 됐어요?
+l2_sh_10: A|Sige po! Pero thirty na lang po, ha?|좋아요! 그럼 30페소죠? → A|Sige po! Pero thirty na lang po, ha?|좋아요! 대신 30페소로 해 주시는 거죠?
+l2_sh_10: +|Bago lang po kayo dito?|여기 온 지 얼마 안 됐어요?|처음 보는 사람에게 물을 때 → +|Bago lang po kayo rito?|여기 온 지 얼마 안 됐어요?|처음 보는 사람에게 물을 때
+l2_sh_11: B|Oo, pati ’yung spaghetti. Tikman mo, matamis ’yan.|그럼, 스파게티까지. 먹어 봐, 달콤해. → B|Oo, pati ’yung spaghetti. Tikman mo, matamis ’to.|그럼, 스파게티까지. 먹어 봐, 달콤해.
+l2_sh_11: B|Siyempre! Ganyan ang spaghetti ng Pinoy.|당연하지! 필리핀 스파게티는 그래. → B|Siyempre! Ganyan talaga ang spaghetti ng Pinoy.|당연하지! 필리핀 스파게티는 그래.
+l2_sh_11: B|Busog? Hindi puwede ’yan. May pabaon pa ako sa ’yo mamaya!|배불러? 그런 건 없어. 이따 싸 줄 것도 있어! → B|Busog? Hindi puwede ’yan. May pabaon pa ako sa ’yo mamaya!|배불러? 그건 안 되지. 이따 싸 줄 것도 있는데!
+l2_sh_12: B|Kainan, sayawan, tapos may prusisyon mamayang gabi.|먹고, 춤추고, 이따 밤엔 행렬도 있어. → B|Kainan, sayawan, tapos may prusisyon mamayang gabi.|잔치 음식 먹고, 춤추고, 이따 밤엔 행렬도 있어.
+l2_sh_12: A|Puwede ba akong sumama?|나도 가도 돼? → A|Puwede ba akong sumama?|나도 같이 가도 돼?
+l2_sh_12: +|Puwede ba akong sumama?|나도 가도 돼?|함께 가도 되는지 물을 때 → +|Puwede ba akong sumama?|나도 같이 가도 돼?|함께 가도 되는지 물을 때
+l2_sh_13: B|Isang kanin lang? Kulang ’yan sa adobo ko!|밥 하나만? 내 아도보엔 모자랄걸! → B|Isang kanin lang? Kulang ’yan sa adobo ko!|밥 한 공기만? 내 아도보랑 먹기엔 모자랄걸!
+l2_sh_13: B|One-ten lang.|110페소요. → B|One-ten lang.|110페소만 주면 돼요.
+l2_sh_13: B|Hintayin mo ’pag natikman mo. Babalik ka dito araw-araw!|먹어 보고 말해요. 매일 오게 될걸! → B|Hintayin mo ’pag natikman mo. Babalik-balikan mo ’to!|먹어 보고 말해요. 자꾸 찾게 될걸!
+l2_sh_14: A|Passport at ACR card po, puwede ba?|여권이랑 외국인 등록증, 돼요? → A|Passport at ACR card po, puwede na po ba?|여권이랑 외국인 등록증, 돼요?
+l2_sh_15: B|Meron. Anong network?|돼요. 어느 통신사? → B|Meron. Anong network?|돼요. 어느 통신사예요?
+l2_sh_15: B|Regular load ba o may promo?|그냥 충전? 아니면 프로모? → B|Regular load ba o may promo?|그냥 충전이요, 아니면 프로모요?
+l2_sh_15: B|’Yung may data. One week, ninety-nine lang.|데이터 포함된 거. 일주일에 99페소. → B|’Yung may data. One week, ninety-nine lang.|데이터 포함된 거요. 일주일에 99페소예요.
+l2_sh_17: B|Dito muna tayo. Mag-kape tayo sa baba.|일단 여기 있자. 아래층에서 커피 마시자. → B|Dito muna tayo. Magkape tayo sa baba.|일단 여기 있자. 아래층에서 커피 마시자.
+l2_sh_18: A|Ano pong bibilhin ko? De-lata po?|뭘 살까요? 통조림요? → A|Ano pong bibilhin ko? De-lata po?|뭘 살까요? 통조림이요?
+l2_sh_19: B|Sige, mag-o-order na ako. Anong gusto mo?|알았어, 먼저 시킬게. 뭐 먹을래? → B|Sige, mag-oorder na ako. Anong gusto mo?|알았어, 먼저 시킬게. 뭐 먹을래?
+l2_sh_20: A|Lola, sino po itong nasa picture?|할머니, 이 사진 속 사람들은 누구예요? → A|Lola, sino po itong nasa picture?|할머니, 이 사진 속 사람은 누구예요?
+l2_sh_22: B|Hindi naman. Uminom kayo ng maraming tubig at itong gamot, tatlong beses isang araw.|아니에요. 물 많이 드시고 이 약을 하루 세 번 드세요. → B|Hindi naman. Uminom kayo ng maraming tubig at inumin n’yo itong gamot, tatlong beses isang araw.|아니에요. 물 많이 드시고 이 약을 하루 세 번 드세요.
+l2_sh_23: B|Salamat po. Ah, tanong lang po… ano po bang laman nito? Ang bigat po, e!|감사합니다. 아, 하나만 여쭤볼게요… 이 안에 뭐가 들었어요? 엄청 무겁던데요! → B|Salamat po. Ah, tanong lang po… ano po bang laman nito? Ang bigat po kasi, e!|감사합니다. 아, 하나만 여쭤볼게요… 이 안에 뭐가 들었어요? 엄청 무겁던데요!
+l2_sh_24: B|Aba, oo naman! Halika dito sa kusina.|아이고, 그럼! 부엌으로 와. → B|Aba, oo naman! Halika rito sa kusina.|아이고, 그럼! 부엌으로 와.
+l2_sh_24: B|Madali, pero may sikreto. Huwag mong hahaluin pagkalagay ng suka.|쉽지만 비결이 있어. 식초 넣고 나서 젓지 마. → B|Madali, pero may sikreto. Huwag mong haluin pagkalagay ng suka.|쉽지만 비결이 있어. 식초 넣고 나서 젓지 마.
+l2_sh_24: B|Mga thirty minutes, hanggang lumambot ang manok.|30분쯤, 닭이 부드러워질 때까지. → B|Mga thirty minutes, hanggang sa lumambot ang manok.|30분쯤, 닭이 부드러워질 때까지.
+l2_sh_26: B|Kuha ka ng stick, tapos tusukin mo sa kawali.|꼬치 하나 집어서 팬에 있는 걸 찍어요. → B|Kuha ka ng stick, tapos tusukin mo sa kawali.|꼬치 하나 집어서 팬에 있는 걸 찍어 먹어요.
+l2_sh_26: B|Hindi ko rin alam. Honesty system tayo dito!|나도 몰라요. 여긴 양심껏 내는 거예요! → B|Hindi ko rin alam. Honesty system tayo rito!|나도 몰라요. 여긴 양심껏 내는 거예요!
+l2_sh_27: B|Magsi-Simbang Gabi ako. Sama ka?|심방 가비 가려고. 같이 갈래? → B|Magsisimbang-gabi ako. Sama ka?|심방 가비 가려고. 같이 갈래?
+l2_sh_29: B|Mahal ang pamasahe ngayon. La Union na lang, bus lang.|지금은 교통비가 비싸. 라우니온으로 하자, 버스로 가면 돼. → B|Mahal ang pamasahe ngayon. Mag-La Union na lang tayo, bus lang.|지금은 교통비가 비싸. 라우니온으로 하자, 버스로 가면 돼.
+l2_sh_29: B|Mga five thousand siguro, kasama na ang tulugan at pagkain.|아마 5,000페소쯤, 숙소랑 밥까지 다 해서. → B|Mga five thousand siguro, kasama na ang matutuluyan at pagkain.|아마 5,000페소쯤, 숙소랑 밥까지 다 해서.
+l2_sh_30: A|Kaunti lang. Pero naka-tsinelas lang ako.|조금. 근데 나 슬리퍼 신었는데. → A|Kaunti lang. Pero nakatsinelas lang ako.|조금. 근데 나 슬리퍼 신었는데.
+l2_sh_30: B|Ayos lang ’yan! Lahat kami naka-tsinelas!|괜찮아! 우리 다 슬리퍼야! → B|Ayos lang ’yan! Lahat kami nakatsinelas!|괜찮아! 우리 다 슬리퍼야!
