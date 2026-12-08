@@ -21,9 +21,9 @@ void main() {
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
       await t.pumpWidget(const MaterialApp(home: SenseCourseScreen()));
-      await settle(t, find.text('S1  문장 끝 말맛'));
+      await settle(t, find.text('S1  말맛을 내는 짧은 말'));
       expect(t.takeException(), isNull);
-      expect(find.text('S1  문장 끝 말맛'), findsOneWidget);
+      expect(find.text('S1  말맛을 내는 짧은 말'), findsOneWidget);
       for (var i = 1; i <= 10; i++) {
         expect(find.byKey(ValueKey('sense-L$i-talk')), findsOneWidget);
         expect(find.byKey(ValueKey('sense-L$i-ref')), findsOneWidget);
@@ -49,14 +49,14 @@ void main() {
     expect(await SenseCourse.done(), contains('L1-talk'));
   });
 
-  testWidgets('참고 — 문장 끝 말, 닫기는 기록 안 함', (t) async {
+  testWidgets('참고 — 짧은 말, 닫기는 기록 안 함', (t) async {
     t.view.physicalSize = const Size(320, 12000);
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     await t.pumpWidget(const MaterialApp(home: SenseLessonScreen(index: 1)));
     await settle(t, find.text('닫기'));
     expect(t.takeException(), isNull);
-    expect(find.textContaining('นะ'), findsWidgets);
+    expect(find.textContaining('naman'), findsWidgets);
     await t.tap(find.byKey(const ValueKey('sense-finish')));
     await t.pump(const Duration(milliseconds: 300));
     expect(await SenseCourse.done(), isNot(contains('L1-ref')));
