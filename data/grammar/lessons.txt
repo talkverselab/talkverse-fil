@@ -1,5 +1,5 @@
 # 문법 — 형식: @id|이모지|제목|부제|머리말 / #꼴|이름|설명 / 필리핀어|한국어 뜻
-@markers|🏷️|ang · ng · sa — 낱말 앞의 표지|ang · ng · sa · si · ni · kay|필리핀어는 명사 앞에 표지를 세워 문장 속 구실을 알린다. 한국어 조사가 뒤에 붙는 것과 자리만 반대다.
+@markers|🏷️|ang · ng · sa — 낱말 앞의 표지|ang · ng · sa · si · ni · kay|필리핀어는 명사 앞에 표지를 세워 문장 속 구실을 알린다. 한국어 조사와 비슷한 구실을 하지만 낱말 앞에 온다.
 #ang / si|문장의 주제|문장이 무엇에 대해 말하는지 가리킨다. 사람 이름 앞에서는 si. 여럿이면 ang mga, sina.
 Maganda ang bahay.|집이 예뻐요.
 Nasa opisina si Ana.|아나는 사무실에 있어요.
@@ -13,61 +13,61 @@ Ibigay mo ito kay Liza.|이걸 리사에게 줘.
 Nasaan ang mga bata?|아이들은 어디 있어요?
 Mahal ang mga damit dito.|여기 옷들은 비싸요.
 @pronouns|🙋|대명사 세 벌|ako · ko · akin|대명사도 표지처럼 세 벌이다. ang 자리(ako), ng 자리(ko), sa 자리(akin)에 따라 꼴이 달라진다.
-#ako · ikaw/ka · siya|주제 자리 — 나 · 너 · 그 사람|문장의 주제일 때 쓴다. 「너」는 문장 첫머리에서는 ikaw, 다른 낱말 뒤에서는 ka.
+#ako · ikaw/ka · siya|주제 자리 — 나 · 너 · 그 사람|문장의 주제일 때 쓴다. 「너」는 홀로 쓰거나 맨 앞에 세울 때는 ikaw, 다른 말 뒤에 붙을 때는 ka.
 Estudyante ako.|저는 학생이에요.
 Pagod ka ba?|너 피곤해?
 #ko · mo · niya|ng 자리 — 나의 · 너의 · 그의|소유를 나타낼 때는 명사 뒤에 온다. 주제가 아닌 행위자일 때도 이 꼴이다.
 Nasaan ang cellphone ko?|내 휴대폰 어디 있지?
 Binili niya ang tiket.|그 사람이 표를 샀어요.
-#akin · iyo · kanya|sa 자리 — 내 것 · 네 것 · 그의 것|sa 뒤에 오거나 「~의 것」을 뜻한다. para sa akin = 나를 위해.
-Sa akin ito.|이건 내 거예요.
+#akin · iyo · kanya|sa 자리 — 내 것 · 네 것 · 그의 것|sa 뒤에서는 「나에게·나를」, 홀로 쓰면 「내 것」. para sa akin = 나를 위해.
+Akin ito.|이건 내 거예요.
 Para sa iyo ang regalong ito.|이 선물은 너를 위한 거야.
-#tayo · kami|우리 — 듣는 이를 넣느냐 빼느냐|tayo 는 듣는 사람까지 넣은 우리, kami 는 듣는 사람을 뺀 우리. ng 자리는 natin · namin.
+#tayo · kami|우리 — 듣는 이를 넣느냐 빼느냐|tayo 는 듣는 사람까지 넣은 우리, kami 는 듣는 사람을 뺀 우리. ng 자리는 natin · namin, sa 자리는 atin · amin.
 Kain tayo!|우리 밥 먹자!
 Aalis na kami.|저희는 이만 갈게요.
 #kayo · sila|너희 · 그들 — 그리고 높임|kayo 는 「너희」이면서 한 사람을 높여 부르는 말이기도 하다. sila 는 그들.
 Kumusta po kayo?|안녕하세요? (어른께)
 Nasa labas sila.|그 사람들은 밖에 있어요.
-@linker|🔗|이음말 na · -ng|magandang bahay|꾸미는 말과 꾸밈받는 말 사이에는 이음말이 들어간다. 앞 낱말이 모음으로 끝나면 -ng 를 붙이고, n 으로 끝나면 -g 만, 그 밖의 자음이면 na 를 따로 쓴다.
+@linker|🔗|이음말 na · -ng|magandang bahay|꾸미는 말과 꾸밈받는 말 사이에는 이음말이 들어간다. 앞 낱말이 모음으로 끝나면 -ng 를 붙이고, n 으로 끝나면 g 만 덧붙여 -ng 꼴이 되고, 그 밖의 자음이면 na 를 따로 쓴다.
 #-ng|모음 뒤|앞 낱말이 모음으로 끝나면 바로 붙인다.
 magandang babae|예쁜 여자
 bagong kotse|새 차
 #na|자음 뒤|앞 낱말이 자음으로 끝나면 띄어서 na 를 쓴다.
 masarap na pagkain|맛있는 음식
 mabait na tao|착한 사람
-#-g|n 뒤|n 으로 끝나는 낱말에는 g 만 붙인다.
-isang kapeng mainit|따뜻한 커피 한 잔
+#-g|n 뒤|n 으로 끝나는 낱말에는 g 만 덧붙여 -ng 꼴이 된다.
+pinsang babae|여자 사촌
 ang kaibigang Koreano|한국인 친구
-#순서는 자유|꾸미는 말이 뒤에 와도 된다|이음말만 있으면 꾸미는 말이 앞에 와도 뒤에 와도 뜻이 같다.
+#앞에도 뒤에도|꾸미는 말이 뒤에 와도 된다|이음말만 있으면 꾸미는 말이 앞에 와도 뒤에 와도 뜻이 같다. 다만 굳어진 순서가 있는 말도 있다.
 bahay na malaki|큰 집
 malaking bahay|큰 집
 @polite|🙏|높임 po · ho|po · opo · kayo|어른·손님·처음 보는 사람에게는 po 를 넣는다. 문장의 첫 낱말이나 첫 덩이 바로 뒤가 제자리다.
-#po|높임 표지|문장에 넣기만 하면 공손해진다. ho 는 조금 덜 격식 있는 꼴.
+#po|높임 표지|제자리(첫 낱말이나 첫 덩이 뒤)에 넣으면 공손해진다. ho 는 드물게 쓰는 다른 꼴.
 Salamat po.|고맙습니다.
 Magkano po ito?|이거 얼마예요?
 #opo|네 (높임)|oo(응)에 po 가 합쳐진 꼴.
-Opo, nandito po siya.|네, 여기 계세요.
+Opo, nandito po siya.|네, 그분 여기 계세요.
 Opo, kumain na po ako.|네, 먹었습니다.
 #kayo · ninyo|한 사람에게도 복수 대명사|높일 때는 한 사람에게도 ka · mo 대신 kayo · ninyo 를 쓴다.
 Saan po kayo pupunta?|어디 가세요?
 Ano po ang pangalan ninyo?|성함이 어떻게 되세요?
-#부르는 말|ate · kuya · tita · tito|이름 대신 부르는 말을 쓰면 정답다. 가게·택시에서도 쓴다.
-Kuya, para po!|아저씨(기사님), 세워 주세요!
-Ate, magkano po ito?|언니(아주머니), 이거 얼마예요?
+#부르는 말|ate · kuya · tita · tito|이름 대신 부르는 말을 쓰면 정답다. 가게·택시에서도 쓴다. 나이가 많은 분에게는 manong · manang, tito · tita.
+Kuya, para po!|기사님, 세워 주세요!
+Ate, magkano po ito?|언니, 이거 얼마예요?
 @negation|🚫|아니다 — hindi · wala · huwag|hindi · wala · huwag · ayaw|부정하는 말이 넷이다. 무엇을 부정하느냐에 따라 고른다.
 #hindi|~이 아니다 · ~하지 않다|서술 전체를 부정한다. 짧은 대명사(ako · ko · ka)는 hindi 바로 뒤로 온다.
 Hindi ako pagod.|저는 안 피곤해요.
 Hindi ko alam.|몰라요.
-#wala|없다|may · mayroon(있다)의 반대. 뒤에 명사가 오면 이음말 -ng 가 붙는다.
+#wala|없다|may · mayroon(있다)의 반대. 뒤에 오는 말과는 이음말 -ng 로 잇는다(walang pera, wala akong pera).
 Wala akong pera.|저는 돈이 없어요.
-Walang tao sa bahay.|집에 아무도 없어요.
+Walang tao sa bahay.|집에 사람이 없어요.
 #huwag|~하지 마|시키는 말을 부정한다. 'wag 로 줄여 쓴다.
 Huwag kang mag-alala.|걱정하지 마.
 Huwag po kayong mahiya.|부끄러워하지 마세요.
 #ayaw|싫다 · 안 하겠다|gusto(좋다, 원하다)의 반대. ayaw ko 는 ayoko 로 줄인다.
 Ayoko ng maanghang.|저는 매운 거 싫어요.
-Ayaw niyang sumama.|그 사람은 같이 가기 싫대요.
-@questions|❓|묻는 말|ba · ano · sino · saan · kailan · bakit · paano|네/아니오로 묻는 말에는 ba 를 넣는다. 묻는 낱말은 문장 맨 앞에 온다.
+Ayaw niyang sumama.|그 사람은 같이 가기 싫어해요.
+@questions|❓|묻는 말|ba · ano · sino · saan · kailan · bakit · paano|네/아니오로 묻는 말에는 ba 를 넣는다. 묻는 낱말은 보통 문장 맨 앞에 온다.
 #ba|물음 표지|첫 낱말 뒤에 넣는다. 짧은 대명사가 있으면 그 뒤.
 Koreano ka ba?|한국 사람이에요?
 May tubig ba?|물 있어요?
@@ -77,33 +77,33 @@ Sino ang kasama mo?|누구랑 같이 있어?
 #saan · nasaan|어디에(서) · 어디에 있나|saan 은 움직임·일어나는 곳, nasaan 은 있는 곳을 묻는다.
 Saan ka pupunta?|어디 가?
 Nasaan ang CR?|화장실이 어디 있어요?
-#kailan · bakit · paano|언제 · 왜 · 어떻게|bakit 의 대답은 kasi(왜냐하면)로 시작한다.
+#kailan · bakit · paano|언제 · 왜 · 어떻게|bakit 의 대답은 흔히 kasi(왜냐하면)로 시작한다.
 Kailan ang flight mo?|비행기 언제야?
 Bakit ka late?|왜 늦었어?
-#magkano · ilan|얼마 · 몇|값은 magkano, 수는 ilan. ilan 뒤 명사에는 이음말 -g 가 붙는다(ilang).
+#magkano · ilan|얼마 · 몇|값은 magkano, 수는 ilan. ilan 은 뒤 명사와 이음말로 이어 ilang 이 된다.
 Magkano ang pamasahe?|차비가 얼마예요?
 Ilang taon ka na?|몇 살이에요?
-@exist|📦|있다 · 없다 · ~에 있다|may · mayroon · wala · nasa|소유와 존재는 may 하나로 말한다. 「~에 있다」는 nasa.
-#may|있다 · 가지고 있다|바로 뒤에 명사가 온다. 사이에 다른 말을 넣을 수 없다.
+@exist|📦|있다 · 없다 · ~에 있다|may · mayroon · wala · nasa|소유와 존재는 may · mayroon 으로 말한다. 「~에 있다」는 nasa.
+#may|있다 · 가지고 있다|바로 뒤에 명사(와 그 꾸밈말)가 온다. 대명사나 ba · na 가 끼면 mayroon 을 쓴다.
 May tanong ako.|질문이 있어요.
-May aso sila.|그 집은 개를 키워요.
+May aso sila.|그 사람들은 개를 키워요.
 #mayroon / meron|있다 (낱말을 사이에 넣을 때)|대명사나 ba · na 같은 짧은 말이 끼면 mayroon 을 쓴다. 말할 때는 meron. 혼자 대답으로도 쓴다.
 Mayroon ka bang barya?|잔돈 있어?
 Meron po.|있습니다.
 #nasa|~에 있다|장소를 말할 때. 여기·거기·저기는 nandito · nandiyan · nandoon.
 Nasa bahay ako.|저는 집에 있어요.
-Nandito na kami.|저희 도착했어요.
+Nandito na kami.|저희 왔어요.
 #marami · kaunti|많다 · 조금|may 자리에 쓰면 「많이 있다 · 조금 있다」.
 Maraming tao sa mall.|쇼핑몰에 사람이 많아요.
 Kaunti lang ang pera ko.|돈이 조금밖에 없어요.
-@aspect|⏳|동사의 세 꼴 — 끝남 · 하는 중 · 아직|kumain · kumakain · kakain|필리핀어 동사는 시제가 아니라 「일이 시작됐는가, 끝났는가」를 꼴로 나타낸다. 어근의 첫 마디를 되풀이하면 「아직 안 끝남」이다.
+@aspect|⏳|동사의 세 꼴 — 끝남 · 하는 중 · 아직|kumain · kumakain · kakain|필리핀어 동사는 시제가 아니라 「일이 시작됐는가, 끝났는가」를 꼴로 나타낸다. 어근의 첫 마디를 되풀이하면 「아직 끝나지 않았거나 아직 시작하지 않은 일」이다.
 #-um- 동사|kain → kumain · kumakain · kakain|어근 첫 자음 뒤에 um 을 끼운다. 끝남 kumain, 하는 중 kumakain, 앞으로 kakain. 기본꼴(~하다, ~해라)은 kumain.
 Kumain na ako.|저는 벌써 먹었어요.
 Kakain kami mamaya.|우리는 이따 먹을 거예요.
 #mag- 동사|luto → nagluto · nagluluto · magluluto|mag- 이 끝남·하는 중에서는 nag- 으로 바뀐다. 기본꼴은 magluto.
 Nagluto si Nanay ng adobo.|엄마가 아도보를 만드셨어요.
 Nagluluto pa siya.|아직 요리하고 있어요.
-#ma- 동사|tulog → natulog · natutulog · matutulog|저절로 되는 일·상태에 많다. ma- 가 na- 로 바뀐다.
+#ma- 동사|tulog → natulog · natutulog · matutulog|저절로 되는 일·상태에 많다. 끝남·하는 중에서는 ma- 가 na- 로 바뀐다.
 Natulog ako nang maaga.|일찍 잤어요.
 Matutulog na ako.|이제 잘게요.
 #시간을 알리는 말|na · pa · kanina · mamaya · bukas|꼴과 함께 써서 때를 또렷이 한다. na = 이미·이제, pa = 아직·더.
@@ -113,7 +113,7 @@ Hindi pa ako tapos.|아직 안 끝났어요.
 #행위자 초점|-um- · mag-|하는 사람이 ang 자리. 대상은 ng 를 받고 「어떤 ~」처럼 정해지지 않은 것이다.
 Bumili ako ng libro.|저는 책을 (한 권) 샀어요.
 Nagbasa siya ng diyaryo.|그 사람은 신문을 읽었어요.
-#대상 초점 -in|bilhin → binili · binibili · bibilhin|대상이 ang 자리, 하는 사람은 ng 자리(ko · mo · niya). 끝난 일은 -in- 을 끼우고 -in 은 뗀다.
+#대상 초점 -in|bilhin → binili · binibili · bibilhin|대상이 ang 자리, 하는 사람은 ng 자리(ko · mo · niya). 끝난 일은 어근에 -in- 만 끼운다(bili → binili).
 Binili ko ang libro.|그 책은 제가 샀어요.
 Kakainin mo ba ito?|이거 먹을 거야?
 #대상 초점 i-|ibigay → ibinigay · ibinibigay · ibibigay|주거나 옮기는 것이 주제일 때.
@@ -126,7 +126,7 @@ Babayaran ko ito bukas.|이건 내일 낼게요.
 #gusto|원하다 · 좋아하다|하는 사람은 ng 자리(ko · mo). 뒤에 동사가 오면 -ng 로 잇는다.
 Gusto ko ng kape.|커피 마시고 싶어요.
 Gusto kong matulog.|자고 싶어요.
-#puwede · kaya|해도 된다 · 할 수 있다|puwede 는 허락·가능, kaya 는 힘이 닿는다는 뜻. 말할 때는 pwede.
+#puwede · kaya|해도 된다 · 할 수 있다|puwede 는 허락·가능, kaya 는 능력·여력이 된다는 뜻. 말할 때는 pwede.
 Puwede bang magtanong?|여쭤봐도 돼요?
 Kaya mo 'yan!|넌 할 수 있어!
 #kailangan · dapat|필요하다 · 해야 한다|kailangan 은 필요, dapat 은 마땅히 그래야 함.
@@ -135,7 +135,7 @@ Dapat kang magpahinga.|너는 쉬어야 해.
 #marunong · alam|할 줄 알다 · 알다|배워서 할 줄 아는 것은 marunong, 사실을 아는 것은 alam.
 Marunong ka bang lumangoy?|수영할 줄 알아?
 Alam mo ba ang daan?|길 알아?
-@enclitics|✨|말맛을 내는 짧은 말|na · pa · lang · naman · nga · pala · kasi|문장의 첫 낱말 뒤에 붙는 짧은 말들이 말투를 만든다. 뜻보다 느낌으로 익힌다.
+@enclitics|✨|말맛을 내는 짧은 말|na · pa · lang · naman · nga · pala · kasi|보통 문장의 첫 낱말 뒤에 붙는 짧은 말들이 말투를 만든다. 뜻보다 느낌으로 익힌다.
 #na · pa|이제·이미 / 아직·더|na 는 바뀐 상태, pa 는 이어지는 상태.
 Tara na!|이제 가자!
 Isa pa po.|하나 더 주세요.
@@ -151,16 +151,16 @@ Ikaw pala!|아, 너였구나!
 #kasi · eh|~거든 · ~는데|까닭을 대거나 말끝을 흐릴 때.
 Pagod kasi ako.|내가 피곤해서 그래.
 Wala akong pera, eh.|돈이 없는데 어떡해.
-@numbers|🔢|수와 시간|isa · dalawa · tatlo / uno · dos · tres|수는 두 벌을 쓴다. 물건을 셀 때는 필리핀어 수, 시간·돈·나이에는 스페인어 수나 영어 수를 섞는다.
+@numbers|🔢|수와 시간|isa · dalawa · tatlo / uno · dos · tres|수는 세 벌을 섞어 쓴다. 물건을 셀 때는 필리핀어 수, 시간에는 스페인어 수, 돈·나이에는 영어 수도 흔하다.
 #isa ~ sampu|하나~열|isa · dalawa · tatlo · apat · lima · anim · pito · walo · siyam · sampu. 뒤에 명사가 오면 이음말이 붙는다.
 Dalawang kape po.|커피 두 잔 주세요.
 May tatlong kapatid ako.|저는 형제가 셋이에요.
 #시간|alas + 스페인어 수|한 시는 ala una, 두 시부터는 alas dos · alas tres… 30분은 y medya. 영어로 말해도 된다.
 Alas tres na.|벌써 세 시예요.
-Magkita tayo ng alas siyete y medya.|일곱 시 반에 만나자.
-#돈|piso · 영어 수|값은 영어 수로 말하는 일이 많다. 백은 daan, 천은 libo.
+Magkita tayo mamayang alas siyete y medya.|이따 일곱 시 반에 만나자.
+#돈|piso · 영어 수|값은 영어 수로도, 스페인어·필리핀어 수로도 말한다. 백은 daan, 천은 libo.
 Isang daang piso lang.|100페소밖에 안 해요.
 Fifty pesos po ang pamasahe.|차비는 50페소예요.
-#날짜·요일|Lunes ~ Linggo|요일과 달 이름은 스페인어에서 왔다. 어제 kahapon, 오늘 ngayon, 내일 bukas.
+#날짜·요일|Lunes ~ Linggo|요일(일요일 Linggo 는 빼고)과 달 이름은 스페인어에서 왔다. 어제 kahapon, 오늘 ngayon, 내일 bukas.
 May pasok ako sa Lunes.|월요일에 출근해요.
 Kailan ang birthday mo?|생일이 언제야?

@@ -10,7 +10,7 @@ while :; do
     b=$(basename "$f"); [ -s "$R/$b" ] && continue
     n=1; ok=0
     for try in 1 2 3; do
-      out=$(GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py "$f" "$R/$b" 2>&1 | tail -1)
+      out=$(GEMINI_TEXTCONTENT=${GEMINI_TEXTCONTENT:-0} GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=${GEMINI_STABLE:-8} GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py "$f" "$R/$b" 2>&1 | tail -1)
       echo "$(date +%H:%M:%S) $b try$try $out"
       case "$out" in OK*) grep -q '검수 끝' "$R/$b" && { ok=1; break; } || { echo "  끊긴 답 — 다시"; rm -f "$R/$b"; };; BLOCKED*|LOGOUT*) echo STOP; exit 2;; esac
       sleep 60

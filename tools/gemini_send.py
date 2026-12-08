@@ -11,6 +11,8 @@ import websocket
 PORT = os.environ.get('GEMINI_CDP_PORT', '9226'); g.PORT = PORT; g.BASE = 'http://127.0.0.1:' + PORT
 src, dst = sys.argv[1], sys.argv[2]
 ANS = "[...document.querySelectorAll('model-response')].map(e=>e.innerText)"
+if os.environ.get('GEMINI_TEXTCONTENT') == '1':   # 답이 접혀서(innerText 에 안 잡혀) 첫 줄만 들어올 때 — 숨은 글까지 읽는다(문단마다 줄바꿈)
+    ANS = "[...document.querySelectorAll('model-response')].map(e=>[...e.querySelectorAll('p,li,h1,h2,h3,pre,td')].filter(x=>!x.querySelector('p,li')).map(x=>x.textContent).join('\\n'))"
 BOX = "document.querySelector('rich-textarea .ql-editor, div[contenteditable=true]')"
 BUSY = "!!document.querySelector('button[aria-label*=\"중지\"], button[aria-label*=\"Stop\"]')"
 SEND = "(()=>{const b=document.querySelector('button.send-button, button[aria-label*=\"보내기\"], button[aria-label*=\"Send\"]');if(b)b.click()})()"
