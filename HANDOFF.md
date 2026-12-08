@@ -84,3 +84,14 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 
 - **(12-08 19:55) 회화 150편 확정** — `review/l1.txt`(40)·`l2.txt`(30)·`l3.txt`(80, tr·lf·lv·fr·wk 차례). 고친 줄은 `review/l*_changes.txt`(196줄). Gemini 지적과 원문을 나란히 보는 도구 `tools/newconv_show.py`. 번역: L1·L2 는 20개 언어 끝(`data/i18n/content_tr/<코드>/newconv_l1.json`·`_l2.json`), L3 1,722항목은 Sonnet 2개가 도는 중 — 끝나면 `newconv_work.py merge <코드>` 20번 → 커밋. lo·km·my 번역은 담당이 원어민 확인을 권함.
 - **다음**: 회화를 앱 자료로 바꾸기(to_app — lo/uz 것 참고)·회화 메뉴 열기(`fil_ready` 에 dialogue)·앱 주소 th → fil·서버 올리기 → 새 빌드. L0 문장, 낱말 1,500 뜻풀이(→ 번역), 문법·언어감각, 화면 문구. Gemini 크롬(M4 9273)은 L0 문장 검수까지 쓰고 끈다.
+
+## 12-08 20:10 — 회화 150편이 앱에 들어감(빌드 3)
+- `python3 tools/newconv/to_app.py`: 확정본 → `assets/data/dialogues/R1~R3/<주제>/<id>.json`(L1→R1 40 · L2→R2 30 · L3→R3 80), 태국어 편 301개 지움, pubspec 폴더 줄·커리큘럼 기본값 `assets/curriculum_fil.json`(3단계)도 씀. 턴 칸 이름 `th` 는 코드가 읽는 자리라 그대로(내용은 필리핀어). `rd`(한글 독음)·`lemmas` 는 빈 칸. 통째 표현은 그 표현이 나오는 턴의 note.
+- 열쇠 표 `lib/core/fil_ready.dart` = sound · dialogue · curriculum. 가린 것: 학습 탭·오늘의 미션(story — 옛 스토리 L1~L3.json 은 비움), 퀵메뉴의 내 코스·바로 문장·단어장·문장 말하기·키보드연습·청크 검색·복습, 프로필의 독음 표시(reading)·태국어 글꼴(thaifont)·앱 소개(about), 회화 화면의 청크 검색(chunk).
+- 앱이 읽는 서버 주소를 fil 로: art/fil · art/script/fil · api/script/fil · api/curriculum/fil. 읽어 주는 음성 fil-PH. 개인정보 주소(talkverse/th/privacy)는 그대로 — 홈페이지 fil 쪽이 생기면 바꾼다.
+- 테스트 83개 통과(건너뜀 2: 옛 스토리 자료·성조 연습 자료). 앞서 실패하던 curriculum 테스트 2개의 원인은 저장 접두(th_ → fil_)였고 고쳤다.
+- **빌드 3**(0.1.0+3): 안드로이드 https://apps.talkverse.uk/OfRup/1127 · PC 백업 끝 · BUILD_DONE 적음. iOS 는 `bash tools/ios_release.sh` 로 올리는 중(로그 `.work/ios_release.log`).
+- ⚠ **서버 올리기는 아직 못 함**: `python3 tools/script_publish.py --publish`(script/fil 에 회화 150편 + index, rev 29 → 30)가 이 창의 자동 권한 검사에 막혔다. 사용자가 이 창에서 승인하면 실행하고 `assets/data/script_rev.json` 을 커밋. 이어서 뜻풀이 묶음 `python3 tools/i18n/pack_content.py --upload`(script/fil/i18n_content/<코드>.json). 올리기 전까지 앱 안 뜻풀이는 한국어만 나온다(화면 언어를 바꿔도 회화 뜻은 한국어).
+- 번역 L3: en·zh-Hant·es·de·fr·it·pt·nl·id·ms 합침. ja·vi·th·hi·lo·km·my·kk·uz·mn 은 도는 중 — 끝나면 merge.
+- 낱말: 기본형 1,447개 한국어 뜻을 Sonnet 이 다는 중(지침 `data/cliff/GLOSS_KO_BRIEF.md`, 조각 `.work/gloss_ko/src|out/w_00~04.tsv`). 끝나면 검토 → `data/cliff/fil_lemma_ko.tsv` → 낱말 화면 자료(lo `tools/cliff/to_app.py` 참고) → 뜻 번역 20개 언어.
+- 화면 문구에 남은 「태국어」는 숨긴 메뉴 안쪽 것. 화면 문구 20개 언어 번역에는 새 문구(알파벳과 발음 등)가 아직 없다.
