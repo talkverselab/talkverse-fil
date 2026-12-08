@@ -765,8 +765,8 @@ class _MenuGrid extends StatelessWidget {
           _MenuItem(
             ready: 'cliff',
             label: tr('절벽 단어'),
-            sub: tr('L0~L4 · 20어 단원'),
-            emblem: 'คำ',
+            sub: tr('L0~L3 · 20어 단원'),
+            emblem: 'Salita',
             color: AppColors.badges[8],
             builder: (_) => const WordFreqScreen(),
           ),

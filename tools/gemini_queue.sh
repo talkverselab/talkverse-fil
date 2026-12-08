@@ -2,7 +2,7 @@
 # Gemini 검수 대기열: prompts/ 에 있고 raw/ 에 답이 없는 프롬프트를 한 건씩(간격 60초) 보낸다. BLOCKED·LOGOUT 이면 멈춘다.
 # 쓰기: bash tools/gemini_queue.sh [무늬(기본 *)]   — 한 번에 한 개만 띄울 것
 cd "$(dirname "$0")/.." || exit 1
-P=data/newconv/gemini/prompts; R=data/newconv/gemini/raw; pat="${1:-*}"
+P=${GQ_P:-data/newconv/gemini/prompts}; R=${GQ_R:-data/newconv/gemini/raw}; pat="${1:-*}"
 curl -s -m 3 127.0.0.1:9273/json/version >/dev/null || ssh -fN -L 9273:127.0.0.1:9273 macmini4
 while :; do
   n=0
