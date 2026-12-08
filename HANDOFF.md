@@ -48,6 +48,16 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 ## Gemini 크롬(회화 검수)
 - M4 포트 **9273**, 프로필 `~/chrome-gemini-fil`(12-08 켬). 켜기: `ssh macmini4 'open -na "Google Chrome" --args --remote-debugging-port=9273 --user-data-dir=$HOME/chrome-gemini-fil --no-first-run --no-default-browser-check https://gemini.google.com/app'`, M6 터널 `ssh -fN -L 9273:127.0.0.1:9273 macmini4`. 구글 로그인은 사용자가 직접(쿠키 복사 금지). 작업이 끝나면 끈다.
 
+## 절벽·회화 진행 (2026-12-08)
+- **빌드 2**(커밋 82e3aa0): 태국어 내용뿐인 메뉴 숨김 + 「알파벳과 발음」. 안드로이드 https://apps.talkverse.uk/OfRup/1044 · iOS TestFlight 2612081646. 메뉴를 여는 열쇠 표 = `lib/core/fil_ready.dart`(지금 `sound` 하나) — 메뉴 내용을 필리핀어로 바꿀 때마다 열쇠를 더한다.
+- **빈도표 v1(확정 전)**: `python3 tools/cliff/cliff_fil.py ~/corpus/fil/raw data/cliff` → `data/cliff/`(top2500 plain·balanced·spoken·web, summary). 말뭉치 `~/corpus/fil/raw`(구어 61만 줄·462만 낱말, 웹 85만 줄·1,566만 낱말 — 필리핀어 기능어가 둘 이상인 줄만). 누적 55·60·70·80% 끝 순위: 구어 80·127·348·1,238 / 반반 129·236·764·2,388. 상위 1,500 이 덮는 몫: 구어 81.4% · 반반 75.9%.
+  - 웹 쪽은 상품·기계 글이 많아(produkto·ultrasonic·windows) **구어 표를 기준으로 삼는 것이 낫다** — 사용자 확정 전.
+  - `tools/cliff/flag_fil.py` → `fil_top2500_spoken_flag.csv`: 이름(tom·mary·seo …)·영어 낱말 후보 189개에 표시(지우지 않음, `fil_removed.json`). 접사 붙은 꼴(kumain·kinain)은 아직 따로 센다 — 기본형 묶기가 남았다.
+- **L1 회화 10편 확정**: 밑글 `data/newconv/draft/l1.txt` → Gemini 검수(프롬프트 `python3 tools/newconv_prompt.py data/newconv/draft/l1.txt <첫> <끝>`, 보내기 `GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py <프롬프트> <저장>`, 답 `data/newconv/gemini/raw/`) → 확정 `data/newconv/review/l1.txt`, 고친 30곳 `review/l1_changes.txt`.
+  - Gemini 가 되풀이해 짚은 것(다음 밑글부터 지킨다): 값·시간 숫자는 영어로(thirteen pesos·twenty minutes) · 모음 뒤는 rito/rin · 구어에서는 ang 을 뺀다(Ako na magbabayad) · 음식은 mag- 동사로(nag-adobo) · 처음 보는 기사는 Tito 가 아니라 Kuya/Manong.
+  - `GEMINI_STABLE=4` 로 보내면 답이 중간에 끊긴다 → 8 로.
+- 아직 안 한 것: L1 남은 10편(목표 20) · L0 문장 · 한글 독음 규칙 · 앱 자료 변환(to_app)과 회화 메뉴 열기 · 회화 커버율 · 글쓴이 목록 · 진행률 아티팩트 · `READY/fil.md` 9칸.
+
 ## 다음 할 일 (차례 — uk 가 라오어에 준 순서)
 2. `~/talkverse/READY/fil.md` 9칸 채우기 · 태국어 내용이 보이는 메뉴 숨기기(uk 요청 — 사용자 지시를 받고).
 3. 내용 전환: ① 알파벳과 발음 ② L0 자주 쓰는 문장 ③ 절벽 낱말 약 1,500(말뭉치 → `~/corpus/fil/raw/`, 산출은 uz `tools/cliff/cliff_uz.py` 방식, 접사는 기본형으로 셈) ④ L1 회화(Claude 밑글 → Gemini 검수 — M4 Gemini 크롬은 다른 세션과 안 겹치는 포트, 사용자가 로그인) ⑤ 언어감각·문법 ⑥ 화면 문구의 「태국어」 ⑦ 음성은 맨 뒤.

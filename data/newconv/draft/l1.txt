@@ -1,0 +1,124 @@
+# Claude 밑글(2026-12-08) — L1 × 8턴. 표기: 표준 필리핀어(타갈로그어) 철자, 구어 줄임(’yung·’di·’to)은 실제 말투대로. 배경: 메트로 마닐라.
+# 줄: 화자|필리핀어|한국어. 편 머리: @id|B 이름|한국어 제목|장면. 통째 표현: +|필리핀어|한국어 뜻|언제 쓰는지
+# {name} = 학습자(A) 이름 자리. A 는 외국인 학습자. 처음 보는 어른·가게 사람에게는 po/opo 를 쓰고, 또래 친구끼리는 쓰지 않는다.
+# 영어가 섞이는 말(Taglish)은 마닐라 사람이 실제로 그렇게 말하는 자리에만 둔다.
+@l1_sh_01|Aling Nena|옆집 아주머니와 아침 인사|아파트 복도. {name}이 옆집 아주머니와 아침에 마주친다.
+A|Magandang umaga po!|좋은 아침이에요!
+B|Magandang umaga rin! Saan ka pupunta?|좋은 아침! 어디 가?
+A|Sa trabaho po. Kayo po?|일하러요. 아주머니는요?
+B|Sa palengke. Bibili ako ng isda.|시장에. 생선 사러.
+A|Ang aga n’yo po!|엄청 일찍 나오셨네요!
+B|Siyempre, mas sariwa ang isda sa umaga.|당연하지, 생선은 아침이 더 싱싱해.
+A|Ingat po kayo!|조심히 다녀오세요!
+B|Ikaw rin, anak. Kumain ka na ba?|너도, 얘야. 밥은 먹었니?
++|Saan ka pupunta?|어디 가?|길에서 마주쳤을 때 인사처럼 묻는 말
++|Ingat po kayo!|조심히 가세요!|헤어질 때 어른에게
++|Kumain ka na ba?|밥 먹었어?|안부를 묻는 인사
+@l1_sh_02|Mika|어, 너 여기 웬일이야|쇼핑몰 커피숍 줄. {name}이 친구 미카를 뜻밖에 만난다.
+A|Uy, Mika! Ikaw pala!|어, 미카! 너였구나!
+B|{name}! Anong ginagawa mo dito?|{name}! 여기서 뭐 해?
+A|Bibili lang ng kape. Ikaw?|커피 사려고. 너는?
+B|Ako rin! Nag-aaral ako sa taas.|나도! 위층에서 공부하고 있어.
+A|Talaga? Sabay na tayo.|진짜? 같이 하자.
+B|Sige! Pero libre mo ako ng kape, ha?|좋아! 대신 커피는 네가 사는 거다?
+A|Ha? Bakit ako?|응? 왜 내가?
+B|Kasi ikaw ang nauna sa pila!|네가 줄 앞에 있으니까!
++|Ikaw pala!|너였구나!|아는 사람을 뜻밖에 알아봤을 때
++|Ako rin!|나도!|같다고 맞장구칠 때
++|Sige!|좋아!|좋다고 받을 때
+@l1_sh_03|Kuya Jun|길 좀 물을게요|지프니 정류장. {name}이 지나가던 남자에게 길을 묻는다.
+A|Kuya, saan po ang sakayan papuntang Quiapo?|저기요, 키아포 가는 타는 데가 어디예요?
+B|Diyan lang, sa kanto. ’Yung jeep na puti.|바로 저기, 모퉁이에. 하얀 지프니.
+A|Malayo po ba ang Quiapo?|키아포 멀어요?
+B|Hindi naman. Mga dalawampung minuto.|별로 안 멀어. 한 20분쯤.
+A|Magkano po ang pamasahe?|차비가 얼마예요?
+B|Trese pesos lang. Marunong ka palang mag-Tagalog!|13페소밖에 안 해. 타갈로그어 할 줄 아네!
+A|Kaunti lang po. Nag-aaral pa ako.|조금요. 아직 배우는 중이에요.
+B|Galing! Tara, sabay na tayo. Doon din ako.|대단하네! 가자, 같이 타. 나도 거기 가.
++|Saan po ang …?|…이 어디예요?|장소를 물을 때
++|Magkano po?|얼마예요?|값을 물을 때
++|Kaunti lang po.|조금요.|칭찬에 겸손하게 답할 때
+@l1_sh_04|Paolo|이름이 뭐예요|친구 생일 파티. {name}이 처음 보는 사람과 이름을 주고받는다.
+A|Hi! Ako si {name}. Ikaw?|안녕! 나는 {name}이야. 너는?
+B|Paolo. Kaibigan ka ni Carla?|파올로. 카를라 친구야?
+A|Oo, magkaklase kami.|응, 우리 같은 반이야.
+B|Ah, sa Korean class?|아, 한국어 반?
+A|Hindi, sa Tagalog class!|아니, 타갈로그어 반!
+B|Weh? Si Carla, nag-aaral ng Tagalog?|에이? 카를라가 타갈로그어를 배워?
+A|Hindi siya. Teacher namin siya.|걔는 아니고. 우리 선생님이야.
+B|Ay, kaya pala ang galing mo!|아, 그래서 그렇게 잘하는구나!
++|Ako si …|나는 …야|이름을 말할 때
++|Weh?|에이, 진짜?|믿기지 않을 때
++|Kaya pala!|어쩐지!|이유를 알고 납득할 때
+@l1_sh_05|Ate Joy|이거 얼마예요|사리사리 가게(동네 구멍가게). {name}이 물과 과자를 산다.
+A|Ate, pabili po ng tubig.|언니, 물 하나 주세요.
+B|Malamig o hindi?|찬 거, 아니면 그냥?
+A|’Yung malamig po. Tsaka isang chichirya.|찬 걸로요. 그리고 과자 하나요.
+B|Alin dito? Marami kami.|여기 중에 뭐? 많아.
+A|Ito po. Magkano lahat?|이거요. 다 해서 얼마예요?
+B|Kuwarenta’y singko.|45페소.
+A|Wala po akong barya. Okay lang ba ang isandaan?|잔돈이 없어요. 100페소 괜찮아요?
+B|Sige, may sukli ako. Balik ka ulit, ha!|그래, 거스름돈 있어. 또 와!
++|Pabili po ng …|…주세요|가게에서 물건을 달라고 할 때
++|Magkano lahat?|다 해서 얼마예요?|계산할 때
++|Wala po akong barya.|잔돈이 없어요.|큰돈을 낼 때
+@l1_sh_06|Bea|배고파 죽겠어|사무실 점심시간. {name}과 동료 베아가 점심 메뉴를 고른다.
+A|Gutom na ako. Kain na tayo!|배고파. 밥 먹자!
+B|Tara! Saan mo gusto?|가자! 어디 가고 싶어?
+A|Kahit saan. Ikaw na ang bahala.|아무 데나. 네가 정해.
+B|Sige, sa karinderya sa tabi. Masarap doon ang adobo.|좋아, 옆 밥집. 거기 아도보 맛있어.
+A|Adobo na naman? Kahapon adobo rin tayo!|또 아도보야? 어제도 아도보였잖아!
+B|E ’di sinigang na lang.|그럼 시니강으로 해.
+A|Ayan, gusto ko ’yan!|그래, 그거 좋아!
+B|Kahit saan daw, pero ang dami mong gusto!|아무 데나라며, 원하는 게 많네!
++|Kain na tayo!|밥 먹자!|같이 먹자고 할 때
++|Ikaw na ang bahala.|네가 알아서 해.|결정을 맡길 때
++|E ’di …|그럼 …|대안을 낼 때
+@l1_sh_07|Lola Ising|비 오는데 우산 있어?|집 앞. 비가 오는데 {name}이 그냥 나가려고 한다. 하숙집 할머니가 부른다.
+A|Lola, aalis na po ako.|할머니, 저 나가요.
+B|Teka, umuulan! May payong ka ba?|잠깐, 비 와! 우산 있니?
+A|Wala po. Pero malapit lang naman.|없어요. 근데 가까워요.
+B|Naku, babaha mamaya. Dalhin mo ’to.|아이고, 이따 물 찬다. 이거 가져가.
+A|Salamat po, Lola!|고마워요, 할머니!
+B|At magdala ka rin ng jacket. Malamig.|그리고 겉옷도 챙겨. 추워.
+A|Lola, hindi naman po malamig sa Pilipinas!|할머니, 필리핀은 안 추워요!
+B|Kapag umuulan, malamig na sa akin!|비 오면 나한텐 추운 거야!
++|Aalis na po ako.|다녀올게요.|집을 나설 때
++|Teka!|잠깐!|누군가를 멈춰 세울 때
++|Naku!|아이고!|놀라거나 걱정할 때
+@l1_sh_08|Gab|약속에 늦었어|카페 앞. 친구 갑이 30분 늦게 나타난다.
+A|Gab! Kanina pa ako dito!|갑! 나 아까부터 여기 있었어!
+B|Sorry, sorry! Grabe ang traffic sa EDSA.|미안, 미안! 에드사 길 차 엄청 막혀.
+A|Lagi ka namang late.|너 맨날 늦잖아.
+B|Hindi naman lagi! Minsan lang.|맨날은 아니지! 가끔이지.
+A|Minsan? Last week, late ka rin.|가끔? 지난주에도 늦었잖아.
+B|Okay, okay. Ako na ang magbabayad.|알았어, 알았어. 내가 낼게.
+A|Talaga? Sige, pinapatawad na kita.|진짜? 좋아, 용서해 줄게.
+B|Ang bilis mo namang magpatawad!|용서 엄청 빠르네!
++|Kanina pa ako dito!|아까부터 기다렸어!|오래 기다렸다고 할 때
++|Grabe!|장난 아니야!|정도가 심할 때
++|Ako na ang magbabayad.|내가 낼게.|계산을 맡겠다고 할 때
+@l1_sh_09|Carlo|주말에 뭐 해?|학교 복도. 친구 카를로가 {name}에게 주말 계획을 묻는다.
+A|Carlo, may plano ka sa Sabado?|카를로, 토요일에 계획 있어?
+B|Wala pa. Bakit?|아직 없어. 왜?
+A|Gusto ko sanang pumunta sa Intramuros.|인트라무로스에 가 보고 싶어서.
+B|Ay, ang ganda doon! Sasama ako.|오, 거기 예뻐! 나도 갈래.
+A|Talaga? Anong oras tayo magkikita?|진짜? 몇 시에 만날까?
+B|Alas-diyes? Para hindi pa mainit.|열 시? 아직 안 더울 때.
+A|Sige. Huwag kang male-late, ha!|좋아. 늦지 마!
+B|Ako? Hindi ako si Gab!|나? 난 갑이 아니야!
++|May plano ka ba?|계획 있어?|약속을 잡기 전에 물을 때
++|Sasama ako!|나도 갈래!|같이 가겠다고 할 때
++|Anong oras?|몇 시?|시간을 정할 때
+@l1_sh_10|Tito Ben|택시에서|그랩(호출 택시) 안. {name}이 기사와 짧게 이야기한다.
+A|Good evening po. Sa Makati po.|안녕하세요. 마카티로 가 주세요.
+B|Sige po. Turista po kayo?|네. 관광객이세요?
+A|Hindi po. Dito na po ako nakatira.|아니요. 여기 살아요.
+B|Talaga po? Gaano na po katagal?|그래요? 얼마나 됐어요?
+A|Isang taon na po.|1년 됐어요.
+B|Ang galing n’yo pong mag-Tagalog!|타갈로그어 정말 잘하시네요!
+A|Salamat po. Pero ’pag mabilis, hindi ko na maintindihan.|고마워요. 근데 빠르면 못 알아들어요.
+B|Ah, ganoon po ba? Sige po, dahan-dahan na lang ako… magmaneho.|아, 그래요? 그럼 천천히 갈게요… 운전을요.
++|Dito na po ako nakatira.|여기 살아요.|어디 사는지 말할 때
++|Gaano na katagal?|얼마나 됐어요?|기간을 물을 때
++|Dahan-dahan lang.|천천히요.|천천히 해 달라고 할 때

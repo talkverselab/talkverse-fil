@@ -1,0 +1,31 @@
+# Gemini 검수(data/newconv/gemini/raw/l1_*.md)를 반영해 고친 줄 — 고치기 전 → 고친 뒤
+l1_sh_01 줄 8: Ikaw rin, anak. Kumain ka na ba?|너도, 얘야. 밥은 먹었니? → Ikaw rin, anak. Sige, ingat!|너도, 얘야. 그래, 조심해!
+l1_sh_01 표현: Kumain ka na ba? → Sige, ingat!
+l1_sh_02 줄 2: {name}! Anong ginagawa mo dito?|{name}! 여기서 뭐 해? → {name}! Anong ginagawa mo rito?|{name}! 여기서 뭐 해?
+l1_sh_02 줄 4: Ako rin! Nag-aaral ako sa taas.|나도! 위층에서 공부하고 있어. → Ako rin! Nag-aaral ako sa taas.|나도! 위층에서 공부하고 있었어.
+l1_sh_02 줄 5: Talaga? Sabay na tayo.|진짜? 같이 하자. → Talaga? Sabay na tayo bumili.|진짜? 같이 사자.
+l1_sh_03 줄 1: Kuya, saan po ang sakayan papuntang Quiapo?|저기요, 키아포 가는 타는 데가 어디예요? → Kuya, saan po ang sakayan papuntang Quiapo?|저기요, 키아포 가는 정류장이 어디예요?
+l1_sh_03 줄 4: Hindi naman. Mga dalawampung minuto.|별로 안 멀어. 한 20분쯤. → Hindi naman. Mga twenty minutes lang.|별로 안 멀어. 한 20분쯤.
+l1_sh_03 줄 6: Trese pesos lang. Marunong ka palang mag-Tagalog!|13페소밖에 안 해. 타갈로그어 할 줄 아네! → Thirteen pesos lang. Marunong ka palang mag-Tagalog!|13페소밖에 안 해. 타갈로그어 할 줄 아네!
+l1_sh_04 줄 3: Oo, magkaklase kami.|응, 우리 같은 반이야. → Oo, sa klase kami nagkakilala.|응, 수업에서 알게 됐어.
+l1_sh_04 줄 7: Hindi siya. Teacher namin siya.|걔는 아니고. 우리 선생님이야. → Hindi siya estudyante. Teacher namin siya.|걔는 학생이 아니고. 우리 선생님이야.
+l1_sh_05 줄 4: Alin dito? Marami kami.|여기 중에 뭐? 많아. → Alin dito? Marami kaming klase.|여기 중에 어떤 거? 종류 많아.
+l1_sh_05 줄 6: Kuwarenta’y singko.|45페소. → Forty-five.|45페소.
+l1_sh_05 줄 7: Wala po akong barya. Okay lang ba ang isandaan?|잔돈이 없어요. 100페소 괜찮아요? → Wala po akong barya. Okay lang ba ang one hundred?|잔돈이 없어요. 100페소 괜찮아요?
+l1_sh_05 줄 8: Sige, may sukli ako. Balik ka ulit, ha!|그래, 거스름돈 있어. 또 와! → Sige, may panukli ako. Balik ka ulit, ha!|그래, 거스름돈 있어. 또 와!
+l1_sh_06 줄 2: Tara! Saan mo gusto?|가자! 어디 가고 싶어? → Tara! Saan mo gusto?|가자! 어디서 먹고 싶어?
+l1_sh_06 줄 3: Kahit saan. Ikaw na ang bahala.|아무 데나. 네가 정해. → Kahit saan. Ikaw na bahala.|아무 데나. 네가 정해.
+l1_sh_06 표현: Ikaw na ang bahala. → Ikaw na bahala.
+l1_sh_06 줄 4: Sige, sa karinderya sa tabi. Masarap doon ang adobo.|좋아, 옆 밥집. 거기 아도보 맛있어. → Sige, sa karinderya sa tabi. Masarap ang adobo doon.|좋아, 옆 밥집. 거기 아도보 맛있어.
+l1_sh_06 줄 5: Adobo na naman? Kahapon adobo rin tayo!|또 아도보야? 어제도 아도보였잖아! → Adobo na naman? Kahapon nag-adobo rin tayo!|또 아도보야? 어제도 아도보였잖아!
+l1_sh_06 줄 6: E ’di sinigang na lang.|그럼 시니강으로 해. → E ’di mag-sinigang na lang tayo.|그럼 시니강 먹자.
+l1_sh_06 줄 8: Kahit saan daw, pero ang dami mong gusto!|아무 데나라며, 원하는 게 많네! → Kahit saan daw, pero ang daming reklamo!|아무 데나라며, 불만이 왜 이렇게 많아!
+l1_sh_07 줄 4: Naku, babaha mamaya. Dalhin mo ’to.|아이고, 이따 물 찬다. 이거 가져가. → Naku, lalakas pa ’yan. Dalhin mo ’to.|아이고, 더 세질 거야. 이거 가져가.
+l1_sh_08 줄 1: Gab! Kanina pa ako dito!|갑! 나 아까부터 여기 있었어! → Gab! Kanina pa ako rito!|갑! 나 아까부터 여기 있었어!
+l1_sh_08 줄 6: Okay, okay. Ako na ang magbabayad.|알았어, 알았어. 내가 낼게. → Okay, okay. Ako na magbabayad.|알았어, 알았어. 내가 낼게.
+l1_sh_08 표현: Ako na ang magbabayad. → Ako na magbabayad.
+l1_sh_09 줄 1: Carlo, may plano ka sa Sabado?|카를로, 토요일에 계획 있어? → Carlo, may plano ka ba sa Sabado?|카를로, 토요일에 계획 있어?
+l1_sh_09 줄 3: Gusto ko sanang pumunta sa Intramuros.|인트라무로스에 가 보고 싶어서. → Gusto ko sanang pumunta ng Intramuros.|인트라무로스에 가 보고 싶어서.
+l1_sh_09 줄 6: Alas-diyes? Para hindi pa mainit.|열 시? 아직 안 더울 때. → Alas-diyes? Para hindi pa masyadong mainit.|열 시? 아직 너무 덥지 않을 때.
+l1_sh_10 B 이름: Tito Ben → Kuya Ben
+l1_sh_10 줄 7: Salamat po. Pero ’pag mabilis, hindi ko na maintindihan.|고마워요. 근데 빠르면 못 알아들어요. → Salamat po. Pero ’pag mabilis, hindi ko na naiintindihan.|고마워요. 근데 빠르면 못 알아들어요.
