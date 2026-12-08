@@ -21,20 +21,20 @@ P|pa  아직 · 더|이어지고 있음을 알린다. Isa pa! = 하나 더!
 P|lang  ~만 · 그냥|작게 말하거나 한정한다. Sandali lang = 잠깐만.
 P|naman  ~네 · ~는요|가벼운 놀람, 되물음, 부드러운 조름. Ikaw naman? = 너는?
 P|nga  정말 · 그러게|맞장구나 다짐. Oo nga = 그러게.
-P|din / rin  ~도|앞말이 모음으로 끝나면 rin, 자음이면 din.
+P|din / rin  ~도|앞말이 모음이나 w · y 로 끝나면 rin, 그 밖의 자음이면 din.
 P|pala  아 참 · ~구나|방금 알았거나 떠올랐을 때. Ikaw pala! = 너였구나!
 P|순서|여럿이 겹치면 na/pa → lang → po → ba 순서로 선다. Okay na lang po ba?
 @L2|ang · ng · sa 표지|친구 집에 놀러 간 날의 대화예요. 낱말 앞에 서는 ang · ng · sa 를 눈여겨보세요.
 S|Marco|Tuloy ka! Ito {ang|1} bahay ko.|들어와! 여기{가|1} 우리 집이야.
-S|나|Wow, ang ganda {ng|1} bahay mo!|와, 네 집{의|1} 모습 정말 예쁘다!
+S|나|Wow, ang ganda {ng|1} bahay mo!|와, 너희 집{은|1} 정말 예쁘다!
 S|Marco|Salamat. Nasa kusina {si|1} Nanay.|고마워. 엄마{는|1} 부엌에 계셔.
 S|나|Sino {ang|1} batang iyon?|저 아이{는|1} 누구야?
-S|Marco|Kapatid ko. Kaibigan siya {ng|1} anak {ng|1} kapitbahay.|내 동생이야. 이웃집 아이{의|1} 친구이기도 해.
+S|Marco|Kapatid ko. Kaibigan siya {ng|1} anak {ng|1} kapitbahay.|내 동생이야. 이웃집 아이{의|1} 친구야.
 S|나|Saan ko ilalagay {ang|1} bag ko?|내 가방{을|1} 어디에 둘까?
 S|Marco|Diyan {sa|1} mesa. Gusto mo {ng|2} juice?|거기 탁자{에|1}. 주스 {좀|2} 마실래?
 S|나|Oo, salamat. Pupunta ba tayo {sa|1} mall mamaya?|응, 고마워. 우리 이따 쇼핑몰{에|1} 가?
 S|Marco|Oo, kasama {sina|1} Paolo at Jen.|응, 파올로랑 젠{도|1} 같이.
-S|나|Ayos! Ibigay mo ito {kay|1} Nanay mo, pasalubong.|좋아! 이거 너희 엄마{께|1} 드려, 선물이야.
+S|나|Ayos! Ibigay mo ito {kay|1} Nanay, pasalubong.|좋아! 이거 어머니{께|1} 드려, 선물이야.
 F|ang 은 문장이 말하려는 주제 앞에, ng 는 소유나 정해지지 않은 대상 앞에, sa 는 장소·방향·받는 사람 앞에 선다.
 F|사람 이름 앞에서는 ang → si, ng → ni, sa → kay 로 바뀐다. 여럿이면 sina · nina · kina.
 F|Ang ganda ng ~ 는 「~이 정말 예쁘다」는 감탄 틀이다.
@@ -62,7 +62,7 @@ F|네/아니오로 묻는 말은 ba, 나머지는 묻는 낱말을 맨 앞에 �
 F|Bakit 로 물으면 Kasi 로 답을 시작하는 일이 많다.
 F|Taga-saan ka? 는 「어디 출신이에요?」를 묻는 굳은 말이다.
 R|묻는 말 한눈에
-P|ba  ~예요? · ~니?|Pagod ka ba? = 피곤해?
+P|ba  물음|Pagod ka ba? = 피곤해?
 P|ano  무엇|Ano ito? = 이게 뭐예요?
 P|sino  누구|Sino siya? = 저 사람 누구예요?
 P|saan  어디(로·에서)|Saan ka nakatira? = 어디 살아요?
@@ -80,10 +80,10 @@ S|Aling Rosa|{Meron|1}. Magkano?|{있지|1}. 얼마치?
 S|나|Singkwenta po. {May|1} yelo rin po ba?|50페소요. 얼음도 {있어요|1}?
 S|Aling Rosa|Naku, {wala|1} na. Ubos na kanina.|아이고, 이제 {없어|1}. 아까 다 나갔어.
 S|나|Ganoon po ba. {Nasaan|1} po ang softdrinks?|그렇군요. 음료수는 {어디 있어요|1}?
-S|Aling Rosa|{Nasa|1} ref, sa kaliwa mo.|냉장고{에 있어|1}, 네 왼쪽.
+S|Aling Rosa|{Nasa|1} ref, sa kaliwa mo.|냉장고{에 있어|1}, 네 왼쪽에.
 S|나|{Wala|1} po akong barya. Okay lang po ba?|제가 잔돈이 {없는데|1}, 괜찮아요?
 S|Aling Rosa|Okay lang, {may|1} sukli ako.|괜찮아, 거스름돈 {있어|1}.
-F|may 뒤에는 바로 명사가 온다. 대명사나 ba 가 끼면 mayroon(말할 때는 meron)으로 바꾼다.
+F|may 뒤에는 바로 명사나 그 꾸밈말이 온다. 대명사나 ba 가 끼면 mayroon(말할 때는 meron)으로 바꾼다.
 F|wala 는 뒤 낱말과 이음말 -ng 로 이어진다: Wala akong barya, Walang yelo.
 F|Tao po! 는 남의 집·가게 앞에서 「계세요?」 하고 부르는 말이다.
 R|있다 · 없다 한눈에
@@ -113,7 +113,7 @@ R|세 꼴 한눈에
 P|-um-  kain|kumain(먹었다·먹다) · kumakain(먹는 중) · kakain(먹을 것).
 P|mag-  aral|nag-aral(공부했다) · nag-aaral(공부하는 중) · mag-aaral(공부할 것). 기본꼴 mag-aral.
 P|ma-  tulog|natulog(잤다) · natutulog(자는 중) · matutulog(잘 것). 기본꼴 matulog.
-P|-in  gawa|ginawa(했다) · ginagawa(하는 중) · gagawin(할 것). 기본꼴 gawin.
+P|-in  gawa|ginawa(했다) · ginagawa(하는 중) · gagawin(할 것). 기본꼴 gawin. 끝남·하는 중에서는 -in 이 빠지고 -in- 이 들어간다.
 P|na  이미|Kumain na ako = 벌써 먹었어.
 P|pa  아직|Kumakain pa ako = 아직 먹고 있어.
 P|kanina · mamaya|아까 · 이따. 같은 날 안에서 쓴다.
@@ -144,13 +144,13 @@ P|huwag na po|사양할 때. 「괜찮습니다, 안 주셔도 돼요」.
 @L7|부탁하고 허락받기|식당에서 주문하고 부탁하는 대화예요. paki- 와 puwede 를 통째로 익혀 보세요.
 S|나|Excuse me po, {puwede|1} po bang umorder?|저기요, 주문{해도 될까요|1}?
 S|Waiter|Opo. Ano po ang order ninyo?|네. 뭐로 드릴까요?
-S|나|Isang sinigang po. {Pakidagdagan|1} po ng kanin.|시니강 하나요. 밥 {좀 더 주세요|1}.
+S|나|Isang sinigang po. {Pakidagdagan|1} po ng kanin.|시니강 하나요. 밥{도 추가해 주세요|1}.
 S|Waiter|Sige po. Inumin po?|알겠습니다. 음료는요?
 S|나|Tubig lang po. {Pahingi|1} rin po ng tissue.|물이면 돼요. 휴지도 {좀 주세요|1}.
 S|Waiter|Heto po. May kailangan pa po ba kayo?|여기 있습니다. 더 필요한 거 있으세요?
 S|나|{Puwede|1} po bang lumipat sa tabi ng bintana?|창가로 옮겨{도 될까요|1}?
-S|Waiter|{Puwede|1} po. Dito po tayo.|{됩니다|1}. 이쪽으로 오세요.
-S|나|Salamat po. {Paki-charge|1} na rin po itong cellphone ko.|고맙습니다. 제 휴대폰도 {충전 좀 부탁해요|1}.
+S|Waiter|{Puwede|1} po. Dito po tayo.|{됩니다|1}. 이쪽으로 가시죠.
+S|나|Salamat po. {Paki-charge|1} na rin po itong cellphone ko.|고맙습니다. 제 휴대폰도 {충전 좀 해 주세요|1}.
 S|Waiter|Sige po, {wala pong problema|1}.|네, {문제없습니다|1}.
 F|paki- 를 동사 어근 앞에 붙이면 「~해 주세요」가 된다. 영어 낱말에도 붙는다(paki-charge).
 F|Pahingi ng ~ 는 「~ 좀 주세요」. 값을 치르지 않고 얻는 것을 청할 때 쓴다.
@@ -167,10 +167,10 @@ P|pasensiya na  미안해요|부탁을 못 들어줄 때, 폐를 끼칠 때.
 @L8|누가 했나, 무엇을 했나|집에서 형제끼리 나누는 대화예요. bumili(누가 샀나)와 binili(무엇을 샀나)가 어떻게 갈리는지 들어 보세요.
 S|Ate|Sino ang {kumain|1} ng cake ko?|누가 내 케이크 {먹었어|1}?
 S|나|Hindi ako! Si Kuya ang {kumain|1}.|나 아니야! 오빠가 {먹었어|1}.
-S|Ate|{Binili|1} ko 'yon kahapon para sa birthday ni Nanay!|그거 엄마 생신 때 쓰려고 어제 내가 {산 건데|1}!
+S|Ate|{Binili|1} ko 'yon kahapon para sa birthday ni Nanay!|그거 엄마 생신 축하하려고 어제 내가 {산 건데|1}!
 S|나|Huwag kang mag-alala. {Bibili|1} ako ng bago.|걱정 마. 내가 새로 {사 올게|1}.
 S|Ate|Saan ka {bibili|1}?|어디서 {살 건데|1}?
-S|나|Sa bakery sa kanto. {Bibilhin|1} ko 'yung tsokolate.|모퉁이 빵집에서. 초콜릿 케이크로 {살게|1}.
+S|나|Sa bakery sa kanto. {Bibilhin|1} ko 'yung tsokolate.|모퉁이 빵집에서. 그 초콜릿 케이크로 {살게|1}.
 S|Ate|Sige. {Ilagay|1} mo sa ref pag-uwi mo.|그래. 돌아오면 냉장고에 {넣어 둬|1}.
 S|나|Oo. {Sasabihin|1} ko rin kay Kuya.|응. 오빠한테도 {말해 둘게|1}.
 S|Ate|{Tulungan|1} mo rin akong maghanda mamaya.|이따 준비하는 것도 좀 {도와줘|1}.
@@ -179,8 +179,8 @@ F|하는 사람이 주제면 -um-·mag- 동사(kumain, bibili), 대상이 주제
 F|대상 쪽 동사에서는 하는 사람이 ko · mo · niya 로 나온다: Binili ko = 내가 샀다.
 F|kita 는 「내가 너를」을 한 낱말로 줄인 것이다: Tutulungan kita = 내가 너를 도와줄게.
 R|초점 한눈에
-P|bumili  (누가) 사다|Bumili ako ng tinapay = 나는 빵을 샀다.
-P|bilhin  (무엇을) 사다|Binili ko ang tinapay = 그 빵은 내가 샀다.
+P|bumili  사다(산 사람이 주제)|Bumili ako ng tinapay = 나는 빵을 샀다.
+P|bilhin  사다(산 물건이 주제)|Binili ko ang tinapay = 그 빵은 내가 샀다.
 P|kumain / kainin|Kumain ako ng mangga · Kinain ko ang mangga.
 P|magbigay / ibigay|Nagbigay siya ng regalo · Ibinigay niya ang regalo.
 P|tumulong / tulungan|Tumulong ako sa kanya · Tinulungan ko siya.
@@ -191,13 +191,13 @@ P|언제 대상 쪽을 쓰나|「그 책」「이것」처럼 정해진 것을 �
 S|나|May {puting|1} polo po ba kayo?|{흰|1} 셔츠 있어요?
 S|Tindera|Meron po. Ito po, {bagong|1} dating.|있어요. 이거요, {새로|1} 들어온 거예요.
 S|나|Maganda. May {mas malaking|1} size po ba?|예쁘네요. {더 큰|1} 사이즈 있어요?
-S|Tindera|Opo. Ito po ang {malaking|1} size.|네. 이게 {큰|1} 사이즈예요.
+S|Tindera|Opo. Ito po ang {mas malaking|1} size.|네. 이게 {더 큰|1} 사이즈예요.
 S|나|Salamat. Gusto ko rin ng {itim na|1} pantalon.|고맙습니다. {검은|1} 바지도 사고 싶어요.
 S|Tindera|Ito po, {manipis na|1} tela, {magandang|2} klase.|이거요, {얇은|1} 천이고 {좋은|2} 물건이에요.
 S|나|Magkano po ang {dalawang|1} ito?|이 {두|1} 개 얼마예요?
 S|Tindera|{Isang|1} libo po lahat.|다 해서 {천|1} 페소예요.
 S|나|May {murang|1} sinturon po ba?|{싼|1} 벨트 있어요?
-S|Tindera|Meron po, 'yung {kulay-kapeng|1} sinturon doon.|있어요, 저기 {갈색|1} 벨트요.
+S|Tindera|Meron po, 'yung {brown na|1} sinturon doon.|있어요, 저기 {갈색|1} 벨트요.
 F|앞 낱말이 모음으로 끝나면 -ng 를 붙이고(bagong), n 으로 끝나면 g 만 덧붙이고(isang), 그 밖의 자음 뒤에는 na 를 띄어 쓴다(itim na).
 F|수도 이음말을 받는다: isang, dalawang, tatlong.
 F|mas 는 「더」. mas malaki = 더 큰.
@@ -205,7 +205,7 @@ R|이음말 한눈에
 P|-ng  모음 뒤|bago → bagong damit = 새 옷.
 P|-g  n 뒤|pinsan → pinsang babae = 여자 사촌.
 P|na  그 밖의 자음 뒤|itim na sapatos = 검은 신발.
-P|수 + 이음말|isang kape · dalawang tubig · tatlong tao.
+P|수 + 이음말|isang kape · dalawang basong tubig · tatlong tao.
 P|mas  더|mas mura = 더 싼.
 P|pinaka-  가장|pinakamura = 가장 싼.
 P|masyado  너무|Masyadong mahal = 너무 비싸요.
@@ -214,12 +214,12 @@ P|medyo  좀|Medyo maliit = 좀 작아요.
 S|Paolo|Ano ang {gusto|1} mong gawin sa Sabado?|토요일에 뭐 {하고 싶어|1}?
 S|나|{Gusto|1} kong pumunta sa dagat.|바다에 {가고 싶어|1}.
 S|Paolo|Ako rin! Pero {kailangan|1} kong magtrabaho sa umaga.|나도! 근데 오전에는 일{해야 해|1}.
-S|나|Ganoon ba. {Kaya|1} mo bang umalis ng tanghali?|그렇구나. 점심때는 나올 {수 있어|1}?
+S|나|Ganoon ba. {Kaya|1} mo bang umalis nang tanghali?|그렇구나. 점심때는 출발할 {수 있어|1}?
 S|Paolo|{Kaya|1} naman. Pero {ayaw|2} kong mag-commute.|{될 거야|1}. 근데 대중교통은 타기 {싫어|2}.
 S|나|Bakit naman?|왜?
 S|Paolo|{Kasi|1} mainit at matrapik.|덥고 길이 막히{니까|1}.
 S|나|Sige, hiramin natin ang kotse ni Kuya, {para|1} mas mabilis.|그럼 형 차를 빌리자, 더 빨리 가{게|1}.
-S|Paolo|Ayos! {Dapat|1} maaga tayong umalis, {kaya|2} matulog ka nang maaga.|좋아! 일찍 출발{해야 하니까|1}, {그러니|2} 일찍 자.
+S|Paolo|Ayos! {Dapat|1} maaga tayong umalis, {kaya|2} matulog ka nang maaga.|좋아! 일찍 출발{해야 해|1}, {그러니|2} 일찍 자.
 S|나|Oo na. {Kung|1} uulan, sa mall na lang tayo.|알았어. 비가 오{면|1} 그냥 쇼핑몰 가자.
 F|gusto · kailangan · kaya · ayaw 뒤에는 이음말을 두고 동사 기본꼴을 잇는다: Gusto kong pumunta.
 F|kaya 는 두 가지다. 「할 수 있다」(Kaya mo ba?)와 「그래서」(…, kaya matulog ka).

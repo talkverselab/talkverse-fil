@@ -714,7 +714,7 @@ class _MenuGrid extends StatelessWidget {
             ready: 'sense',
             label: tr('언어감각 익히기'),
             sub: tr('10급 · 대화 통째로 외우기 → 참고'),
-            emblem: 'จำ',
+            emblem: 'Isip',
             color: AppColors.badges[6],
             builder: (_) => const SenseCourseScreen(),
           ),

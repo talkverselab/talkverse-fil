@@ -123,7 +123,7 @@
       },
       {
        "head": "din / rin  ~도",
-       "tip": "앞말이 모음으로 끝나면 rin, 자음이면 din.",
+       "tip": "앞말이 모음이나 w · y 로 끝나면 rin, 그 밖의 자음이면 din.",
        "sentences": []
       },
       {
@@ -162,7 +162,7 @@
        "who": "나",
        "th": "Wow, ang ganda {ng|1} bahay mo!",
        "rd": "Wow, 앙 간다 낭 바하이 모!",
-       "ko": "와, 네 집{의|1} 모습 정말 예쁘다!"
+       "ko": "와, 너희 집{은|1} 정말 예쁘다!"
       },
       {
        "who": "Marco",
@@ -180,7 +180,7 @@
        "who": "Marco",
        "th": "Kapatid ko. Kaibigan siya {ng|1} anak {ng|1} kapitbahay.",
        "rd": "까빠띠드 꼬. 까이비간 샤 낭 아낙 낭 까삣바하이.",
-       "ko": "내 동생이야. 이웃집 아이{의|1} 친구이기도 해."
+       "ko": "내 동생이야. 이웃집 아이{의|1} 친구야."
       },
       {
        "who": "나",
@@ -208,9 +208,9 @@
       },
       {
        "who": "나",
-       "th": "Ayos! Ibigay mo ito {kay|1} Nanay mo, pasalubong.",
-       "rd": "아요스! 이비가이 모 이또 까이 나나이 모, 빠살루봉.",
-       "ko": "좋아! 이거 너희 엄마{께|1} 드려, 선물이야."
+       "th": "Ayos! Ibigay mo ito {kay|1} Nanay, pasalubong.",
+       "rd": "아요스! 이비가이 모 이또 까이 나나이, 빠살루봉.",
+       "ko": "좋아! 이거 어머니{께|1} 드려, 선물이야."
       }
      ],
      "footnotes": [
@@ -353,7 +353,7 @@
      "title": "묻는 말 한눈에",
      "points": [
       {
-       "head": "ba  ~예요? · ~니?",
+       "head": "ba  물음",
        "tip": "Pagod ka ba? = 피곤해?",
        "sentences": []
       },
@@ -464,7 +464,7 @@
        "who": "Aling Rosa",
        "th": "{Nasa|1} ref, sa kaliwa mo.",
        "rd": "나사 ref, 사 깔리와 모.",
-       "ko": "냉장고{에 있어|1}, 네 왼쪽."
+       "ko": "냉장고{에 있어|1}, 네 왼쪽에."
       },
       {
        "who": "나",
@@ -480,7 +480,7 @@
       }
      ],
      "footnotes": [
-      "may 뒤에는 바로 명사가 온다. 대명사나 ba 가 끼면 mayroon(말할 때는 meron)으로 바꾼다.",
+      "may 뒤에는 바로 명사나 그 꾸밈말이 온다. 대명사나 ba 가 끼면 mayroon(말할 때는 meron)으로 바꾼다.",
       "wala 는 뒤 낱말과 이음말 -ng 로 이어진다: Wala akong barya, Walang yelo.",
       "Tao po! 는 남의 집·가게 앞에서 「계세요?」 하고 부르는 말이다."
      ]
@@ -635,7 +635,7 @@
       },
       {
        "head": "-in  gawa",
-       "tip": "ginawa(했다) · ginagawa(하는 중) · gagawin(할 것). 기본꼴 gawin.",
+       "tip": "ginawa(했다) · ginagawa(하는 중) · gagawin(할 것). 기본꼴 gawin. 끝남·하는 중에서는 -in 이 빠지고 -in- 이 들어간다.",
        "sentences": []
       },
       {
@@ -818,7 +818,7 @@
        "who": "나",
        "th": "Isang sinigang po. {Pakidagdagan|1} po ng kanin.",
        "rd": "이상 시니강 뽀. 빠끼닥다간 뽀 낭 까닌.",
-       "ko": "시니강 하나요. 밥 {좀 더 주세요|1}."
+       "ko": "시니강 하나요. 밥{도 추가해 주세요|1}."
       },
       {
        "who": "Waiter",
@@ -848,13 +848,13 @@
        "who": "Waiter",
        "th": "{Puwede|1} po. Dito po tayo.",
        "rd": "뿌웨데 뽀. 디또 뽀 따요.",
-       "ko": "{됩니다|1}. 이쪽으로 오세요."
+       "ko": "{됩니다|1}. 이쪽으로 가시죠."
       },
       {
        "who": "나",
        "th": "Salamat po. {Paki-charge|1} na rin po itong cellphone ko.",
        "rd": "살라맛 뽀. 빠끼 charge 나 린 뽀 이똥 cellphone 꼬.",
-       "ko": "고맙습니다. 제 휴대폰도 {충전 좀 부탁해요|1}."
+       "ko": "고맙습니다. 제 휴대폰도 {충전 좀 해 주세요|1}."
       },
       {
        "who": "Waiter",
@@ -946,7 +946,7 @@
        "who": "Ate",
        "th": "{Binili|1} ko 'yon kahapon para sa birthday ni Nanay!",
        "rd": "비닐리 꼬 욘 까하뽄 빠라 사 birthday 니 나나이!",
-       "ko": "그거 엄마 생신 때 쓰려고 어제 내가 {산 건데|1}!"
+       "ko": "그거 엄마 생신 축하하려고 어제 내가 {산 건데|1}!"
       },
       {
        "who": "나",
@@ -964,7 +964,7 @@
        "who": "나",
        "th": "Sa bakery sa kanto. {Bibilhin|1} ko 'yung tsokolate.",
        "rd": "사 바께르이 사 깐또. 비빌힌 꼬 융 쪼꼴라떼.",
-       "ko": "모퉁이 빵집에서. 초콜릿 케이크로 {살게|1}."
+       "ko": "모퉁이 빵집에서. 그 초콜릿 케이크로 {살게|1}."
       },
       {
        "who": "Ate",
@@ -1003,12 +1003,12 @@
      "title": "초점 한눈에",
      "points": [
       {
-       "head": "bumili  (누가) 사다",
+       "head": "bumili  사다(산 사람이 주제)",
        "tip": "Bumili ako ng tinapay = 나는 빵을 샀다.",
        "sentences": []
       },
       {
-       "head": "bilhin  (무엇을) 사다",
+       "head": "bilhin  사다(산 물건이 주제)",
        "tip": "Binili ko ang tinapay = 그 빵은 내가 샀다.",
        "sentences": []
       },
@@ -1078,9 +1078,9 @@
       },
       {
        "who": "Tindera",
-       "th": "Opo. Ito po ang {malaking|1} size.",
-       "rd": "오뽀. 이또 뽀 앙 말라낑 size.",
-       "ko": "네. 이게 {큰|1} 사이즈예요."
+       "th": "Opo. Ito po ang {mas malaking|1} size.",
+       "rd": "오뽀. 이또 뽀 앙 마스 말라낑 size.",
+       "ko": "네. 이게 {더 큰|1} 사이즈예요."
       },
       {
        "who": "나",
@@ -1114,8 +1114,8 @@
       },
       {
        "who": "Tindera",
-       "th": "Meron po, 'yung {kulay-kapeng|1} sinturon doon.",
-       "rd": "메론 뽀, 융 꿀라이까뼁 신뚜론 도온.",
+       "th": "Meron po, 'yung {brown na|1} sinturon doon.",
+       "rd": "메론 뽀, 융 브로우느 나 신뚜론 도온.",
        "ko": "있어요, 저기 {갈색|1} 벨트요."
       }
      ],
@@ -1147,7 +1147,7 @@
       },
       {
        "head": "수 + 이음말",
-       "tip": "isang kape · dalawang tubig · tatlong tao.",
+       "tip": "isang kape · dalawang basong tubig · tatlong tao.",
        "sentences": []
       },
       {
@@ -1206,9 +1206,9 @@
       },
       {
        "who": "나",
-       "th": "Ganoon ba. {Kaya|1} mo bang umalis ng tanghali?",
+       "th": "Ganoon ba. {Kaya|1} mo bang umalis nang tanghali?",
        "rd": "가노온 바. 까야 모 방 우말리스 낭 땅할리?",
-       "ko": "그렇구나. 점심때는 나올 {수 있어|1}?"
+       "ko": "그렇구나. 점심때는 출발할 {수 있어|1}?"
       },
       {
        "who": "Paolo",
@@ -1238,7 +1238,7 @@
        "who": "Paolo",
        "th": "Ayos! {Dapat|1} maaga tayong umalis, {kaya|2} matulog ka nang maaga.",
        "rd": "아요스! 다빳 마아가 따용 우말리스, 까야 마뚤록 까 낭 마아가.",
-       "ko": "좋아! 일찍 출발{해야 하니까|1}, {그러니|2} 일찍 자."
+       "ko": "좋아! 일찍 출발{해야 해|1}, {그러니|2} 일찍 자."
       },
       {
        "who": "나",
