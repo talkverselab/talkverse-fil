@@ -148,7 +148,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   await openPane(context, (_) => const CourseDomainScreen());
                   if (mounted) setState(() {});
                 }),
-            if (isFilReady('reading')) // 한글 독음이 아직 없다
+            if (isFilReady('reading')) // 한글 독음 = tools/rd_fil.py 규칙
             _SettingItem(
                 icon: Icons.translate,
                 title: tr('독음 표시'),
