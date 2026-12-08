@@ -18,7 +18,7 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - Dart 패키지 `filipino_universe` · applicationId·번들 ID `com.talkverse.fil` · 폰 이름 「필리핀어유니버스」 · 로그인 client_id `fil`(통합 모드 `talkverse`) · 딥링크 `talkverse.fil://auth` · 저장 접두 `fil_` · 이용권 언어 `fil`, 상품 `lang_fil_*`(**스토어 미등록**).
 - Zealot 앱 이름 **「필리핀어유니버스」**. **빌드 1(0.1.0+1, 커밋 d0aa87a) https://apps.talkverse.uk/OfRup/1027 (2026-12-08)** — 내용은 태국어 그대로. PC 백업 `D:\OneDrive\app project\fil\fil-latest.apk`(크기 대조함), `~/talkverse/BUILD_DONE.tsv` 에 적음. 실제 기기에서 켜 보지는 않음.
 - 빌드: `flutter build apk --release --build-number=<이전+1>` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "필리핀어유니버스" -c "<한 줄>"` → PC 백업(scp) → BUILD_DONE.tsv → flutter clean(백업 뒤에).
-- **iOS: 아직 안 올림** — 빌드 1 때 다른 세션이 xcodebuild 를 쓰고 있었다(M6 은 한 번에 한 세션). 비면 `bash tools/ios_release.sh`. 첫 업로드는 앱 레코드가 없어 실패하는 것이 정상 → export 직후 사용자에게 App Store Connect 앱 레코드(이름 필리핀어유니버스 · 한국어 · 번들 ID `com.talkverse.fil` · SKU `fil`)를 부탁하고, 만들어지면 `bash tools/ios_release.sh --no-build`. 그때까지 `build/` 를 지우지 않는다.
+- **iOS: 서명 export 까지 끝, 업로드는 앱 레코드 대기**(12-08 15:07, 빌드 번호 2612081506, 번들 ID 가 포털에 등록됨). 업로드는 「Error Downloading App Information」으로 멈춤 = 앱 레코드 없음(정상). 사용자가 App Store Connect 에 앱 레코드(이름 필리핀어유니버스 · 한국어 · 번들 ID `com.talkverse.fil` · SKU `fil`)를 만들면 `bash tools/ios_release.sh --no-build` 로 업로드만. **그때까지 `build/` 를 지우지 않는다**(flutter clean 금지). IPA 백업 PC `D:\OneDrive\app project\filipino_universe\ios\`.
 - 서명: 키 파일 없음 → M6 debug 키 폴백(`~/.android/debug.keystore`, Doppler `ANDROID_DEBUG_KEYSTORE_B64`). 서명 키는 새로 만들지 않는다.
 - 아이콘: `~/.venvs/img/bin/python ~/talkverse/branding/make_icon.py F --font /System/Library/Fonts/HelveticaNeue.ttc --index 10`(Filipino 의 F — Ñ 는 스페인어와 겹침). uk 의 ICON_SPEC 표에 fil 줄 추가를 알릴 것.
 - GitHub Actions 워크플로 없음(라오어가 뺀 그대로).
@@ -42,7 +42,7 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - 서버 `fil` 자리는 사용자가 uk 창에서 「배포해」 한 뒤(lo·km 과 함께 올려 둠). 통합 앱은 내용이 필리핀어가 되고 uk 판정이 난 뒤. 단독 앱 심사 제출은 사용자가 정한 순서가 올 때까지 하지 않는다.
 
 ## 다음 할 일 (차례 — uk 가 라오어에 준 순서)
-1. iOS 빌드 1(xcodebuild 가 비면) → 사용자에게 앱 레코드 요청 → 업로드.
+1. iOS: 사용자가 앱 레코드를 만들면 `--no-build` 로 업로드.
 2. `~/talkverse/READY/fil.md` 9칸 채우기 · 태국어 내용이 보이는 메뉴 숨기기(uk 요청 — 사용자 지시를 받고).
 3. 내용 전환: ① 알파벳과 발음 ② L0 자주 쓰는 문장 ③ 절벽 낱말 약 1,500(말뭉치 → `~/corpus/fil/raw/`, 산출은 uz `tools/cliff/cliff_uz.py` 방식, 접사는 기본형으로 셈) ④ L1 회화(Claude 밑글 → Gemini 검수 — M4 Gemini 크롬은 다른 세션과 안 겹치는 포트, 사용자가 로그인) ⑤ 언어감각·문법 ⑥ 화면 문구의 「태국어」 ⑦ 음성은 맨 뒤.
 4. 출시국 43개국(`~/talkverse/LAUNCH_COUNTRIES.md`): 필리핀은 동남아 11 에 들어 있다. 첫 출시는 한국.
