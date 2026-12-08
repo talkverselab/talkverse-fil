@@ -68,17 +68,17 @@ class GrammarItem {
             .toList(),
       );
 
-  /// 카드 머리의 엠블럼에 넣을 짧은 태국어 — 형태에서 첫 태국어 낱말만.
+  /// 카드 머리의 엠블럼에 넣을 짧은 필리핀어 — 형태에서 첫 낱말만.
   String get emblem {
-    final m = RegExp('[฀-๿]+').firstMatch(form);
+    final m = RegExp(r"[A-Za-z][A-Za-z'\-]*").firstMatch(form);
     if (m == null) return '文';
     final w = m.group(0)!;
     return w.length > 4 ? w.substring(0, 4) : w;
   }
 
-  /// 예문에서 강조할 조각 — 형태 안의 태국어 낱말들.
+  /// 예문에서 강조할 조각 — 형태 안의 필리핀어 낱말들.
   List<String> get highlights =>
-      RegExp('[฀-๿]+').allMatches(form).map((m) => m.group(0)!).where((w) => w.length >= 2).toList();
+      RegExp(r"[A-Za-z][A-Za-z'\-]*").allMatches(form).map((m) => m.group(0)!).where((w) => w.length >= 2).toList();
 }
 
 class GrammarTopicScreen extends StatelessWidget {

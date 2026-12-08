@@ -13,6 +13,7 @@ import '../services/dev_notes.dart';
 import '../widgets/thai_decor.dart';
 import 'grammar_lesson_screen.dart';
 import 'grammar_topic_screen.dart';
+import '../core/fil_ready.dart';
 import '../services/usage.dart';
 
 /// 문법 메뉴 — 초급 문법 코스 16과 목록. 기초 교재들이 공통으로 가르치는 순서.
@@ -89,6 +90,8 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                   ),
                   const SizedBox(height: 8),
                 ],
+                // 태국어 어말조사 과 — 필리핀어는 「말맛을 내는 짧은 말」 과가 대신한다
+                if (isFilReady('sfp'))
                 _LessonTile(
                   number: _lessons.length + 1,
                   emoji: '🗣',

@@ -705,8 +705,8 @@ class _MenuGrid extends StatelessWidget {
           _MenuItem(
             ready: 'grammar',
             label: tr('문법'),
-            sub: tr('초급 코스 16과 · เป็น · ได้ · ขึ้น/ลง'),
-            emblem: 'ได้',
+            sub: tr('초급 코스 12과 · ang · ng · sa'),
+            emblem: 'ang',
             color: AppColors.badges[4],
             builder: (_) => const GrammarHubScreen(),
           ),
