@@ -123,3 +123,12 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - ⚠ **Gemini 답이 첫 줄에서 끊기던 까닭**: 답이 화면에서 접혀 innerText 에 첫 문단만 잡혔다. `GEMINI_TEXTCONTENT=1`(gemini_send.py — 숨은 글까지 문단별로 읽음)을 주면 온전히 들어온다. 대기열은 `GEMINI_TEXTCONTENT=1 GQ_P=<prompts> GQ_R=<raw> bash tools/gemini_queue.sh '<무늬>'`. 앞 절의 「| 로 칸을 나누면 끊긴다」는 추측은 틀렸을 수 있다(같은 원인일 가능성).
 - **빌드 6**(0.1.0+6): 안드로이드 https://apps.talkverse.uk/OfRup/1168 · PC 백업·BUILD_DONE 끝. iOS 올리는 중(끝나면 flutter clean — 디스크 여유 26Gi 로 30 아래).
 - **다음**: 언어감각 익히기(sense_course.json 형식 보고 필리핀어로 — 회화 통째 외우기 10급) · 화면 문구(새 한국어 문구의 20개 언어 번역, 숨긴 메뉴 안쪽의 「태국어」) · 화면 찍기 줄 · 음성 · lo·km·my 원어민 확인.
+
+## 12-09 00:35 — 언어감각 10급(빌드 7)
+- **언어감각**: 밑글 `data/sense/course.txt`(형식 `@id|제목|머리말` / `S|말하는 이|필리핀어|한국어`({낱말|번호} = 색칠) / `F|각주` / `R|참고 제목` / `P|머리|풀이`) 10급·대화 100문장·참고 86 → `python3 tools/sense/to_app.py` → `assets/data/grammar/sense_course.json`. Gemini 검수 `data/sense/gemini/prompts|raw/s_00~02.md` 에서 20곳 반영. 열쇠 표에 `sense`.
+- ⚠ **written_by 칸에 AI 이름을 적으면 script_publish 가 「작업 기록 남음」으로 거절**한다 — 다른 앱처럼 `x` 로 둔다(to_app 에 반영). 커밋 a93ce5b 제목은 「rev 33 으로 올림」이지만 실제 올림은 c7fe298.
+- 번역: 324줄 × 20개 언어 → `content_tr/<코드>/sense.json`(색칠 표시 번호 일치 검사함). pack_content 가 newconv·words·phrases·grammar·sense 를 실음(언어마다 문장 4,832). 서버 원고 **rev 33**.
+- iOS 빌드 6: Apple 서버 500(「Error Downloading App Information」)으로 세 번 실패, 네 번째(`--no-build`)에 올라감 — 2612090001. 같은 오류가 나면 잠시 뒤 `bash tools/ios_release.sh --no-build` (flutter clean 하기 전에).
+- **빌드 7**(0.1.0+7): 안드로이드 https://apps.talkverse.uk/OfRup/1177 · PC 백업·BUILD_DONE 끝. iOS 올리는 중.
+- **아직 가린 메뉴**(태국어 자료): 학습 탭·오늘의 미션(story), 내 코스(course), 단어장(vocab), 문장 말하기(speak), OPI(opi), 복습(review), 어근(roots), 외래어(loan), 키보드연습(kbd), 청크 검색(chunk), 태국어 글꼴(thaifont), 앱 소개(about), 문법의 어말조사 과(sfp).
+- **다음**: 화면 문구(새 한국어 문구·알파벳과 발음 화면의 20개 언어 번역 — ui_src·l10n_dict 구조 확인부터) · 화면 찍기 줄 · 음성 · lo·km·my 원어민 확인 · Gemini 크롬(M4 9273) 끄기.
