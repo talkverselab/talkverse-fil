@@ -1,0 +1,1447 @@
+1	ang	조사	~은/는(주제 표지)	
+2	sa	전치	~에, ~에서, ~에게(방향·장소 표지)	
+3	na	부	이미, 이제; ~한(이음말)	
+4	ng	조사	~의, ~을(표지)	
+5	mo	대	너의, 네가(2인칭 단수 소유·행위자)	
+6	ko	대	나의, 내가(1인칭 단수 소유·행위자)	
+7	ako	대	나, 저	
+8	mga	조사	~들(복수 표지)	
+9	ka	대	너, 당신	
+10	hindi	부	아니다, ~않다(부정)	
+11	at	접속	그리고, ~와	
+12	lang	부	그냥, ~만, 단지	
+13	siya	대	그, 그녀, 그 사람	
+14	may	동	있다, ~이 있다	
+15	ba	조사	~니?(물음 표지)	
+16	kung	접속	만약 ~라면, ~인지	
+17	si	조사	~은/는(사람 이름 앞 주제 표지)	
+18	ito	대	이것, 이	
+19	niya	대	그의, 그가	
+20	para	전치	~을 위해, ~에게	
+21	ay	조사	~이다(주어 뒤 연결 표지)	
+22	pero	접속	하지만, 그러나	
+23	pa	부	아직, 더, 또	
+24	ni	조사	~의(사람 이름 앞 표지)	
+25	alam	동	알다	
+27	nang	접속	~할 때, ~하게(이음말)	
+28	tayo	대	우리(듣는 이 포함) (tumayo는 tayo '서다' 어근에서 나옴)	묶음의심
+29	gusto	동	원하다, 좋아하다	
+30	natin	대	우리의(듣는 이 포함)	
+31	isang	수	하나의, 한	
+33	wala	동	없다	
+34	lahat	대	모두, 전부	
+35	kaya	접속	그래서; ~할 수 있다	뜻갈림
+36	naman	부	~는 또, 그래도(강조·대조)	
+37	ano	의문	무엇	
+38	din	부	~도, 또한	
+39	dahil	접속	~때문에	
+40	iyon	대	그것, 저것	
+41	kong	대	내가 ~하는(나 + 이음말)	조각
+42	sila	대	그들	
+43	kayo	대	너희, 당신들	
+44	nila	대	그들의, 그들이	
+45	dito	부	여기(에), 여기서	
+46	akong	대	내가 ~하는(나 + 이음말)	조각
+47	ngayon	부	지금, 오늘날	
+48	bakit	의문	왜	
+49	po	조사	(높임 표지)	
+50	kami	대	우리(듣는 이 제외)	
+51	kailangan	동	필요하다, ~해야 하다	
+52	namin	대	우리의(듣는 이 제외)	
+54	akin	대	나의, 내 것	
+56	dapat	부	~해야 한다, 마땅히	
+57	mong	대	네가 ~하는(너 + 이음말)	조각
+58	tao	명	사람	
+60	o	접속	또는, ~거나	
+61	mas	부	더, 보다	
+63	kay	전치	~에게(사람 이름 앞 방향 표지)	
+64	anak	명	아이, 자식	
+65	nasa	전치	~에 있다(위치)	
+66	paano	의문	어떻게	
+67	kahit	접속	~일지라도, ~라도	
+68	sabi	동	말하다	
+69	buhay	명	삶, 목숨; 살아 있다	뜻갈림
+72	iyo	대	너의, 네 것	
+73	iyan	대	그것(듣는 이 쪽)	
+74	oo	감탄	응, 네	
+75	ikaw	대	너, 당신	
+76	nga	부	정말, ~요(강조)	
+77	ninyo	대	너희의, 너희가	
+78	kasi	접속	왜냐하면, ~니까	
+79	isa	수	하나, 일	
+80	baka	부	아마, ~일지도 모른다	
+81	kapag	접속	~할 때, ~하면	
+82	talaga	부	정말, 진짜로	
+83	tingin	동	보다, 바라보다	
+84	kita	대	내가 너를(합친 대명사) (nakita는 kita '보다'가 아니라 kita 어근 '보이다' 계열일 수 있음)	묶음의심
+85	araw	명	날, 해, 태양	
+88	parang	부	~처럼, ~같다	
+90	mula	전치	~부터	
+93	saan	의문	어디	
+95	kanya	대	그의, 그에게	
+96	bahay	명	집	
+97	gawa	동	만들다, 하다	
+99	oras	명	시간, 시	
+100	noong	접속	~했을 때, 그때	
+101	tungkol	전치	~에 관하여	
+102	sino	의문	누구	
+106	kasama	명	함께하는 사람, 동반자; 함께	
+107	iba	형	다른, 딴 것	
+108	bata	명	아이, 어린이	
+109	doon	부	거기(에), 저기	
+110	tapos	동	끝나다, 끝난 뒤	
+111	bago	형	새로운; ~하기 전에	뜻갈림
+112	taon	명	해, 년	
+114	bagay	명	물건, 것; 어울리다	
+115	nito	대	이것의, 이것이	
+116	sarili	명	자기, 자신	
+119	babae	명	여자	
+121	punta	동	가다	
+122	maging	동	~이 되다	
+123	ayaw	동	싫다, 원하지 않다	
+124	loob	명	안, 속, 마음	
+126	akala	동	생각하다, 착각하다	
+127	sana	부	~하면 좋겠다, ~였으면	
+128	ilan	수	몇, 몇몇	
+130	tama	형	맞다, 옳다	
+131	totoo	형	진짜의, 사실이다	
+133	asawa	명	배우자, 아내, 남편	
+134	lugar	명	장소, 곳	
+135	pamilya	명	가족	
+137	kaibigan	명	친구	
+138	trabaho	명	일, 직장	
+140	siguro	부	아마, 아마도	
+141	huwag	부	~하지 마라	
+142	ayos	형	정돈된, 괜찮다	
+144	alis	동	떠나다, 가 버리다	
+146	pera	명	돈	
+147	mundo	명	세상, 세계	
+148	lalaki	명	남자	
+149	pala	부	아 그렇구나, 알고 보니(놀람·깨달음)	
+150	yari	동	일어나다, 벌어지다	
+151	puwede	형	가능하다, ~해도 된다	
+153	magiging	동	~이 될 것이다	조각
+154	mukha	명	얼굴	
+155	hanggang	전치	~까지	
+157	buong	형	온전한, 전체의	
+158	mahal	동	사랑하다; 비싸다	뜻갈림
+159	pwede	형	가능하다, ~해도 된다	
+160	sa'yo	대	너에게	
+162	kapatid	명	형제, 자매	
+163	ulit	부	다시, 반복	
+166	inyo	대	너희의, 너희 것	
+168	mama	명	엄마; 아저씨	뜻갈림
+170	man	부	~도, ~라도(양보)	
+171	maraming	형	많은	
+174	bilang	전치	~로서; 수, 세다	뜻갈림
+175	tatay	명	아빠	
+176	dalawa	수	둘, 이	
+177	niyo	대	너희의, 너희가	
+178	maganda	형	예쁘다, 아름답다, 좋다	
+179	naging	동	~이 되었다	조각
+180	pulis	명	경찰	
+181	habang	접속	~하는 동안	
+182	tulad	전치	~처럼, ~와 같이	
+183	sige	감탄	좋아, 그래, 계속해	
+184	nanay	명	엄마	
+185	noon	부	그때, 예전에	
+186	muna	부	먼저, 우선	
+188	pangalan	명	이름	
+190	una	형	처음의, 첫째; 먼저	
+191	'ko	대	나의, 내가	
+192	eh	감탄	에이, 음(말끝 추임새)	
+195	gabi	명	밤; 토란	뜻갈림
+196	ganito	부	이렇게, 이와 같은	
+198	isip	명	생각, 마음	
+201	kanila	대	그들의, 그들에게	
+202	kilala	동	알다, 아는 사이다(사람)	
+203	problema	명	문제	외래
+205	e	감탄	에, 음(말끝 추임새)	
+206	okay	형	괜찮다, 좋다	외래
+208	gaya	전치	~처럼, 같이	
+210	diyos	명	신, 하느님	
+212	galing	동	~에서 오다; 훌륭함, 솜씨	뜻갈림
+214	dati	부	예전에, 이전의	
+216	ibig	동	원하다, 바라다	
+217	balik	동	돌아가다, 돌아오다	
+218	kaysa	접속	~보다	
+222	sunod	동	따르다, 다음의	
+223	gamit	동	사용하다; 쓰임, 도구	
+224	malapit	형	가깝다	
+226	kailan	의문	언제	
+229	masaya	형	즐겁다, 기쁘다	
+232	paraan	명	방법, 수단	
+233	papa	명	아빠	
+237	panahon	명	때, 시대, 날씨	
+238	kotse	명	자동차	
+239	mabuti	형	좋다, 착하다	
+240	bukas	명	내일; 열려 있다	뜻갈림
+241	patay	형	죽다, 죽은	
+243	marami	형	많다	
+244	diyan	부	거기(듣는 이 쪽)	
+245	ganoon	부	그렇게, 그와 같은	
+246	huli	형	마지막의, 늦은; 붙잡다	뜻갈림
+247	gano'n	부	그렇게, 그와 같은	
+248	ha	감탄	응?, 뭐?	
+249	english	명	영어	외래
+250	amin	대	우리의(듣는 이 제외)	
+251	kaso	명	사건, 소송; 그런데	외래
+252	sakit	명	병, 아픔; 아프다	
+255	dahilan	명	이유, 원인	
+256	ama	명	아버지	
+257	tawag	동	부르다, 전화하다	
+258	ngunit	접속	그러나, 하지만	
+259	gaano	의문	얼마나	
+260	nasaan	의문	어디에 있나	
+263	pakiramdam	명	느낌, 기분	
+264	sigurado	형	확실하다	
+265	buwan	명	달, 월	
+267	beses	명	번, 회	
+268	rinig	동	듣다, 들리다	
+269	salamat	명	감사, 고맙다	
+271	kuha	동	가지다, 얻다, 찍다	
+272	sir	명	선생님, 님(남성 호칭)	외래
+273	ba't	접속	왜(bakit 줄임)	조각
+274	mayroon	동	있다, 가지고 있다	
+275	atin	대	우리의(듣는 이 포함)	
+276	labas	명	밖, 바깥	
+277	bawat	대	각, 모든	
+278	sa'kin	대	나에게	
+279	raw	부	~래, ~라고 한다(전언)	
+280	tagal	형	오래다, 시간이 걸리다	
+281	kamay	명	손	
+282	galit	명	화, 분노; 화나다	
+283	puso	명	심장, 마음	
+287	magaling	형	잘하다, 훌륭하다	
+288	malaki	형	크다	
+289	katawan	명	몸	
+290	tatlo	수	셋, 삼	
+291	lagi	부	항상, 늘	
+294	pasok	동	들어가다, 출근하다	
+295	dating	동	도착하다, 오다	뜻갈림
+296	tubig	명	물	
+297	halaga	명	가치, 값	
+298	sobra	형	너무 많다, 지나치다	
+303	roon	부	거기(에), 저기	
+304	mahirap	형	어렵다, 가난하다	
+306	ulo	명	머리	
+308	handa	형	준비되다	
+309	gulang	명	나이, 연령	
+310	agad	부	곧바로, 즉시	
+311	plano	명	계획	외래
+313	minsan	부	때때로, 한번	
+314	mali	형	틀리다, 잘못되다	
+315	linggo	명	주, 일요일	
+316	maliit	형	작다	
+318	pagkain	명	음식	
+319	upang	접속	~하기 위해	
+320	likod	명	등, 뒤	
+321	ina	명	어머니	
+322	kain	동	먹다	
+327	mag-isa	부	혼자	
+329	maaari	형	~할 수 있다, 가능하다	
+330	mata	명	눈	
+331	ring	부	~도, 또한	조각
+332	kanina	부	아까, 조금 전에	
+338	tulong	명	도움	
+340	balita	명	소식, 뉴스	
+341	tiwala	명	믿음, 신뢰	
+343	pagkakataon	명	기회, 우연	
+344	masama	형	나쁘다	
+345	laban	명	싸움, 대항	
+346	puno	명	나무; 가득 찬; 우두머리	뜻갈림
+348	medyo	부	조금, 약간	
+349	narito	부	여기에 있다	
+351	higit	형	더 많은, 초과	
+352	dugo	명	피	
+354	takot	명	두려움, 무섭다	
+356	lakas	명	힘	
+357	bigay	동	주다	
+360	basta	접속	~하기만 하면, 아무튼	
+364	sapat	형	충분하다	
+366	masyado	부	너무, 지나치게	
+367	damit	명	옷	
+368	kasalanan	명	죄, 잘못	
+371	bansa	명	나라	
+373	ingles	명	영어	
+374	ganyan	부	그렇게, 그와 같은(듣는 이 쪽)	
+375	simula	명	시작	
+376	ospital	명	병원	
+377	kasal	명	결혼, 결혼식	
+378	umaga	명	아침	
+379	doktor	명	의사	외래
+381	hayaan	동	내버려 두다, 허락하다	
+382	saka	접속	그리고 나서, 또	
+384	hanap	동	찾다	
+386	'tong	대	이(ito의 줄임)	조각
+387	dala	동	가져가다, 데려가다	
+388	lola	명	할머니	
+389	oh	감탄	오, 자(감탄·호출)	
+390	okey	형	괜찮다, 좋다	외래
+391	pinto	명	문	
+392	tanong	명	질문	
+395	kapangyarihan	명	권력, 힘	
+396	malakas	형	강하다, 세다	
+397	ligtas	형	안전하다	
+399	ganda	명	아름다움, 예쁨	
+400	yata	부	~인 것 같다, 아마	
+403	team	명	팀	외래
+405	school	명	학교	외래
+406	minuto	명	분(시간)	
+407	pasensiya	명	인내, 용서	
+408	uy	감탄	어이, 야(부름)	
+410	kuwarto	명	방	
+411	tunay	형	진짜의, 참된	
+412	tira	동	살다, 남다	
+414	baril	명	총	
+415	bahala	동	알아서 하다, 책임지다	
+416	no'n	부	그때(noon 줄임)	조각
+417	pati	접속	~까지도, ~뿐 아니라	
+418	halos	부	거의	
+419	ah	감탄	아(감탄·깨달음)	
+420	pakialam	명	상관, 참견	
+421	pagiging	접사	~임, ~이 됨(명사화)	조각
+422	katulad	형	비슷하다, ~와 같은	
+423	aso	명	개	
+424	naiintindihan	동	이해되다, 이해한다	조각
+426	libro	명	책	외래
+427	mismo	형	바로 그, 자기 자신의	
+428	naaalala	동	기억나다	조각
+431	tigil	동	멈추다, 그치다	
+433	nais	동	원하다, 바라다	
+434	apat	수	넷, 사	
+436	pasensya	명	인내, 양해	
+437	nakaraan	명	지난, 과거	
+438	niyan	대	그것의(듣는 이 쪽)	
+440	sasakyan	명	탈것, 차량	
+441	lalo	부	더욱, 특히	
+442	iwan	동	떠나다, 두고 가다	
+444	hotel	명	호텔	외래
+446	uwi	동	귀가하다, 집에 가다	
+447	pareho	형	똑같다, 둘 다	
+448	lalim	명	깊이 (malalim '깊다'의 어근은 lalim, ilalim은 '아래')	묶음의심
+449	hayop	명	동물	
+451	bili	동	사다	
+453	anuman	대	무엇이든	
+454	ramdam	동	느끼다	
+455	harap	명	앞, 마주 봄	
+458	mamaya	부	조금 있다가, 나중에	
+459	phone	명	전화기	외래
+460	biktima	명	피해자, 희생자	
+462	relasyon	명	관계	외래
+463	sandali	명	잠깐, 잠시	
+466	nagtatrabaho	동	일하고 있다	조각
+467	lima	수	다섯, 오	
+468	buhok	명	머리카락	
+469	mabilis	형	빠르다	
+472	opisina	명	사무실	외래
+473	hilig	명	취미, 성향; 좋아하다	
+475	salita	명	말, 낱말	
+476	madalas	부	자주	
+478	bahagi	명	부분, 몫	
+481	party	명	파티	외래
+484	musika	명	음악	
+485	kuwento	명	이야기	
+488	kumusta	의문	어떻게 지내요?(안부)	
+489	kinig	동	듣다, 귀 기울이다	
+490	humingi	동	요청하다, 구하다	
+491	hari	명	왕	
+492	bayan	명	마을, 도시, 국민	
+493	liban	전치	~을 제외하고	
+494	tuwing	접속	~할 때마다	
+495	ma	명	엄마	
+497	utang	명	빚	
+498	kahapon	부	어제	
+499	pong	조사	(높임 표지 po + 이음말)	조각
+501	isa't	접속	하나와(isa at 줄임)	조각
+503	baliw	형	미치다, 미친 사람	
+505	gamot	명	약, 약물	
+506	sama	동	함께 가다, 동행하다	
+507	'no	감탄	그렇지?(확인 어미, hindi 줄임)	조각
+508	sagot	명	대답, 책임	
+509	telepono	명	전화	외래
+510	usap	동	이야기하다	
+511	negosyo	명	사업, 장사	
+514	magkaroon	동	가지게 되다, 생기다	
+515	daan	명	길; 지나가다	
+516	malinaw	형	분명하다, 맑다	
+517	mahusay	형	능숙하다, 훌륭하다	
+518	madali	형	쉽다	
+520	inom	동	마시다	
+521	nag-aalala	동	걱정하고 있다	조각
+522	parte	명	부분, 역할	외래
+523	ideya	명	생각, 아이디어	외래
+524	lupa	명	땅, 흙	
+526	litrato	명	사진	
+527	ayoko	동	나는 싫다, 안 하겠다	조각
+528	nya	대	그의, 그가(siya 줄임 표기)	조각
+529	kamatayan	명	죽음	
+531	lagay	명	상태, 놓다	
+533	katotohanan	명	진실, 사실	
+534	kundi	접속	~이 아니라, 그렇지 않으면	
+537	tabi	명	옆, 곁	
+538	dami	명	양, 수량	
+539	malamang	부	아마도, 십중팔구	
+541	darating	동	올 것이다, 도착할 것이다	조각
+542	abogado	명	변호사	외래
+543	kaunti	형	조금, 적다	
+544	klase	명	수업, 종류	외래
+545	ika	접사	~째(서수 접두)	
+547	pagod	형	피곤하다	
+549	tanga	형	바보 같다, 어리석다	
+550	sitwasyon	명	상황	외래
+552	pakiusap	명	부탁	
+556	muli	부	다시	
+558	heto	대	여기 있다	
+560	tuloy	동	계속되다, 들어오다	
+561	ayon	전치	~에 따르면; 동의하다	
+564	wakas	명	끝, 마지막	
+566	'kong	대	내가 ~하는(ko + 이음말)	조각
+567	asa	동	기대하다, 바라다	
+572	pangarap	명	꿈, 소망	
+574	subok	동	시험하다, 시도하다	
+575	ayusin	동	고치다, 정리하다	조각
+580	kuya	명	형, 오빠	
+581	palagi	부	항상, 늘	
+582	utak	명	뇌, 머리	
+584	regalo	명	선물	외래
+585	sina	조사	~와 ~는(여러 사람 이름 앞 표지)	
+586	alak	명	술	
+587	dad	명	아빠	외래
+588	masarap	형	맛있다	
+590	impormasyon	명	정보	외래
+593	sayo	대	너에게	조각
+594	anim	수	여섯, 육	
+595	halimaw	명	괴물	
+596	marunong	형	할 줄 알다, 똑똑하다	
+598	grupo	명	그룹, 무리	외래
+599	araw-araw	부	매일	
+600	alala	명	염려, 기억	
+601	suot	동	입다, 착용하다	
+602	dagat	명	바다	
+603	numero	명	번호, 숫자	외래
+605	hangga't	접속	~하는 한, ~할 때까지	
+607	krimen	명	범죄	외래
+609	video	명	영상	외래
+611	batas	명	법	
+612	may-ari	명	주인, 소유자	
+614	bigla	부	갑자기	
+615	sulat	동	쓰다; 편지	
+616	bulaklak	명	꽃	
+618	alaala	명	기억, 추억	
+620	hawak	동	잡다, 쥐다	
+621	hangin	명	바람, 공기	
+624	malayo	형	멀다	
+626	sikat	형	유명하다; 햇빛	뜻갈림
+627	filipino	명	필리핀 사람, 필리핀어	
+628	n'on	부	그때(noon 줄임)	조각
+629	paa	명	발, 다리	
+631	sampu	수	열, 십	
+632	mabait	형	친절하다, 착하다	
+634	pangit	형	못생기다, 추하다	
+635	tawad	명	흥정, 깎음; 용서	
+636	grabe	형	심하다, 엄청나다	
+638	droga	명	마약	외래
+639	limot	동	잊다	
+640	normal	형	정상이다	외래
+641	pare	명	친구, 형(남자 호칭); 신부	
+642	laro	명	놀이, 게임	
+643	uri	명	종류	
+644	susi	명	열쇠	
+645	maintindihan	동	이해하다	조각
+648	g	명	(글자 G)	조각
+649	n'ya	대	그의, 그가(niya 줄임)	조각
+651	sino'ng	의문	어떤 누구(sino + 이음말)	조각
+653	matanda	형	늙다, 나이 많은 사람	
+654	teka	감탄	잠깐(hintay 줄임)	
+655	naku	감탄	아이고, 어머나	
+656	pagitan	명	사이, 간격	
+657	mataas	형	높다	
+659	tili	동	머무르다 (manatili 의 어근 tili)	묶음의심
+663	hirap	명	어려움, 고생	
+664	boses	명	목소리	
+666	barko	명	배, 선박	
+667	tanging	형	유일한	
+668	kasing	접사	~만큼(동등 비교)	
+669	edad	명	나이	
+670	boss	명	상사, 사장	외래
+672	lolo	명	할아버지	
+675	malungkot	형	슬프다, 쓸쓸하다	
+677	siyempre	부	물론	
+680	taglish	명	타갈리시(타갈로그어+영어 혼용)	외래
+685	pagkamatay	명	죽음	조각
+687	protektahan	동	보호하다	
+688	itim	형	검다, 검은색	
+689	taas	명	위, 높이	
+690	bag	명	가방	외래
+691	ate	명	누나, 언니	
+693	ro'n	부	거기(roon 줄임)	조각
+694	panalo	명	승리, 이김	
+695	bangka	명	작은 배, 카누	
+697	pinili	동	선택했다, 골랐다	조각
+698	puro	부	온통, 오직	
+699	paborito	명	좋아하는 것, 가장 좋아하는	외래
+701	kulay	명	색	
+702	nawalan	동	잃다, 없어지다	조각
+703	ganiyan	부	그렇게, 그와 같은	
+704	hinihintay	동	기다리고 있다	조각
+706	hapon	명	오후	
+707	espesyal	형	특별하다	외래
+711	kompanya	명	회사	외래
+712	kama	명	침대	
+713	naghihintay	동	기다리고 있다	조각
+714	ma'am	명	선생님, 님(여성 호칭)	외래
+715	korea	명	한국	고유
+716	paligid	명	주변	
+717	masakit	형	아프다	
+718	ho	조사	(높임 표지)	
+719	kape	명	커피	
+721	maaga	형	이르다	
+722	gulo	명	소란, 혼란	
+723	buti	명	좋음, 다행	
+724	gago	명	바보, 멍청이(욕)	
+727	bangkay	명	시체	
+728	nakalipas	형	지난	조각
+729	gayon	부	그렇게, 그와 같은	
+730	tindahan	명	가게	
+731	riyan	부	거기(듣는 이 쪽)	
+732	langit	명	하늘	
+733	aral	명	공부, 가르침	
+734	abala	형	바쁘다	
+735	pangako	명	약속	
+736	personal	형	개인적인	외래
+737	hoy	감탄	이봐, 어이	
+741	pamamagitan	명	수단, 방법	
+744	tulog	명	잠, 자다	
+745	gitna	명	가운데	
+748	kulang	형	부족하다	
+751	bato	명	돌	
+753	bintana	명	창문	
+756	korte	명	법정	외래
+759	lumipat	동	옮기다, 이사하다	조각
+760	desisyon	명	결정	외래
+761	silid	명	방	
+762	sapatos	명	신발	
+763	show	명	쇼	외래
+765	loko	형	미치다, 바보	
+766	larawan	명	그림, 사진	
+768	number	명	번호, 숫자	외래
+770	laman	명	내용, 속	
+771	manalo	동	이기다	조각
+772	eroplano	명	비행기	
+777	kliyente	명	고객	외래
+778	baba	명	아래, 턱	
+779	importante	형	중요하다	외래
+783	won	명	원(한국 화폐); 이겼다	외래,불확실
+784	kabilang	형	반대편의, ~에 속하는	
+785	mag-alala	동	걱정하다	조각
+786	new	형	새로운	외래
+787	kailanman	부	언제든지, 결코	
+789	m	명	(글자 M)	조각
+790	tauhan	명	인물, 부하	
+791	isla	명	섬	
+793	natagpuan	동	발견되다	조각
+794	bundok	명	산	
+795	maghintay	동	기다리다	
+797	demonyo	명	악마	
+798	ba'ng	조사	~니?(ba + 이음말)	조각
+802	takas	동	도망치다	
+803	panganib	명	위험	
+804	pelikula	명	영화	
+805	club	명	클럽	외래
+807	pasko	명	크리스마스	
+808	pinag-uusapan	동	논의되고 있다	조각
+809	imbestigasyon	명	조사, 수사	외래
+810	lasing	형	취하다	
+811	de	전치	~의(스페인어식 표지)	조각,불확실
+812	baby	명	아기	외래
+813	bilis	명	속도, 빠름	
+814	ewan	감탄	모르겠다	
+815	pansin	명	주의, 눈치	
+816	lintik	명	벼락	
+818	kwarto	명	방	
+819	suspek	명	용의자	외래
+821	karapatan	명	권리	
+823	ilaw	명	불빛, 전등	
+824	kaluluwa	명	영혼	
+828	tunog	명	소리	
+830	hitsura	명	외모, 모습	
+832	tara	감탄	가자	
+836	nagiging	동	되고 있다	조각
+837	apoy	명	불	
+838	sira	형	망가지다, 고장 난	
+840	sorry	감탄	미안	외래
+841	katapusan	명	끝, 마지막	
+843	muntik	부	하마터면, 거의	
+844	estudyante	명	학생	외래
+846	mag	접사	~하다(동사 접두사)	조각
+848	punto	명	점, 요점	외래
+849	utos	명	명령	
+850	kasaysayan	명	역사	
+851	panginoon	명	주님, 주인	
+852	siyudad	명	도시	외래
+853	seryoso	형	진지하다	외래
+856	interesado	형	관심 있다	외래
+857	kapalit	명	대신, 교환	
+858	bawal	형	금지되다	
+860	s	명	(글자 S)	조각
+861	magkano	의문	얼마	
+865	nakaw	동	훔치다	
+866	luma	형	낡다, 오래되다	
+867	amoy	명	냄새	
+868	lungsod	명	도시	
+869	bar	명	술집	외래
+870	nararapat	형	마땅하다	
+871	laki	명	크기; 자람	
+872	enerhiya	명	에너지	외래
+873	listahan	명	목록	
+874	bisita	명	손님; 방문	
+875	tita	명	이모, 고모	
+876	isda	명	물고기, 생선	
+877	nina	조사	~의(여러 사람 이름 앞 표지)	
+880	takbo	동	달리다	
+882	pasyente	명	환자	외래
+883	empleyado	명	직원	외래
+884	resulta	명	결과	외래
+885	naroon	부	거기 있다	
+886	papel	명	종이	외래
+887	bus	명	버스	외래
+888	planeta	명	행성	외래
+891	uli	부	다시(ulit 변이), 마지막	불확실
+893	tiyak	형	확실하다, 틀림없다	
+895	bale	부	그러니까, 말하자면	
+896	milyon	수	백만	외래
+898	aksidente	명	사고	외래
+899	bayad	명	지불, 요금	
+902	gutom	명	배고픔	
+903	linya	명	줄, 선	외래
+904	kada	전치	~마다, 매	
+905	ibon	명	새	
+906	mensahe	명	메시지	외래
+907	pigil	동	참다, 막다	
+909	kalahati	명	절반	
+910	tapat	형	충실하다, 정직하다; 맞은편	뜻갈림
+913	liwanag	명	빛, 밝기	
+916	opisyal	명	공무원, 관리	외래
+917	high	형	높은, 취한	외래
+918	tahanan	명	집, 거처	
+920	room	명	방	외래
+921	ebidensiya	명	증거	외래
+923	tito	명	삼촌, 아저씨	
+924	guro	명	선생님	
+925	mainit	형	뜨겁다, 덥다	
+928	maalala	동	기억하다, 떠올리다	조각
+929	pinsan	명	사촌	
+930	bukod	전치	~외에, 따로	
+932	'tin	대	우리의(natin 줄임)	조각
+934	tren	명	기차	외래
+935	kabila	명	반대편, 그쪽	
+936	sakay	동	타다	
+937	sundalo	명	군인	
+938	kulungan	명	감옥, 우리	
+940	hapunan	명	저녁 식사	
+941	sugat	명	상처	
+942	digmaan	명	전쟁	
+945	tanggap	동	받아들이다	
+948	sanggol	명	아기, 갓난아이	
+949	kapitan	명	선장, 대장	외래
+950	king	명	왕	외래
+953	salarin	명	범인	
+956	tanda	명	표시, 기억; 늙다	
+957	lihim	명	비밀	
+958	kanino	의문	누구에게, 누구의	
+960	mom	명	엄마	외래
+962	detective	명	형사	외래
+964	patawad	명	용서	
+967	basa	동	읽다; 젖다	뜻갈림
+968	marahil	부	아마도	
+969	dulo	명	끝, 끄트머리	
+971	bibig	명	입	
+975	gobyerno	명	정부	외래
+977	amerika	명	미국	고유
+980	istasyon	명	역, 방송국	외래
+981	pa'no	의문	어떻게(paano 줄임)	조각
+982	paumanhin	명	양해, 실례	
+983	iyak	명	울음	
+984	nahulog	동	떨어졌다	조각
+985	binti	명	정강이, 다리	
+986	tugtog	동	연주하다	
+987	boyfriend	명	남자 친구	외래
+989	base	명	기지, 기초	외래
+991	gana	명	식욕, 의욕	
+992	mesa	명	탁자, 책상	외래
+996	balak	명	계획, 의도	
+999	lapit	동	다가오다	
+1001	panaginip	명	꿈(자면서 꾸는)	
+1002	pranses	명	프랑스 사람, 프랑스어	
+1005	apartment	명	아파트	외래
+1006	halip	명	대신	
+1008	ilog	명	강	
+1010	upo	동	앉다	
+1011	amo	명	주인	
+1012	banyo	명	화장실, 욕실	
+1014	pader	명	벽	
+1015	'min	대	우리의(amin 줄임)	조각
+1018	madam	명	부인(여성 호칭)	외래
+1020	kahon	명	상자	
+1021	halika	감탄	이리 와	
+1022	gusali	명	건물	
+1023	mahina	형	약하다	
+1024	sinuman	대	누구든지	
+1028	braso	명	팔	
+1029	bagsak	동	떨어지다, 낙제하다	
+1030	kwento	명	이야기	
+1033	kanta	명	노래; 부르다	
+1035	kusina	명	부엌	
+1036	kriminal	명	범죄자	외래
+1037	operasyon	명	수술, 작전	외래
+1039	tanggal	동	빠지다, 떼어내다	
+1041	bangko	명	은행; 의자	
+1043	stage	명	무대	외래
+1044	tahimik	형	조용하다	
+1045	d'yan	부	거기(듣는 이 쪽)	조각
+1047	kalye	명	거리, 길	
+1048	kumpanya	명	회사	외래
+1050	armas	명	무기	
+1051	tagumpay	명	성공, 승리	
+1052	saya	명	기쁨	
+1053	baboy	명	돼지	
+1054	pulisya	명	경찰	
+1055	layunin	명	목적, 목표	
+1056	ingat	형	조심하다	
+1059	love	명	사랑	외래
+1060	posisyon	명	위치, 직위	외래
+1063	aklat	명	책	
+1066	apo	명	손주	
+1067	lala	명	(뜻 미상)	조각,불확실
+1068	taga	접사	~출신의, ~사람	
+1070	daliri	명	손가락	
+1071	nabanggit	동	언급되었다	조각
+1072	salamin	명	거울, 안경	
+1081	sumali	동	참가하다	조각
+1086	tawa	명	웃음	
+1087	nangako	동	약속했다	조각
+1089	hingi	동	요청하다, 구하다	
+1090	habambuhay	부	평생, 영원히	
+1092	tour	명	여행, 투어	외래
+1093	meeting	명	회의	외래
+1094	ginto	명	금	
+1098	matalino	형	똑똑하다	
+1100	simbahan	명	교회	
+1102	malay	명	의식, 알아챔	
+1105	propesor	명	교수	외래
+1106	well	감탄	글쎄, 음	외래
+1107	alaga	명	돌봄; 키우는 동물	
+1108	liit	명	작음	
+1110	miyembro	명	회원	외래
+1111	gubat	명	숲	
+1112	bantay	명	경비, 지킴	
+1115	presidente	명	대통령, 회장	외래
+1116	parati	부	항상	
+1117	itlog	명	달걀, 알	
+1118	house	명	집	외래
+1123	pusa	명	고양이	
+1124	kabayo	명	말(동물)	
+1126	kontrata	명	계약	외래
+1127	kapitbahay	명	이웃	
+1131	pahinga	명	휴식	
+1132	manok	명	닭	
+1133	mayaman	형	부유하다	
+1134	so	접속	그래서	외래
+1135	bituin	명	별	
+1136	group	명	그룹	외래
+1139	tiyan	명	배, 복부	
+1140	ginoo	명	님, 씨(남성 존칭)	
+1142	date	명	데이트, 날짜	외래
+1143	multo	명	유령	
+1144	misyon	명	임무	외래
+1146	hardin	명	정원	외래
+1149	van	명	밴	외래
+1153	bayani	명	영웅	
+1155	n	명	(글자 N)	조각
+1156	boy	명	소년	외래
+1157	manager	명	관리자, 매니저	외래
+1160	payag	동	동의하다	
+1161	dun	부	거기(doon 줄임)	조각
+1162	segundo	명	초(시간)	외래
+1163	basura	명	쓰레기	
+1166	pagkakataong	명	기회(+ 이음말)	조각
+1167	ngang	부	정말(nga + 이음말)	조각
+1169	wika	명	언어, 말	
+1170	kutsilyo	명	칼	
+1171	inspektor	명	감독관, 경위	외래
+1172	detalye	명	세부 사항	외래
+1173	target	명	목표	외래
+1174	gulat	명	놀람	
+1175	away	명	싸움	
+1177	puti	형	희다, 흰색	
+1178	patas	형	공평하다	
+1181	layo	명	거리, 먼 곳	
+1182	itago	동	숨기다	조각
+1183	tinutukoy	동	가리키고 있다	조각
+1185	makina	명	기계	
+1186	up	부	위로	외래
+1188	makipag-usap	동	이야기를 나누다	조각
+1190	sumuko	동	항복하다, 포기하다	조각
+1191	malinis	형	깨끗하다	
+1195	rason	명	이유	외래
+1196	ebidensya	명	증거	외래
+1198	yaman	명	부, 재산	
+1199	account	명	계정, 계좌	외래
+1200	mahaba	형	길다	
+1202	gan'on	부	그렇게(ganoon 줄임)	조각
+1204	ding	부	~도(din + 이음말)	조각
+1205	black	형	검은	외래
+1206	pabor	명	호의, 부탁	
+1209	singsing	명	반지	
+1210	malamig	형	차갑다, 춥다	
+1211	espada	명	검	외래
+1214	abot	동	닿다, 건네다	
+1215	killer	명	살인자	외래
+1216	tsismis	명	소문, 험담	
+1220	gising	형	깨어 있다	
+1221	tuwa	명	기쁨	
+1225	lawa	명	호수 (ikalawang 은 dalawa '둘' 계열)	묶음의심
+1230	hintay	동	기다리다	
+1231	mahika	명	마법	
+1234	kilos	명	행동, 움직임	
+1237	karera	명	경주, 경력	외래
+1239	maari	형	~할 수 있다	
+1240	ulat	명	보고; 벌레	뜻갈림
+1241	sagutin	동	대답하다	조각
+1242	sarap	명	맛있음	
+1243	sayang	감탄	아깝다, 아쉽다	
+1244	mayor	명	시장	외래
+1245	security	명	경비, 보안	외래
+1246	publiko	명	대중	외래
+1247	leeg	명	목	
+1251	radyo	명	라디오	외래
+1252	camera	명	카메라	외래
+1253	trak	명	트럭	외래
+1254	banda	명	밴드, 쪽	외래
+1256	talo	동	지다, 패하다	
+1257	reyna	명	여왕	외래
+1258	puwit	명	엉덩이	
+1259	birthday	명	생일	외래
+1260	card	명	카드	외래
+1262	libre	형	공짜이다, 한가하다	외래
+1263	test	명	시험	외래
+1265	tindi	명	강도, 심함	
+1268	na'ng	접속	~할 때(nang 줄임)	조각
+1269	coach	명	코치	외래
+1271	nakarating	동	도착했다	조각
+1272	kalsada	명	도로	
+1275	dolyar	명	달러	외래
+1278	hukbo	명	군대	
+1279	nilalang	명	생물, 존재	
+1280	earth	명	지구	외래
+1281	gustong-gusto	동	매우 좋아하다	조각
+1282	pumili	동	고르다	조각
+1284	pangalawa	수	두 번째	
+1285	saglit	명	잠깐	
+1286	butas	명	구멍	
+1287	sinungaling	명	거짓말쟁이	
+1290	karne	명	고기	
+1291	istorya	명	이야기	외래
+1293	presyo	명	가격	외래
+1294	karanasan	명	경험	
+1295	gulong	명	바퀴	
+1296	opinyon	명	의견	외래
+1297	kastilyo	명	성	외래
+1299	pito	수	일곱, 칠	
+1300	address	명	주소	외래
+1303	itsura	명	모습, 외모	
+1304	beer	명	맥주	외래
+1306	posible	형	가능하다	외래
+1307	anghel	명	천사	
+1308	nobyo	명	남자 친구, 신랑	
+1310	sahig	명	바닥	
+1311	sanay	형	익숙하다	
+1312	tapang	명	용기	
+1313	ayan	대	저기 있다, 그것 봐	
+1314	impiyerno	명	지옥	
+1315	pasahero	명	승객	
+1321	bala	명	총알	
+1322	dragon	명	용	외래
+1324	tila	부	~인 듯하다	
+1325	iisa	수	하나뿐인	
+1331	paulit-ulit	부	되풀이하여	
+1338	la	감탄	(뜻 미상)	조각,불확실
+1341	ganun	부	그렇게	
+1342	dibdib	명	가슴	
+1343	cute	형	귀엽다	외래
+1344	ulan	명	비	
+1345	kasunduan	명	합의, 계약	
+1346	saksi	명	증인	
+1348	silbi	명	쓸모, 봉사	
+1349	sikreto	명	비밀	외래
+1351	gawi	명	행동, 습관	
+1352	system	명	체계, 시스템	외래
+1354	biyahe	명	여행, 이동	
+1358	alalahanin	명	걱정거리	
+1359	mang	접사	~하는 사람(접두 이음)	조각
+1360	daddy	명	아빠	외래
+1367	unit	명	단위, 호실	외래
+1368	patakaran	명	규칙, 정책	
+1369	paglalakbay	명	여행	
+1370	shop	명	가게	외래
+1371	hiling	명	요청	
+1372	komportable	형	편안하다	외래
+1373	delikado	형	위험하다	외래
+1377	d'on	부	거기(doon 줄임)	조각
+1378	kawal	명	병사	
+1381	alas	명	~시(시각 표지)	
+1382	nilagay	동	놓았다	조각
+1386	department	명	부서	외래
+1387	payo	명	조언	
+1388	time	명	시간	외래
+1391	hustisya	명	정의, 재판	외래
+1395	magic	명	마법	외래
+1396	nobya	명	여자 친구, 신부	
+1397	inosente	형	순진하다, 무죄이다	외래
+1401	balat	명	피부, 껍질	
+1402	umpisa	명	시작	
+1403	sex	명	성관계, 성별	외래
+1404	karaniwan	형	보통의, 흔한	
+1406	tadhana	명	운명	
+1409	prinsipe	명	왕자	외래
+1412	tsaa	명	차(마시는)	
+1413	ugali	명	버릇, 습관	
+1414	nagtatago	동	숨어 있다	조각
+1415	astig	형	멋지다, 강하다	
+1416	atay	명	간 (namamatay 는 patay '죽다' 에서 나옴)	묶음의심
+1419	code	명	코드	외래
+1420	bote	명	병	
+1424	tungkulin	명	의무, 임무	
+1426	pangunahing	형	주된, 주요한	
+1427	binibini	명	아가씨, 미혼 여성	
+1428	pula	형	붉다, 빨강	
+1430	halaman	명	식물	
+1438	banal	형	신성하다	
+1440	espiritu	명	영혼, 정신	외래
+1442	buto	명	뼈, 씨	
+1448	palad	명	손바닥, 운명	
+1450	natutunan	동	배웠다	조각
+1451	amerikano	명	미국 사람	
+1452	malaya	형	자유롭다	
+1454	nanonood	동	보고 있다(영상)	조각
+1457	girlfriend	명	여자 친구	외래
+1458	katao	명	사람들	
+1459	pilipinas	명	필리핀	고유
+1463	media	명	미디어	외래
+1464	panig	명	쪽, 편	
+1466	nami-miss	동	그리워하다	조각,외래
+1469	ito'y	대	이것은(ito + ay 줄임)	조각
+1470	natural	형	자연스럽다	외래
+1471	mababa	형	낮다	
+1472	akyat	동	올라가다	
+1476	manood	동	보다(영상)	조각
+1477	tiket	명	표	외래
+1478	out	부	밖으로	외래
+1481	sistema	명	체계	외래
+1484	tagalog	명	타갈로그(사람·언어)	고유
+1485	chairman	명	의장, 회장	외래
+1486	halimbawa	명	예, 보기	
+1487	karapat-dapat	형	자격 있다, 마땅하다	
+1488	interes	명	관심, 이자	외래
+1491	panoorin	동	볼 것(영상)	조각
+1494	niyon	대	그것의	
+1495	tinapay	명	빵	
+1496	kondisyon	명	조건, 상태	외래
+1500	bihag	명	포로, 인질	
+1501	report	명	보고서	외래
+1504	lakad	명	걷기, 외출	
+1508	nag	접사	~했다(동사 접두)	조각
+1509	ari	명	왕; 소유물	
+1511	napagtanto	동	깨달았다	조각
+1512	nakakulong	동	갇혀 있다	조각
+1513	epekto	명	효과, 영향	외래
+1514	guys	명	얘들아, 사람들	외래
+1518	syempre	부	물론	
+1519	benta	명	판매	
+1524	kaliwa	명	왼쪽	
+1526	pag-aari	명	소유물	
+1527	sunog	명	화재; 탄	
+1533	gatas	명	우유	
+1535	makarating	동	도착하다	조각
+1536	nauunawaan	동	이해된다	조각
+1539	buntis	형	임신하다	
+1546	parke	명	공원	외래
+1549	kina	조사	~의, ~에게(여러 사람 이름 앞 표지)	
+1551	hakbang	명	걸음, 조치	
+1552	sabay	부	동시에, 함께	
+1554	tiyo	명	삼촌	
+1555	gilid	명	가장자리	
+1558	yang	대	그것의(iyang 줄임)	조각
+1563	libo	수	천	
+1564	ibabaw	명	위, 표면	
+1565	direktor	명	감독, 이사	외래
+1569	piraso	명	조각, 개	
+1571	pilit	형	억지로, 강요	
+1573	imposible	형	불가능하다	외래
+1580	nagtataka	동	궁금해하다, 의아해하다	조각
+1585	bastos	형	무례하다	
+1586	alok	명	제안	
+1589	nayon	명	마을	
+1593	kanan	명	오른쪽	
+1594	posibilidad	명	가능성	외래
+1595	pinag-usapan	동	논의했다	조각
+1597	isyu	명	쟁점, 문제	외래
+1601	ngalan	명	이름	
+1605	b	명	(글자 B)	조각
+1606	husto	형	딱 맞다, 알맞다	
+1607	buo	형	온전하다, 완전한	
+1611	cake	명	케이크	외래
+1612	paglilitis	명	재판	
+1613	guest	명	손님	외래
+1617	reporter	명	기자	외래
+1619	t	명	(글자 T)	조각
+1621	ilong	명	코	
+1622	kamakailan	부	최근에	
+1623	siyam	수	아홉, 구	
+1624	online	형	온라인	외래
+1625	sakali	부	한 번, 만일	
+1627	palitan	동	바꾸다	
+1628	manonood	명	시청자	조각
+1630	restaurant	명	식당	외래
+1631	sara	형	닫히다, 닫다	
+1634	militar	명	군대	외래
+1635	landas	명	길, 경로	
+1637	kababaihan	명	여성들	
+1638	huminto	동	멈추다	조각
+1639	mamamatay-tao	명	살인자	
+1640	bakas	명	흔적	
+1641	naintindihan	동	이해했다	조각
+1643	ngipin	명	이	
+1645	payapa	형	평화롭다	
+1646	baso	명	잔, 컵	
+1648	responsibilidad	명	책임	외래
+1649	walo	수	여덟, 팔	
+1652	text	명	문자 메시지	외래
+1656	pahayag	명	성명, 발표	
+1657	atake	명	공격, 발작	
+1658	bampira	명	흡혈귀	
+1659	lubos	형	완전한, 전적인	
+1660	parehas	형	똑같다	
+1661	peke	형	가짜의	
+1663	tago	동	숨다, 숨기다	
+1664	ingay	명	소음	
+1667	mapa	명	지도	
+1668	karagatan	명	대양	
+1669	partner	명	짝, 파트너	외래
+1670	ko'y	대	나는 ~(ko + ay 줄임)	조각
+1671	kalayaan	명	자유	
+1672	kuryente	명	전기	
+1673	talon	동	뛰다	
+1674	gang	명	갱, 패거리	외래
+1675	pari	명	신부, 사제	
+1677	niloloko	동	속고 있다	조각
+1678	hinding-hindi	부	결코 ~않다	
+1679	perpekto	형	완벽하다	외래
+1681	uh	감탄	어(말 막힘)	
+1683	lahi	명	종족, 인종	
+1684	karangalan	명	명예	
+1685	bilyon	수	십억	외래
+1688	tsaka	접속	그리고, 또	
+1689	driver	명	운전기사	외래
+1695	hay	감탄	휴(한숨)	
+1696	init	명	열, 더위	
+1698	emergency	명	비상, 응급	외래
+1702	asul	형	파랗다	
+1703	maiintindihan	동	이해될 것이다	조각
+1706	legal	형	합법적이다	외래
+1707	niloko	동	속였다	조각
+1708	napanood	동	보았다(영상)	조각
+1710	lason	명	독	
+1711	k	명	(글자 K)	조각
+1712	lobo	명	풍선	
+1715	maghihintay	동	기다릴 것이다	조각
+1719	order	명	주문	외래
+1721	ilegal	형	불법이다	외래
+1725	puwesto	명	자리, 위치	
+1727	sigaw	명	외침, 고함	
+1728	p	명	(글자 P)	조각
+1734	kontrol	명	통제	외래
+1736	labi	명	입술	
+1739	kolehiyo	명	대학	외래
+1741	biro	명	농담	
+1744	kopya	명	복사본	외래
+1745	bola	명	공	
+1747	flight	명	항공편	외래
+1748	bomba	명	폭탄	
+1752	please	감탄	제발, 부디	외래
+1758	dakila	형	위대하다	
+1759	proseso	명	과정	외래
+1760	sakin	대	나에게	조각
+1761	simple	형	간단하다	외래
+1764	kakampi	명	같은 편, 동료	
+1767	tungo	전치	~로 향하여	
+1769	eksena	명	장면	외래
+1772	lab	명	실험실	외래
+1773	emosyon	명	감정	외래
+1775	suwerte	명	행운	
+1779	sang-ayon	형	동의하다	
+1780	balikat	명	어깨	
+1782	dilim	명	어둠	
+1783	sala	명	죄, 거실	
+1788	kilometro	명	킬로미터	외래
+1791	pagsubok	명	시련, 시도	
+1792	cellphone	명	휴대폰	외래
+1793	bigat	명	무게	
+1794	awa	명	동정, 자비	
+1795	kalat	형	흩어지다, 어질러지다	
+1796	metro	명	수도권, 지하철	외래
+1797	inis	명	짜증	
+1798	buwisit	명	재수 없음, 짜증	
+1799	ex	명	전 애인	외래
+1801	damdamin	명	감정	
+1803	suporta	명	지원	외래
+1804	mawalan	동	잃다	조각
+1807	lunas	명	치료, 해결	
+1809	kahulugan	명	뜻, 의미	
+1813	maigi	형	좋다, 괜찮다	
+1816	tsansa	명	기회	외래
+1821	solusyon	명	해결책	외래
+1822	pili	동	선택하다	
+1823	signal	명	신호	외래
+1826	saysay	명	의미, 가치	
+1830	fuck	감탄	제기랄(욕)	외래
+1831	anyos	명	살, 세(나이)	
+1832	produkto	명	제품	외래
+1833	bukid	명	들, 농촌	
+1834	turo	동	가르치다, 가리키다	
+1835	matuto	동	배우다	조각
+1839	paki	접사	~해 주세요(부탁 접두)	
+1842	ari-arian	명	재산	
+1843	pool	명	수영장	외래
+1844	guwapo	형	잘생기다	
+1850	sangkatauhan	명	인류	
+1854	nakinig	동	들었다	조각
+1858	sangkot	형	연루되다	
+1862	eto	대	여기 있다	
+1866	yelo	명	얼음	
+1867	ako'y	대	나는 ~(ako + ay 줄임)	조각
+1868	komunidad	명	공동체	외래
+1870	ikatlo	수	세 번째	
+1872	burol	명	언덕	
+1874	lipad	동	날다	
+1875	manahimik	동	조용히 하다	조각
+1878	record	명	기록	외래
+1879	lagusan	명	통로, 터널	
+1881	binanggit	동	언급했다	조각
+1885	kahoy	명	나무, 목재	
+1886	pamilyar	형	낯익다	외래
+1888	prinsesa	명	공주	외래
+1889	dagdag	명	추가	
+1890	board	명	판, 이사회	외래
+1891	pamangkin	명	조카	
+1892	trip	명	여행; 재미	외래
+1894	kamag-anak	명	친척	
+1896	yong	대	그(iyong 줄임)	조각
+1905	bigo	형	실패하다	
+1906	habol	동	쫓다	
+1908	girl	명	소녀	외래
+1909	magtago	동	숨다	조각
+1912	ipinagmamalaki	동	자랑스러워하다	조각
+1913	agent	명	요원	외래
+1915	imbes	접속	~ 대신에	
+1917	bitawan	동	놓아주다	
+1918	itapon	동	버리다	조각
+1920	marka	명	표, 점수	외래
+1922	bumuo	동	만들다, 구성하다	조각
+1924	wow	감탄	우와	외래
+1925	linisin	동	청소하다	조각
+1926	deal	명	거래	외래
+1928	hiya	명	부끄러움	
+1930	kamera	명	카메라	외래
+1931	hilaga	명	북쪽	
+1932	rekord	명	기록	외래
+1933	puta	명	창녀, 제기랄(욕)	
+1935	naranasan	동	겪었다	조각
+1936	maunawaan	동	이해하다	조각
+1937	hina	명	약함	
+1938	lipunan	명	사회	
+1939	halata	형	분명하다, 눈에 띄다	
+1940	sandata	명	무기	
+1941	hello	감탄	안녕	외래
+1942	kalusugan	명	건강	
+1943	sirena	명	사이렌; 인어	외래
+1944	nakulong	동	갇혔다	조각
+1945	itay	명	아버지	
+1948	susuko	동	항복할 것이다	조각
+1950	daga	명	쥐	
+1952	pananaw	명	관점	
+1953	banta	명	위협	
+1954	sukat	명	치수, 크기	
+1955	dahan-dahan	부	천천히	
+1960	karami	명	대다수	
+1961	lupit	명	잔혹함	
+1963	henerasyon	명	세대	외래
+1964	d	명	(글자 D)	조각
+1966	dumi	명	때, 더러움	
+1968	red	형	빨간	외래
+1971	tanghali	명	정오, 낮	
+1974	konektado	형	연결되다	외래
+1980	konti	형	조금, 적다	
+1981	hula	명	추측	
+1983	mawawalan	동	잃게 될 것이다	조각
+1984	kasabwat	명	공범	
+1985	insidente	명	사건	외래
+1986	nariyan	부	거기 있다	
+1988	mansanas	명	사과	
+1990	pasya	명	결정	
+1991	dalaga	명	처녀, 아가씨	
+1993	makipagkita	동	만나다	조각
+1994	koneksyon	명	연결	외래
+1995	head	명	머리, 우두머리	외래
+1996	station	명	역	외래
+1999	natuklasan	동	발견되었다	조각
+2000	kalawakan	명	우주, 광활함	
+2001	hamon	명	도전	
+2007	friend	명	친구	외래
+2008	giyera	명	전쟁	외래
+2010	magtatrabaho	동	일할 것이다	조각
+2012	artista	명	배우, 연예인	외래
+2014	mapagkakatiwalaan	형	믿을 만하다	조각
+2015	truck	명	트럭	외래
+2016	bait	명	친절, 착함	
+2017	pakpak	명	날개	
+2018	templo	명	사원	외래
+2020	data	명	자료, 데이터	외래
+2021	panatilihin	동	유지하다	조각
+2022	lumipad	동	날아갔다	조각
+2023	sinaunang	형	고대의	
+2025	magmaneho	동	운전하다	조각
+2027	tumanggi	동	거절하다	조각
+2028	class	명	수업, 반	외래
+2032	papeles	명	서류	외래
+2033	computer	명	컴퓨터	외래
+2034	ahas	명	뱀	
+2035	kunwari	부	~인 척, 가령	
+2036	pinapanood	동	시청되고 있다	조각
+2038	bubong	명	지붕	
+2039	pahintulot	명	허락	
+2040	galaw	명	움직임	
+2041	tigas	명	단단함	
+2043	lungkot	명	슬픔	
+2044	biyenan	명	시부모, 장인 장모	
+2046	hukom	명	판사	
+2047	sa'tin	대	우리에게	조각
+2053	luto	명	요리	
+2054	sanhi	명	원인	
+2057	bakasyon	명	휴가	외래
+2061	tuhod	명	무릎	
+2062	kasali	형	참가하다, 포함되다	
+2064	unikorniyo	명	유니콘	외래
+2065	lumipas	동	지나갔다	조각
+2068	ngiti	명	미소	
+2070	kinakabahan	동	긴장하다	조각
+2071	duwag	형	겁이 많다	
+2073	special	형	특별한	외래
+2075	parusa	명	벌, 처벌	
+2077	sa'min	대	우리에게	조각
+2078	gas	명	가스, 휘발유	외래
+2079	petsa	명	날짜	
+2081	sumpa	명	저주, 맹세	
+2084	relihiyon	명	종교	외래
+2085	tanggi	명	거절	
+2086	proyekto	명	프로젝트	외래
+2087	serbisyo	명	서비스	외래
+2088	dila	명	혀	
+2091	tae	명	똥	
+2093	bagyo	명	태풍	
+2094	munting	형	작은, 조그만	
+2097	liham	명	편지	
+2100	nun	부	그때(noon 변이)	조각
+2101	social	형	사회적인	외래
+2102	estado	명	주, 상태	외래
+2103	ganon	부	그렇게	
+2104	lilipat	동	옮길 것이다	조각
+2105	honey	명	자기야, 꿀	외래
+2109	ninuno	명	조상	
+2110	store	명	가게	외래
+2111	tibay	명	튼튼함	
+2112	pinsala	명	피해, 손상	
+2114	kuko	명	손톱, 발톱	
+2115	protekta	명	보호	외래
+2117	senior	명	선배, 노인	외래
+2119	hatid	동	데려다주다	
+2125	timog	명	남쪽	
+2128	sining	명	예술	
+2130	cell	명	감방, 세포	외래
+2132	lasa	명	맛	
+2137	andito	부	여기 있다	
+2140	tape	명	테이프	외래
+2147	suit	명	정장	외래
+2152	iyun	대	그것(iyon 변이)	조각
+2153	weekend	명	주말	외래
+2155	siglo	명	세기	
+2156	beach	명	해변	외래
+2158	alin	의문	어느 것	
+2160	hot	형	뜨거운, 섹시한	외래
+2163	buweno	감탄	자, 그럼	
+2164	tipo	명	종류, 타입	
+2168	star	명	별, 스타	외래
+2169	nakakaraan	형	지나간	조각
+2173	libing	명	장례	
+2174	kuwenta	명	계산, 이야기	
+2179	lokal	형	지역의	외래
+2180	milya	명	마일	외래
+2183	mamuhay	동	살다, 생활하다	조각
+2184	sarado	형	닫혀 있다	
+2185	bulsa	명	주머니	
+2186	teacher	명	선생님	외래
+2187	relo	명	시계	
+2191	ganap	형	완전하다	
+2192	kesa	접속	~보다	
+2193	langis	명	기름	
+2198	mahigpit	형	엄격하다, 꽉 조이다	
+2199	reputasyon	명	평판	외래
+2201	nagmamaneho	동	운전하고 있다	조각
+2208	duda	명	의심	
+2209	busy	형	바쁘다	외래
+2210	live	형	생방송의	외래
+2213	pagong	명	거북이	
+2214	virus	명	바이러스	외래
+2219	buntot	명	꼬리	
+2223	line	명	줄, 선	외래
+2224	paghihiganti	명	복수	
+2226	tainga	명	귀	
+2227	magkaiba	형	서로 다르다	
+2229	game	명	게임	외래
+2231	company	명	회사	외래
+2232	mayro'n	동	있다	조각
+2234	officer	명	경관, 장교	외래
+2235	nagkataon	동	우연히 ~하다	조각
+2236	haba	명	길이	
+2237	tulay	명	다리(교량)	
+2241	kaligayahan	명	행복	
+2242	mo'ng	대	네가 ~하는	조각
+2247	tattoo	명	문신	외래
+2248	sheriff	명	보안관	외래
+2250	likas	형	타고난, 자연의	
+2251	ugnay	명	연결	
+2253	pabrika	명	공장	
+2256	kana	조사	너는(ka + na 줄임)	조각
+2257	orihinal	형	원래의	외래
+2258	serial	형	연속의	외래
+2259	tula	명	시	
+2260	drama	명	드라마	외래
+2261	wine	명	와인	외래
+2262	nu'n	부	그때(noon 줄임)	조각
+2267	ilipat	동	옮기다	조각
+2268	bakla	명	여성스러운 남자, 동성애 남성	
+2269	sabik	형	간절하다, 몹시 하고 싶다	
+2270	pirata	명	해적	외래
+2271	espiya	명	스파이	외래
+2272	nag-alala	동	걱정했다	조각
+2273	sadya	형	고의의, 일부러	
+2274	warrant	명	영장	외래
+2275	nagpakamatay	동	자살했다	조각
+2276	ulap	명	구름	
+2277	dekada	명	십 년	외래
+2279	art	명	예술	외래
+2280	lumangoy	동	수영하다	조각
+2282	bulag	형	눈이 멀다	
+2283	ritwal	명	의식	외래
+2284	krus	명	십자가	
+2289	day	명	날	외래
+2291	bakal	명	철	
+2293	kalaunan	부	나중에, 결국	
+2295	file	명	파일	외래
+2296	naghintay	동	기다렸다	조각
+2297	dokumento	명	문서	외래
+2298	pakisabi	동	전해 주세요	조각
+2299	robot	명	로봇	외래
+2301	ganu'n	부	그렇게	조각
+2303	jacket	명	재킷	외래
+2306	eksperto	명	전문가	외래
+2307	makikinig	동	들을 것이다	조각
+2308	nagsisisi	동	후회하다	조각
+2315	detektib	명	형사	외래
+2319	crew	명	승무원, 제작진	외래
+2321	mabagal	형	느리다	
+2322	late	형	늦은	외래
+2324	palasyo	명	궁전	외래
+2327	lagyan	동	넣어 주다, 채우다	
+2329	manugang	명	사위, 며느리	
+2333	palakpakan	동	박수 치다	
+2334	depende	동	~에 달려 있다	외래
+2340	family	명	가족	외래
+2341	tiya	명	이모, 고모	
+2342	insurance	명	보험	외래
+2346	putok	명	폭발, 터짐	
+2347	asukal	명	설탕	
+2348	matalik	형	친밀하다	
+2349	halik	명	입맞춤	
+2350	daigdig	명	세계, 지구	
+2351	damo	명	풀	
+2352	pantalon	명	바지	외래
+2353	makulong	동	갇히다	조각
+2356	tuktok	명	꼭대기	
+2357	hagdan	명	계단	
+2358	drug	명	약, 마약	외래
+2360	field	명	들판, 분야	외래
+2361	imbita	명	초대	외래
+2362	sulit	형	값어치 있다; 시험	뜻갈림
+2363	tsokolate	명	초콜릿	외래
+2364	almusal	명	아침 식사	
+2366	sinisisi	동	탓하고 있다	조각
+2367	fan	명	팬, 선풍기	외래
+2369	niyebe	명	눈(내리는)	
+2371	keyk	명	케이크	외래
+2372	babala	명	경고	
+2373	tagapagmana	명	상속인	
+2375	leon	명	사자	외래
+2377	imahe	명	이미지	외래
+2378	babe	명	자기, 아가씨	외래
+2380	responsable	형	책임감 있다	외래
+2382	space	명	공간, 우주	외래
+2383	mansiyon	명	저택	외래
+2385	ugat	명	뿌리, 혈관	
+2391	keso	명	치즈	
+2395	makukulong	동	감옥에 갈 것이다	조각
+2396	inaresto	동	체포되었다	조각
+2398	disenyo	명	디자인	외래
+2399	hiwalay	형	따로 떨어지다, 이혼하다	
+2400	piliin	동	고르다	조각
+2401	paningin	명	시력, 시야	
+2403	alahas	명	보석, 장신구	
+2404	hininga	명	숨	
+2406	talunin	동	이기다, 패배시키다	조각
+2408	batay	명	근거	
+2409	th	명	(서수 표지, 영어 th)	조각,외래
+2410	nakatago	동	숨겨져 있다	조각
+2411	music	명	음악	외래
+2416	huminga	동	숨 쉬다	조각
+2420	sawa	형	질리다; 비단뱀	뜻갈림
+2421	app	명	앱	외래
+2424	pagsusuri	명	검사, 분석	
+2429	weird	형	이상한	외래
+2431	suriin	동	검사하다, 조사하다	
+2434	gate	명	문, 출입구	외래
+2435	lagot	형	큰일 났다, 혼나다	
+2437	eskuwela	명	학교	외래
+2438	elf	명	요정	외래
+2439	ikinalulungkot	동	유감이다	조각
+2442	boro	명	(뜻 미상)	불확실
+2445	kumpara	명	비교	
+2446	harang	명	가로막음	
+2447	dali	형	빠름, 서두름	
+2448	lider	명	지도자	외래
+2453	buhangin	명	모래	
+2454	picture	명	사진	외래
+2456	pizza	명	피자	외래
+2457	restawran	명	식당	외래
+2464	gwapo	형	잘생기다	
+2465	ngumiti	동	미소 짓다	조각
+2467	impyerno	명	지옥	
+2469	l	명	(글자 L)	조각
+2475	kabit	명	애인, 불륜 상대; 붙은	뜻갈림
+2484	kutob	명	예감, 직감	
+2485	prutas	명	과일	
+2486	talino	명	지능, 재주	
+2494	ata	부	~인 것 같다(yata 변이)	
+2496	ano-ano	대	무엇무엇	
+2498	cocaine	명	코카인	외래
+2500	manunulat	명	작가	
