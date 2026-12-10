@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 PH = re.compile(r'\{\d+\}')
-CODES = ['en', 'ja', 'zh-Hant', 'vi', 'id', 'ms', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'es', 'pt', 'de', 'fr', 'it', 'nl']
+CODES = ['en', 'th', 'ja', 'zh-Hant', 'vi', 'id', 'ms', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'es', 'pt', 'de', 'fr', 'it', 'nl']
 # 한글이 남아도 되는 문구(언어 이름 「한국어」처럼 한글 자체를 보여 주는 것)
 KEEP_HAN = {'한국어', '언어 / Language', '한', '한ˊ'}  # 뒤 둘 = 독음 표기 고르기의 보기 글자
 
