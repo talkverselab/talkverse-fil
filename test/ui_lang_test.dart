@@ -10,13 +10,14 @@ import 'package:filipino_universe/screens/ui_lang_select_screen.dart';
 void main() {
   tearDown(() => UiLang.debugSet('ko', const {}));
 
-  test('화면 언어 목록 — 한국어 + 번역 19개(태국어 묶음은 아직 없음), 가르치는 말(필리핀어)은 없고 베트남어가 있다', () {
+  test('화면 언어 목록 — 한국어 + 번역 20개(태국어 포함), 가르치는 말(필리핀어)은 없고 베트남어가 있다', () {
     final codes = [for (final l in UiLang.langs) l.$1];
-    expect(codes.length, 20);
-    expect(codes.toSet().length, 20);
+    expect(codes.length, 21);
+    expect(codes.toSet().length, 21);
     expect(codes.first, 'ko');
     expect(codes.contains('fil'), isFalse);
     expect(codes.contains('vi'), isTrue);
+    expect(codes.contains('th'), isTrue);
     expect([UiLang.migrate('zh'), UiLang.migrate('en'), UiLang.migrate('ja'), UiLang.migrate('ko'), UiLang.migrate(null)], ['zh-Hant', 'en', 'ja', null, null]);
   });
 
