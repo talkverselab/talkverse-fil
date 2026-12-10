@@ -144,3 +144,4 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - 고친 것: 영어 화면 첫 화면이 한국어로 남던 것(navigatorKey 전역이라 위젯 재사용 — `_screens` 를 getter 로), `{name}` → 알렉스/Alex, 이어 붙인 제목·💡 메모·언어감각 색칠 뜻을 따로 번역, 태국어 흔적(앱 이름·상품 묶음·표장), 「1 months」 단수, 발음 화면 한글 독음은 한국어 화면에서만.
 - **L0 코스(L0CourseScreen, 17일·204문장)는 태국어 자료** — 열쇠 `l0course` 가 없어 첫 화면 L0 타일은 바로 문장(64)을 열고 진행 탭 L0 갈래는 가림. 필리핀어 L0 코스 자료를 만들면 fil_ready 에 `l0course` 를 넣는다.
 - 서버 원고 rev 35. 빌드 9 안드로이드 https://apps.talkverse.uk/OfRup/1305 (PC 백업은 PC 이전 중이라 미룸 — NOTICES 14:05).
+- 17:30 uk 리뷰 1차 9건 반영(17ad353) — 빌드 10 https://apps.talkverse.uk/OfRup/1315, PC 백업 9·10 끝. ⚠ `ssh pc` 별칭이 desktop-3ctm7d3 로 바뀌어 이 맥에서 이름을 못 찾음 → `Administrator@100.127.143.37` 로 scp. 절벽 구간 화면 이름은 순위만(kCliffNames 는 내부). pubspec 빌드 번호를 빌드마다 같이 올릴 것(프로필에 보임).
