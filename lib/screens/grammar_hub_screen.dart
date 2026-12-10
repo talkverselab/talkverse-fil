@@ -58,7 +58,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
           children: [
             Text(tr('초급 문법 코스'), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
             const SizedBox(height: 2),
-            const Text('ไวยากรณ์', style: TextStyle(fontSize: 10, letterSpacing: 2)),
+            const Text('Gramatika', style: TextStyle(fontSize: 10, letterSpacing: 2)),
           ],
         ),
       ),
@@ -160,7 +160,7 @@ class _LessonTile extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('$emoji $title',
+                    Text('$emoji ${showText(title)}',
                         style: const TextStyle(fontSize: 14.5, fontWeight: FontWeight.w900, color: AppColors.khram)),
                     const SizedBox(height: 2),
                     Text(sub,

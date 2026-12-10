@@ -1,3 +1,4 @@
+import '../core/fil_ready.dart';
 import 'package:flutter/foundation.dart';
 
 import '../core/prefs.dart';
@@ -121,7 +122,7 @@ class Achieve {
   }) {
     final areas = [
       AchArea('sense', '🧠', '언어감각 익히기', senseDone, senseAll, '회'),
-      AchArea('l0', '🗣️', 'L0 자주 쓰는 문장', l0Done, l0Days, '일'),
+      if (isFilReady('l0course')) AchArea('l0', '🗣️', 'L0 자주 쓰는 문장', l0Done, l0Days, '일'), // 필리핀어 L0 코스 전에는 가림
       for (final e in dlg.entries)
         if (e.value.$2 > 0) AchArea('dlg_${e.key}', '💬', '${e.key} 회화', e.value.$1, e.value.$2, '편'),
     ];

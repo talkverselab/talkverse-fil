@@ -114,7 +114,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                     fontWeight: FontWeight.w800,
                     fontSize: 16)),
             SizedBox(height: 2),
-            Text('ความคืบหน้า',
+            Text('Pag-unlad',
                 style: TextStyle(
                     color: AppColors.khramLight,
                     fontSize: 10,

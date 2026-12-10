@@ -8,6 +8,7 @@ import 'script_sync.dart';
 import 'content_sync.dart';
 import 'learner_prefs.dart';
 import '../core/embed_env.dart';
+import '../core/l10n.dart';
 import '../core/prefs.dart';
 
 /// 새 회화(R0~R4, 주제별 JSON) 로더 — 2026-11-03 (일본어앱 이식).
@@ -158,12 +159,40 @@ class Dialogue {
   }
 
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 111, 사용자 지시 2026-11-17).
-  String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+  /// 화면에 보일 장면 글 — 번역을 먼저 하고 그다음 {name} 을 채운다(채운 뒤 찾으면 틀이 안 맞아 한국어로 남는다, kk 와 같게).
+  String get sceneShown {
+    final t = showText(scene);
+    final s = t == scene ? scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerLabel('A')) : t;
+    return _withName(s);
+  }
 
+  /// {name} 을 화면 글자 이름(알렉스/Alex)으로 — 한국어는 받침에 맞춰 조사(이/가·은/는·을/를·과/와)도 고친다.
+  String _withName(String s) {
+    final ko = UiLang.isKo;
+    if (!s.contains('{name}')) return LearnerPrefs.fill(s, ko: ko);
+    final n = speakerLabel('A');
+    if (ko && n.isNotEmpty) {
+      final c = n.codeUnitAt(n.length - 1);
+      final open = c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 == 0; // 받침 없음
+      if (open) {
+        s = s.replaceAllMapped(RegExp(r'\{name\}(이|은|을|과)(?![가-힣])'), (m) => '{name}${const {'이': '가', '은': '는', '을': '를', '과': '와'}[m[1]]}');
+      }
+    }
+    return LearnerPrefs.fill(s.replaceAll('{name}', n), ko: ko);
+  }
+
+  /// 화자 표시 이름(필리핀어 대사 쪽). `{name}` 자리는 학습자 이름(없으면 Alex·Stella).
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
-    if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '나';
+    if (raw.contains('{name}')) return LearnerPrefs.shownName;
     return raw.replaceAll(RegExp(r'[{}]'), '');
+  }
+
+  /// 말한 사람 꼬리표·한국어 글 속 이름 — 이름을 안 넣었으면 한국어 화면은 알렉스·스텔라, 다른 화면 언어는 Alex·Stella.
+  String speakerLabel(String sp) {
+    final raw = speakers[sp] ?? sp;
+    if (raw.contains('{name}') && LearnerPrefs.name.value.isEmpty) return UiLang.isKo ? LearnerPrefs.defaultNameKo : LearnerPrefs.defaultName;
+    return speakerName(sp);
   }
 
   /// 편 순서 키: survival → a → b → c, 번호 순.

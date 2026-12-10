@@ -51,7 +51,8 @@ class MainScreen extends StatefulWidget {
 class _MainScreenState extends State<MainScreen> {
   int _index = 0;
 
-  static final List<Widget> _screens = [
+  // 그릴 때마다 새로 만든다 — 앱 navigatorKey(전역)가 언어를 바꿔도 남아 있어, 같은 위젯 하나를 두면 첫 화면이 옛 언어로 남는다(12-10 찍기에서 확인)
+  static List<Widget> get _screens => [
     HomeScreen(),
     if (isFilReady('story')) LearnScreen(),
     ProgressScreen(),
@@ -365,7 +366,7 @@ class HomeScreen extends StatelessWidget {
                     ],
                   ),
                   const SizedBox(height: 10),
-                  const _QuickMenuRow(),
+                  _QuickMenuRow(key: ValueKey(UiLang.code)), // 화면 언어가 바뀌면 다시 그린다
                   const SizedBox(height: 22),
                 ],
                 Row(
@@ -594,7 +595,7 @@ class _TodayTasks extends StatelessWidget {
 
 /// 퀵메뉴 — 자주 쓰는 코너 바로가기 (바로 문장이 첫 자리).
 class _QuickMenuRow extends StatelessWidget {
-  const _QuickMenuRow();
+  const _QuickMenuRow({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -656,10 +657,11 @@ class _MenuGrid extends StatelessWidget {
           _MenuItem(
             ready: 'l0',
             label: tr('L0 자주 쓰는 문장'),
-            sub: tr('하루 12문장 · 새 단어 · 플래시카드'),
-            emblem: 'พูด',
+            sub: tr('64문장 · 인사·식당·쇼핑 · 가리고 연습'),
+            emblem: 'Usap',
             color: AppColors.badges[6],
-            builder: (_) => const L0CourseScreen(),
+            // 하루 12문장 L0 코스(L0CourseScreen)는 아직 태국어 자료 — 필리핀어 L0 코스를 만들 때까지 바로 문장(64)을 연다
+            builder: (_) => isFilReady('l0course') ? const L0CourseScreen() : const QuickPhrasesScreen(),
           ),
           _MenuItem(
             ready: 'sound',
@@ -735,7 +737,7 @@ class _MenuGrid extends StatelessWidget {
             ready: 'speak',
             label: tr('문장 말하기'),
             sub: tr('한글 보고 태국어로 · 7초/4초/2초'),
-            emblem: 'พูด',
+            emblem: 'Usap',
             color: AppColors.badges[1],
             builder: (_) => const SpeakingPracticeScreen(),
           ),

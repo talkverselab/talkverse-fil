@@ -307,7 +307,6 @@
   "로그인 · Google · Kakao": "Kirish · Google · Kakao",
   "로그인됨 — 구매는 Talkverse 계정에 기록되어 다른 기기에서도 열립니다.": "Hisobga kirilgan — xaridlar Talkverse hisobiga yoziladi va boshqa qurilmalarda ham ochiladi.",
   "로그인에 실패했어요": "Hisobga kirib bo‘lmadi",
-  "로그인은 선택입니다. 계정 하나로 태국어유니버스와 Talkverse 언어 앱·한자유니버스, talkverse.uk 를 함께 씁니다.": "Hisobga kirish ixtiyoriy. Bitta hisob bilan Taycha Universe, Talkverse til ilovalari·Iyerogliflar Universe va talkverse.uk dan birga foydalanasiz.",
   "로그인하고 당겨서 새로고침하면 보내요": "Hisobga kirib, yangilash uchun pastga torting — yuboriladi",
   "로그인하면 다른 기기에서도 이용권이 열립니다 (선택)": "Hisobga kirsangiz, obuna boshqa qurilmalarda ham ochiladi (ixtiyoriy)",
   "로그인하면 아이폰·아이패드 어디서나": "Hisobga kirsangiz, iPhone·iPad — hamma joyda",
@@ -1025,6 +1024,14 @@
   "문자를 보내다": "xabar yuborish",
   "운전했다": "haydadi",
   "보내다": "yuborish",
-  "늦었다": "kech qoldi"
+  "늦었다": "kech qoldi",
+  "로그인은 선택입니다. 계정 하나로 필리핀어유니버스와 Talkverse 언어 앱·한자유니버스, talkverse.uk 를 함께 씁니다.": "Hisobga kirish ixtiyoriy. Bitta hisob bilan Filipin tili olami, Talkverse til ilovalari·Iyerogliflar Universe va talkverse.uk dan birga foydalanasiz.",
+  "필리핀어유니버스": "Filipin tili olami",
+  "필리핀어": "Filipin tili",
+  "64문장 · 인사·식당·쇼핑 · 가리고 연습": "64 gap · salomlashish·oshxona·xarid · yashirib mashq qilish",
+  "인사·가게·길 묻기 — 짧은 대화 8턴": "Salomlashish·do‘kon·yo‘l so‘rash — qisqa suhbat, 8 navbat",
+  "약속·부탁·사정 말하기 — 12턴": "Uchrashuv·iltimos·vaziyatni tushuntirish — 12 navbat",
+  "여행·생활·연애·친구·일 — 긴 대화 14턴": "Sayohat·kundalik hayot·muhabbat·do‘stlar·ish — uzun suhbat, 14 navbat",
+  "로그인은 선택입니다. 계정 하나로 태국어유니버스와 Talkverse 언어 앱·한자유니버스, talkverse.uk 를 함께 씁니다.": "Hisobga kirish ixtiyoriy. Bitta hisob bilan Filipin tili olami, Talkverse til ilovalari·Iyerogliflar Universe va talkverse.uk dan birga foydalanasiz."
  }
 }

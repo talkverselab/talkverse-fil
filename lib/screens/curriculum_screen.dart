@@ -526,7 +526,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
                 child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   SizedBox(
                     width: 52,
-                    child: Text(d.speakerName(t.speaker), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: AppColors.kluayMaiDeep)),
+                    child: Text(d.speakerLabel(t.speaker), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: AppColors.kluayMaiDeep)),
                   ),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -732,7 +732,7 @@ class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
       onTap: () => openPane(context, (_) => const CurriculumScreen()),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
-          const GoldEmblem(text: 'เรียน', size: 40, color: AppColors.kluayMaiDeep),
+          const GoldEmblem(text: 'Aral', size: 40, color: AppColors.kluayMaiDeep),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

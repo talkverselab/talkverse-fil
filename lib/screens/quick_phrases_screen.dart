@@ -173,7 +173,7 @@ class _QuickPhrasesScreenState extends State<QuickPhrasesScreen> {
                               ),
                             ),
                             child: Text(
-                              '${c.emoji} ${c.name}',
+                              '${c.emoji} ${showText(c.name)}',
                               style: TextStyle(
                                 color: selected
                                     ? AppColors.cream

@@ -198,7 +198,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
         children: [
           Row(
             children: [
-              GoldEmblem(text: 'เรียน', size: 22),
+              GoldEmblem(text: 'Aral', size: 22),
               SizedBox(width: 8),
               Text(
                 tr('우리 콘텐츠 (자체 제작)'),

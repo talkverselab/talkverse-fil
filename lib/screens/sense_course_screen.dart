@@ -132,7 +132,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       final locked = !Entitlement.senseLevelFree(lvNo) && !Entitlement.premium;
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${SenseCourse.label(lv['id'])}  ${lv['title']}',
+        child: Text('${SenseCourse.label(lv['id'])}  ${showText(lv['title'] as String)}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.khram)),
       ));
       var n = 1;
@@ -171,8 +171,9 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
-                  SizedBox(
-                    width: 44,
+                  Container(
+                    constraints: const BoxConstraints(minWidth: 44, maxWidth: 110), // 번역 언어에서 「Reference」가 꺾이지 않게
+                    padding: const EdgeInsets.only(right: 8),
                     child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
                         style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.kluayMaiDeep)),
                   ),
@@ -262,7 +263,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.cream,
       appBar: AppBar(
-        title: Text('${SenseCourse.label(lv['id'])} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${SenseCourse.label(lv['id'])} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${showText(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -305,7 +306,7 @@ class _Point extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: AppColors.creamDeep, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: AppColors.khram, height: 1.45)),
+          child: Text('💡 ${showText(point['tip'] as String)}', style: const TextStyle(fontSize: 13, color: AppColors.khram, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -383,7 +384,7 @@ class _Memorize extends StatelessWidget {
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.creamDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.khram, height: 1.45)),
+        child: Text('💡 ${showText((lesson['note'] ?? '') as String)}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.khram, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -401,7 +402,7 @@ class _Memorize extends StatelessWidget {
                 if ((sentences[i]['rd'] as String?)?.isNotEmpty ?? false)
                   KoReadingText(sentences[i]['rd'] as String, th: plainMarked(sentences[i]['th'] as String), style: const TextStyle(fontSize: 11.5, color: AppColors.khramLight)),
                 const SizedBox(height: 4),
-                Text.rich(TextSpan(style: koStyle, children: markedSpans(sentences[i]['ko'] as String, koStyle))),
+                Text.rich(TextSpan(style: koStyle, children: markedSpans(showText(sentences[i]['ko'] as String), koStyle))),
               ]),
             ),
             IconButton(
@@ -418,7 +419,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.khramLight, height: 1.45)),
+            child: Text('· ${showText(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.khramLight, height: 1.45)),
           ),
       ],
       if (lesson['link'] == 'loanword') ...[

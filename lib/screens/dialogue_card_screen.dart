@@ -152,7 +152,7 @@ class _CardText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final name = d.speakerName(t.speaker);
+    final name = d.speakerLabel(t.speaker);
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(18),

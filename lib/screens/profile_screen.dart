@@ -74,7 +74,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             child: Row(
               children: [
-                GoldEmblem(text: 'เรียน', size: 60),
+                GoldEmblem(text: 'Aral', size: 60),
                 SizedBox(width: 14),
                 Expanded(
                   child: Column(

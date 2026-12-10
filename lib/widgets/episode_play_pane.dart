@@ -300,14 +300,14 @@ class _Script extends StatelessWidget {
                   child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text('${t.num}', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: on ? AppColors.kluayMai : AppColors.thongDeep, height: 1.5)),
                     const SizedBox(width: 8),
-                    _SpeakerDot(name: d.speakerName(t.speaker), me: me, on: on),
+                    _SpeakerDot(name: d.speakerLabel(t.speaker), me: me, on: on),
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         LemmaText(turn: t, text: LearnerPrefs.fill(t.th), style: thStyle(fontSize: on ? 17 : 15.5)),
                         if (showRd && t.rd.isNotEmpty) KoReadingText(LearnerPrefs.fill(t.rd, ko: true), th: t.th, style: const TextStyle(fontSize: 11.5, color: AppColors.thongDeep)),
                         if (showKo) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.khramLight, height: 1.35)),
-                        if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.kluayMaiDeep, height: 1.35))),
+                        if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${showText(t.note)}', style: const TextStyle(fontSize: 11, color: AppColors.kluayMaiDeep, height: 1.35))),
                       ]),
                     ),
                     IconButton(
@@ -362,7 +362,7 @@ class _CutPanel extends StatelessWidget {
               const SizedBox(width: 6),
               Text(tr('회화 장면'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.khram)),
               const Spacer(),
-              Text(d.speakerName(turn.speaker), style: TextStyle(fontSize: 11, color: AppColors.thongDeep, fontWeight: FontWeight.w700, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
+              Text(d.speakerLabel(turn.speaker), style: TextStyle(fontSize: 11, color: AppColors.thongDeep, fontWeight: FontWeight.w700, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
             ]),
           ),
         Expanded(child: SceneCut(dialogue: d, turn: turn)), // 문장은 아래 _Caption 에(그림을 덮지 않음, 2026-11-04)
@@ -555,7 +555,7 @@ class SceneCut extends StatelessWidget {
             child: bubble && turn.th.trim().isNotEmpty
                 ? Column(children: [
                     Expanded(child: pic),
-                    _LineStrip(speaker: dialogue.speakerName(turn.speaker), me: me, text: LearnerPrefs.fill(dialogue.view(turn).th), small: c.maxHeight < 220),
+                    _LineStrip(speaker: dialogue.speakerLabel(turn.speaker), me: me, text: LearnerPrefs.fill(dialogue.view(turn).th), small: c.maxHeight < 220),
                   ])
                 : pic,
           ),
@@ -614,7 +614,7 @@ class _SceneCard extends StatelessWidget {
           Flexible(child: Text(dialogue.sceneShown, textAlign: TextAlign.center, maxLines: small ? 2 : 3, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: small ? 11 : 13, color: AppColors.khramLight, height: 1.4))),
           if (!small) ...[
             const SizedBox(height: 6),
-            Text(dialogue.speakerName(turn.speaker), style: thStyle(fontSize: 12, color: AppColors.kluayMai)),
+            Text(dialogue.speakerLabel(turn.speaker), style: thStyle(fontSize: 12, color: AppColors.kluayMai)),
           ],
         ]),
       );

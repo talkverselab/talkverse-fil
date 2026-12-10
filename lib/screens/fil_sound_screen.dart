@@ -228,7 +228,8 @@ class _FilSoundScreenState extends State<FilSoundScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(e.$1, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.khram)),
-                    Text('${e.$2} · ${e.$3}', style: const TextStyle(fontSize: 12, color: AppColors.thongDeep)),
+                    Text(UiLang.isKo ? '${e.$2} · ${e.$3}' : e.$2, // 한글 독음은 한국어 화면에서만(NOTICES 10:45)
+                         style: const TextStyle(fontSize: 12, color: AppColors.thongDeep)),
                   ],
                 ),
               ),

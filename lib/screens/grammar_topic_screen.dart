@@ -95,7 +95,7 @@ class GrammarTopicScreen extends StatelessWidget {
         title: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text('${lesson.emoji} ${lesson.title}',
+            Text('${lesson.emoji} ${showText(lesson.title)}',
                 style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
             const SizedBox(height: 2),
             Text(lesson.sub,
