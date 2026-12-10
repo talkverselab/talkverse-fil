@@ -138,3 +138,9 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - **태국어 화면 언어**: `tr/th.json` 새로 만듦(1,025), pack_ui CODES·`ui_lang.dart` langs 에 th 추가(언어 21개, 시험 고침). 태국어 뜻 묶음(`content_tr/th`)은 원래 있던 것을 씀 — 이번에 다시 옮긴 원고(`.work/tr_th/*.th.tsv`)는 쓰지 않고 남겨 둠. 서버 원고 **rev 34**, 뜻 묶음 다시 올림(올리기는 한 언어라도 실패하면 거기서 멈춘다 — 끝 줄에 「올리기 실패 <코드>」가 나오면 다시 돌릴 것).
 - **빌드 8**(0.1.0+8): 안드로이드 https://apps.talkverse.uk/OfRup/1239 · PC 백업(크기 대조)·BUILD_DONE 끝. iOS 2612101048 올림.
 - **다음**: 화면 찍기 줄 · 숨긴 메뉴 필리핀어화(문구 61개에 「태국어·방콕」 남음) · 음성 · lo·km·my 원어민 확인 · Gemini 크롬(M4 9273) 끄기.
+
+## 12-10 16:30 — 화면 찍기·영어 화면 점검(빌드 9)
+- 찍기: `integration_test/review_shots_test.dart`(kk 본보기) → `python3 tools/pane_shots.py <UDID> .work/shots integration_test/review_shots_test.dart`. **iPhone Duo 는 화면이 둘이라 캡처가 안 됨 — iPhone 18 Pro(7F936BF0…) 사용.** 컷·README = `~/talkverse/READY/shots/fil/`.
+- 고친 것: 영어 화면 첫 화면이 한국어로 남던 것(navigatorKey 전역이라 위젯 재사용 — `_screens` 를 getter 로), `{name}` → 알렉스/Alex, 이어 붙인 제목·💡 메모·언어감각 색칠 뜻을 따로 번역, 태국어 흔적(앱 이름·상품 묶음·표장), 「1 months」 단수, 발음 화면 한글 독음은 한국어 화면에서만.
+- **L0 코스(L0CourseScreen, 17일·204문장)는 태국어 자료** — 열쇠 `l0course` 가 없어 첫 화면 L0 타일은 바로 문장(64)을 열고 진행 탭 L0 갈래는 가림. 필리핀어 L0 코스 자료를 만들면 fil_ready 에 `l0course` 를 넣는다.
+- 서버 원고 rev 35. 빌드 9 안드로이드 https://apps.talkverse.uk/OfRup/1305 (PC 백업은 PC 이전 중이라 미룸 — NOTICES 14:05).
