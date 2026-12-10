@@ -136,6 +136,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   await openPane(context, (_) => const AccountScreen());
                   if (mounted) setState(() {});
                 }),
+            if (isFilReady('course')) // 내 코스(태국어 바탕)가 가려진 동안 숨김
             _SettingItem(
                 icon: Icons.flag_outlined,
                 title: tr('무대 · 레벨'),

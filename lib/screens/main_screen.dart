@@ -948,7 +948,7 @@ class _MenuTile extends StatelessWidget {
               const SizedBox(height: 8),
               Text(
                 item.label,
-                maxLines: 1,
+                maxLines: 2, // 번역 언어에서 낱말 중간이 잘리지 않게 두 줄까지(uk 리뷰 12-10)
                 overflow: TextOverflow.ellipsis,
                 textAlign: TextAlign.center,
                 style: const TextStyle(

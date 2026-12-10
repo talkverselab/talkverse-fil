@@ -5,9 +5,9 @@ import 'package:filipino_universe/services/cliff_service.dart';
 import 'package:filipino_universe/services/dialogue_service.dart';
 
 void main() {
-  test('화면 이름 — 구간 L0A·L0B·L1~L3, 회화 L1~L4, 언어감각 S(내부 키는 그대로)', () {
-    expect([for (var i = 1; i <= 5; i++) CliffService.labelOf('R$i')], ['L0A', 'L0B', 'L1', 'L2', 'L3']);
-    expect(CliffService.rangeLabel('R1'), 'L0A · 1-80');
+  test('화면 이름 — 절벽 구간은 순위만, 회화 L1~L4, 언어감각 S(내부 키는 그대로)', () {
+    expect([for (var i = 1; i <= 5; i++) CliffService.labelOf('R$i')], ['1-80', '81-127', '128-348', '349-1238', '1239-2500']);
+    expect(CliffService.rangeLabel('R1'), '1-80');
     expect(CliffService.regionOfRank(1), 'R1');
     expect([for (final s in ImportantWordsScreen.stages.take(5)) s.range], ['1-80', '81-127', '128-348', '349-1238', '1239-2500']);
     expect([for (var i = 1; i <= 4; i++) DialogueService.levelLabel('R$i')], ['L1', 'L2', 'L3', 'L4']);

@@ -97,7 +97,7 @@ class Achieve {
     final dlgAll = byLv.values.fold<int>(0, (s, l) => s + l.length);
 
     // 언어감각 — 끝낸 회
-    final senseIds = await _safe(() async => [for (final x in SenseCourse.flat(await SenseCourse.load())) '${x.$2['id']}'], const <String>[]);
+    final senseIds = await _safe(() async => [for (final x in SenseCourse.flat(await SenseCourse.load())) if (x.$2['kind'] != 'ref') '${x.$2['id']}'], const <String>[]);
     final senseDone = (await _safe(() => SenseCourse.done(), <String>{})).intersection(senseIds.toSet()).length;
 
     final days = {...?p.getStringList(_kDays)};
@@ -131,11 +131,11 @@ class Achieve {
       AchBadge('sense1', '🧠', '감각의 시작', '언어감각 한 회 끝내기', senseDone >= 1),
       AchBadge('sense10', '📖', '감각 열 걸음', '언어감각 10회 끝내기', senseDone >= 10),
       AchBadge('sense', '🎓', '언어감각 완주', '언어감각을 모두 끝내기', has('sense')),
-      AchBadge('l0d1', '🌱', 'L0 첫날', 'L0 첫날 문장 끝내기', l0Done >= 1),
-      AchBadge('l0half', '🌿', 'L0 절반', 'L0 묶음을 절반 끝내기', l0Days > 0 && l0Done * 2 >= l0Days),
-      AchBadge('l0', '🌳', 'L0 완주', 'L0 문장을 끝까지 보기', has('l0')),
-      AchBadge('l0k50', '🖐️', '문장 50개', '아는 L0 문장 50개', l0Known >= 50),
-      AchBadge('l0k100', '💯', '문장 100개', '아는 L0 문장 100개', l0Known >= 100),
+      if (isFilReady('l0course')) AchBadge('l0d1', '🌱', 'L0 첫날', 'L0 첫날 문장 끝내기', l0Done >= 1),
+      if (isFilReady('l0course')) AchBadge('l0half', '🌿', 'L0 절반', 'L0 묶음을 절반 끝내기', l0Days > 0 && l0Done * 2 >= l0Days),
+      if (isFilReady('l0course')) AchBadge('l0', '🌳', 'L0 완주', 'L0 문장을 끝까지 보기', has('l0')),
+      if (isFilReady('l0course')) AchBadge('l0k50', '🖐️', '문장 50개', '아는 L0 문장 50개', l0Known >= 50),
+      if (isFilReady('l0course')) AchBadge('l0k100', '💯', '문장 100개', '아는 L0 문장 100개', l0Known >= 100),
       AchBadge('dlg1', '💬', '첫 회화', '회화 한 편 끝까지 듣기', dlgDone >= 1),
       AchBadge('dlg10', '🗨️', '회화 10편', '회화 10편 끝까지 듣기', dlgDone >= 10),
       AchBadge('dlg30', '📗', '회화 30편', '회화 30편 끝까지 듣기', dlgDone >= 30),

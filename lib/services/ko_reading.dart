@@ -92,6 +92,8 @@ class KoReadingToggleAction extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // 한글 독음은 한국어 화면 전용 — 다른 화면 언어에서는 단추도 숨긴다(uk 리뷰 12-10)
+    if (!UiLang.isKo) return const SizedBox.shrink();
     final base = IconTheme.of(context).color ??
         Theme.of(context).colorScheme.onSurface;
     return ValueListenableBuilder<ReadingStyle>(

@@ -70,15 +70,16 @@ class CliffService {
         _ => AppColors.thai,
       };
 
-  static String labelOf(String region) => region == 'C' ? tr('회화') : kCliffNames[int.parse(region.substring(1)) - 1];
+  // 화면에는 순위만(「1-80」) — L0A·L0B 같은 이름은 설명 없이는 뜻을 알 수 없다(uk 리뷰 12-10). kCliffNames 는 내부 이름.
+  static String labelOf(String region) => rangeLabel(region);
 
-  /// 「L0 · 1-109」 식 구간 이름.
+  /// 「1-80」 식 구간 이름(순위만).
   static String rangeLabel(String region) {
     if (region == 'C') return tr('회화');
     final i = int.parse(region.substring(1)) - 1;
     final start = i == 0 ? 1 : kWordCliffs[i - 1] + 1;
     final end = i < kWordCliffs.length ? kWordCliffs[i] : kWordCap;
-    return '${kCliffNames[i]} · $start-$end';
+    return '$start-$end';
   }
 }
 

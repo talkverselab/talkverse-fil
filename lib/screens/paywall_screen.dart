@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../core/fil_ready.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
@@ -104,7 +105,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   _row(Icons.check_circle, tr('문법 3스텝부터 · 언어감각 S6부터')),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 휴대폰·태블릿 어디서나')),
-                  _row(Icons.check_circle_outline, tr('자주 쓰는 문장(L0) 전부, L1 회화 절반, L2~L4 회화 다섯 편씩, 글자·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료'), muted: true),
+                  _row(Icons.check_circle_outline, tr('바로 문장 64개, L1 회화 절반, L2 회화 네 편·L3 회화 다섯 편, 알파벳·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료'), muted: true),
                   if (_loadFailed)
                     Padding(
                       padding: const EdgeInsets.symmetric(vertical: 10),
@@ -122,7 +123,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   Text(tr('필리핀어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
                   const SizedBox(height: 6),
                   for (final p in Purchase.plans.where((x) => !x.bundle && !x.exam)) _planTile(p, busy),
-                  if (Purchase.plans.any((x) => x.exam)) ...[
+                  if (isFilReady('opi') && Purchase.plans.any((x) => x.exam)) ...[ // OPI 메뉴가 없는 동안 프로+OPI 묶음은 숨김
                     const SizedBox(height: 8),
                     Text(tr('프로+OPI — 이용권 전부 + OPI · OPIc 실전연습'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
                     const SizedBox(height: 6),
