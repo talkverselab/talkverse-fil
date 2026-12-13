@@ -1,5 +1,9 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- GitHub 릴리스에서 업데이트 APK를 받아 설치 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- 마이크를 쓰는 화면(문장 말하기·성조연습)은 가려져 있다 — 묶음(speech_to_text·record)이 넣는 권한을 지운다(외부 리뷰 12-13, lo 와 같게).
+         앱 안 APK 설치 권한도 뺀다(Play 정책). 말하기를 열 때 RECORD_AUDIO 를 다시 넣는다. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="remove"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="필리핀어유니버스"

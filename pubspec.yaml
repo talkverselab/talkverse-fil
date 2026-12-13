@@ -1,7 +1,7 @@
 name: filipino_universe
 description: "필리핀어유니버스 — 한국 화자 필리핀어(타갈로그어) 학습 앱"
 publish_to: 'none'
-version: 0.1.0+11
+version: 0.1.0+13
 
 environment:
   sdk: ^3.11.5
@@ -108,6 +108,8 @@ flutter:
     - assets/data/content_manifest.json
     - assets/data/script_rev.json
     - assets/data/version.json
+    - assets/data/map_places.json   # L0 동네 지도 장소(ko 배치, 이름만 필리핀)
+    - assets/images/map/   # 동네 그림 = 서버 art/map/fil/l0_town.jpg
     - assets/audio/
     - assets/images/
     - assets/images/ipa/
