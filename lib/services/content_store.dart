@@ -17,7 +17,7 @@ class ContentStore {
   ContentStore._();
   static final ContentStore instance = ContentStore._();
 
-  static const _remote = 'https://raw.githubusercontent.com/talkverselab/talkverse-th/master/';
+  static const _remote = 'https://raw.githubusercontent.com/talkverselab/talkverse-fil/main/';
   static const _manifest = 'assets/data/content_manifest.json';
 
   /// 새 콘텐츠를 받으면 올라간다 — 화면·서비스가 듣고 다시 읽는다.
@@ -43,7 +43,7 @@ class ContentStore {
       if (await local.exists()) {
         final l = await _readManifest(await local.readAsString());
         final lv = (l['version'] as num?)?.toInt() ?? 0;
-        if (lv <= bundledVersion) {
+        if (!remoteEnabled || lv <= bundledVersion) {
           await root.delete(recursive: true);
         } else {
           activeVersion = lv;
@@ -77,7 +77,15 @@ class ContentStore {
   }
 
   /// 원격 manifest 와 비교해 바뀐 파일만 받는다. 받은 게 있으면 true.
+  /// 필리핀어앱은 GitHub 로 내용을 받지 않는다 — 이 길은 태국어앱 저장소를 가리켰다(외부 리뷰 12-13).
+  /// 내용 갱신은 서버 원고(ScriptSync) 하나만 쓴다. 옛 판이 받아 둔 파일은 init 이 지운다.
+  static const bool remoteEnabled = false;
+
   Future<bool> refresh() async {
+    if (!remoteEnabled) {
+      lastResult = '서버 원고만 씀';
+      return false;
+    }
     try {
       final remote = await _readManifest(await _get('$_remote$_manifest?t=${DateTime.now().millisecondsSinceEpoch ~/ 60000}'));
       final rv = (remote['version'] as num?)?.toInt() ?? 0;

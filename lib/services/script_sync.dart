@@ -32,7 +32,7 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/fil';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 15);
+  static const startupWait = Duration(seconds: 4); // 느린 망에서 시작 화면이 오래 멈추지 않게(외부 리뷰 12-13, 15→4초) — 나머지는 뒤에서
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;
@@ -146,13 +146,16 @@ class ScriptSync {
         final text = await (_fetch ?? _get)('$root/${e.key}?v=${e.value}');
         if (text == null || !sha1.convert(utf8.encode(text)).toString().startsWith(e.value)) return false;
         json.decode(text);
-        final f = File('${_dir!.path}/files/${e.key}');
+        // 받는 동안은 staging/ 에만 둔다 — 도중에 끊겨도 쓰던 판(files/ + state.json)은 그대로(외부 리뷰 12-13)
+        final f = File('${_dir!.path}/staging/${e.key}');
         await f.parent.create(recursive: true);
-        final tmp = File('${f.path}.tmp');
-        await tmp.writeAsString(text, flush: true);
-        await tmp.rename(f.path);
+        await f.writeAsString(text, flush: true);
         return true;
       }
+
+      try {
+        await Directory('${_dir!.path}/staging').delete(recursive: true);
+      } catch (_) {}
 
       for (var i = 0; i < need.length; i += 8) {
         final part = need.sublist(i, i + 8 > need.length ? need.length : i + 8);
@@ -160,6 +163,12 @@ class ScriptSync {
         for (final e in part) {
           over[e.key] = e.value;
         }
+      }
+      // 다 받았으면 한 번에 옮겨 넣고 바로 목록을 쓴다
+      for (final e in need) {
+        final dst = File('${_dir!.path}/files/${e.key}');
+        await dst.parent.create(recursive: true);
+        await File('${_dir!.path}/staging/${e.key}').rename(dst.path);
       }
       final removed = {for (final p in _base.keys) if (!files.containsKey(p)) p};
       await File('${_dir!.path}/state.json').writeAsString(json.encode({'rev': r, 'files': over, 'removed': removed.toList()}), flush: true);
@@ -183,7 +192,7 @@ class ScriptSync {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
       final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-th/0.1');
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-fil/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
       return await res.transform(utf8.decoder).join();

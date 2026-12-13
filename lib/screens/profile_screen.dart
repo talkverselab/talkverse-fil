@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import '../core/fil_ready.dart';
 import 'ui_lang_select_screen.dart';
 import 'package:flutter/foundation.dart';
@@ -81,7 +82,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        tr('학습자'),
+                        LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : tr('학습자'),
                         style: TextStyle(
                           color: AppColors.cream,
                           fontSize: 20,
@@ -90,14 +91,17 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         ),
                       ),
                       SizedBox(height: 4),
-                      Text(
-                        tr('Day 1 · 입문'),
+                      FutureBuilder<(int, int)>(
+                        future: Achieve.streakNow(),
+                        builder: (c, sn) => Text(
+                        trf('🔥 {0}일 연속 · 공부한 날 {1}일', [sn.data?.$1 ?? 0, sn.data?.$2 ?? 0]),
                         style: TextStyle(
                           color: AppColors.thongBright,
                           fontSize: 13,
                           fontWeight: FontWeight.w600,
-                          letterSpacing: 2,
+                          letterSpacing: 1,
                         ),
+                      ),
                       ),
                     ],
                   ),
@@ -153,7 +157,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             _SettingItem(
                 icon: Icons.translate,
                 title: tr('독음 표시'),
-                subtitle: KoReadingPrefs.show.value ? tr('켜짐') : tr('꺼짐 · 태국 글자만 보기'),
+                subtitle: KoReadingPrefs.show.value ? tr('켜짐') : tr('꺼짐 · 필리핀어 글만 보기'),
                 onTap: () async {
                   await KoReadingPrefs.switchShown(context);
                   if (mounted) setState(() {});
@@ -211,7 +215,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             _SettingItem(
                 icon: Icons.privacy_tip_outlined,
                 title: tr('개인정보처리방침'),
-                subtitle: 'talkverse.uk/talkverse/th/privacy',
+                subtitle: 'talkverse.uk/privacy',
                 onTap: () => Legal.open(Legal.privacy)),
             _SettingItem(
                 icon: Icons.copyright,

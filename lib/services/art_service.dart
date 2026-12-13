@@ -89,7 +89,7 @@ class ArtService {
       try {
         final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
         final req = await client.getUrl(Uri.parse('$sceneManifestUrl?episode=${Uri.encodeQueryComponent(episodeId)}'));
-        req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-th/0.2');
+        req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-fil/0.2');
         final res = await req.close().timeout(const Duration(seconds: 12));
         if (res.statusCode == 200) {
           final j = json.decode(await res.transform(utf8.decoder).join()) as Map<String, dynamic>;
@@ -121,7 +121,7 @@ class ArtService {
     try {
       final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
       final req = await client.getUrl(Uri.parse(manifestUrl));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-th/0.2');
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-fil/0.2');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode == 200) {
         final body = await res.transform(utf8.decoder).join();

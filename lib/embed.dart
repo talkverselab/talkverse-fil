@@ -1,6 +1,7 @@
 import 'screens/ui_lang_select_screen.dart';
 import 'package:flutter/material.dart';
 
+import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
 import 'core/thai_font.dart';
@@ -22,6 +23,9 @@ import 'services/learner_prefs.dart';
 import 'services/update_service.dart';
 import 'widgets/dev_note_overlay.dart';
 import 'services/usage.dart';
+import 'services/audio_service.dart';
+import 'services/dialogue_audio.dart';
+import 'services/tts_service.dart';
 
 export 'core/embed_env.dart' show embedded;
 
@@ -53,6 +57,7 @@ Future<void> embedInit({bool standalone = false}) async {
   await DevNotes.instance.load();
   await AuthService.instance.init(); // 실패해도 앱은 뜬다(오프라인)
   Usage.init(); // 화면 열람 기록(기다리지 않음)
+  WidgetsBinding.instance.addObserver(_PauseAudio()); // 앱이 뒤로 가면 소리를 멈춘다(외부 리뷰 12-13)
   Purchase.ownStream = standalone; // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다
   Entitlement.configure(); // 스토어 상품(기다리지 않음) — 가격표 ~/talkverse/PRICING.md
   if (standalone) UpdateService.instance.loadCurrent(); // 앱 버전 표시(단독 앱만)
@@ -62,7 +67,11 @@ Future<void> embedInit({bool standalone = false}) async {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
   // 그림(장면 컷·단어 그림)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작
-  _syncFirst = await ContentSync.instance.init(large: _isTablet(), female: LearnerPrefs.isFemale);
+  // 그림 목록 확인도 6초까지만 — 넘으면 묻지 않고 앱을 연다(다음 실행에 다시 확인)
+  _syncFirst = await ContentSync.instance
+      .init(large: _isTablet(), female: LearnerPrefs.isFemale)
+      .timeout(const Duration(seconds: 6), onTimeout: () => false)
+      .catchError((_) => false);
   // 콘텐츠만 바뀐 수정은 APK 없이 받는다 — 받으면 화면들이 revision 을 듣고 다시 읽는다.
   ContentStore.instance.refresh();
   DevNotes.instance.flushQueue();
@@ -111,10 +120,11 @@ class ThaiUniverseApp extends StatelessWidget {
             final mq = MediaQuery.of(context);
             return MediaQuery(
               data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-              child: DevNoteOverlay(child: child ?? const SizedBox.shrink()),
+              // 두 화면 기기(듀오) 가림·좌우 시스템 여백 — 모든 화면 공통(외부 리뷰 12-13)
+              child: DisplayFeatureInset(child: DevNoteOverlay(child: child ?? const SizedBox.shrink())),
             );
           },
-          home: _FirstLang(child: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen()),
+          home: _FirstLang(child: syncFirst && !SyncScreen.passed ? const SyncScreen(next: MainScreen()) : const MainScreen()),
         ),
       ),
     );
@@ -134,4 +144,18 @@ class _FirstLangState extends State<_FirstLang> {
   @override
   Widget build(BuildContext context) =>
       UiLang.chosen ? widget.child : UiLangSelectScreen(onDone: () => setState(() {}));
+}
+
+/// 앱이 뒤로 가면(홈 단추·전화·화면 끔) 재생 중인 회화 음성·기기 음성을 멈춘다.
+class _PauseAudio with WidgetsBindingObserver {
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.paused && state != AppLifecycleState.hidden) return;
+    try {
+      TtsService.instance.stopSequence();
+      TtsService.instance.stop();
+      DialogueAudio.instance.stop();
+      AudioService.instance.stop();
+    } catch (_) {}
+  }
 }

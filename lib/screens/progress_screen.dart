@@ -139,6 +139,8 @@ class _ProgressScreenState extends State<ProgressScreen> {
               padding: const EdgeInsets.all(16),
               children: [
                 const AchievementSection(),
+                // 옛 이야기(L1~L3 문장) 내용이 없는 동안은 성취 칸만 — 0/0 문장 칸을 그리지 않는다(외부 리뷰 12-13)
+                if (_turnsTotal > 0) ...[
                 _OverallCard(
                   percent: _turnsTotal == 0 ? 0 : _learnedTotal / _turnsTotal,
                   learned: _learnedTotal,
@@ -212,6 +214,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                         _ => AppColors.thongDeep,
                       },
                     )),
+                ],
               ],
             ),
     );

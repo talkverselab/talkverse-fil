@@ -54,6 +54,17 @@ class Achieve {
     tick.value++;
   }
 
+  /// 지금 연속 일수와 공부한 날 수(홈 불꽃·프로필).
+  static Future<(int, int)> streakNow() async {
+    try {
+      final p = await Prefs.getInstance();
+      final days = {...?p.getStringList(_kDays)};
+      return (streakOf(days, DateTime.now()), days.length);
+    } catch (_) {
+      return (0, 0);
+    }
+  }
+
   /// 오늘(또는 어제)까지 이어진 날 수.
   static int streakOf(Set<String> days, DateTime now) {
     var d = DateTime(now.year, now.month, now.day);

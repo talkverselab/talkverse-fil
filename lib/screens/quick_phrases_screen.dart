@@ -8,6 +8,7 @@ import '../services/ko_reading.dart';
 import '../services/memorized_store.dart';
 import '../services/tts_service.dart';
 import '../widgets/thai_decor.dart';
+import '../widgets/l0_map.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/embed_env.dart';
@@ -25,8 +26,9 @@ class _Category {
   final String id;
   final String name;
   final String emoji;
+  final String place; // 동네 지도 장소 id(assets/data/map_places.json)
   final List<_Phrase> phrases;
-  _Category(this.id, this.name, this.emoji, this.phrases);
+  _Category(this.id, this.name, this.emoji, this.place, this.phrases);
 }
 
 class _Phrase {
@@ -42,9 +44,15 @@ class _QuickPhrasesScreenState extends State<QuickPhrasesScreen> {
   bool _loading = true;
   StudyMode _mode = StudyMode.all;
 
+  List<L0Place> _places = const [];
+  bool _showMap = true;
+
   @override
   void initState() {
     super.initState();
+    L0Place.load().then((p) {
+      if (mounted) setState(() => _places = p);
+    });
     MemorizedStore.load().then((_) {
       if (mounted) setState(() {});
     });
@@ -77,6 +85,7 @@ class _QuickPhrasesScreenState extends State<QuickPhrasesScreen> {
             c['id'] as String? ?? '',
             c['name'] as String? ?? '',
             c['emoji'] as String? ?? '💬',
+            c['place'] as String? ?? '',
             [
               for (final p in (c['phrases'] as List? ?? []).whereType<Map>())
                 _Phrase(
@@ -143,6 +152,35 @@ class _QuickPhrasesScreenState extends State<QuickPhrasesScreen> {
               child: CircularProgressIndicator(color: AppColors.kluayMai))
           : Column(
               children: [
+                // L0 상황 지도 — 묶음마다 동네 장소 핀(12-13 사용자 지시, 한국어앱 본보기). 핀을 누르면 그 묶음, 「지도 접기」로 문장 칸을 넓힌다.
+                if (_places.isNotEmpty && _showMap)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 10, 12, 4),
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 560),
+                      child: ValueListenableBuilder<int>(
+                        valueListenable: MemorizedStore.version,
+                        builder: (context, _, _) => L0PlaceMap(
+                          places: _places,
+                          total: {for (final c in _categories) c.place: 1},
+                          done: {for (final c in _categories) if (c.phrases.isNotEmpty && c.phrases.every((p) => MemorizedStore.contains(p.th))) c.place: 1},
+                          onTap: (p) {
+                            final i = _categories.indexWhere((c) => c.place == p.id);
+                            if (i >= 0) setState(() => _catIdx = i);
+                          },
+                        ),
+                      ),
+                    ),
+                  ),
+                if (_places.isNotEmpty)
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: TextButton.icon(
+                      onPressed: () => setState(() => _showMap = !_showMap),
+                      icon: Icon(_showMap ? Icons.expand_less : Icons.map_outlined, size: 18, color: AppColors.khramLight),
+                      label: Text(_showMap ? tr('지도 접기') : tr('동네 지도 보기'), style: const TextStyle(fontSize: 12, color: AppColors.khramLight)),
+                    ),
+                  ),
                 Container(
                   color: AppColors.creamDeep,
                   padding:

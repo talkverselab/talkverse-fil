@@ -307,22 +307,7 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                     ),
-                    const StreakChip(days: 1),
-                    const SizedBox(width: 8),
-                    Container(
-                      width: 36,
-                      height: 36,
-                      decoration: BoxDecoration(
-                        color: AppColors.cream,
-                        border: Border.all(color: AppColors.thong),
-                        shape: BoxShape.circle,
-                      ),
-                      child: const Icon(
-                        Icons.person,
-                        color: AppColors.kluayMai,
-                        size: 20,
-                      ),
-                    ),
+                    const LiveStreakChip(), // 눌러도 아무 일 없던 사람 동그라미는 뺐다(프로필은 아래 탭)
                   ],
                 ),
                 const SizedBox(height: 18),

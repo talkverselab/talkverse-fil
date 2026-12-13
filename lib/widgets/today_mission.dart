@@ -1,3 +1,4 @@
+import '../services/achievements.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -153,6 +154,20 @@ class TodayMissionCard extends StatelessWidget {
 }
 
 /// 🔥 streak counter — 헤더용 작은 칩
+/// 실제 연속 일수로 그리는 불꽃 칩 — 공부 기록(Achieve.tick)이 바뀌면 다시 읽는다(외부 리뷰 12-13: 늘 1 이었다).
+class LiveStreakChip extends StatelessWidget {
+  const LiveStreakChip({super.key});
+
+  @override
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(
+        valueListenable: Achieve.tick,
+        builder: (c, _, _) => FutureBuilder<(int, int)>(
+          future: Achieve.streakNow(),
+          builder: (c, s) => StreakChip(days: s.data?.$1 ?? 0),
+        ),
+      );
+}
+
 class StreakChip extends StatelessWidget {
   final int days;
   const StreakChip({super.key, required this.days});

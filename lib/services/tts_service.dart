@@ -1,11 +1,14 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
 import '../core/platform.dart';
 
-/// flutter_tts 기반 — 시스템 fil-PH voice 사용.
+/// flutter_tts 기반 — 시스템 fil-PH(없으면 tl-PH) voice 사용.
 ///
 /// 화자별 음성: 기기에 남/여 th 보이스가 있으면 voice 전환,
 /// 없으면 피치(남 0.72 / 여 1.12)로 구분한다.
+const kTtsLang = 'fil-PH';
+
 class TtsService {
   TtsService._();
   static final TtsService instance = TtsService._();
@@ -32,15 +35,25 @@ class TtsService {
         IosTextToSpeechAudioMode.spokenAudio,
       );
     }
-    await _tts.setLanguage('fil-PH');
+    await _tts.setLanguage(kTtsLang);
     await _tts.setSpeechRate(0.45);
     await _tts.setPitch(1.0);
     await _tts.setVolume(1.0);
     _tts.setCompletionHandler(() => _speaking = null);
     _tts.setCancelHandler(() => _speaking = null);
     _tts.setErrorHandler((msg) => _speaking = null);
+    try {
+      bool av(dynamic r) => r == true || r == 1;
+      voiceReady.value = av(await _tts.isLanguageAvailable(kTtsLang)) || av(await _tts.isLanguageAvailable('tl-PH'));
+    } catch (_) {
+      voiceReady.value = false;
+    }
     _initialized = true;
   }
+
+  /// 이 기기에 필리핀어 음성이 있는가 — 없으면 읽지 않고(다른 언어 음성으로 읽히지 않는다) 화면이 안내를 띄운다(외부 리뷰 12-13, lo 와 같게).
+  final ValueNotifier<bool> voiceReady = ValueNotifier(true);
+  Future<void> probe() => _ensureInit();
 
   /// th 보이스 중 이름에 male/female 힌트가 있는 것을 1회 스캔.
   Future<void> _scanVoices() async {
@@ -53,7 +66,8 @@ class TtsService {
         if (v is! Map) continue;
         final name = (v['name'] ?? '').toString();
         final locale = (v['locale'] ?? '').toString();
-        if (!locale.toLowerCase().startsWith('th')) continue;
+        final lc = locale.toLowerCase();
+        if (!lc.startsWith('fil') && !lc.startsWith('tl')) continue;
         final lower = name.toLowerCase();
         final voice = {'name': name, 'locale': locale};
         // 안드로이드는 이름에 male/female 이 들어 있고, iOS 는 사람 이름(Kanya 등)이다.
@@ -98,6 +112,7 @@ class TtsService {
     await _ensureInit();
     await _tts.stop();
     _speaking = null;
+    if (!voiceReady.value) return;
     final seq = ++_requestSeq;
     await Future.delayed(playDelay);
     if (seq != _requestSeq) return; // 지연 중 새 요청이 오면 이전 요청은 버린다
@@ -110,7 +125,7 @@ class TtsService {
       await _tts.setVoice(voice);
     } else {
       // 이전 speakAs 가 남긴 voice 를 초기화하기 위해 언어 재설정
-      await _tts.setLanguage('fil-PH');
+      await _tts.setLanguage(kTtsLang);
     }
     await _tts.setPitch(pitch);
     _speaking = text;
@@ -120,6 +135,11 @@ class TtsService {
   /// 한 문장을 끝까지 읽고 돌아온다(회화 순차 재생용). stop() 으로 중단하면 바로 돌아온다.
   Future<void> speakAndWait(String text, {required String gender, double? rate}) async {
     await _ensureInit();
+    if (!voiceReady.value) {
+      // 음성이 없으면 읽을 시간만큼 머문다 — 순차 재생이 한꺼번에 넘어가지 않게.
+      await Future.delayed(Duration(milliseconds: 700 + text.length * 90));
+      return;
+    }
     await _tts.awaitSpeakCompletion(true);
     try {
       await speakAs(text, gender: gender, rate: rate);

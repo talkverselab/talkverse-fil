@@ -96,16 +96,20 @@ class _PaywallScreenState extends State<PaywallScreen> {
               child: SingleChildScrollView(
                 padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  Text(tr('필리핀어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.kluayMai)),
+                  Row(children: [
+                    Expanded(child: Text(tr('필리핀어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.kluayMai))),
+                    // 닫기 단추는 언제나 보이게(스토어 심사, 외부 리뷰 12-13)
+                    IconButton(tooltip: tr('닫기'), icon: const Icon(Icons.close, color: AppColors.khram), onPressed: () => Navigator.maybePop(context)),
+                  ]),
                   Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.khram)),
                   const SizedBox(height: 10),
                   // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                  _row(Icons.check_circle, tr('회화 2단계 이상(L2~) 전 편')),
-                  _row(Icons.check_circle, tr('문법 3스텝부터 · 언어감각 S6부터')),
+                  _row(Icons.check_circle, tr('회화 150편 전부(무료 29편)')),
+                  _row(Icons.check_circle, tr('문법 3단계부터 · 언어감각 6~10회')),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 휴대폰·태블릿 어디서나')),
-                  _row(Icons.check_circle_outline, tr('바로 문장 64개, L1 회화 절반, L2 회화 네 편·L3 회화 다섯 편, 알파벳·발음·단어 기본, 문법 1~2스텝, 언어감각 S1~S5는 무료'), muted: true),
+                  _row(Icons.check_circle_outline, tr('무료: 바로 문장 64개, 회화 29편, 알파벳·발음·단어 기본, 문법 1~2단계, 언어감각 1~5회'), muted: true),
                   if (_loadFailed)
                     Padding(
                       padding: const EdgeInsets.symmetric(vertical: 10),
@@ -119,6 +123,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                         ]),
                       ]),
                     ),
+                  // 상품을 못 받았으면 상품 줄·구매 단추·해지 안내를 숨긴다(위 「다시 시도」·「닫기」만)
+                  if (Purchase.products.value.isNotEmpty) ...[
                   const SizedBox(height: 10),
                   Text(tr('필리핀어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
                   const SizedBox(height: 6),
@@ -162,11 +168,12 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 8),
                   Text(
                     isIOS
-                        ? tr('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소')
-                        : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → Talkverse → 해지'),
+                        ? tr('구독 해지: 설정 → 내 이름(Apple ID) → 구독 → 필리핀어유니버스 → 구독 취소')
+                        : tr('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → 필리핀어유니버스 → 해지'),
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11.5, color: AppColors.khramLight, height: 1.4),
                   ),
+                  ],
                   const SizedBox(height: 4),
                   Text(tr('환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.'),
                       textAlign: TextAlign.center, style: const TextStyle(fontSize: 11.5, color: AppColors.khramLight, height: 1.4)),

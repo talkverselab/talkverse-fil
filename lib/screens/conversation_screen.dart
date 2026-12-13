@@ -51,12 +51,6 @@ class _ConversationScreenState extends State<ConversationScreen> {
                     color: AppColors.khram,
                     fontSize: 16,
                     fontWeight: FontWeight.w800)),
-            SizedBox(height: 2),
-            Text('บทสนทนา',
-                style: TextStyle(
-                    color: AppColors.khramLight,
-                    fontSize: 10,
-                    letterSpacing: 2)),
           ],
         ),
         backgroundColor: AppColors.cream,
@@ -75,9 +69,9 @@ class _ConversationScreenState extends State<ConversationScreen> {
     return CustomScrollView(
       slivers: [
         SliverToBoxAdapter(child: _newDialogues()),
-        SliverToBoxAdapter(child: _storyHub()),
-        SliverToBoxAdapter(child: _contentHub()),
-        SliverToBoxAdapter(child: _corpusHub()),
+        if (isFilReady('oldstory')) SliverToBoxAdapter(child: _storyHub()), // 태국어 바탕 묶음 — 필리핀어 내용이 생길 때까지 가림(외부 리뷰 12-13, lo 와 같게)
+        if (isFilReady('thai_grammar')) SliverToBoxAdapter(child: _contentHub()), // 태국어 바탕 묶음 — 필리핀어 내용이 생길 때까지 가림(외부 리뷰 12-13, lo 와 같게)
+        if (isFilReady('corpus')) SliverToBoxAdapter(child: _corpusHub()), // 태국어 바탕 묶음 — 필리핀어 내용이 생길 때까지 가림(외부 리뷰 12-13, lo 와 같게)
         const SliverToBoxAdapter(child: SizedBox(height: 80)),
       ],
     );
@@ -167,7 +161,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
                                 style: const TextStyle(fontSize: 22)),
                             const SizedBox(height: 4),
                             Text(
-                              '${i + 1}. ${meta.title}',
+                              '${i + 1}. ${showText(meta.title)}',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: const TextStyle(
