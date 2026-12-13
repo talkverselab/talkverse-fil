@@ -78,6 +78,18 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
               children: [
                 TodayCut(level: level),
                 const SizedBox(height: 10),
+                // 맨 위 줄 = 토크버스 필수 회화(서버 원고의 series — 편 id 를 코드에 두지 않음)
+                if (svc.essentials.isNotEmpty) ...[
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(2, 6, 2, 8),
+                    child: Row(children: [
+                      Expanded(child: Text('⭐ ${tr('토크버스 필수 회화')}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.khram))),
+                      Text(trf('{0}편', [svc.essentials.length]), style: const TextStyle(fontSize: 11, color: AppColors.thongDeep)),
+                    ]),
+                  ),
+                  for (final d in svc.essentials) Padding(padding: const EdgeInsets.only(bottom: 8), child: DialogueTile(d: d)),
+                  const SizedBox(height: 6),
+                ],
                 for (final lv in DialogueService.levels)
                   if (svc.count(lv) > 0 && (!hasR0 || (lv != 'R0' && lv != 'R1') || lv == level)) ...[
                     _LevelHeader(lv: lv, count: svc.count(lv)),
@@ -201,8 +213,20 @@ class DialogueListScreen extends StatelessWidget {
         padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
         itemCount: list.length,
         separatorBuilder: (_, _) => const SizedBox(height: 8),
-        itemBuilder: (context, i) {
-          final d = list[i];
+        itemBuilder: (context, i) => DialogueTile(d: list[i]),
+      ),
+    );
+  }
+}
+
+/// 편 한 칸(목록·첫 화면 필수 회화 줄 공용). 필수 회화 편은 제목 앞에 「★ 필수」.
+class DialogueTile extends StatelessWidget {
+  final Dialogue d;
+  const DialogueTile({super.key, required this.d});
+
+  @override
+  Widget build(BuildContext context) {
+    final svc = DialogueService.instance;
           return Container(
             decoration: BoxDecoration(color: AppColors.cream, border: Border.all(color: AppColors.thong), borderRadius: BorderRadius.circular(14), boxShadow: kCutShadow),
             child: Material(
@@ -212,7 +236,19 @@ class DialogueListScreen extends StatelessWidget {
                   if (await Entitlement.gate(context, Entitlement.dialogueFree(d)) && context.mounted) openPane(context, (_) => DialogueScreen(dialogue: d));
                 },
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
-                title: Text('${showText(d.title)}${svc.isDone(d.id) ? ' ✓' : ''}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.khram)),
+                title: Text.rich(TextSpan(children: [
+                  if (d.essential)
+                    WidgetSpan(
+                      alignment: PlaceholderAlignment.middle,
+                      child: Container(
+                        margin: const EdgeInsets.only(right: 6),
+                        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                        decoration: BoxDecoration(color: const Color(0xFFC44536), borderRadius: BorderRadius.circular(9)),
+                        child: Text('★ ${tr('필수')}', style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w900, color: Colors.white)),
+                      ),
+                    ),
+                  TextSpan(text: '${showText(d.title)}${svc.isDone(d.id) ? ' ✓' : ''}'),
+                ]), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.khram)),
                 subtitle: Text('${d.isChat ? '💬 ' : ''}${d.sceneShown}', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.thongDeep, height: 1.3)),
                 trailing: !Entitlement.dialogueOpen(d)
                     ? const LockBadge()
@@ -220,9 +256,6 @@ class DialogueListScreen extends StatelessWidget {
               ),
             ),
           );
-        },
-      ),
-    );
   }
 }
 

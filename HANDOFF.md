@@ -2,6 +2,13 @@
 
 _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈로그어 캄보디아어 세션 추가 … 저장소 새로 만들기 깃새로 만들기」)로 만들었고, 같은 날 라오어앱을 그대로 복제해 빌드 1 을 올렸다._
 
+## 지금 상태 (12-14) — 토크버스 필수 회화 5편, 빌드 14
+- 5편 `tv_01~05`(R1, 숫자·시간·요일·돈·큰 숫자, 편당 14줄·끝줄 반전) = `assets/data/dialogues/R1/{life,friends}/` (사본 `data/newdlg/TV/`), 각 편 `"series": "토크버스 필수 회화"` · 서버 원고 rev 38.
+- 앱: `Dialogue.series`/`essential`, `DialogueService.essentials` → 회화 첫 화면 오늘의 컷 아래 맨 위 줄 「⭐ 토크버스 필수 회화」 + 칸마다 「★ 필수」(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 달고 떼면 그대로). 주제 목록에서는 필수 편을 뺀다. 확인 시험 `integration_test/tv_shots_test.dart`, 컷 `~/talkverse/READY/shots/fil/tv_essential/`.
+- **검수 못 함**: M4 제미나이 크롬(9273)이 로그아웃 상태(LOGOUT) — 쿠키 복사 금지라 진행. 사용자가 M4 `~/chrome-gemini-fil` 프로필에서 구글 로그인하면 `GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py data/newdlg/TV/gemini_prompt_20261214.md data/newdlg/TV/gemini_review_20261214.txt`(도구는 vi eadf1a5d ANS 줄로 고침).
+- **번역 남음**(12-14 uk 공지: 사용자가 말할 때까지 20개 언어 번역 금지): 5편 제목·장면·뜻은 한국어만. 뱃지 두 문구만 vi 묶음 것을 가져옴(vi 화면 언어는 ko 앱 vi 묶음).
+- 그림 요청서 `~/talkverse/READY/fil_tv_scene_request_20261214.md` — 검수 전이라 그리기 보류로 적음. 음성은 GPU 차례 때.
+
 ## 지금 상태 (12-13) — 외부 앱 리뷰(26개 언어) 수정 + L0 동네 지도, 빌드 13
 - 빌드 13: https://apps.talkverse.uk/OfRup/1384 · PC 백업 끝(크기 대조) · 서버 원고 rev 37 · iOS 는 올리지 않음(통합 앱은 uk). 확인 컷 `~/talkverse/READY/shots/fil/fix_review26/`.
 - 고친 것: 결제(구매·복원 예외, 복원 30초, 영수증 400만 버림, 기한 남은 것만 복원됨, 안드로이드 구독 바꾸기 매개변수, 종합 이용권 칸 합치기) · 결제창(X, 숫자로 쓴 혜택, 「설정」·앱 이름 해지 안내, 상품 못 받으면 숨김) · 이용 기록 공용 판(로그인 때만, 로그아웃·탈퇴 때 비움) · 계정 요청 15초·탈퇴 창 구독 안내·「심사용 계정으로 로그인」 · 태국어 저장소 내용 길(ContentStore) 끔·태국어 글 3곳·개인정보 주소(공용 talkverse.uk/privacy — fil 전용 쪽 없음) · 내려받기 먼저 묻고 나중에는 멈춤·언어 바꿀 때 안 뜸·시작 대기 4~6초·main 예외 · 서버 원고는 다 받은 뒤 한 번에 · 설치 권한·FileProvider·업데이트 화면·마이크 권한(tools:node=remove) 뺌 · Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0(Flutter 3.50 요구) · 회화 화면 태국어 묶음·진행 탭 0/0 칸 가림 · 홈 불꽃·프로필 실제 값 · 필리핀어 음성 없음 안내(voice 고르기 th 버그) · 뒤로 가면 소리 멈춤 · 두 화면 여백 · 스토어 문서 fil 판.

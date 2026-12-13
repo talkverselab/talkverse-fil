@@ -10,7 +10,7 @@ sys.path.insert(0, '/Users/talkverse/Hanja/tools'); import grok_cdp as g
 import websocket
 PORT = os.environ.get('GEMINI_CDP_PORT', '9226'); g.PORT = PORT; g.BASE = 'http://127.0.0.1:' + PORT
 src, dst = sys.argv[1], sys.argv[2]
-ANS = "[...document.querySelectorAll('model-response')].map(e=>e.innerText)"
+ANS = "[...document.querySelectorAll('model-response')].map(e=>{const out=[];e.querySelectorAll('p,li,h1,h2,h3,h4,td,th,pre').forEach(x=>{if(!x.querySelector('p,li'))out.push(x.textContent.trim())});return out.length?out.join(String.fromCharCode(10)):e.textContent})"  # 2026-12-14 zh 제보: 백그라운드 탭에서 innerText 가 첫 단락만 줌 → 블록별 textContent
 if os.environ.get('GEMINI_TEXTCONTENT') == '1':   # 답이 접혀서(innerText 에 안 잡혀) 첫 줄만 들어올 때 — 숨은 글까지 읽는다(문단마다 줄바꿈)
     ANS = "[...document.querySelectorAll('model-response')].map(e=>[...e.querySelectorAll('p,li,h1,h2,h3,pre,td')].filter(x=>!x.querySelector('p,li')).map(x=>x.textContent).join('\\n'))"
 BOX = "document.querySelector('rich-textarea .ql-editor, div[contenteditable=true]')"

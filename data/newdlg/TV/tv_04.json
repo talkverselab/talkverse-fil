@@ -1,0 +1,183 @@
+{
+ "id": "tv_04",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "돈 필수 회화 · 망고 얼마예요?",
+ "emoji": "🥭",
+ "scene": "동네 시장 과일 가게. {name}이 리타 아주머니에게 망고 값을 깎는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Manang Lita"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "필수 돈: piso·magkano 와 값에 쓰는 스페인어 숫자(singkwenta·sitenta)",
+ "expressions": [],
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Magkano po ang mangga?",
+   "rd": "막까노 뽀 앙 망가?",
+   "ko": "망고 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sitenta ang isang kilo.",
+   "rd": "시뗀따 앙 이상 낄로.",
+   "ko": "1킬로에 70페소.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sitenta? Mahal po. Singkwenta na lang?",
+   "rd": "시뗀따? 마할 뽀. 싱꿴따 나 랑?",
+   "ko": "70이요? 비싸요. 50에 안 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Hay naku. Sisenta. Last price na ’yan.",
+   "rd": "하이 나꾸. 시센따. 라스트 프라이스 나 얀.",
+   "ko": "아이고. 60. 그게 마지막 가격이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Singkwenta’y singko po?",
+   "rd": "싱꿴따이 싱꼬 뽀?",
+   "ko": "55는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige na nga. Ilang kilo?",
+   "rd": "시게 나 응아. 일랑 낄로?",
+   "ko": "알았다, 알았어. 몇 킬로?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Dalawang kilo po.",
+   "rd": "달라왕 낄로 뽀.",
+   "ko": "2킬로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Isandaan at sampu lahat.",
+   "rd": "이산다안 앗 삼뿌 라핫.",
+   "ko": "다 해서 110페소.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ito po.",
+   "rd": "이또 뽀.",
+   "ko": "여기요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Isang libo? Wala akong panukli!",
+   "rd": "이상 리보? 왈라 아꽁 빠누끌리!",
+   "ko": "천 페소짜리? 거스름돈이 없어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ay, wala rin po akong barya.",
+   "rd": "아이, 왈라 린 뽀 아꽁 바르야.",
+   "ko": "아, 저도 잔돈이 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "E ’di… bilhin mo na lang lahat.",
+   "rd": "에 디… 빌힌 모 나 랑 라핫.",
+   "ko": "그럼… 그냥 다 사.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Lahat?!",
+   "rd": "라핫?!",
+   "ko": "다요?!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Oo. Isang libo lahat. Sakto! Barato pa.",
+   "rd": "오오. 이상 리보 라핫. 삭또! 바라또 빠.",
+   "ko": "그래. 전부 천 페소. 딱 맞네! 덤도 줄게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}
