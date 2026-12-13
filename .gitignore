@@ -74,3 +74,4 @@ android/app/*.jks
 key.properties
 *.jks
 .work/
+android/build/reports/
