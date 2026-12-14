@@ -5,7 +5,7 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 ## 지금 상태 (12-14) — 토크버스 필수 회화 5편, 빌드 14
 - 5편 `tv_01~05`(R1, 숫자·시간·요일·돈·큰 숫자, 편당 14줄·끝줄 반전) = `assets/data/dialogues/R1/{life,friends}/` (사본 `data/newdlg/TV/`), 각 편 `"series": "토크버스 필수 회화"` · 서버 원고 rev 38.
 - 앱: `Dialogue.series`/`essential`, `DialogueService.essentials` → 회화 첫 화면 오늘의 컷 아래 맨 위 줄 「⭐ 토크버스 필수 회화」 + 칸마다 「★ 필수」(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 달고 떼면 그대로). 주제 목록에서는 필수 편을 뺀다. 확인 시험 `integration_test/tv_shots_test.dart`, 컷 `~/talkverse/READY/shots/fil/tv_essential/`.
-- **검수 못 함**: M4 제미나이 크롬(9273)이 로그아웃 상태(LOGOUT) — 쿠키 복사 금지라 진행. 사용자가 M4 `~/chrome-gemini-fil` 프로필에서 구글 로그인하면 `GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py data/newdlg/TV/gemini_prompt_20261214.md data/newdlg/TV/gemini_review_20261214.txt`(도구는 vi eadf1a5d ANS 줄로 고침).
+- **검수 못 함**: M4 제미나이 크롬(9273)이 로그아웃 상태(LOGOUT) — 쿠키 복사 금지라 진행. 사용자가 M4 `~/chrome-gemini-fil` 프로필에서 구글 로그인하면 `GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py data/newdlg/TV/gemini_prompt_20261214.md data/newdlg/TV/gemini_review_20261214.txt`(도구는 vi eadf1a5d ANS 줄로 고침). **검수 작업(보내기·답 읽기·원고 반영)은 Opus 하위 에이전트(model opus)로**(12-14 사용자 지시, NOTICES) — 본 세션·Sonnet 으로 돌리지 않는다.
 - **번역 남음**(12-14 uk 공지: 사용자가 말할 때까지 20개 언어 번역 금지): 5편 제목·장면·뜻은 한국어만. 뱃지 두 문구만 vi 묶음 것을 가져옴(vi 화면 언어는 ko 앱 vi 묶음).
 - 그림 요청서 `~/talkverse/READY/fil_tv_scene_request_20261214.md` — 검수 전이라 그리기 보류로 적음. 음성은 GPU 차례 때.
 
