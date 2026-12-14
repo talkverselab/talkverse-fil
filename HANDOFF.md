@@ -7,6 +7,7 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - 앱: `Dialogue.series`/`essential`, `DialogueService.essentials` → 회화 첫 화면 오늘의 컷 아래 맨 위 줄 「⭐ 토크버스 필수 회화」 + 칸마다 「★ 필수」(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 달고 떼면 그대로). 주제 목록에서는 필수 편을 뺀다. 확인 시험 `integration_test/tv_shots_test.dart`, 컷 `~/talkverse/READY/shots/fil/tv_essential/`.
 - **검수 못 함**: M4 제미나이 크롬(9273)이 로그아웃 상태(LOGOUT) — 쿠키 복사 금지라 진행. 사용자가 M4 `~/chrome-gemini-fil` 프로필에서 구글 로그인하면 `GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py data/newdlg/TV/gemini_prompt_20261214.md data/newdlg/TV/gemini_review_20261214.txt`(도구는 vi eadf1a5d ANS 줄로 고침). **검수 작업(보내기·답 읽기·원고 반영)은 Opus 하위 에이전트(model opus)로**(12-14 사용자 지시, NOTICES) — 본 세션·Sonnet 으로 돌리지 않는다.
 - **번역 남음**(12-14 uk 공지: 사용자가 말할 때까지 20개 언어 번역 금지): 5편 제목·장면·뜻은 한국어만. 뱃지 두 문구만 vi 묶음 것을 가져옴(vi 화면 언어는 ko 앱 vi 묶음).
+- **Fable 재작성 대기**(12-14 11:00 공지: 필수 회화 원고는 Fable 하위 에이전트가 쓴다, Opus 로 쓴 5편은 재작업): Fable 호출이 한도로 실패(12-19 13:00 풀림) → Opus 로 대신 쓰지 않고 uk 에 알림. 풀리면 Fable 에이전트로 다시 쓰기 → 서버 원고 올림(빌드 안 함) → 그림 요청서 첫 줄 「Fable 작성 원고」 → uk 에 「fil 필수 회화 Fable 재작성 끝」. 지금 서버·빌드 14 의 5편은 Opus 원고.
 - 그림 요청서 `~/talkverse/READY/fil_tv_scene_request_20261214.md` — 검수 전이라 그리기 보류로 적음. 음성은 GPU 차례 때.
 
 ## 지금 상태 (12-13) — 외부 앱 리뷰(26개 언어) 수정 + L0 동네 지도, 빌드 13
