@@ -1,0 +1,182 @@
+{
+ "id": "tv_09",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "시제 필수 회화 · 밥 먹었니?",
+ "emoji": "🍚",
+ "scene": "{name}이 사는 하숙집. 집주인 코라 아주머니는 마주칠 때마다 밥 먹었냐고 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tita Cora"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "동사 kain(먹다)의 세 가지 때: kumain(먹었다) · kumakain(먹고 있다) · kakain(먹을 것이다) · Kumain ka na?(밥 먹었니?) · hindi pa(아직)",
+ "expressions": [],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "th": "Uy, kumain ka na?",
+   "rd": "우이, 꾸마인 까 나?",
+   "ko": "어, 밥 먹었니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "th": "Opo, Tita. Kumain na po ako kanina.",
+   "rd": "오뽀, 띠따. 꾸마인 나 뽀 아꼬 까니나.",
+   "ko": "네, 아주머니. 아까 먹었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "th": "Kanina pa 'yon! Kain ulit!",
+   "rd": "까니나 빠 욘! 까인 울릿!",
+   "ko": "그건 아까잖아! 또 먹어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "O, kumain ka na ba?",
+   "rd": "오, 꾸마인 까 나 바?",
+   "ko": "얘, 밥은 먹었니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Kumakain po ako ngayon. Ito po, biskwit.",
+   "rd": "꾸마까인 뽀 아꼬 응아욘. 이또 뽀, 비스뀟.",
+   "ko": "지금 먹고 있어요. 이거요, 비스킷.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Biskwit? Hindi 'yan pagkain! Kanin ang pagkain.",
+   "rd": "비스뀟? 힌디 얀 빡까인! 까닌 앙 빡까인.",
+   "ko": "비스킷? 그건 밥이 아니야! 쌀밥을 먹어야 밥이지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "th": "Kumain ka na?",
+   "rd": "꾸마인 까 나?",
+   "ko": "밥 먹었니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "th": "Hindi pa po. Kakain po ako mamaya.",
+   "rd": "힌디 빠 뽀. 까까인 뽀 아꼬 마마야.",
+   "ko": "아직요. 이따가 먹을 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "th": "Mamaya? Ngayon na! Halika, may sinigang.",
+   "rd": "마마야? 응아욘 나! 할리까, 마이 시니강.",
+   "ko": "이따가? 지금 먹어! 이리 와, 시니강 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "th": "Kumain, kumakain, kakain… Kahit ano po ang sagot ko, kain pa rin!",
+   "rd": "꾸마인, 꾸마까인, 까까인… 까힛 아노 뽀 앙 사곳 꼬, 까인 빠 린!",
+   "ko": "먹었다, 먹고 있다, 먹을 거다… 뭐라고 대답해도 결국 먹으라네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Kayo po, Tita? Kumain na po ba kayo?",
+   "rd": "까요 뽀, 띠따? 꾸마인 나 뽀 바 까요?",
+   "ko": "아주머니는요? 진지 드셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Hindi pa. Kanina pa kita hinihintay.",
+   "rd": "힌디 빠. 까니나 빠 끼따 히니힌따이.",
+   "ko": "아직. 아까부터 널 기다리고 있었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ako po? Bakit po?",
+   "rd": "아꼬 뽀? 바낏 뽀?",
+   "ko": "저를요? 왜요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Ayokong kumain nang mag-isa. Kaya araw-araw kitang tinatanong!",
+   "rd": "아요꽁 꾸마인 낭 막 이사. 까야 아라우 아라우 끼땅 띠나따농!",
+   "ko": "혼자 먹기 싫거든. 그래서 날마다 너한테 물어본 거야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

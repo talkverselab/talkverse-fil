@@ -1,0 +1,182 @@
+{
+ "id": "tv_08",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "'아니' 필수 회화 · 섞을 게 없는 할로할로",
+ "emoji": "🍧",
+ "scene": "무더운 오후, 동네 할로할로 가게. {name}이 싫어하는 재료를 빼 달라고 하는데 '아니'가 자꾸 틀린다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ate Weng"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "'아니' 셋: hindi(~이 아니다·안 ~) · wala / walang ~(없다·~ 없이) · huwag(하지 마)",
+ "expressions": [],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, isang halo-halo po. Hindi po beans.",
+   "rd": "아떼, 이상 할로 할로 뽀. 힌디 뽀 빈스.",
+   "ko": "저기요, 할로할로 하나 주세요. 콩이 아니에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ha? Hindi beans? Siyempre, halo-halo 'to, hindi beans!",
+   "rd": "하? 힌디 빈스? 시옘쁘레, 할로 할로 또, 힌디 빈스!",
+   "ko": "응? 콩이 아니라고? 당연하지, 이건 할로할로지 콩이 아니야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Hindi po… ano… no beans po!",
+   "rd": "힌디 뽀… 아노… 노 빈스 뽀!",
+   "ko": "그게 아니라… 그… 콩은 빼 주세요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ah, walang beans! \"Wala\" ang sabihin mo, hindi \"hindi\".",
+   "rd": "아, 왈랑 빈스! 왈라 앙 사비힌 모, 힌디 힌디.",
+   "ko": "아, 콩 없이! '힌디'가 아니라 '왈라'라고 해야지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Walang beans po. At walang saging.",
+   "rd": "왈랑 빈스 뽀. 앗 왈랑 사깅.",
+   "ko": "콩 없이요. 그리고 바나나도 없이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige. Lalagyan ko ng maraming gatas, ha?",
+   "rd": "시게. 랄라갼 꼬 낭 마라밍 가따스, 하?",
+   "ko": "그래. 우유는 많이 넣어 줄게?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Wala po! …Hindi po? Ano po ang tama?",
+   "rd": "왈라 뽀! …힌디 뽀? 아노 뽀 앙 따마?",
+   "ko": "없어요! …아니에요? 뭐가 맞아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "\"Huwag po!\" 'Yan ang \"don't\".",
+   "rd": "후왁 뽀! 얀 앙 돈트.",
+   "ko": "'후왁 뽀!'라고 해. 그게 '하지 마세요'야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Huwag po! Walang gatas, walang asukal. Hindi po ako mahilig sa matamis.",
+   "rd": "후왁 뽀! 왈랑 가따스, 왈랑 아수깔. 힌디 뽀 아꼬 마힐릭 사 마따미스.",
+   "ko": "넣지 마세요! 우유 없이, 설탕 없이요. 저는 단것을 안 좋아해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Hindi ka mahilig sa matamis, pero halo-halo ang order mo?",
+   "rd": "힌디 까 마힐릭 사 마따미스, 뻬로 할로 할로 앙 오더 모?",
+   "ko": "단것을 안 좋아하는데 할로할로를 시켰어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Mainit po kasi. Ay, huwag din po 'yang ube!",
+   "rd": "마이닛 뽀 까시. 아이, 후왁 딘 뽀 양 우베!",
+   "ko": "더워서요. 아, 그 우베도 넣지 마세요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Walang beans, walang saging, walang gatas, walang asukal, walang ube. O, ayan.",
+   "rd": "왈랑 빈스, 왈랑 사깅, 왈랑 가따스, 왈랑 아수깔, 왈랑 우베. 오, 아얀.",
+   "ko": "콩 없이, 바나나 없이, 우유 없이, 설탕 없이, 우베 없이. 자, 여기.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Yelo lang po ito!",
+   "rd": "옐로 랑 뽀 이또!",
+   "ko": "이건 그냥 얼음이잖아요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Oo. Halo-halo na walang halo. Singkwenta pesos pa rin, ha!",
+   "rd": "오오. 할로 할로 나 왈랑 할로. 싱꿴따 뻬소스 빠 린, 하!",
+   "ko": "그래. 섞을 게 하나도 없는 할로할로야. 그래도 50페소다! ('halo'는 '섞다')",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}
