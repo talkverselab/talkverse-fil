@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_25",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Renz, patulong naman. Ayaw gumana ng printer.",
+     "Renz, patulong naman. Ayaw gumana ng printer."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Na naman? Anong nangyari?",
+     "Na naman? Anong nangyari?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko alam. Pinindot ko lang ’to.",
+     "Hindi ko alam. Pinindot ko lang ’to."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "May papel ba?",
+     "May papel ba?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Meron. Kakalagay ko lang.",
+     "Meron. Kakalagay ko lang."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Naka-on ba?",
+     "Naka-on ba?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Siyempre naman… ay.",
+     "Siyempre naman, ay."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Sabi ko na nga ba!",
+     "Sabi ko na nga ba!"
+    ]
+   ]
+  }
+ }
+}

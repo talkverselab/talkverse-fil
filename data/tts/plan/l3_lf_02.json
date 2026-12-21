@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_02",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, magpapagupit po sana ako. May bakante po ba ngayon?",
+     "Ate, magpapagupit po sana ako. May bakante po ba ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Mayroon po, upo kayo. Anong gupit ang gusto n’yo?",
+     "Mayroon po, upo kayo. Anong gupit ang gusto n’yo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Paikliin lang po nang kaunti, mga two inches. Huwag po masyadong maikli.",
+     "Paikliin lang po nang kaunti, mga two inches. Huwag po masyadong maikli."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Gusto n’yo rin bang magpa-shampoo muna?",
+     "Sige po. Gusto n’yo rin bang magpa-shampoo muna?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, sige po. Ang init po kasi sa labas, pawis na pawis ako.",
+     "Opo, sige po. Ang init po kasi sa labas, pawis na pawis ako."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ang kapal ng buhok n’yo, ha. Babawasan ko rin ba ang kapal?",
+     "Ang kapal ng buhok n’yo, ha. Babawasan ko rin ba ang kapal?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, para hindi mainit. Pero ’yung sa harap po, huwag n’yong gagalawin.",
+     "Sige po, para hindi mainit. Pero ’yung sa harap po, huwag n’yong gagalawin."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Okay po. Taga-saan po pala kayo? Ang galing n’yong mag-Tagalog.",
+     "Okay po. Taga-saan po pala kayo? Ang galing n’yong mag-Tagalog."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Taga-Korea po. Dalawang taon na po ako rito.",
+     "Taga-Korea po. Dalawang taon na po ako rito."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, Korea! Mahilig ako sa K-drama. Kilala n’yo ba si Hyun Bin?",
+     "Ay, Korea! Mahilig ako sa K-drama. Kilala n’yo ba si Hyun Bin?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kilala po, pero hindi po kami magkapitbahay.",
+     "Kilala po, pero hindi po kami magkapitbahay."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sayang! O, tingnan n’yo po sa salamin. Okay na po ba ang haba?",
+     "Sayang! O, tingnan n’yo po sa salamin. Okay na po ba ang haba?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Ay… parang lampas po sa two inches ’to, ah.",
+     "Ay, parang lampas po sa two inches ’to, ah."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Two inches po ’yan… sa bawat gilid. Bagay naman po sa inyo!",
+     "Two inches po ’yan, sa bawat gilid. Bagay naman po sa inyo!"
+    ]
+   ]
+  }
+ }
+}

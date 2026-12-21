@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, isang ticket po papuntang Puerto Galera, ’yung two o’clock.",
+     "Ate, isang ticket po papuntang Puerto Galera, ’yung two o’clock."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, puno na po ’yung two o’clock. Kanina pa naubos.",
+     "Naku, puno na po ’yung two o’clock. Kanina pa naubos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Wala na po bang kahit isang upuan?",
+     "Ha? Wala na po bang kahit isang upuan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Wala na po talaga. Long weekend kasi, kaya ang daming pasahero.",
+     "Wala na po talaga. Long weekend kasi, kaya ang daming pasahero."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ano pong oras ang susunod na biyahe?",
+     "Ano pong oras ang susunod na biyahe?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Four thirty po, pero kaunti na lang din ang bakante.",
+     "Four thirty po, pero kaunti na lang din ang bakante."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, kukunin ko na ’yon. Magkano po?",
+     "Sige po, kukunin ko na ’yon. Magkano po?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Five hundred po, kasama na ang terminal fee.",
+     "Five hundred po, kasama na ang terminal fee."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po bang magbayad gamit ang GCash?",
+     "Puwede po bang magbayad gamit ang GCash?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po. Paki-scan na lang nitong QR code.",
+     "Puwede po. Paki-scan na lang nitong QR code."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ayan, bayad na po. Saan po ako puwedeng maghintay?",
+     "Ayan, bayad na po. Saan po ako puwedeng maghintay?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Doon po sa waiting area. May karinderya rin diyan kung gutom kayo.",
+     "Doon po sa waiting area. May karinderya rin diyan kung gutom kayo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Dalawang oras pa pala akong maghihintay.",
+     "Salamat po. Dalawang oras pa pala akong maghihintay."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Okay lang po ’yan. Mas masarap mag-dagat kapag pinaghintayan!",
+     "Okay lang po ’yan. Mas masarap mag-dagat kapag pinaghintayan!"
+    ]
+   ]
+  }
+ }
+}

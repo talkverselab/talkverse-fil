@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_09",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Manong Ed, may dumating po bang parcel para sa akin? Unit 12-B po.",
+     "Manong Ed, may dumating po bang parcel para sa akin? Unit 12-B po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sandali, titingnan ko sa logbook. Anong pangalan ang nakalagay?",
+     "Sandali, titingnan ko sa logbook. Anong pangalan ang nakalagay?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "{name} po. Sabi po sa app, delivered na raw kaninang two.",
+     "{name} po. Sabi po sa app, delivered na raw kaninang two."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Wala rito sa listahan. Baka sa ibang guard iniwan, o sa kabilang tower.",
+     "Wala rito sa listahan. Baka sa ibang guard iniwan, o sa kabilang tower."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Naku po. Importante po kasi ’yon, charger ng laptop ko.",
+     "Naku po. Importante po kasi ’yon, charger ng laptop ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "May tracking number ka ba? Tatawagan natin ang rider.",
+     "May tracking number ka ba? Tatawagan natin ang rider."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Mayroon po, heto. May picture din po ng pinag-iwanan.",
+     "Mayroon po, heto. May picture din po ng pinag-iwanan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Patingin. Ay, hindi ito lobby natin. Sa Tower B ito, tingnan mo ’yung halaman.",
+     "Patingin. Ay, hindi ito lobby natin. Sa Tower B ito, tingnan mo ’yung halaman."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Oo nga po! Puwede po ba akong pumunta roon para kunin?",
+     "Oo nga po! Puwede po ba akong pumunta roon para kunin?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede, pero dalhin mo ang ID mo. Hahanapan ka ng guard doon.",
+     "Puwede, pero dalhin mo ang ID mo. Hahanapan ka ng guard doon."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Sana po nandoon pa.",
+     "Sige po. Sana po nandoon pa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Nandoon ’yan. Tatawagan ko na si Jun sa kabila para itabi.",
+     "Nandoon ’yan. Tatawagan ko na si Jun sa kabila para itabi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Maraming salamat po, Manong. Buti na lang po nandiyan kayo.",
+     "Maraming salamat po, Manong. Buti na lang po nandiyan kayo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Wala ’yon. Sa susunod, isulat mo ang tower — pangatlo ka na ngayong linggo!",
+     "Wala ’yon. Sa susunod, isulat mo ang tower — pangatlo ka na ngayong linggo!"
+    ]
+   ]
+  }
+ }
+}

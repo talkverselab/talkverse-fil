@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_08",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Miss, bakit po delayed ang flight papuntang Cebu?",
+     "Miss, bakit po delayed ang flight papuntang Cebu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensiya na po, masama po ang panahon sa Cebu kaya hindi pa makalipad.",
+     "Pasensiya na po, masama po ang panahon sa Cebu kaya hindi pa makalipad."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Mga anong oras po kaya kami makakaalis?",
+     "Mga anong oras po kaya kami makakaalis?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Wala pa pong eksaktong oras. Mag-a-announce po kami maya-maya.",
+     "Wala pa pong eksaktong oras. Mag-a-announce po kami maya-maya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "May sasakyan po kasi akong barko nang six. Aabot pa po kaya ako?",
+     "May sasakyan po kasi akong barko nang six. Aabot pa po kaya ako?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mahirap pong sabihin. Gusto n’yo po bang ilipat ko kayo sa flight bukas ng umaga?",
+     "Mahirap pong sabihin. Gusto n’yo po bang ilipat ko kayo sa flight bukas ng umaga?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "May bayad po ba kung magpapalipat ako?",
+     "May bayad po ba kung magpapalipat ako?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po, dahil panahon ang dahilan. Libre po ang rebooking.",
+     "Wala po, dahil panahon ang dahilan. Libre po ang rebooking."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "E paano po ’yung hotel ko ngayong gabi sa Cebu? Bayad na po ’yon.",
+     "E paano po ’yung hotel ko ngayong gabi sa Cebu? Bayad na po ’yon."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "’Yun po, kailangan n’yong kausapin ang hotel. Hindi po namin sagot ’yon.",
+     "’Yun po, kailangan n’yong kausapin ang hotel. Hindi po namin sagot ’yon."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Hay. Sige po, maghihintay na lang muna ako ng isang oras.",
+     "Hay. Sige po, maghihintay na lang muna ako ng isang oras."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Heto po ang meal voucher habang naghihintay kayo.",
+     "Sige po. Heto po ang meal voucher habang naghihintay kayo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, salamat po! Saan po puwedeng gamitin ’to?",
+     "Ay, salamat po! Saan po puwedeng gamitin ’to?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Sa lahat po ng kainan dito… maliban po sa mga mahal.",
+     "Sa lahat po ng kainan dito, maliban po sa mga mahal."
+    ]
+   ]
+  }
+ }
+}

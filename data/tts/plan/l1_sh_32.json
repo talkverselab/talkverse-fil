@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_32",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Tao po! Aling Baby?",
+     "Tao po! Aling Baby?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "O, {name}! Ano ’yon?",
+     "O, {name}! Ano ’yon?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po bang makahingi ng kaunting asin?",
+     "Puwede po bang makahingi ng kaunting asin?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman! Nagluluto ka?",
+     "Oo naman! Nagluluto ka?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, mag-aadobo po sana ako.",
+     "Opo, mag-aadobo po sana ako."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, may suka at toyo ka ba?",
+     "Naku, may suka at toyo ka ba?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Ay… wala rin po pala.",
+     "Ay, wala rin po pala."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Halika na, dito ka na lang kumain!",
+     "Halika na, dito ka na lang kumain!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_09",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Bayad po! Isa lang, sa Cubao.",
+     "Bayad po! Isa lang, sa Cubao."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Akin na, iaabot ko.",
+     "Akin na, iaabot ko."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Malayo pa po ba ang Cubao?",
+     "Salamat po. Malayo pa po ba ang Cubao?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Medyo. Mga apat na kanto pa. First time mo bang sumakay ng jeep?",
+     "Medyo. Mga apat na kanto pa. First time mo bang sumakay ng jeep?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Medyo kinakabahan nga po ako.",
+     "Opo. Medyo kinakabahan nga po ako."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang mag-alala. Sasabihan kita ’pag malapit na.",
+     "Huwag kang mag-alala. Sasabihan kita ’pag malapit na."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Paano po ba bumaba? Wala pong bell.",
+     "Paano po ba bumaba? Wala pong bell."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sabihin mo lang, “Para po!” Tapos hihinto na ’yan.",
+     "Sabihin mo lang, Para po! Tapos hihinto na ’yan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Para po? Ganoon lang po?",
+     "Para po? Ganoon lang po?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pero lakasan mo. Maingay kasi.",
+     "Oo, pero lakasan mo. Maingay kasi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "PARA PO!",
+     "PARA PO!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Naku, hindi pa! Practice lang ’yon!",
+     "Naku, hindi pa! Practice lang ’yon!"
+    ]
+   ]
+  }
+ }
+}

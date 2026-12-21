@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_31",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, pa-load po.",
+     "Ate, pa-load po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Anong network? Globe o Smart?",
+     "Anong network? Globe o Smart?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Globe po. One hundred.",
+     "Globe po. One hundred."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Anong number mo?",
+     "Anong number mo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, hindi ko po kabisado. Sandali lang po.",
+     "Ay, hindi ko po kabisado. Sandali lang po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sariling number mo, hindi mo alam?",
+     "Sariling number mo, hindi mo alam?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Bago lang po kasi ang SIM ko.",
+     "Bago lang po kasi ang SIM ko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ako nga, sampung taon na, hindi ko pa rin kabisado!",
+     "Ako nga, sampung taon na, hindi ko pa rin kabisado!"
+    ]
+   ]
+  }
+ }
+}

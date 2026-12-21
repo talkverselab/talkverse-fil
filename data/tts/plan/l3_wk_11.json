@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_11",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Sir, may ibabalita po ako. Natapos ko na po ’yung librong ipinahiram n’yo!",
+     "Sir, may ibabalita po ako. Natapos ko na po ’yung librong ipinahiram n’yo!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Buong libro? Ang galing! Gaano katagal mo binasa?",
+     "Talaga? Buong libro? Ang galing! Gaano katagal mo binasa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Halos dalawang buwan po. Mabagal po ako kasi lagi akong tumitingin sa diksiyonaryo.",
+     "Halos dalawang buwan po. Mabagal po ako kasi lagi akong tumitingin sa diksiyonaryo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Normal lang ’yon sa unang libro. Naintindihan mo ba ang kuwento?",
+     "Normal lang ’yon sa unang libro. Naintindihan mo ba ang kuwento?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, karamihan. Pero may mga bahagi po na kailangan kong basahin nang tatlong beses.",
+     "Opo, karamihan. Pero may mga bahagi po na kailangan kong basahin nang tatlong beses."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Aling bahagi ang pinakamahirap para sa ’yo?",
+     "Aling bahagi ang pinakamahirap para sa ’yo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung mga usapan po ng lola. Ang lalalim ng mga salita niya.",
+     "’Yung mga usapan po ng lola. Ang lalalim ng mga salita niya."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, lumang Tagalog kasi ang gamit niya. Kahit mga kabataang Pilipino, nahihirapan diyan.",
+     "Oo, lumang Tagalog kasi ang gamit niya. Kahit mga kabataang Pilipino, nahihirapan diyan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ganoon po ba? Akala ko po ako lang ang hindi nakakaintindi.",
+     "Ganoon po ba? Akala ko po ako lang ang hindi nakakaintindi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi, a. Ano namang nagustuhan mo sa libro?",
+     "Hindi, a. Ano namang nagustuhan mo sa libro?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung dulo po. Umiyak po ako sa jeep habang nagbabasa, tiningnan ako ng lahat.",
+     "’Yung dulo po. Umiyak po ako sa jeep habang nagbabasa, tiningnan ako ng lahat."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ha ha! Ibig sabihin, naramdaman mo talaga ang kuwento. Handa ka na sa susunod na libro?",
+     "Ha ha! Ibig sabihin, naramdaman mo talaga ang kuwento. Handa ka na sa susunod na libro?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Opo! Basta po mas manipis nang kaunti.",
+     "Opo! Basta po mas manipis nang kaunti."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Pasensiya na, ito ang susunod. Five hundred pages lang naman!",
+     "Pasensiya na, ito ang susunod. Five hundred pages lang naman!"
+    ]
+   ]
+  }
+ }
+}

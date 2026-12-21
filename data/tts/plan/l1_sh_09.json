@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_09",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Carlo, may plano ka ba sa Sabado?",
+     "Carlo, may plano ka ba sa Sabado?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Wala pa. Bakit?",
+     "Wala pa. Bakit?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Gusto ko sanang pumunta ng Intramuros.",
+     "Gusto ko sanang pumunta ng Intramuros."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ang ganda doon! Sasama ako.",
+     "Ay, ang ganda doon! Sasama ako."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Anong oras tayo magkikita?",
+     "Talaga? Anong oras tayo magkikita?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Alas-diyes? Para hindi pa masyadong mainit.",
+     "Alas-diyes? Para hindi pa masyadong mainit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Sige. Huwag kang male-late, ha!",
+     "Sige. Huwag kang male-late, ha!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ako? Hindi ako si Gab!",
+     "Ako? Hindi ako si Gab!"
+    ]
+   ]
+  }
+ }
+}

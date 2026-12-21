@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_21",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Jomar, ano ’yung maingay sa kabila?",
+     "Jomar, ano ’yung maingay sa kabila?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Videoke ’yan. May birthday sa kapitbahay.",
+     "Videoke ’yan. May birthday sa kapitbahay."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hanggang anong oras sila kakanta?",
+     "Hanggang anong oras sila kakanta?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Hanggang madaling-araw siguro. Tara, sali tayo!",
+     "Hanggang madaling-araw siguro. Tara, sali tayo!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Hindi ako marunong kumanta.",
+     "Ha? Hindi ako marunong kumanta."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang ’yan! Walang marunong doon.",
+     "Okay lang ’yan! Walang marunong doon."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Anong kakantahin ko? Wala akong alam na Tagalog song.",
+     "Anong kakantahin ko? Wala akong alam na Tagalog song."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "May English naman. O kaya K-pop, meron din!",
+     "May English naman. O kaya K-pop, meron din!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na nga. Pero isang kanta lang, ha.",
+     "Sige na nga. Pero isang kanta lang, ha."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, isa lang. Ito, pindutin mo ’yung number.",
+     "Oo, isa lang. Ito, pindutin mo ’yung number."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Teka, bakit may score? Nakakahiya!",
+     "Teka, bakit may score? Nakakahiya!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Huwag kang mag-alala. Kahit sintunado, ninety-five pa rin ’yan!",
+     "Huwag kang mag-alala. Kahit sintunado, ninety-five pa rin ’yan!"
+    ]
+   ]
+  }
+ }
+}

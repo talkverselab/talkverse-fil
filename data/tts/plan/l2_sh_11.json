@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_11",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Tita Malou, happy birthday po!",
+     "Tita Malou, happy birthday po!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Uy, {name}! Salamat, buti nakarating ka! Pasok, pasok.",
+     "Uy, {name}! Salamat, buti nakarating ka! Pasok, pasok."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "May dala po akong cake para sa inyo.",
+     "May dala po akong cake para sa inyo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, nag-abala ka pa! Kumain ka na, ang daming handa.",
+     "Naku, nag-abala ka pa! Kumain ka na, ang daming handa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Wow, ang dami nga po! Kayo po ba ang nagluto lahat?",
+     "Wow, ang dami nga po! Kayo po ba ang nagluto lahat?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pati ’yung spaghetti. Tikman mo, matamis ’to.",
+     "Oo, pati ’yung spaghetti. Tikman mo, matamis ’to."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Matamis po ang spaghetti?",
+     "Matamis po ang spaghetti?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Siyempre! Ganyan talaga ang spaghetti ng Pinoy.",
+     "Siyempre! Ganyan talaga ang spaghetti ng Pinoy."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Hmm… masarap po pala!",
+     "Hmm, masarap po pala!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sabi ko sa ’yo, e. Kuha ka pa ng lumpia.",
+     "Sabi ko sa ’yo, e. Kuha ka pa ng lumpia."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Busog na po ako, Tita.",
+     "Busog na po ako, Tita."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Busog? Hindi puwede ’yan. May pabaon pa ako sa ’yo mamaya!",
+     "Busog? Hindi puwede ’yan. May pabaon pa ako sa ’yo mamaya!"
+    ]
+   ]
+  }
+ }
+}

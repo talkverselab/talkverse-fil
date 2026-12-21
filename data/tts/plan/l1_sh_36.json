@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_36",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Aray, ang sakit ng tiyan ko.",
+     "Aray, ang sakit ng tiyan ko."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Anong kinain mo?",
+     "Ha? Anong kinain mo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kwek-kwek at isaw sa kanto.",
+     "Kwek-kwek at isaw sa kanto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ilan ang kinain mo?",
+     "Ilan ang kinain mo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mga sampung stick lang naman.",
+     "Mga sampung stick lang naman."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Sampu?! Kaya naman pala!",
+     "Sampu?! Kaya naman pala!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ang sarap kasi, e.",
+     "Ang sarap kasi, e."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Uminom ka ng gamot. Tapos bukas, lima lang!",
+     "Uminom ka ng gamot. Tapos bukas, lima lang!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_16",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Tita Marites, tikman n’yo po ito. Nagluto po ako ng Korean food.",
+     "Tita Marites, tikman n’yo po ito. Nagluto po ako ng Korean food."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Wow, ano ’to? Ang pula! Maanghang ba?",
+     "Wow, ano ’to? Ang pula! Maanghang ba?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Tteokbokki po ang tawag diyan. Medyo maanghang po, pero binawasan ko na ang sili.",
+     "Tteokbokki po ang tawag diyan. Medyo maanghang po, pero binawasan ko na ang sili."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm! Makunat pero masarap. Gawa saan ’tong puti?",
+     "Hmm! Makunat pero masarap. Gawa saan ’tong puti?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sa bigas po. Parang kakanin, pero hindi matamis.",
+     "Sa bigas po. Parang kakanin, pero hindi matamis."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "E ito, kimchi ’to, ’di ba? Nakikita ko ’to sa K-drama.",
+     "E ito, kimchi ’to, ’di ba? Nakikita ko ’to sa K-drama."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Ako po mismo ang gumawa, kaya baka iba ang lasa sa nabibili.",
+     "Opo. Ako po mismo ang gumawa, kaya baka iba ang lasa sa nabibili."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Maasim-asim, parang atsara. Bagay ’to sa pritong isda!",
+     "Maasim-asim, parang atsara. Bagay ’to sa pritong isda!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Subukan n’yo rin po itong japchae. Parang pancit po, pero matamis nang kaunti.",
+     "Subukan n’yo rin po itong japchae. Parang pancit po, pero matamis nang kaunti."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ito ang gusto ko! Paano mo ’to niluto? Ituro mo sa akin.",
+     "Ay, ito ang gusto ko! Paano mo ’to niluto? Ituro mo sa akin."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, isusulat ko ang recipe. Madali lang po, basta may sesame oil.",
+     "Sige po, isusulat ko ang recipe. Madali lang po, basta may sesame oil."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat, ha. Dahil diyan, dadalhan kita ng kare-kare bukas.",
+     "Salamat, ha. Dahil diyan, dadalhan kita ng kare-kare bukas."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, salamat po! Paborito ko po ’yon.",
+     "Naku, salamat po! Paborito ko po ’yon."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Pero teka — may kanin ka ba? Paano natin kakainin ’to nang walang kanin?",
+     "Pero teka — may kanin ka ba? Paano natin kakainin ’to nang walang kanin?"
+    ]
+   ]
+  }
+ }
+}

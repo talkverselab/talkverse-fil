@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nagustuhan mo ba ’yung pelikula?",
+     "Nagustuhan mo ba ’yung pelikula?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman! Pero umiyak ako sa dulo, nakakahiya.",
+     "Oo naman! Pero umiyak ako sa dulo, nakakahiya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit ka mahihiya? Ako nga, muntik na ring umiyak.",
+     "Bakit ka mahihiya? Ako nga, muntik na ring umiyak."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Weh? Nakita kita, natutulog ka sa gitna!",
+     "Weh? Nakita kita, natutulog ka sa gitna!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ako natulog! Pumikit lang ako sandali kasi pagod ako sa trabaho.",
+     "Hindi ako natulog! Pumikit lang ako sandali kasi pagod ako sa trabaho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na nga, naniniwala na ako.",
+     "Sige na nga, naniniwala na ako."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Gusto mo bang maglakad muna tayo bago ka umuwi?",
+     "Gusto mo bang maglakad muna tayo bago ka umuwi?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, malamig naman ang hangin ngayong gabi.",
+     "Sige, malamig naman ang hangin ngayong gabi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Alam mo, masaya ako kapag kasama kita.",
+     "Alam mo, masaya ako kapag kasama kita."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ako rin. Kahit tulog ka sa sinehan.",
+     "Ako rin. Kahit tulog ka sa sinehan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kung okay lang sa ’yo, labas ulit tayo sa Sabado?",
+     "Kung okay lang sa ’yo, labas ulit tayo sa Sabado?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Depende. Anong panonoorin natin?",
+     "Depende. Anong panonoorin natin?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit ano, basta ikaw ang pipili.",
+     "Kahit ano, basta ikaw ang pipili."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sige, pero magkape ka muna bago tayo manood, ha!",
+     "Sige, pero magkape ka muna bago tayo manood, ha!"
+    ]
+   ]
+  }
+ }
+}

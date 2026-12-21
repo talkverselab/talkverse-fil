@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_04",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello? Galit ka pa ba sa akin?",
+     "Hello? Galit ka pa ba sa akin?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ako galit. Nagtatampo lang.",
+     "Hindi ako galit. Nagtatampo lang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sorry na. Hindi ko talaga sinasadyang hindi mag-reply kahapon.",
+     "Sorry na. Hindi ko talaga sinasadyang hindi mag-reply kahapon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Buong araw akong naghintay. Kahit isang text, wala.",
+     "Buong araw akong naghintay. Kahit isang text, wala."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Na-lowbat kasi ako, tapos naiwan ko pa ’yung charger sa opisina.",
+     "Na-lowbat kasi ako, tapos naiwan ko pa ’yung charger sa opisina."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sana sinabi mo man lang bago ka nawala.",
+     "Sana sinabi mo man lang bago ka nawala."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Tama ka. Dapat nagsabi ako agad. Hindi na mauulit.",
+     "Tama ka. Dapat nagsabi ako agad. Hindi na mauulit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Nag-alala kasi ako. Akala ko may nangyari na sa ’yo.",
+     "Nag-alala kasi ako. Akala ko may nangyari na sa ’yo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensya na talaga. Paano ako makakabawi sa ’yo?",
+     "Pasensya na talaga. Paano ako makakabawi sa ’yo?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm. Pag-iisipan ko muna.",
+     "Hmm. Pag-iisipan ko muna."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kung gusto mo, dadalhan kita ng milk tea mamaya.",
+     "Kung gusto mo, dadalhan kita ng milk tea mamaya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung large? May pearl?",
+     "’Yung large? May pearl?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, large, maraming pearl, at less sugar gaya ng gusto mo.",
+     "Oo, large, maraming pearl, at less sugar gaya ng gusto mo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sige, bati na tayo. Pero i-charge mo muna ’yang cellphone mo!",
+     "Sige, bati na tayo. Pero i-charge mo muna ’yang cellphone mo!"
+    ]
+   ]
+  }
+ }
+}

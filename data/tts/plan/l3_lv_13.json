@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_13",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya Marco, salamat at pumayag kang makipagkita. May hihingin sana akong tulong.",
+     "Kuya Marco, salamat at pumayag kang makipagkita. May hihingin sana akong tulong."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ano ’yon? Mukhang seryoso ka ngayon.",
+     "Ano ’yon? Mukhang seryoso ka ngayon."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Balak ko na pong mag-propose kay Anna sa birthday niya.",
+     "Balak ko na pong mag-propose kay Anna sa birthday niya."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Wow! Sigurado ka na ba? Mabigat na desisyon ’yan.",
+     "Wow! Sigurado ka na ba? Mabigat na desisyon ’yan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Siguradong-sigurado. Tatlong taon ko na siyang kilala, at siya lang ang gusto kong makasama.",
+     "Siguradong-sigurado. Tatlong taon ko na siyang kilala, at siya lang ang gusto kong makasama."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti kung ganoon. Ano bang maitutulong ko?",
+     "Mabuti kung ganoon. Ano bang maitutulong ko?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Gusto ko sanang nandoon ang buong pamilya n’yo. Puwede mo ba silang yayain nang hindi niya nalalaman?",
+     "Gusto ko sanang nandoon ang buong pamilya n’yo. Puwede mo ba silang yayain nang hindi niya nalalaman?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya ko ’yan. Sasabihin ko na lang na may handaan para kay Lola.",
+     "Kaya ko ’yan. Sasabihin ko na lang na may handaan para kay Lola."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat! Isa pa, alam mo ba kung anong size ng singsing niya?",
+     "Salamat! Isa pa, alam mo ba kung anong size ng singsing niya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko alam, pero puwede kong tanungin si Mama.",
+     "Hindi ko alam, pero puwede kong tanungin si Mama."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sana hindi mahalata ni Anna. Mabilis pa naman siyang makahalata.",
+     "Sana hindi mahalata ni Anna. Mabilis pa naman siyang makahalata."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ako nang bahala. Magaling akong magtago ng sikreto.",
+     "Ako nang bahala. Magaling akong magtago ng sikreto."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Sabi kasi ni Anna, ikaw raw ang pinakamadaldal sa pamilya.",
+     "Talaga? Sabi kasi ni Anna, ikaw raw ang pinakamadaldal sa pamilya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ay… oo nga pala. Sige, hindi muna ako magsasalita hanggang birthday niya!",
+     "Ay, oo nga pala. Sige, hindi muna ako magsasalita hanggang birthday niya!"
+    ]
+   ]
+  }
+ }
+}

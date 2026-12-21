@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_08",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nanay Luz, bakit po gising na kayo nang alas-tres ng umaga?",
+     "Nanay Luz, bakit po gising na kayo nang alas-tres ng umaga?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Simbang Gabi kasi, anak. Siyam na umaga kaming nagsisimba bago mag-Pasko.",
+     "Simbang Gabi kasi, anak. Siyam na umaga kaming nagsisimba bago mag-Pasko."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Siyam na araw po? Hindi po ba kayo inaantok?",
+     "Siyam na araw po? Hindi po ba kayo inaantok?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Inaantok, siyempre! Pero kapag nakumpleto mo raw, matutupad ang hiling mo.",
+     "Inaantok, siyempre! Pero kapag nakumpleto mo raw, matutupad ang hiling mo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga po? Ano pong hiling n’yo ngayong taon?",
+     "Talaga po? Ano pong hiling n’yo ngayong taon?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sana makauwi ang panganay ko galing Canada. Limang taon na siyang hindi nakakauwi.",
+     "Sana makauwi ang panganay ko galing Canada. Limang taon na siyang hindi nakakauwi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sana po matupad. Puwede po ba akong sumama sa inyo bukas?",
+     "Sana po matupad. Puwede po ba akong sumama sa inyo bukas?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman! Pagkatapos ng misa, kakain tayo ng bibingka at puto bumbong sa labas ng simbahan.",
+     "Oo naman! Pagkatapos ng misa, kakain tayo ng bibingka at puto bumbong sa labas ng simbahan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "’Yon po ang hinihintay ko! E ang Noche Buena po, ano po ’yon?",
+     "’Yon po ang hinihintay ko! E ang Noche Buena po, ano po ’yon?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sa bisperas ng Pasko, sabay-sabay na kumakain ang buong pamilya pagsapit ng hatinggabi.",
+     "Sa bisperas ng Pasko, sabay-sabay na kumakain ang buong pamilya pagsapit ng hatinggabi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Hatinggabi po? Sa amin po, tulog na ang lahat sa oras na ’yon.",
+     "Hatinggabi po? Sa amin po, tulog na ang lahat sa oras na ’yon."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Dito, walang natutulog! May hamon, keso de bola, at matamis na spaghetti.",
+     "Dito, walang natutulog! May hamon, keso de bola, at matamis na spaghetti."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Mukhang masarap po. Saan po kaya ako magpa-Pasko? Mag-isa lang po ako sa condo.",
+     "Mukhang masarap po. Saan po kaya ako magpa-Pasko? Mag-isa lang po ako sa condo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Anong mag-isa? Dito ka! Pero dapat makumpleto mo muna ang Simbang Gabi, gigisingin kita araw-araw!",
+     "Anong mag-isa? Dito ka! Pero dapat makumpleto mo muna ang Simbang Gabi, gigisingin kita araw-araw!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_10",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Manong, magkano po hanggang sa Mabini Street?",
+     "Manong, magkano po hanggang sa Mabini Street?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Fifty po, special.",
+     "Fifty po, special."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Fifty? Ang lapit lang po, e. Thirty na lang po.",
+     "Fifty? Ang lapit lang po, e. Thirty na lang po."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na, forty. Umuulan pa naman.",
+     "Sige na, forty. Umuulan pa naman."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Dahan-dahan lang po, ha. Madulas.",
+     "Sige po. Dahan-dahan lang po, ha. Madulas."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Bago lang po kayo rito?",
+     "Opo. Bago lang po kayo rito?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, dalawang linggo pa lang.",
+     "Opo, dalawang linggo pa lang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya pala hindi ko pa kayo nakikita. Saan po kayo nagtatrabaho?",
+     "Kaya pala hindi ko pa kayo nakikita. Saan po kayo nagtatrabaho?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sa BGC po. Araw-araw po akong sumasakay dito papuntang MRT.",
+     "Sa BGC po. Araw-araw po akong sumasakay dito papuntang MRT."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Ah, e ’di ako na lang ang suki n’yo araw-araw!",
+     "Ah, e ’di ako na lang ang suki n’yo araw-araw!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po! Pero thirty na lang po, ha?",
+     "Sige po! Pero thirty na lang po, ha?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Naku, marunong na po talaga kayong tumawad!",
+     "Naku, marunong na po talaga kayong tumawad!"
+    ]
+   ]
+  }
+ }
+}

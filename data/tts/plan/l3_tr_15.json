@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_15",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dok, nilalagnat po ako mula kagabi, tapos masakit ang ulo ko.",
+     "Dok, nilalagnat po ako mula kagabi, tapos masakit ang ulo ko."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang araw ka na rito sa Coron? Nakagat ka ba ng lamok?",
+     "Ilang araw ka na rito sa Coron? Nakagat ka ba ng lamok?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Tatlong araw na po. Opo, marami pong kagat sa binti ko.",
+     "Tatlong araw na po. Opo, marami pong kagat sa binti ko."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Nagsusuka ka ba? Masakit ba ang mga kasukasuan mo?",
+     "Nagsusuka ka ba? Masakit ba ang mga kasukasuan mo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman po ako nagsusuka, pero masakit po ang buong katawan ko.",
+     "Hindi naman po ako nagsusuka, pero masakit po ang buong katawan ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Thirty-eight point five ang lagnat mo. Magpa-blood test tayo para sigurado.",
+     "Thirty-eight point five ang lagnat mo. Magpa-blood test tayo para sigurado."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Dengue po kaya ito, Dok?",
+     "Dengue po kaya ito, Dok?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Posible, pero puwede ring trangkaso lang. Malalaman natin mamaya.",
+     "Posible, pero puwede ring trangkaso lang. Malalaman natin mamaya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kailangan ko po bang ma-confine? May flight po kasi ako sa Biyernes.",
+     "Kailangan ko po bang ma-confine? May flight po kasi ako sa Biyernes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hintayin muna natin ang resulta. Sa ngayon, uminom ka ng maraming tubig at paracetamol.",
+     "Hintayin muna natin ang resulta. Sa ngayon, uminom ka ng maraming tubig at paracetamol."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede pa po ba akong mag-island hopping bukas?",
+     "Puwede pa po ba akong mag-island hopping bukas?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, huwag muna. Magpahinga ka muna hangga’t may lagnat.",
+     "Naku, huwag muna. Magpahinga ka muna hangga’t may lagnat."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Sayang naman po, bayad ko na ’yung tour.",
+     "Sayang naman po, bayad ko na ’yung tour."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Mas sayang kung sa ospital ka magbabakasyon. Ang isla, hindi aalis diyan!",
+     "Mas sayang kung sa ospital ka magbabakasyon. Ang isla, hindi aalis diyan!"
+    ]
+   ]
+  }
+ }
+}

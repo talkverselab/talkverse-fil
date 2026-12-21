@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_33",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, puwede po bang pumasok sa simbahan?",
+     "Kuya, puwede po bang pumasok sa simbahan?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po, bukas po ’yan sa lahat.",
+     "Puwede po, bukas po ’yan sa lahat."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kailangan po bang magbayad?",
+     "Kailangan po bang magbayad?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po, libre lang.",
+     "Hindi po, libre lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po bang mag-picture sa loob?",
+     "Puwede po bang mag-picture sa loob?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po, basta walang flash at tahimik lang.",
+     "Puwede po, basta walang flash at tahimik lang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Ang ganda po ng simbahan.",
+     "Sige po. Ang ganda po ng simbahan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Four hundred years na po ’yan. Mas matanda pa sa lola ko!",
+     "Four hundred years na po ’yan. Mas matanda pa sa lola ko!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_28",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ma’am, paano po basahin ’to?",
+     "Ma’am, paano po basahin ’to?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "“Nakakapagpabagabag.”",
+     "Nakakapagpabagabag."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ha? Ang haba po!",
+     "Ha? Ang haba po!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Dahan-dahan lang. Na-ka-ka-pag-pa-ba-ga-bag.",
+     "Dahan-dahan lang. Na-ka-ka-pag-pa-ba-ga-bag."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ano po ang ibig sabihin nito?",
+     "Ano po ang ibig sabihin nito?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "“Nakakabahala.” Parang “worrying.”",
+     "Nakakabahala. Parang worrying."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Mas nakakabahala po ’yung salita mismo!",
+     "Mas nakakabahala po ’yung salita mismo!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang mag-alala, bihira naming gamitin ’yan.",
+     "Huwag kang mag-alala, bihira naming gamitin ’yan."
+    ]
+   ]
+  }
+ }
+}

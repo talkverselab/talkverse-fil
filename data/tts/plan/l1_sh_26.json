@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_26",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Jess, birthday ko bukas!",
+     "Jess, birthday ko bukas!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Uy, talaga? Happy birthday in advance!",
+     "Uy, talaga? Happy birthday in advance!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat! May handaan sa bahay. Punta ka, ha?",
+     "Salamat! May handaan sa bahay. Punta ka, ha?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Siyempre! Anong oras?",
+     "Siyempre! Anong oras?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mga six ng gabi.",
+     "Mga six ng gabi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Anong dadalhin ko?",
+     "Sige. Anong dadalhin ko?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Wala na, sarili mo lang.",
+     "Wala na, sarili mo lang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ayos! May pansit ba? Para humaba ang buhay mo!",
+     "Ayos! May pansit ba? Para humaba ang buhay mo!"
+    ]
+   ]
+  }
+ }
+}

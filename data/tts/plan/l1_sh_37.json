@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_37",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, naiwan ko po yata ’yung cellphone ko rito.",
+     "Kuya, naiwan ko po yata ’yung cellphone ko rito."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Anong kulay po?",
+     "Anong kulay po?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Itim po, may sticker na pusa sa likod.",
+     "Itim po, may sticker na pusa sa likod."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Saan po kayo nakaupo kanina?",
+     "Saan po kayo nakaupo kanina?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Doon po, sa may bintana.",
+     "Doon po, sa may bintana."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ito po ba?",
+     "Ito po ba?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Opo! Maraming salamat po!",
+     "Opo! Maraming salamat po!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Walang anuman po. Nag-ring nga po, “Mama” ang tumatawag!",
+     "Walang anuman po. Nag-ring nga po, Mama ang tumatawag!"
+    ]
+   ]
+  }
+ }
+}

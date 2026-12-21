@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_13",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya Nestor, kailan po kinukuha ang basura dito?",
+     "Kuya Nestor, kailan po kinukuha ang basura dito?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Tuwing Lunes, Miyerkoles, at Biyernes, mga six ng umaga.",
+     "Tuwing Lunes, Miyerkoles, at Biyernes, mga six ng umaga."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya po pala naiwan ’yung basura ko kahapon. Martes ko po inilabas.",
+     "Kaya po pala naiwan ’yung basura ko kahapon. Martes ko po inilabas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, at huwag mong ilalabas nang gabi, bubulatlatin ng mga pusa.",
+     "Oo, at huwag mong ilalabas nang gabi, bubulatlatin ng mga pusa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Kailangan po bang ihiwalay ang nabubulok sa hindi?",
+     "Kailangan po bang ihiwalay ang nabubulok sa hindi?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Dapat. Kapag halo-halo, hindi kinukuha ng trak, at may multa pa sa barangay.",
+     "Dapat. Kapag halo-halo, hindi kinukuha ng trak, at may multa pa sa barangay."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po ang multa?",
+     "Magkano po ang multa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Five hundred sa unang huli. Kaya pinaghihiwa-hiwalay talaga namin dito.",
+     "Five hundred sa unang huli. Kaya pinaghihiwa-hiwalay talaga namin dito."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "E ’yung mga bote at karton po, saan ko ilalagay?",
+     "E ’yung mga bote at karton po, saan ko ilalagay?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ibigay mo na lang kay Mang Tasyo, ’yung nagbobote-dyaryo. Dumadaan siya tuwing Sabado.",
+     "Ibigay mo na lang kay Mang Tasyo, ’yung nagbobote-dyaryo. Dumadaan siya tuwing Sabado."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Binibili po ba niya ang mga ’yon?",
+     "Binibili po ba niya ang mga ’yon?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, piso-piso lang, pero puwede nang pambili ng ice candy.",
+     "Oo, piso-piso lang, pero puwede nang pambili ng ice candy."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. May sampung kahon po ako mula sa online shopping.",
+     "Sige po. May sampung kahon po ako mula sa online shopping."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sampu? Naku, yayaman si Mang Tasyo sa ’yo!",
+     "Sampu? Naku, yayaman si Mang Tasyo sa ’yo!"
+    ]
+   ]
+  }
+ }
+}

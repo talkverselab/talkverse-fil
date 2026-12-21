@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_08",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, sa NAIA Terminal 3 po tayo.",
+     "Kuya, sa NAIA Terminal 3 po tayo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Anong oras po ang flight n’yo?",
+     "Sige po. Anong oras po ang flight n’yo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Alas-otso po ng gabi. Aabot po kaya tayo?",
+     "Alas-otso po ng gabi. Aabot po kaya tayo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Aabot po ’yan. Mag-Skyway na lang tayo para mabilis.",
+     "Aabot po ’yan. Mag-Skyway na lang tayo para mabilis."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, kayo na po ang bahala.",
+     "Sige po, kayo na po ang bahala."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Uuwi na po ba kayo sa inyo?",
+     "Uuwi na po ba kayo sa inyo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po, magbabakasyon lang po sa Cebu.",
+     "Hindi po, magbabakasyon lang po sa Cebu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ang ganda roon! Taga-Cebu po ang misis ko.",
+     "Ay, ang ganda roon! Taga-Cebu po ang misis ko."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga po? Ano pong masarap kainin doon?",
+     "Talaga po? Ano pong masarap kainin doon?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Lechon po! Pinakamasarap sa buong Pilipinas.",
+     "Lechon po! Pinakamasarap sa buong Pilipinas."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, titikman ko. Kayo po, kailan kayo huling umuwi sa Cebu?",
+     "Sige po, titikman ko. Kayo po, kailan kayo huling umuwi sa Cebu?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Matagal na po. Kasi ’pag umuuwi kami, ako pa rin ang driver!",
+     "Matagal na po. Kasi ’pag umuuwi kami, ako pa rin ang driver!"
+    ]
+   ]
+  }
+ }
+}

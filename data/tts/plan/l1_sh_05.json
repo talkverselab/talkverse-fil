@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_05",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, pabili po ng tubig.",
+     "Ate, pabili po ng tubig."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Malamig o hindi?",
+     "Malamig o hindi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung malamig po. Tsaka isang chichirya.",
+     "’Yung malamig po. Tsaka isang chichirya."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Alin dito? Marami kaming klase.",
+     "Alin dito? Marami kaming klase."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ito po. Magkano lahat?",
+     "Ito po. Magkano lahat?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Forty-five.",
+     "Forty-five."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po akong barya. Okay lang ba ang one hundred?",
+     "Wala po akong barya. Okay lang ba ang one hundred?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Sige, may panukli ako. Balik ka ulit, ha!",
+     "Sige, may panukli ako. Balik ka ulit, ha!"
+    ]
+   ]
+  }
+ }
+}

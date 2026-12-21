@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_14",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ella, paano sabihin sa Tagalog ang “보고 싶어”?",
+     "Ella, paano sabihin sa Tagalog ang 보고 싶어?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "“Miss na kita.” Pero kung mas malalim, “Nangungulila ako sa ’yo.”",
+     "Miss na kita. Pero kung mas malalim, Nangungulila ako sa ’yo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ang haba! Hindi ko yata kayang bigkasin ’yon.",
+     "Ang haba! Hindi ko yata kayang bigkasin ’yon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya mo ’yan. Dahan-dahan lang: na-ngu-ngu-li-la.",
+     "Kaya mo ’yan. Dahan-dahan lang: na-ngu-ngu-li-la."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Na-ngu-ngu-li-la. Tama ba ang bigkas ko?",
+     "Na-ngu-ngu-li-la. Tama ba ang bigkas ko?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Halos tama na! Ako naman. Paano sabihin ang “mahal kita” sa Korean?",
+     "Halos tama na! Ako naman. Paano sabihin ang mahal kita sa Korean?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "“사랑해.” Pero kapag sa matanda, iba ang sinasabi.",
+     "사랑해. Pero kapag sa matanda, iba ang sinasabi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Parang “po” rin pala sa atin. Ang hirap din ng Korean!",
+     "Parang po rin pala sa atin. Ang hirap din ng Korean!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Mas mahirap ang Tagalog. Ang daming panlapi: mag-, um-, in-…",
+     "Mas mahirap ang Tagalog. Ang daming panlapi: mag-, um-, in-."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Pero ang galing mo na. Naiintindihan mo na nga kapag nag-aaway kami ni Mama.",
+     "Pero ang galing mo na. Naiintindihan mo na nga kapag nag-aaway kami ni Mama."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, kaya nga natatakot na akong pumunta sa bahay n’yo.",
+     "Oo, kaya nga natatakot na akong pumunta sa bahay n’yo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Loko! Sige, last na. Ano sa Korean ang “gutom na ako”?",
+     "Loko! Sige, last na. Ano sa Korean ang gutom na ako?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "“배고파.” Bakit, gutom ka na ba?",
+     "배고파. Bakit, gutom ka na ba?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, kanina pa! ’Yan talaga ang pinakaimportanteng salita sa kahit anong wika.",
+     "Oo, kanina pa! ’Yan talaga ang pinakaimportanteng salita sa kahit anong wika."
+    ]
+   ]
+  }
+ }
+}

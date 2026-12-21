@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_15",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Grace, ilan na ba ang nasa listahan natin ng bisita?",
+     "Grace, ilan na ba ang nasa listahan natin ng bisita?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Two hundred na, hindi pa kasama ang mga pinsan ko sa probinsya.",
+     "Two hundred na, hindi pa kasama ang mga pinsan ko sa probinsya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Two hundred? Akala ko maliit lang na kasal ang gusto natin.",
+     "Two hundred? Akala ko maliit lang na kasal ang gusto natin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Maliit na ’yan dito! Kapag hindi mo inimbita ang isang tita, magtatampo ang buong angkan.",
+     "Maliit na ’yan dito! Kapag hindi mo inimbita ang isang tita, magtatampo ang buong angkan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ganoon pala. E ang mga ninong at ninang, ilan ang kailangan?",
+     "Ganoon pala. E ang mga ninong at ninang, ilan ang kailangan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Gusto ni Mama, anim na pares. Mga boss at kaibigan nila ni Papa.",
+     "Gusto ni Mama, anim na pares. Mga boss at kaibigan nila ni Papa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Anim na pares? Sa Korea, wala kaming ganyan. Para saan ba sila?",
+     "Anim na pares? Sa Korea, wala kaming ganyan. Para saan ba sila?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sila ang gagabay sa atin bilang mag-asawa. At kadalasan, malaki rin ang regalo nila.",
+     "Sila ang gagabay sa atin bilang mag-asawa. At kadalasan, malaki rin ang regalo nila."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, kaya pala anim ang gusto ni Mama mo!",
+     "Ah, kaya pala anim ang gusto ni Mama mo!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Hoy, huwag mong sasabihin ’yan sa harap niya!",
+     "Hoy, huwag mong sasabihin ’yan sa harap niya!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Biro lang. Paano naman ang pagkain? Kasya ba sa budget natin?",
+     "Biro lang. Paano naman ang pagkain? Kasya ba sa budget natin?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Kung may lechon, medyo lalampas tayo. Pero hindi puwedeng walang lechon.",
+     "Kung may lechon, medyo lalampas tayo. Pero hindi puwedeng walang lechon."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, bawasan na lang natin ang budget sa bulaklak para may pambili ng lechon.",
+     "Sige, bawasan na lang natin ang budget sa bulaklak para may pambili ng lechon."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Ayan, kaya kita pakakasalan! Marunong ka nang mag-isip na parang Pinoy.",
+     "Ayan, kaya kita pakakasalan! Marunong ka nang mag-isip na parang Pinoy."
+    ]
+   ]
+  }
+ }
+}

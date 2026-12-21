@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_18",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, isang ticket po papuntang Baguio.",
+     "Kuya, isang ticket po papuntang Baguio."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Anong oras po? May eight o’clock at ten o’clock.",
+     "Anong oras po? May eight o’clock at ten o’clock."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung eight o’clock po. Ilang oras po ang biyahe?",
+     "’Yung eight o’clock po. Ilang oras po ang biyahe?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Mga limang oras po, kung walang traffic.",
+     "Mga limang oras po, kung walang traffic."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "May CR po ba sa bus?",
+     "May CR po ba sa bus?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po, pero may stopover.",
+     "Wala po, pero may stopover."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Magkano po?",
+     "Sige po. Magkano po?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Seven-fifty po. Magdala kayo ng jacket, sobrang lamig ng aircon!",
+     "Seven-fifty po. Magdala kayo ng jacket, sobrang lamig ng aircon!"
+    ]
+   ]
+  }
+ }
+}

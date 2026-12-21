@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_19",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello, Jem? Naliligaw yata ako.",
+     "Hello, Jem? Naliligaw yata ako."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Nasaan ka na ba?",
+     "Ha? Nasaan ka na ba?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko alam. May malaking simbahan dito.",
+     "Hindi ko alam. May malaking simbahan dito."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ang daming simbahan dito! Ano pa ang nakikita mo?",
+     "Ang daming simbahan dito! Ano pa ang nakikita mo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "May Jollibee sa tapat.",
+     "May Jollibee sa tapat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Mas marami pang Jollibee kaysa sa simbahan!",
+     "Mas marami pang Jollibee kaysa sa simbahan!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Anong gagawin ko?",
+     "Anong gagawin ko?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "I-send mo na lang ang location mo. Susunduin kita.",
+     "I-send mo na lang ang location mo. Susunduin kita."
+    ]
+   ]
+  }
+ }
+}

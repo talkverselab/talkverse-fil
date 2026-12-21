@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_16",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello po, puwede po bang magpa-schedule ng gupit?",
+     "Hello po, puwede po bang magpa-schedule ng gupit?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po. Kailan n’yo po gusto?",
+     "Puwede po. Kailan n’yo po gusto?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bukas po sana, mga hapon.",
+     "Bukas po sana, mga hapon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sandali lang po… Puno na po ang three. Puwede po ba ang five?",
+     "Sandali lang po, Puno na po ang three. Puwede po ba ang five?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, five. Magkano po ang gupit?",
+     "Sige po, five. Magkano po ang gupit?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Two-fifty po, kasama na ang shampoo.",
+     "Two-fifty po, kasama na ang shampoo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Okay po. Gusto ko rin po sanang magpakulay.",
+     "Okay po. Gusto ko rin po sanang magpakulay."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Anong kulay po ang gusto n’yo?",
+     "Anong kulay po ang gusto n’yo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Brown lang po, ’yung hindi masyadong halata.",
+     "Brown lang po, ’yung hindi masyadong halata."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Ano pong pangalan n’yo?",
+     "Sige po. Ano pong pangalan n’yo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "{name} po. Ay, sandali po, sino po ang maggugupit?",
+     "{name} po. Ay, sandali po, sino po ang maggugupit?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Ako po, si Jhun. Huwag po kayong mag-alala, ako rin ang gumugupit sa sarili ko!",
+     "Ako po, si Jhun. Huwag po kayong mag-alala, ako rin ang gumugupit sa sarili ko!"
+    ]
+   ]
+  }
+ }
+}

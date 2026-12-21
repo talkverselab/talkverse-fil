@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_14",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, nabasag po ang screen ng cellphone ko. Magkano po ang pagpapalit?",
+     "Kuya, nabasag po ang screen ng cellphone ko. Magkano po ang pagpapalit?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Patingin ng unit. Ah, ito… three thousand five hundred kung original, two thousand kung replacement.",
+     "Patingin ng unit. Ah, ito, three thousand five hundred kung original, two thousand kung replacement."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Alin po ang mas matibay?",
+     "Alin po ang mas matibay?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Siyempre ’yung original, at mas malinaw pa. ’Yung replacement, medyo madilim.",
+     "Siyempre ’yung original, at mas malinaw pa. ’Yung replacement, medyo madilim."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mahal po ng original. Wala na po bang tawad?",
+     "Ang mahal po ng original. Wala na po bang tawad?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Three thousand two hundred, last price. May three months warranty na ’yan.",
+     "Three thousand two hundred, last price. May three months warranty na ’yan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, ’yung original na. Gaano po katagal gagawin?",
+     "Sige po, ’yung original na. Gaano po katagal gagawin?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Mga one hour. Puwede kang mag-ikot-ikot muna.",
+     "Mga one hour. Puwede kang mag-ikot-ikot muna."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po ba mabubura ang mga picture at files ko?",
+     "Hindi po ba mabubura ang mga picture at files ko?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi, screen lang ang papalitan. Pero mag-backup ka pa rin palagi.",
+     "Hindi, screen lang ang papalitan. Pero mag-backup ka pa rin palagi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Puwede ko po bang panoorin habang ginagawa n’yo?",
+     "Opo. Puwede ko po bang panoorin habang ginagawa n’yo?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede. Wala ka bang tiwala sa akin?",
+     "Puwede. Wala ka bang tiwala sa akin?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "May tiwala po! Kaso nandiyan po kasi ang lahat ng password ko.",
+     "May tiwala po! Kaso nandiyan po kasi ang lahat ng password ko."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Huwag kang mag-alala. Sa dami ng cellphone dito, wala na akong oras manilip!",
+     "Huwag kang mag-alala. Sa dami ng cellphone dito, wala na akong oras manilip!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_13",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, ano pong ulam n’yo ngayon?",
+     "Ate, ano pong ulam n’yo ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "May sinigang, adobo, pritong isda, at ginataang gulay.",
+     "May sinigang, adobo, pritong isda, at ginataang gulay."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ano po ’yung ginataan?",
+     "Ano po ’yung ginataan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Luto sa gata. Kalabasa at sitaw ’yan.",
+     "Luto sa gata. Kalabasa at sitaw ’yan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, isang ginataan at isang adobo. Tsaka isang kanin po.",
+     "Sige po, isang ginataan at isang adobo. Tsaka isang kanin po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Isang kanin lang? Kulang ’yan sa adobo ko!",
+     "Isang kanin lang? Kulang ’yan sa adobo ko!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, dalawa na. May sabaw po ba?",
+     "Sige po, dalawa na. May sabaw po ba?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Libre ang sabaw. Dito ka ba kakain o take-out?",
+     "Libre ang sabaw. Dito ka ba kakain o take-out?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Dito na po. Magkano po lahat?",
+     "Dito na po. Magkano po lahat?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "One-ten lang.",
+     "One-ten lang."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mura po! Ang sarap pa ng amoy.",
+     "Ang mura po! Ang sarap pa ng amoy."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Hintayin mo ’pag natikman mo. Babalik-balikan mo ’to!",
+     "Hintayin mo ’pag natikman mo. Babalik-balikan mo ’to!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_06",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello, mahal! Naririnig mo ba ako? Putol-putol ka.",
+     "Hello, mahal! Naririnig mo ba ako? Putol-putol ka."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, naririnig na kita. Mahina kasi ang wifi dito sa dorm.",
+     "Oo, naririnig na kita. Mahina kasi ang wifi dito sa dorm."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kumusta ang duty mo? Mukhang pagod na pagod ka.",
+     "Kumusta ang duty mo? Mukhang pagod na pagod ka."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Twelve hours akong nakatayo. Pero okay lang, nakita naman kita.",
+     "Twelve hours akong nakatayo. Pero okay lang, nakita naman kita."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Miss na miss na kita. Ilang buwan pa bago ka makauwi?",
+     "Miss na miss na kita. Ilang buwan pa bago ka makauwi?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Apat na buwan pa. Sa December, kung papayagan ako ng ospital.",
+     "Apat na buwan pa. Sa December, kung papayagan ako ng ospital."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ang tagal pa. Minsan nalulungkot ako kapag mag-isa akong kumakain.",
+     "Ang tagal pa. Minsan nalulungkot ako kapag mag-isa akong kumakain."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ako rin. Kaya nga tumatawag ako tuwing hapunan mo.",
+     "Ako rin. Kaya nga tumatawag ako tuwing hapunan mo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat, ha. Kahit antok ka na, tumatawag ka pa rin.",
+     "Salamat, ha. Kahit antok ka na, tumatawag ka pa rin."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Siyempre. Para sa atin naman ’tong pagtatrabaho ko rito.",
+     "Siyempre. Para sa atin naman ’tong pagtatrabaho ko rito."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Pagbalik mo, susunduin kita sa airport. May dala akong bulaklak.",
+     "Pagbalik mo, susunduin kita sa airport. May dala akong bulaklak."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Huwag na bulaklak. Jollibee na lang, ’yung Chickenjoy!",
+     "Huwag na bulaklak. Jollibee na lang, ’yung Chickenjoy!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Mas gusto mo pa ang manok kaysa sa bulaklak?",
+     "Ha? Mas gusto mo pa ang manok kaysa sa bulaklak?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Mahal, isang taon na akong walang Chickenjoy. Ikaw, araw-araw kitang nakikita sa video call!",
+     "Mahal, isang taon na akong walang Chickenjoy. Ikaw, araw-araw kitang nakikita sa video call!"
+    ]
+   ]
+  }
+ }
+}

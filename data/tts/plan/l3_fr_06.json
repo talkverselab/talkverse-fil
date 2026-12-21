@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_06",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello, Kiko? Bakit ka napatawag?",
+     "Hello, Kiko? Bakit ka napatawag?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "May dalawa akong ticket sa laro ng Ginebra sa Linggo. Sama ka?",
+     "May dalawa akong ticket sa laro ng Ginebra sa Linggo. Sama ka?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ginebra? ’Yun ba ’yung team na laging isinisigaw ng mga tao?",
+     "Ginebra? ’Yun ba ’yung team na laging isinisigaw ng mga tao?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo! Pinakasikat na team dito. Kapag nanalo sila, masaya ang buong bansa.",
+     "Oo! Pinakasikat na team dito. Kapag nanalo sila, masaya ang buong bansa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Gusto ko sana, pero hindi ko alam ang mga pangalan ng player.",
+     "Gusto ko sana, pero hindi ko alam ang mga pangalan ng player."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi mo kailangang malaman. Sumigaw ka lang kapag sumisigaw ang lahat.",
+     "Hindi mo kailangang malaman. Sumigaw ka lang kapag sumisigaw ang lahat."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Saan ba ang laro? Malayo ba sa atin?",
+     "Saan ba ang laro? Malayo ba sa atin?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sa Araneta, sa Cubao. Mag-MRT na lang tayo para iwas-traffic.",
+     "Sa Araneta, sa Cubao. Mag-MRT na lang tayo para iwas-traffic."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Magkano ba ang utang ko sa ’yo para sa ticket?",
+     "Sige. Magkano ba ang utang ko sa ’yo para sa ticket?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Libre na ’yan, bigay lang ng boss ko. Ikaw na lang sa pagkain.",
+     "Libre na ’yan, bigay lang ng boss ko. Ikaw na lang sa pagkain."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Deal! Anong oras tayo magkikita?",
+     "Deal! Anong oras tayo magkikita?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Three sa istasyon. At magsuot ka ng pula, kulay ’yon ng Ginebra.",
+     "Three sa istasyon. At magsuot ka ng pula, kulay ’yon ng Ginebra."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Wala akong pulang damit. Okay lang ba kung asul?",
+     "Wala akong pulang damit. Okay lang ba kung asul?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Huwag asul! Kulay ’yon ng kalaban. Baka hindi ka makalabas nang buhay sa Araneta!",
+     "Huwag asul! Kulay ’yon ng kalaban. Baka hindi ka makalabas nang buhay sa Araneta!"
+    ]
+   ]
+  }
+ }
+}

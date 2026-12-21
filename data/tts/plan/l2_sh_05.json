@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Mark! Nagsimula na ba ang meeting?",
+     "Mark! Nagsimula na ba ang meeting?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, kanina pa. Bakit ngayon ka lang?",
+     "Oo, kanina pa. Bakit ngayon ka lang?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Na-stuck ako sa MRT. Ang haba ng pila!",
+     "Na-stuck ako sa MRT. Ang haba ng pila!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hinahanap ka na ni Ma’am Liza.",
+     "Hinahanap ka na ni Ma’am Liza."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, galit ba siya?",
+     "Naku, galit ba siya?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman, pero ikaw ang unang magpe-present.",
+     "Hindi naman, pero ikaw ang unang magpe-present."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ano?! Akala ko si Paul ang una!",
+     "Ano?! Akala ko si Paul ang una!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Absent si Paul. Kaya ikaw na.",
+     "Absent si Paul. Kaya ikaw na."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Teka, nasaan ’yung laptop ko…",
+     "Teka, nasaan ’yung laptop ko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Bilisan mo! Pasok na tayo.",
+     "Bilisan mo! Pasok na tayo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, sige. Mukha ba akong pagod?",
+     "Sige, sige. Mukha ba akong pagod?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Hindi. Mukha kang tumakbo mula Cubao!",
+     "Hindi. Mukha kang tumakbo mula Cubao!"
+    ]
+   ]
+  }
+ }
+}

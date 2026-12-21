@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_02",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Miss, excuse me po. May problema po sa kuwarto ko.",
+     "Miss, excuse me po. May problema po sa kuwarto ko."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ano po ’yon? Paano po namin kayo matutulungan?",
+     "Ano po ’yon? Paano po namin kayo matutulungan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po gumagana ang aircon, tapos may tumutulo pa sa banyo.",
+     "Hindi po gumagana ang aircon, tapos may tumutulo pa sa banyo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, pasensiya na po. Ipapaayos po namin agad.",
+     "Naku, pasensiya na po. Ipapaayos po namin agad."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Kung puwede po sana, lumipat na lang ako sa ibang kuwarto.",
+     "Kung puwede po sana, lumipat na lang ako sa ibang kuwarto."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sandali lang po, titingnan ko kung may bakante.",
+     "Sandali lang po, titingnan ko kung may bakante."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Mas gusto ko po sana ’yung tahimik, malayo sa kalsada.",
+     "Sige po. Mas gusto ko po sana ’yung tahimik, malayo sa kalsada."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "May isa po sa fifth floor, pero hindi po tanaw ang dagat.",
+     "May isa po sa fifth floor, pero hindi po tanaw ang dagat."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang po, basta malamig at walang tumutulo.",
+     "Okay lang po, basta malamig at walang tumutulo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Wala po kayong babayarang dagdag.",
+     "Sige po. Wala po kayong babayarang dagdag."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Puwede po bang may magbuhat ng mga bagahe ko?",
+     "Salamat po. Puwede po bang may magbuhat ng mga bagahe ko?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, paaakyatin ko na po ang bellboy.",
+     "Opo, paaakyatin ko na po ang bellboy."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, isa pa po — malakas po ba ang wifi doon?",
+     "Ay, isa pa po — malakas po ba ang wifi doon?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Opo… sa hallway po, malakas na malakas!",
+     "Opo, sa hallway po, malakas na malakas!"
+    ]
+   ]
+  }
+ }
+}

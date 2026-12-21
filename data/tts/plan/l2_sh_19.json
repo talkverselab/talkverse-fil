@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_19",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kat, sorry, male-late ako. Nasa EDSA pa ako.",
+     "Kat, sorry, male-late ako. Nasa EDSA pa ako."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Na naman? Saan ka na banda?",
+     "Na naman? Saan ka na banda?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa Ortigas pa lang. Hindi gumagalaw ang bus.",
+     "Sa Ortigas pa lang. Hindi gumagalaw ang bus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, rush hour kasi. Bakit hindi ka nag-MRT?",
+     "Naku, rush hour kasi. Bakit hindi ka nag-MRT?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sira raw ang MRT kanina.",
+     "Sira raw ang MRT kanina."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Grabe. Mga anong oras ka makakarating?",
+     "Grabe. Mga anong oras ka makakarating?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko alam. Baka isang oras pa.",
+     "Hindi ko alam. Baka isang oras pa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, mag-oorder na ako. Anong gusto mo?",
+     "Sige, mag-oorder na ako. Anong gusto mo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit ano, basta may kanin. Gutom na gutom na ako.",
+     "Kahit ano, basta may kanin. Gutom na gutom na ako."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Okay. Ingat ka, ha. Huwag kang bababa sa gitna ng EDSA.",
+     "Okay. Ingat ka, ha. Huwag kang bababa sa gitna ng EDSA."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Mas mabilis pa nga yata kung maglalakad ako.",
+     "Mas mabilis pa nga yata kung maglalakad ako."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Totoo ’yan. Naunahan ka na nga ng nagtitinda ng mani!",
+     "Totoo ’yan. Naunahan ka na nga ng nagtitinda ng mani!"
+    ]
+   ]
+  }
+ }
+}

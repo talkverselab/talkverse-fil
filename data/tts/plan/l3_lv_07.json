@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_07",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate Weng, bakit ganyan ang tingin mo sa akin?",
+     "Ate Weng, bakit ganyan ang tingin mo sa akin?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "May tanong ako. Single ka pa rin ba hanggang ngayon?",
+     "May tanong ako. Single ka pa rin ba hanggang ngayon?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, Ate. Wala kasi akong oras makipagkilala sa ibang tao.",
+     "Oo, Ate. Wala kasi akong oras makipagkilala sa ibang tao."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sakto! May pinsan ako, mabait at masipag. Ipapakilala kita sa kanya.",
+     "Sakto! May pinsan ako, mabait at masipag. Ipapakilala kita sa kanya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, nakakahiya naman. Baka hindi niya ako magustuhan.",
+     "Naku, nakakahiya naman. Baka hindi niya ako magustuhan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit naman hindi? Mabait ka, at marunong ka pang mag-Tagalog.",
+     "Bakit naman hindi? Mabait ka, at marunong ka pang mag-Tagalog."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ano ba ang hilig niya? Para may mapag-usapan kami.",
+     "Ano ba ang hilig niya? Para may mapag-usapan kami."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Mahilig siyang mag-hiking at manood ng K-drama.",
+     "Mahilig siyang mag-hiking at manood ng K-drama."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Sana hindi niya ako ikumpara sa mga bida sa K-drama.",
+     "Talaga? Sana hindi niya ako ikumpara sa mga bida sa K-drama."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang mag-alala, hindi naman siya mapili.",
+     "Huwag kang mag-alala, hindi naman siya mapili."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, Ate. Pero kung puwede, sumama ka muna sa unang kita namin.",
+     "Sige, Ate. Pero kung puwede, sumama ka muna sa unang kita namin."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman! Sa Sabado, magmerienda tayong tatlo.",
+     "Oo naman! Sa Sabado, magmerienda tayong tatlo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat, Ate. Ikaw na ang bahala sa akin.",
+     "Salamat, Ate. Ikaw na ang bahala sa akin."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Walang problema. Basta kapag kinasal kayo, ninang ako, ha!",
+     "Walang problema. Basta kapag kinasal kayo, ninang ako, ha!"
+    ]
+   ]
+  }
+ }
+}

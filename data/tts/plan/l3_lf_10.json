@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_10",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Mang Caloy, puwede n’yo po bang tingnan ’tong electric fan ko? Ayaw na pong umikot.",
+     "Mang Caloy, puwede n’yo po bang tingnan ’tong electric fan ko? Ayaw na pong umikot."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Kailan pa ’yan nasira?",
+     "Kailan pa ’yan nasira?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kahapon lang po. Umuugong po siya pero hindi umiikot.",
+     "Kahapon lang po. Umuugong po siya pero hindi umiikot."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, baka capacitor lang. Mura lang ’yan kung ’yon ang sira.",
+     "Ah, baka capacitor lang. Mura lang ’yan kung ’yon ang sira."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po kaya ang aabutin?",
+     "Magkano po kaya ang aabutin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mga two fifty, kasama na ang labor. Pero kung motor ang sira, mas mahal.",
+     "Mga two fifty, kasama na ang labor. Pero kung motor ang sira, mas mahal."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kung motor po, mas mabuti po bang bumili na lang ng bago?",
+     "Kung motor po, mas mabuti po bang bumili na lang ng bago?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, halos kapresyo na rin ng bago. Sasabihin ko sa ’yo bago ko galawin.",
+     "Oo, halos kapresyo na rin ng bago. Sasabihin ko sa ’yo bago ko galawin."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Kailan ko po puwedeng balikan?",
+     "Sige po. Kailan ko po puwedeng balikan?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Mamayang hapon, mga five. Iwan mo ang number mo.",
+     "Mamayang hapon, mga five. Iwan mo ang number mo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Heto po. Sana po maayos, ang init po kasi sa kuwarto ko.",
+     "Heto po. Sana po maayos, ang init po kasi sa kuwarto ko."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Wala ka bang aircon?",
+     "Wala ka bang aircon?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Meron po, pero sira rin po. Iyon po sana ang susunod kong dadalhin.",
+     "Meron po, pero sira rin po. Iyon po sana ang susunod kong dadalhin."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, dalhin mo na lahat! Bibigyan kita ng suki card.",
+     "Naku, dalhin mo na lahat! Bibigyan kita ng suki card."
+    ]
+   ]
+  }
+ }
+}

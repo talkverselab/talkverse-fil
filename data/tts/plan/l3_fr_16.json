@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_16",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Joy, naisip mo na ba kung nasaan ka sampung taon mula ngayon?",
+     "Joy, naisip mo na ba kung nasaan ka sampung taon mula ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Madalas. Sana may sarili na akong bahay, kahit maliit lang.",
+     "Madalas. Sana may sarili na akong bahay, kahit maliit lang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Dito pa rin sa Maynila, o sa probinsya n’yo?",
+     "Dito pa rin sa Maynila, o sa probinsya n’yo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sa probinsya sana, malapit sa dagat. Pagod na ako sa traffic.",
+     "Sa probinsya sana, malapit sa dagat. Pagod na ako sa traffic."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ako naman, hindi ko alam kung nandito pa ako o nasa Korea na.",
+     "Ako naman, hindi ko alam kung nandito pa ako o nasa Korea na."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag ka munang umalis! Sino na lang ang kasama kong kumain ng isaw?",
+     "Huwag ka munang umalis! Sino na lang ang kasama kong kumain ng isaw?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit umalis ako, babalik-balik pa rin ako rito. Pangalawang bayan ko na ’to.",
+     "Kahit umalis ako, babalik-balik pa rin ako rito. Pangalawang bayan ko na ’to."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Ano bang pinakamami-miss mo kung sakaling umalis ka?",
+     "Talaga? Ano bang pinakamami-miss mo kung sakaling umalis ka?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mga tao. Kahit hindi mo kakilala, ngingitian ka at tatanungin kung kumain ka na.",
+     "Ang mga tao. Kahit hindi mo kakilala, ngingitian ka at tatanungin kung kumain ka na."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Naks, parang Pinoy ka na talagang magsalita.",
+     "Naks, parang Pinoy ka na talagang magsalita."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Dahil sa ’yo ’yan. Ikaw ang nagturo sa akin mula sa “Magandang umaga.”",
+     "Dahil sa ’yo ’yan. Ikaw ang nagturo sa akin mula sa Magandang umaga."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Tapos ngayon, mas malalim pa ang Tagalog mo kaysa sa akin!",
+     "Tapos ngayon, mas malalim pa ang Tagalog mo kaysa sa akin!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Mangako tayo. Sampung taon mula ngayon, magkikita ulit tayo rito sa rooftop na ’to.",
+     "Mangako tayo. Sampung taon mula ngayon, magkikita ulit tayo rito sa rooftop na ’to."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sige, pangako! Pero sana may elevator na sa building na ’to, hindi ko na kayang umakyat ng walong palapag!",
+     "Sige, pangako! Pero sana may elevator na sa building na ’to, hindi ko na kayang umakyat ng walong palapag!"
+    ]
+   ]
+  }
+ }
+}

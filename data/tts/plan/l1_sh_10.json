@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_10",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Good evening po. Sa Makati po.",
+     "Good evening po. Sa Makati po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Turista po kayo?",
+     "Sige po. Turista po kayo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po. Dito na po ako nakatira.",
+     "Hindi po. Dito na po ako nakatira."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga po? Gaano na po katagal?",
+     "Talaga po? Gaano na po katagal?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Isang taon na po.",
+     "Isang taon na po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Ang galing n’yo pong mag-Tagalog!",
+     "Ang galing n’yo pong mag-Tagalog!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Pero ’pag mabilis, hindi ko na naiintindihan.",
+     "Salamat po. Pero ’pag mabilis, hindi ko na naiintindihan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ah, ganoon po ba? Sige po, dahan-dahan na lang ako… magmaneho.",
+     "Ah, ganoon po ba? Sige po, dahan-dahan na lang ako, magmaneho."
+    ]
+   ]
+  }
+ }
+}

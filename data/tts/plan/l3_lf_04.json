@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_04",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Mang Rudy, magandang gabi po. Puwede po ba kayong makausap sandali?",
+     "Mang Rudy, magandang gabi po. Puwede po ba kayong makausap sandali?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "O, {name}! Oo naman. Ano ’yon?",
+     "O, {name}! Oo naman. Ano ’yon?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensiya na po sa abala, pero tungkol po sana sa videoke n’yo.",
+     "Pasensiya na po sa abala, pero tungkol po sana sa videoke n’yo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Bakit, gusto mo bang kumanta? Halika, pasok!",
+     "Bakit, gusto mo bang kumanta? Halika, pasok!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po, salamat. May pasok po kasi ako bukas nang maaga, at hindi po ako makatulog.",
+     "Hindi po, salamat. May pasok po kasi ako bukas nang maaga, at hindi po ako makatulog."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ganoon ba? Malakas ba masyado?",
+     "Ay, ganoon ba? Malakas ba masyado?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Medyo po. Rinig na rinig po hanggang kuwarto ko.",
+     "Medyo po. Rinig na rinig po hanggang kuwarto ko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensiya ka na, birthday kasi ng kumpare ko. Hihinaan na namin.",
+     "Pasensiya ka na, birthday kasi ng kumpare ko. Hihinaan na namin."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. At isa pa po sana — ’yung manok n’yo, tumitilaok nang alas-kuwatro ng madaling-araw.",
+     "Salamat po. At isa pa po sana — ’yung manok n’yo, tumitilaok nang alas-kuwatro ng madaling-araw."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Si Pacquiao? Naku, hindi ko na kayang pigilan ’yon. Ganyan talaga ang manok.",
+     "Si Pacquiao? Naku, hindi ko na kayang pigilan ’yon. Ganyan talaga ang manok."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po kayang ilipat siya sa kabilang gilid ng bahay?",
+     "Puwede po kayang ilipat siya sa kabilang gilid ng bahay?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, susubukan ko. Pero sa kabila, si Aling Nena naman ang magrereklamo.",
+     "Sige, susubukan ko. Pero sa kabila, si Aling Nena naman ang magrereklamo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Hay. Sige po, bibili na lang ako ng earplugs.",
+     "Hay. Sige po, bibili na lang ako ng earplugs."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Tama ’yan! O kaya sumali ka na lang sa amin — walang tulog, pero masaya!",
+     "Tama ’yan! O kaya sumali ka na lang sa amin — walang tulog, pero masaya!"
+    ]
+   ]
+  }
+ }
+}

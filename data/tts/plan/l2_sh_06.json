@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_06",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nico, nood tayo ng sine mamaya.",
+     "Nico, nood tayo ng sine mamaya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sige! Anong panonoorin natin?",
+     "Sige! Anong panonoorin natin?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "May bagong horror. Maganda raw.",
+     "May bagong horror. Maganda raw."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ayoko ng horror! Hindi ako makakatulog.",
+     "Ayoko ng horror! Hindi ako makakatulog."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "E ’di comedy na lang?",
+     "E ’di comedy na lang?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede. Pero Tagalog ’yon. Maiintindihan mo ba?",
+     "Puwede. Pero Tagalog ’yon. Maiintindihan mo ba?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya nga, para makapag-practice ako.",
+     "Kaya nga, para makapag-practice ako."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Wow, ang sipag! Anong oras ang last full show?",
+     "Wow, ang sipag! Anong oras ang last full show?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Nine-thirty. Kain muna tayo bago manood.",
+     "Nine-thirty. Kain muna tayo bago manood."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Okay. Ako na sa popcorn, ikaw sa ticket.",
+     "Okay. Ako na sa popcorn, ikaw sa ticket."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Teka, mas mahal ang ticket!",
+     "Teka, mas mahal ang ticket!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Kaya nga ako sa popcorn!",
+     "Kaya nga ako sa popcorn!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_13",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Father, magandang umaga po. Ako po ang isa sa mga ninong ng bata.",
+     "Father, magandang umaga po. Ako po ang isa sa mga ninong ng bata."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Magandang umaga, iho. Unang beses mo bang maging ninong?",
+     "Magandang umaga, iho. Unang beses mo bang maging ninong?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, kaya hindi ko po alam kung ano ang dapat kong gawin.",
+     "Opo, kaya hindi ko po alam kung ano ang dapat kong gawin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Simple lang. Hahawakan mo ang kandila at sasagot ka kapag tinanong kita.",
+     "Simple lang. Hahawakan mo ang kandila at sasagot ka kapag tinanong kita."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po ako Katoliko, Father. Okay lang po ba ’yon?",
+     "Hindi po ako Katoliko, Father. Okay lang po ba ’yon?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede kang maging saksi. Ang mahalaga, handa kang gabayan ang bata.",
+     "Puwede kang maging saksi. Ang mahalaga, handa kang gabayan ang bata."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Handa po ako. Ano po bang tungkulin ng ninong pagkatapos ng binyag?",
+     "Handa po ako. Ano po bang tungkulin ng ninong pagkatapos ng binyag?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Pangalawang magulang ka niya. Kapag may problema siya paglaki, nandiyan ka dapat.",
+     "Pangalawang magulang ka niya. Kapag may problema siya paglaki, nandiyan ka dapat."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Mabigat po palang responsibilidad. Akala ko po, regalo lang tuwing Pasko.",
+     "Mabigat po palang responsibilidad. Akala ko po, regalo lang tuwing Pasko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Maraming ganyan ang akala! Kaya may mga ninong na nagtatago tuwing Disyembre.",
+     "Maraming ganyan ang akala! Kaya may mga ninong na nagtatago tuwing Disyembre."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po ako magtatago, Father. Pangako po.",
+     "Hindi po ako magtatago, Father. Pangako po."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti. Pagpalain ka nawa ng Diyos, at sana lumaking mabait ang inaanak mo.",
+     "Mabuti. Pagpalain ka nawa ng Diyos, at sana lumaking mabait ang inaanak mo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. May maipapayo po ba kayo sa isang bagong ninong?",
+     "Salamat po. May maipapayo po ba kayo sa isang bagong ninong?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Meron. Mag-ipon ka na ngayon pa lang, dahil pagdating ng Pasko, hahanapin ka ng lahat ng inaanak mo!",
+     "Meron. Mag-ipon ka na ngayon pa lang, dahil pagdating ng Pasko, hahanapin ka ng lahat ng inaanak mo!"
+    ]
+   ]
+  }
+ }
+}

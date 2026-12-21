@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Aling Baby, magandang umaga po! May mangga po ba kayo ngayon?",
+     "Aling Baby, magandang umaga po! May mangga po ba kayo ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Uy, suki! Meron, bagong dating. Ang tamis nito!",
+     "Uy, suki! Meron, bagong dating. Ang tamis nito!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po ang isang kilo?",
+     "Magkano po ang isang kilo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "One-twenty lang, para sa ’yo.",
+     "One-twenty lang, para sa ’yo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mahal naman po! Wala po bang tawad?",
+     "Ang mahal naman po! Wala po bang tawad?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na nga, one hundred na lang. Suki naman kita.",
+     "Sige na nga, one hundred na lang. Suki naman kita."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po! Dalawang kilo po.",
+     "Salamat po! Dalawang kilo po."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit ang dami? May bisita ka?",
+     "Bakit ang dami? May bisita ka?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po. Ako lang po ang kakain.",
+     "Wala po. Ako lang po ang kakain."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ikaw lang? Dalawang kilo?",
+     "Ikaw lang? Dalawang kilo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ang sarap po kasi ng mangga rito sa Pilipinas!",
+     "Ang sarap po kasi ng mangga rito sa Pilipinas!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "O sige, dagdagan ko pa ng isa. Baka kulang pa sa ’yo!",
+     "O sige, dagdagan ko pa ng isa. Baka kulang pa sa ’yo!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_08",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Gab! Kanina pa ako rito!",
+     "Gab! Kanina pa ako rito!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sorry, sorry! Grabe ang traffic sa EDSA.",
+     "Sorry, sorry! Grabe ang traffic sa EDSA."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Lagi ka namang late.",
+     "Lagi ka namang late."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman lagi! Minsan lang.",
+     "Hindi naman lagi! Minsan lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Minsan? Last week, late ka rin.",
+     "Minsan? Last week, late ka rin."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Okay, okay. Ako na magbabayad.",
+     "Okay, okay. Ako na magbabayad."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Sige, pinapatawad na kita.",
+     "Talaga? Sige, pinapatawad na kita."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ang bilis mo namang magpatawad!",
+     "Ang bilis mo namang magpatawad!"
+    ]
+   ]
+  }
+ }
+}

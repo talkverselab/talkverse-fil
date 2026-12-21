@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_06",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Gutom na ako. Kain na tayo!",
+     "Gutom na ako. Kain na tayo!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Tara! Saan mo gusto?",
+     "Tara! Saan mo gusto?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit saan. Ikaw na bahala.",
+     "Kahit saan. Ikaw na bahala."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, sa karinderya sa tabi. Masarap ang adobo doon.",
+     "Sige, sa karinderya sa tabi. Masarap ang adobo doon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Adobo na naman? Kahapon nag-adobo rin tayo!",
+     "Adobo na naman? Kahapon nag-adobo rin tayo!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "E ’di mag-sinigang na lang tayo.",
+     "E ’di mag-sinigang na lang tayo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayan, gusto ko ’yan!",
+     "Ayan, gusto ko ’yan!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Kahit saan daw, pero ang daming reklamo!",
+     "Kahit saan daw, pero ang daming reklamo!"
+    ]
+   ]
+  }
+ }
+}

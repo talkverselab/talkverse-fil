@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_10",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kat, bakit parang may tinatago ka? Ngiti ka nang ngiti, a.",
+     "Kat, bakit parang may tinatago ka? Ngiti ka nang ngiti, a."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang maingay, ha. Kinausap ako ni Boss kanina.",
+     "Huwag kang maingay, ha. Kinausap ako ni Boss kanina."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Tungkol saan? May problema ba?",
+     "Tungkol saan? May problema ba?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Wala! Na-promote ako. Team leader na ako simula next month!",
+     "Wala! Na-promote ako. Team leader na ako simula next month!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Wow, congrats! Deserve mo ’yan, ang sipag mo kaya.",
+     "Wow, congrats! Deserve mo ’yan, ang sipag mo kaya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat! Pero kinakabahan ako, kasi hindi pa ako nakakahawak ng team.",
+     "Salamat! Pero kinakabahan ako, kasi hindi pa ako nakakahawak ng team."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya mo ’yan. Ikaw nga ang laging tumutulong sa mga bago, ’di ba?",
+     "Kaya mo ’yan. Ikaw nga ang laging tumutulong sa mga bago, ’di ba?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Iba pa rin kapag ikaw na ang magdedesisyon.",
+     "Iba pa rin kapag ikaw na ang magdedesisyon."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kung kailangan mo ng tulong, nandito lang ako.",
+     "Kung kailangan mo ng tulong, nandito lang ako."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat talaga. Ikaw ang unang sinabihan ko, kaya huwag mo munang ikuwento sa iba.",
+     "Salamat talaga. Ikaw ang unang sinabihan ko, kaya huwag mo munang ikuwento sa iba."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Pangako. Pero dapat may pa-blowout ka!",
+     "Pangako. Pero dapat may pa-blowout ka!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Oo na, oo na. Libre ko ang lunch sa Friday.",
+     "Oo na, oo na. Libre ko ang lunch sa Friday."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Ayos! Sasabihin ko sa buong team… ay, secret nga pala.",
+     "Ayos! Sasabihin ko sa buong team, ay, secret nga pala."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ikaw talaga! Wala pa akong sweldo bilang leader, ubos na agad sa blowout!",
+     "Ikaw talaga! Wala pa akong sweldo bilang leader, ubos na agad sa blowout!"
+    ]
+   ]
+  }
+ }
+}

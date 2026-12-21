@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_03",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Sir Dennis, puwede po ba akong magsabi ng opinyon ko?",
+     "Sir Dennis, puwede po ba akong magsabi ng opinyon ko?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman. Ano’ng iniisip mo?",
+     "Oo naman. Ano’ng iniisip mo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Maganda po ang idea n’yo, pero sa tingin ko masyadong mahaba ang video.",
+     "Maganda po ang idea n’yo, pero sa tingin ko masyadong mahaba ang video."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Mahaba? Two minutes lang naman ’yon.",
+     "Mahaba? Two minutes lang naman ’yon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, pero karamihan ng tao, nanonood lang sa cellphone habang nasa biyahe.",
+     "Opo, pero karamihan ng tao, nanonood lang sa cellphone habang nasa biyahe."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm. So ano’ng suggestion mo?",
+     "Hmm. So ano’ng suggestion mo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Baka puwede pong gawing thirty seconds, tapos ilagay ang buong video sa website.",
+     "Baka puwede pong gawing thirty seconds, tapos ilagay ang buong video sa website."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Pero kung maikli, hindi natin maipapaliwanag ang produkto.",
+     "Pero kung maikli, hindi natin maipapaliwanag ang produkto."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Naiintindihan ko po. Pero kung hindi nila tatapusin ang video, hindi rin nila malalaman.",
+     "Naiintindihan ko po. Pero kung hindi nila tatapusin ang video, hindi rin nila malalaman."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "May punto ka. Sige, gawin natin pareho at tingnan natin kung alin ang mas maraming views.",
+     "May punto ka. Sige, gawin natin pareho at tingnan natin kung alin ang mas maraming views."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po sa pakikinig, Sir.",
+     "Salamat po sa pakikinig, Sir."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Wala ’yon. Mas gusto ko ’yung nagsasabi ng totoo kaysa ’yung oo lang nang oo.",
+     "Wala ’yon. Mas gusto ko ’yung nagsasabi ng totoo kaysa ’yung oo lang nang oo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "E ’di sasabihin ko na rin po… medyo luma na ’yung font sa logo natin.",
+     "E ’di sasabihin ko na rin po, medyo luma na ’yung font sa logo natin."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Uy, teka lang! Isa-isa lang, ako ang pumili niyan!",
+     "Uy, teka lang! Isa-isa lang, ako ang pumili niyan!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_14",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Bianca, ’di ba? Ako si {name}. Ako ang magtuturo sa ’yo ngayong linggo.",
+     "Bianca, ’di ba? Ako si {name}. Ako ang magtuturo sa ’yo ngayong linggo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hello po! Pasensiya na po, medyo kinakabahan ako. First day ko po kasi.",
+     "Hello po! Pasensiya na po, medyo kinakabahan ako. First day ko po kasi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang ’yan, ganyan din ako noon. At huwag ka nang mag-“po” sa akin.",
+     "Okay lang ’yan, ganyan din ako noon. At huwag ka nang mag-po sa akin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po… ay, sige. Ano ang una kong gagawin?",
+     "Sige po, ay, sige. Ano ang una kong gagawin?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Una, ituturo ko sa ’yo kung paano gamitin ang system natin. Madali lang ’to.",
+     "Una, ituturo ko sa ’yo kung paano gamitin ang system natin. Madali lang ’to."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kailangan ko bang isulat lahat?",
+     "Kailangan ko bang isulat lahat?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Mas mabuti, para hindi mo makalimutan. Dito mo ilalagay ang mga order araw-araw.",
+     "Mas mabuti, para hindi mo makalimutan. Dito mo ilalagay ang mga order araw-araw."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Paano kung magkamali ako?",
+     "Paano kung magkamali ako?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sabihin mo lang agad sa akin. Lahat ng mali rito, puwedeng ayusin basta maaga mong sinabi.",
+     "Sabihin mo lang agad sa akin. Lahat ng mali rito, puwedeng ayusin basta maaga mong sinabi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Okay. Puwede rin ba akong magtanong kahit busy ka?",
+     "Okay. Puwede rin ba akong magtanong kahit busy ka?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman. Mas okay nang magtanong kaysa manghula.",
+     "Oo naman. Mas okay nang magtanong kaysa manghula."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat! Ang galing mong mag-Tagalog, parang dito ka lumaki.",
+     "Salamat! Ang galing mong mag-Tagalog, parang dito ka lumaki."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi, a. Tatlong taon pa lang ako rito. Dati, hindi ko alam ang ibig sabihin ng “merienda”.",
+     "Hindi, a. Tatlong taon pa lang ako rito. Dati, hindi ko alam ang ibig sabihin ng merienda."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, speaking of merienda… anong oras ang break natin?",
+     "Ay, speaking of merienda, anong oras ang break natin?"
+    ]
+   ]
+  }
+ }
+}

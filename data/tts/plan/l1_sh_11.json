@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_11",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, magkano po ang mangga?",
+     "Ate, magkano po ang mangga?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "One-fifty ang kilo. Matamis ’yan!",
+     "One-fifty ang kilo. Matamis ’yan!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mahal naman po. Wala na po bang tawad?",
+     "Ang mahal naman po. Wala na po bang tawad?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, one-forty na lang. Suki na kita.",
+     "Sige, one-forty na lang. Suki na kita."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po! Dalawang kilo po.",
+     "Salamat po! Dalawang kilo po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ayan. Dinagdagan ko pa ng isa.",
+     "Ayan. Dinagdagan ko pa ng isa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Wow, ang bait n’yo po!",
+     "Wow, ang bait n’yo po!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Basta bumalik ka bukas, ha!",
+     "Basta bumalik ka bukas, ha!"
+    ]
+   ]
+  }
+ }
+}

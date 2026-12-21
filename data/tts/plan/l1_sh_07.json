@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_07",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Lola, aalis na po ako.",
+     "Lola, aalis na po ako."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Teka, umuulan! May payong ka ba?",
+     "Teka, umuulan! May payong ka ba?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po. Pero malapit lang naman.",
+     "Wala po. Pero malapit lang naman."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, lalakas pa ’yan. Dalhin mo ’to.",
+     "Naku, lalakas pa ’yan. Dalhin mo ’to."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Salamat po, Lola!",
+     "Salamat po, Lola!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "At magdala ka rin ng jacket. Malamig.",
+     "At magdala ka rin ng jacket. Malamig."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Lola, hindi naman po malamig sa Pilipinas!",
+     "Lola, hindi naman po malamig sa Pilipinas!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Kapag umuulan, malamig na sa akin!",
+     "Kapag umuulan, malamig na sa akin!"
+    ]
+   ]
+  }
+ }
+}

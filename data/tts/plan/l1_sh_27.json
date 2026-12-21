@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_27",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello, Migs? Nasaan ka na?",
+     "Hello, Migs? Nasaan ka na?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Malapit na ako! On the way na.",
+     "Malapit na ako! On the way na."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kanina mo pa sinasabi ’yan.",
+     "Kanina mo pa sinasabi ’yan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Totoo na ’to! Five minutes na lang.",
+     "Totoo na ’to! Five minutes na lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Nasaan ka ba talaga?",
+     "Nasaan ka ba talaga?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "E… sa bahay pa. Pero nakabihis na ako!",
+     "E, sa bahay pa. Pero nakabihis na ako!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Migs naman!",
+     "Migs naman!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Uy, at least, tapos na akong maligo!",
+     "Uy, at least, tapos na akong maligo!"
+    ]
+   ]
+  }
+ }
+}

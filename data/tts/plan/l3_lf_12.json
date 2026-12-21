@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_12",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, may gamot po ba kayo para sa ubo at sipon?",
+     "Ate, may gamot po ba kayo para sa ubo at sipon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Mayroon po. May plema po ba ang ubo n’yo o tuyo?",
+     "Mayroon po. May plema po ba ang ubo n’yo o tuyo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "May plema po, tapos barado ang ilong ko mula kahapon.",
+     "May plema po, tapos barado ang ilong ko mula kahapon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "May lagnat po ba kayo?",
+     "May lagnat po ba kayo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Wala naman po. Medyo masakit lang ang lalamunan.",
+     "Wala naman po. Medyo masakit lang ang lalamunan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ito po, para sa plema, three times a day pagkatapos kumain. Ito naman po sa sipon.",
+     "Ito po, para sa plema, three times a day pagkatapos kumain. Ito naman po sa sipon."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Nakakaantok po ba ’yung para sa sipon? May trabaho po kasi ako.",
+     "Nakakaantok po ba ’yung para sa sipon? May trabaho po kasi ako."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Medyo po. May non-drowsy kami, pero mas mahal nang kaunti.",
+     "Medyo po. May non-drowsy kami, pero mas mahal nang kaunti."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung non-drowsy na lang po. Ilang araw ko po iinumin?",
+     "’Yung non-drowsy na lang po. Ilang araw ko po iinumin?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Five days po. Kapag hindi pa gumaling, magpatingin na po kayo sa doktor.",
+     "Five days po. Kapag hindi pa gumaling, magpatingin na po kayo sa doktor."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. May lozenges din po ba kayo para sa lalamunan?",
+     "Sige po. May lozenges din po ba kayo para sa lalamunan?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Mayroon po. Lahat-lahat, two hundred eighty po.",
+     "Mayroon po. Lahat-lahat, two hundred eighty po."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Heto po. Sabi po ng kapitbahay ko, kalamansi at luya lang daw ang katapat nito.",
+     "Heto po. Sabi po ng kapitbahay ko, kalamansi at luya lang daw ang katapat nito."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Tama po siya! Pero huwag n’yong sabihin sa boss ko, mawawalan kami ng benta.",
+     "Tama po siya! Pero huwag n’yong sabihin sa boss ko, mawawalan kami ng benta."
+    ]
+   ]
+  }
+ }
+}

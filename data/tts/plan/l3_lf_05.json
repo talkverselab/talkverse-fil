@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, kayo po ba ’yung magkakabit ng internet?",
+     "Kuya, kayo po ba ’yung magkakabit ng internet?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Pasensiya na po, na-late kami. Saan n’yo po gustong ilagay ang router?",
+     "Opo. Pasensiya na po, na-late kami. Saan n’yo po gustong ilagay ang router?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Dito po sana sa sala, malapit sa mesa ko.",
+     "Dito po sana sa sala, malapit sa mesa ko."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po, pero mahina ang signal sa kuwarto kapag sarado ang pinto.",
+     "Puwede po, pero mahina ang signal sa kuwarto kapag sarado ang pinto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "E saan po ang pinakamagandang puwesto?",
+     "E saan po ang pinakamagandang puwesto?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sa gitna po ng bahay, dito sa may pasilyo. Abot hanggang sala at kuwarto.",
+     "Sa gitna po ng bahay, dito sa may pasilyo. Abot hanggang sala at kuwarto."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, diyan na lang. Gaano po kabilis ang plan ko?",
+     "Sige po, diyan na lang. Gaano po kabilis ang plan ko?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Two hundred Mbps po. Sapat na ’yan sa video call at Netflix.",
+     "Two hundred Mbps po. Sapat na ’yan sa video call at Netflix."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti po. Nagwo-work from home po kasi ako, kaya bawal mawalan ng signal.",
+     "Mabuti po. Nagwo-work from home po kasi ako, kaya bawal mawalan ng signal."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Kapag nagkaproblema po, tawag lang kayo sa hotline o i-restart ang router.",
+     "Kapag nagkaproblema po, tawag lang kayo sa hotline o i-restart ang router."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Gaano po katagal bago dumating ang technician kapag may sira?",
+     "Gaano po katagal bago dumating ang technician kapag may sira?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Sa totoo lang po… mga three to five days.",
+     "Sa totoo lang po, mga three to five days."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Five days? Paano po ang trabaho ko?",
+     "Five days? Paano po ang trabaho ko?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Kaya po may kapihan sa kanto na malakas ang wifi. Doon po kami lahat nagre-report!",
+     "Kaya po may kapihan sa kanto na malakas ang wifi. Doon po kami lahat nagre-report!"
+    ]
+   ]
+  }
+ }
+}

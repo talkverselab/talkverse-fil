@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_02",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Magandang hapon po. Bagong lipat lang po ako dito sa kabila.",
+     "Magandang hapon po. Bagong lipat lang po ako dito sa kabila."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ikaw pala ’yung bagong kapitbahay! Taga-saan ka?",
+     "Ay, ikaw pala ’yung bagong kapitbahay! Taga-saan ka?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Taga-Korea po ako. {name} po ang pangalan ko.",
+     "Taga-Korea po ako. {name} po ang pangalan ko."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ako si Cora. Mag-isa ka lang ba diyan?",
+     "Ako si Cora. Mag-isa ka lang ba diyan?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, mag-isa lang po.",
+     "Opo, mag-isa lang po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, kung may kailangan ka, kumatok ka lang, ha?",
+     "Naku, kung may kailangan ka, kumatok ka lang, ha?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Ah, saan po ba tinatapon ang basura dito?",
+     "Salamat po. Ah, saan po ba tinatapon ang basura dito?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sa baba. Tuwing Martes at Biyernes ang kuha.",
+     "Sa baba. Tuwing Martes at Biyernes ang kuha."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, tatandaan ko.",
+     "Sige po, tatandaan ko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Teka, kumain ka na ba? May niluto akong pansit.",
+     "Teka, kumain ka na ba? May niluto akong pansit."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Naku, nakakahiya naman po!",
+     "Naku, nakakahiya naman po!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Huwag ka nang mahiya. Dito, ang kapitbahay, pamilya na rin!",
+     "Huwag ka nang mahiya. Dito, ang kapitbahay, pamilya na rin!"
+    ]
+   ]
+  }
+ }
+}

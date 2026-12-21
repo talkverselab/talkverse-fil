@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_15",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Mang Ador, tumutulo po ang kisame sa kuwarto ko. Basa na po ang kama.",
+     "Mang Ador, tumutulo po ang kisame sa kuwarto ko. Basa na po ang kama."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Kailan pa? Dahil ba sa bagyo kagabi?",
+     "Ha? Kailan pa? Dahil ba sa bagyo kagabi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, mula kaninang madaling-araw. Nilagyan ko na po ng timba.",
+     "Opo, mula kaninang madaling-araw. Nilagyan ko na po ng timba."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensiya ka na. Baka may natanggal na yero sa bubong.",
+     "Pasensiya ka na. Baka may natanggal na yero sa bubong."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Kailan n’yo po kaya maipapaayos? Sabi po sa balita, may isa pang bagyo sa Huwebes.",
+     "Kailan n’yo po kaya maipapaayos? Sabi po sa balita, may isa pang bagyo sa Huwebes."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Tatawagin ko ang karpintero bukas. Hindi siya makakaakyat ngayon, madulas pa.",
+     "Tatawagin ko ang karpintero bukas. Hindi siya makakaakyat ngayon, madulas pa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Naiintindihan ko po. Pero saan po ako matutulog ngayong gabi?",
+     "Naiintindihan ko po. Pero saan po ako matutulog ngayong gabi?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Doon ka muna sa bakanteng kuwarto sa ibaba. Tuyo roon.",
+     "Doon ka muna sa bakanteng kuwarto sa ibaba. Tuyo roon."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. ’Yung kutson ko po, nabasa. Sino po ang sasagot doon?",
+     "Salamat po. ’Yung kutson ko po, nabasa. Sino po ang sasagot doon?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ako na ang bahala, papalitan ko. Kasalanan naman ng bubong ko.",
+     "Ako na ang bahala, papalitan ko. Kasalanan naman ng bubong ko."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Maraming salamat po. May kandila at tubig na rin po akong inihanda.",
+     "Maraming salamat po. May kandila at tubig na rin po akong inihanda."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti. Mag-charge ka na rin ng cellphone habang may kuryente.",
+     "Mabuti. Mag-charge ka na rin ng cellphone habang may kuryente."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Sanay na sanay po pala kayo sa bagyo.",
+     "Opo. Sanay na sanay po pala kayo sa bagyo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Twenty na bagyo taon-taon, anak. Ang bubong ko lang ang hindi pa nasasanay!",
+     "Twenty na bagyo taon-taon, anak. Ang bubong ko lang ang hindi pa nasasanay!"
+    ]
+   ]
+  }
+ }
+}

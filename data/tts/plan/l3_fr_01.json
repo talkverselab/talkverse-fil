@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_01",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Pare, puwede ba akong sumali? Kulang yata kayo ng isa.",
+     "Pare, puwede ba akong sumali? Kulang yata kayo ng isa."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sakto, kulang nga kami! Marunong ka bang mag-basketball?",
+     "Sakto, kulang nga kami! Marunong ka bang mag-basketball?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kaunti lang. Noong high school pa ang huling laro ko.",
+     "Kaunti lang. Noong high school pa ang huling laro ko."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang ’yan, katuwaan lang naman ’to. Sa amin ka na.",
+     "Okay lang ’yan, katuwaan lang naman ’to. Sa amin ka na."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Sino ang babantayan ko?",
+     "Sige. Sino ang babantayan ko?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung naka-pula, si Bong. Mabagal ’yan, pero magaling tumira sa labas.",
+     "’Yung naka-pula, si Bong. Mabagal ’yan, pero magaling tumira sa labas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit pala naka-tsinelas kayong lahat? Hindi ba kayo nadudulas?",
+     "Bakit pala naka-tsinelas kayong lahat? Hindi ba kayo nadudulas?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Sanay na kami. Mas mabilis pa nga kami kapag naka-tsinelas!",
+     "Sanay na kami. Mas mabilis pa nga kami kapag naka-tsinelas!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ako, naka-rubber shoes pa, pero baka ako pa ang matalo.",
+     "Ako, naka-rubber shoes pa, pero baka ako pa ang matalo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang kabahan. Kapag libre ka, ipapasa ko agad sa ’yo.",
+     "Huwag kang kabahan. Kapag libre ka, ipapasa ko agad sa ’yo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Teka, ano bang pustahan dito? May pusta ba?",
+     "Teka, ano bang pustahan dito? May pusta ba?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Meron. Ang matatalo, magpapa-softdrinks sa lahat.",
+     "Meron. Ang matatalo, magpapa-softdrinks sa lahat."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ganoon ba? E ’di kailangan talaga nating manalo.",
+     "Ganoon ba? E ’di kailangan talaga nating manalo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Oo, kaya galingan mo! Kasi kung matalo tayo, ikaw ang magbabayad, ikaw ang bago!",
+     "Oo, kaya galingan mo! Kasi kung matalo tayo, ikaw ang magbabayad, ikaw ang bago!"
+    ]
+   ]
+  }
+ }
+}

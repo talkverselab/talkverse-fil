@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_16",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Miguel! Kababalik ko lang galing Palawan. Ang ganda pala talaga roon!",
+     "Miguel! Kababalik ko lang galing Palawan. Ang ganda pala talaga roon!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sabi ko sa ’yo, e! Saan-saan ka nagpunta?",
+     "Sabi ko sa ’yo, e! Saan-saan ka nagpunta?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa El Nido at Coron. Ang linaw ng tubig, kita mo hanggang ilalim.",
+     "Sa El Nido at Coron. Ang linaw ng tubig, kita mo hanggang ilalim."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ang itim mo na nga, o! Hindi ka ba nag-sunblock?",
+     "Ang itim mo na nga, o! Hindi ka ba nag-sunblock?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Nag-sunblock ako, pero buong araw kasi kami sa bangka.",
+     "Nag-sunblock ako, pero buong araw kasi kami sa bangka."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ano’ng pinakanagustuhan mo?",
+     "Ano’ng pinakanagustuhan mo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung mga tao. Kahit hindi nila ako kilala, inaalok nila ako ng pagkain.",
+     "’Yung mga tao. Kahit hindi nila ako kilala, inaalok nila ako ng pagkain."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ganyan talaga sa probinsya. E ’yung pinakamalala?",
+     "Ganyan talaga sa probinsya. E ’yung pinakamalala?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung biyahe sa van. Six hours na paliko-liko, nahilo ako nang husto.",
+     "’Yung biyahe sa van. Six hours na paliko-liko, nahilo ako nang husto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hay, kilala ko ’yang daan na ’yan. Nasuka ka ba?",
+     "Hay, kilala ko ’yang daan na ’yan. Nasuka ka ba?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Muntik na. Buti na lang, binigyan ako ng kendi ng katabi ko.",
+     "Muntik na. Buti na lang, binigyan ako ng kendi ng katabi ko."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "O, nasaan ang pasalubong ko?",
+     "O, nasaan ang pasalubong ko?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Heto, kasuy galing Palawan. Pero pasensiya na, nabawasan nang kaunti sa biyahe.",
+     "Heto, kasuy galing Palawan. Pero pasensiya na, nabawasan nang kaunti sa biyahe."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Kaunti? Kalahati na lang ’to! Akala ko ba kendi lang ang kailangan mo, ha?",
+     "Kaunti? Kalahati na lang ’to! Akala ko ba kendi lang ang kailangan mo, ha?"
+    ]
+   ]
+  }
+ }
+}

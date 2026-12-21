@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_14",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Magandang hapon po, Tatay. Ako po si {name}, kaibigan ni Noel sa Maynila.",
+     "Magandang hapon po, Tatay. Ako po si {name}, kaibigan ni Noel sa Maynila."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ala e, ikaw pala ’yon! Tuloy ka, pasensya ka na sa bahay namin, maliit laang.",
+     "Ala e, ikaw pala ’yon! Tuloy ka, pasensya ka na sa bahay namin, maliit laang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ang ganda nga po rito. Ang sariwa ng hangin, hindi katulad sa Maynila.",
+     "Ang ganda nga po rito. Ang sariwa ng hangin, hindi katulad sa Maynila."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ganyan talaga sa probinsya. Tahimik, walang traffic, pero mahina ang signal.",
+     "Ganyan talaga sa probinsya. Tahimik, walang traffic, pero mahina ang signal."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang po ’yon. Sa inyo po ba ang mga manok sa bakuran?",
+     "Okay lang po ’yon. Sa inyo po ba ang mga manok sa bakuran?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pati ’yung kambing at mga puno ng niyog. Gusto mo ba ng buko?",
+     "Oo, pati ’yung kambing at mga puno ng niyog. Gusto mo ba ng buko?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, kung hindi po abala. Paano n’yo po kinukuha ’yon sa taas?",
+     "Opo, kung hindi po abala. Paano n’yo po kinukuha ’yon sa taas?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Aakyatin ko. Animnapu na ako, pero kaya ko pa ’yan.",
+     "Aakyatin ko. Animnapu na ako, pero kaya ko pa ’yan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, mag-ingat po kayo! Baka po mahulog kayo.",
+     "Naku, mag-ingat po kayo! Baka po mahulog kayo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang mag-alala, limampung taon ko na ’tong ginagawa.",
+     "Huwag kang mag-alala, limampung taon ko na ’tong ginagawa."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ang galing n’yo po! Puwede ko po bang subukang umakyat?",
+     "Ang galing n’yo po! Puwede ko po bang subukang umakyat?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, subukan mo. Pero maghubad ka muna ng sapatos.",
+     "Sige, subukan mo. Pero maghubad ka muna ng sapatos."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Tatay, isang metro pa lang po, pagod na ako. Hindi ko po kaya.",
+     "Tatay, isang metro pa lang po, pagod na ako. Hindi ko po kaya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Bumaba ka na at baka ikaw pa ang mahulog! Dito, ang bisita, taga-inom lang ng buko!",
+     "Bumaba ka na at baka ikaw pa ang mahulog! Dito, ang bisita, taga-inom lang ng buko!"
+    ]
+   ]
+  }
+ }
+}

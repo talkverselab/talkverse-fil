@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_07",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Trina, nakita ko na ’yung mga picture natin sa beach. Ang gaganda!",
+     "Trina, nakita ko na ’yung mga picture natin sa beach. Ang gaganda!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "’Di ba? Ipo-post ko sana mamaya. Okay lang ba sa ’yo?",
+     "’Di ba? Ipo-post ko sana mamaya. Okay lang ba sa ’yo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang, pero huwag ’yung pangatlo. Nakapikit ako roon.",
+     "Okay lang, pero huwag ’yung pangatlo. Nakapikit ako roon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Pero ’yon ang pinakamaganda kong kuha! Ang payat ko roon.",
+     "Pero ’yon ang pinakamaganda kong kuha! Ang payat ko roon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "E ako naman, mukhang natutulog nang nakatayo.",
+     "E ako naman, mukhang natutulog nang nakatayo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, i-crop na lang kita. Joke lang! Hahanap ako ng iba.",
+     "Sige, i-crop na lang kita. Joke lang! Hahanap ako ng iba."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat. Paano ’yung video na sumasayaw tayo?",
+     "Salamat. Paano ’yung video na sumasayaw tayo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "’Yon ang pinakamaraming magla-like, sigurado ako.",
+     "’Yon ang pinakamaraming magla-like, sigurado ako."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag ’yon, please. Baka mapanood ng mga estudyante ko.",
+     "Huwag ’yon, please. Baka mapanood ng mga estudyante ko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ano namang masama? Matutuwa pa nga sila sa ’yo.",
+     "Ano namang masama? Matutuwa pa nga sila sa ’yo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Teacher ako! Kailangan kong magmukhang seryoso sa klase.",
+     "Teacher ako! Kailangan kong magmukhang seryoso sa klase."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na nga, sa close friends ko na lang ipo-post.",
+     "Sige na nga, sa close friends ko na lang ipo-post."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ilan ba ang nasa close friends list mo?",
+     "Ilan ba ang nasa close friends list mo?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Kaunti lang… mga tatlong daan!",
+     "Kaunti lang, mga tatlong daan!"
+    ]
+   ]
+  }
+ }
+}

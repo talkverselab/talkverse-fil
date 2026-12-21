@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_02",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Aling Sita, bakit po ang daming banderitas sa kalye ngayon?",
+     "Aling Sita, bakit po ang daming banderitas sa kalye ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Pista kasi ng barangay natin! Halika, pumasok ka at kumain.",
+     "Pista kasi ng barangay natin! Halika, pumasok ka at kumain."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, nakakahiya po. Wala po akong dalang kahit ano.",
+     "Naku, nakakahiya po. Wala po akong dalang kahit ano."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi kailangan! Kapag pista, bukas ang bahay namin sa lahat.",
+     "Hindi kailangan! Kapag pista, bukas ang bahay namin sa lahat."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit po sa mga hindi n’yo kakilala?",
+     "Kahit po sa mga hindi n’yo kakilala?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman. Kahit sino ang dumaan, pinapakain namin.",
+     "Oo naman. Kahit sino ang dumaan, pinapakain namin."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ang bait n’yo naman po. Kayo po ba ang nagluto ng lahat ng ’to?",
+     "Ang bait n’yo naman po. Kayo po ba ang nagluto ng lahat ng ’to?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tatlong araw kaming nagluto ng mga kapatid ko. Tikman mo ’yung menudo.",
+     "Tatlong araw kaming nagluto ng mga kapatid ko. Tikman mo ’yung menudo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ang sarap po! Para kanino po pala ang pista?",
+     "Ang sarap po! Para kanino po pala ang pista?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Para sa patron namin, si San Roque. May prusisyon mamayang gabi.",
+     "Para sa patron namin, si San Roque. May prusisyon mamayang gabi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po ba akong manood kahit hindi ako Katoliko?",
+     "Puwede po ba akong manood kahit hindi ako Katoliko?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Puwedeng-puwede. Pagkatapos, may palaro at sayawan pa sa plaza.",
+     "Puwedeng-puwede. Pagkatapos, may palaro at sayawan pa sa plaza."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Mukhang masaya po. Pero busog na busog na po ako.",
+     "Mukhang masaya po. Pero busog na busog na po ako."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Busog? Hindi ka pa nga nakakapunta sa kapitbahay! May handa rin sila, magtatampo ’yon kapag hindi ka kumain!",
+     "Busog? Hindi ka pa nga nakakapunta sa kapitbahay! May handa rin sila, magtatampo ’yon kapag hindi ka kumain!"
+    ]
+   ]
+  }
+ }
+}

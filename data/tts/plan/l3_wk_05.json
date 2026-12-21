@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_05",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Jessa, may exam ako sa Filipino next week. Puwede mo ba akong tulungan?",
+     "Jessa, may exam ako sa Filipino next week. Puwede mo ba akong tulungan?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman! Saan ka nahihirapan?",
+     "Oo naman! Saan ka nahihirapan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa mga pandiwa. Hindi ko alam kung kailan gagamitin ang “kumain” at “kinain”.",
+     "Sa mga pandiwa. Hindi ko alam kung kailan gagamitin ang kumain at kinain."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, ’yan talaga ang mahirap. Depende ’yan sa gusto mong bigyang-diin.",
+     "Ah, ’yan talaga ang mahirap. Depende ’yan sa gusto mong bigyang-diin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ibig sabihin?",
+     "Ibig sabihin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kung ’yung gumawa ang mahalaga, “Kumain ako ng mangga.” Kung ’yung mangga, “Kinain ko ang mangga.”",
+     "Kung ’yung gumawa ang mahalaga, Kumain ako ng mangga. Kung ’yung mangga, Kinain ko ang mangga."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, kaya pala nag-iiba rin ang “ako” at “ko”!",
+     "Ah, kaya pala nag-iiba rin ang ako at ko!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, ganoon nga! Ang bilis mong maka-gets.",
+     "Oo, ganoon nga! Ang bilis mong maka-gets."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "E paano kung hindi ko maalala sa exam?",
+     "E paano kung hindi ko maalala sa exam?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Gumawa ka ng sarili mong pangungusap araw-araw. Mas matatandaan mo kung tungkol sa buhay mo.",
+     "Gumawa ka ng sarili mong pangungusap araw-araw. Mas matatandaan mo kung tungkol sa buhay mo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, subukan ko. “Kinain ko ang baon ni Jessa.”",
+     "Sige, subukan ko. Kinain ko ang baon ni Jessa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Tama ang grammar… teka, ikaw pala ang kumain ng baon ko kahapon?!",
+     "Tama ang grammar, teka, ikaw pala ang kumain ng baon ko kahapon?!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Halimbawa lang ’yon! Pero masarap nga ’yung adobo mo.",
+     "Halimbawa lang ’yon! Pero masarap nga ’yung adobo mo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Ikaw talaga! Sige, bayaran mo ako ng milk tea ’pag pumasa ka.",
+     "Ikaw talaga! Sige, bayaran mo ako ng milk tea ’pag pumasa ka."
+    ]
+   ]
+  }
+ }
+}

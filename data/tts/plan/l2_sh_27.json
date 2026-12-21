@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_27",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Joy, bakit ang aga mong gising? Alas-kuwatro pa lang!",
+     "Joy, bakit ang aga mong gising? Alas-kuwatro pa lang!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Magsisimbang-gabi ako. Sama ka?",
+     "Magsisimbang-gabi ako. Sama ka?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ano ’yung Simbang Gabi?",
+     "Ano ’yung Simbang Gabi?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Misa tuwing madaling-araw, siyam na araw bago mag-Pasko.",
+     "Misa tuwing madaling-araw, siyam na araw bago mag-Pasko."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Siyam na araw? Araw-araw kang gigising nang ganito kaaga?",
+     "Siyam na araw? Araw-araw kang gigising nang ganito kaaga?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Oo. ’Pag nakumpleto mo raw, matutupad ang wish mo.",
+     "Oo. ’Pag nakumpleto mo raw, matutupad ang wish mo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Anong wish mo?",
+     "Talaga? Anong wish mo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sikreto! Tara na, may puto bumbong pa pagkatapos.",
+     "Sikreto! Tara na, may puto bumbong pa pagkatapos."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ano naman ’yung puto bumbong?",
+     "Ano naman ’yung puto bumbong?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Kakanin na kulay ube. Masarap ’pag mainit.",
+     "Kakanin na kulay ube. Masarap ’pag mainit."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, sasama na ako.",
+     "Sige, sasama na ako."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Para sa misa o para sa puto bumbong?",
+     "Para sa misa o para sa puto bumbong?"
+    ]
+   ]
+  }
+ }
+}

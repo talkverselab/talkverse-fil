@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Good morning po, Ma’am. Ako po si {name}.",
+     "Good morning po, Ma’am. Ako po si {name}."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Good morning! Upo ka. Kumusta ang biyahe mo papunta rito?",
+     "Good morning! Upo ka. Kumusta ang biyahe mo papunta rito?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Medyo traffic po, kaya umalis ako nang maaga para hindi ma-late.",
+     "Medyo traffic po, kaya umalis ako nang maaga para hindi ma-late."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Magaling. Sige, sabihin mo sa akin, bakit gusto mong magtrabaho rito?",
+     "Magaling. Sige, sabihin mo sa akin, bakit gusto mong magtrabaho rito?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Kasi po gusto kong gamitin ang natutunan ko sa marketing, at gusto ko ring matuto mula sa mga Pilipino.",
+     "Kasi po gusto kong gamitin ang natutunan ko sa marketing, at gusto ko ring matuto mula sa mga Pilipino."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Nakikita ko sa resume mo na dalawang taon ka nang nandito. Bakit ka nag-aral ng Tagalog?",
+     "Nakikita ko sa resume mo na dalawang taon ka nang nandito. Bakit ka nag-aral ng Tagalog?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sa tingin ko po, mas madaling makipagtrabaho kung naiintindihan ko ang mga katrabaho ko.",
+     "Sa tingin ko po, mas madaling makipagtrabaho kung naiintindihan ko ang mga katrabaho ko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tama ka diyan. Ano naman ang kahinaan mo?",
+     "Tama ka diyan. Ano naman ang kahinaan mo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Minsan po, masyado akong mabagal kasi gusto kong perpekto ang lahat.",
+     "Minsan po, masyado akong mabagal kasi gusto kong perpekto ang lahat."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "At paano mo inaayos ’yon?",
+     "At paano mo inaayos ’yon?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Gumagawa po ako ng listahan at naglalagay ng deadline sa bawat gawain.",
+     "Gumagawa po ako ng listahan at naglalagay ng deadline sa bawat gawain."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Okay. Kung matatanggap ka, kailan ka puwedeng magsimula?",
+     "Okay. Kung matatanggap ka, kailan ka puwedeng magsimula?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit bukas po! Pero mas okay po siguro sa Lunes, para makapaglaba muna ako.",
+     "Kahit bukas po! Pero mas okay po siguro sa Lunes, para makapaglaba muna ako."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Ha ha! Honest ka, gusto ko ’yan. Tatawagan ka namin sa Biyernes.",
+     "Ha ha! Honest ka, gusto ko ’yan. Tatawagan ka namin sa Biyernes."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_15",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya Bert, pupunta ka ba sa lamay ng tatay ni Dina mamaya?",
+     "Kuya Bert, pupunta ka ba sa lamay ng tatay ni Dina mamaya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pagkatapos ng trabaho. Sasama ka ba?",
+     "Oo, pagkatapos ng trabaho. Sasama ka ba?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Gusto ko sana, pero hindi ko alam ang dapat gawin. Ayokong magkamali.",
+     "Gusto ko sana, pero hindi ko alam ang dapat gawin. Ayokong magkamali."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman mahirap. Lalapit ka lang kay Dina at sasabihin mong “Nakikiramay ako.”",
+     "Hindi naman mahirap. Lalapit ka lang kay Dina at sasabihin mong Nakikiramay ako."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "“Nakikiramay ako.” May kailangan ba akong dalhin?",
+     "Nakikiramay ako. May kailangan ba akong dalhin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Abuloy. Ilagay mo sa sobre kahit magkano, tulong ’yon sa pamilya.",
+     "Abuloy. Ilagay mo sa sobre kahit magkano, tulong ’yon sa pamilya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Anong kulay ng damit ang dapat kong isuot? Itim ba?",
+     "Anong kulay ng damit ang dapat kong isuot? Itim ba?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Itim o puti, basta huwag pula. Simple lang ang isuot mo.",
+     "Itim o puti, basta huwag pula. Simple lang ang isuot mo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit daw may naglalaro ng baraha at nagkukuwentuhan sa lamay?",
+     "Bakit daw may naglalaro ng baraha at nagkukuwentuhan sa lamay?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Para hindi antukin ang nagbabantay. Ilang gabi kasing binabantayan ang patay.",
+     "Para hindi antukin ang nagbabantay. Ilang gabi kasing binabantayan ang patay."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, kaya pala maingay. Akala ko dapat tahimik lang ang lahat.",
+     "Ah, kaya pala maingay. Akala ko dapat tahimik lang ang lahat."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Mas gusto ng pamilya na maraming tao. Hindi sila nag-iisa sa lungkot nila.",
+     "Mas gusto ng pamilya na maraming tao. Hindi sila nag-iisa sa lungkot nila."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ang ganda naman ng kaugaliang ’yon. May iba pa ba akong dapat tandaan?",
+     "Ang ganda naman ng kaugaliang ’yon. May iba pa ba akong dapat tandaan?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Isa pa: pag-uwi mo, huwag kang didiretso sa bahay. Magkape muna tayo sa labas, “pagpag” ang tawag d’on.",
+     "Isa pa: pag-uwi mo, huwag kang didiretso sa bahay. Magkape muna tayo sa labas, pagpag ang tawag d’on."
+    ]
+   ]
+  }
+ }
+}

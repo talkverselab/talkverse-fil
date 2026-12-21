@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello, Trish? Busy ka ba ngayon?",
+     "Hello, Trish? Busy ka ba ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman. Bakit, anong meron?",
+     "Hindi naman. Bakit, anong meron?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "May gagawin ka ba sa Linggo?",
+     "May gagawin ka ba sa Linggo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Wala pa naman. May naisip ka?",
+     "Wala pa naman. May naisip ka?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Tara, Tagaytay tayo! Gusto kong makita ’yung Taal.",
+     "Tara, Tagaytay tayo! Gusto kong makita ’yung Taal."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Uy, game ako diyan! Sino pang kasama?",
+     "Uy, game ako diyan! Sino pang kasama?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Tayong dalawa lang muna. May kotse ka, ’di ba?",
+     "Tayong dalawa lang muna. May kotse ka, ’di ba?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ah, kaya pala ako ang tinawagan mo!",
+     "Ah, kaya pala ako ang tinawagan mo!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Hindi naman! Pero… ako na ang bahala sa gas.",
+     "Hindi naman! Pero, ako na ang bahala sa gas."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, deal. Alis tayo nang maaga para walang traffic.",
+     "Sige, deal. Alis tayo nang maaga para walang traffic."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Anong oras? Mga six?",
+     "Anong oras? Mga six?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Six?! Akala ko ba bakasyon ’to!",
+     "Six?! Akala ko ba bakasyon ’to!"
+    ]
+   ]
+  }
+ }
+}

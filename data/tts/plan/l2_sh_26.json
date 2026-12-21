@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_26",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, magkano po ang fishball?",
+     "Kuya, magkano po ang fishball?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Piso isa. Ikaw na ang tumusok.",
+     "Piso isa. Ikaw na ang tumusok."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ako po? Paano po?",
+     "Ako po? Paano po?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kuha ka ng stick, tapos tusukin mo sa kawali.",
+     "Kuha ka ng stick, tapos tusukin mo sa kawali."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, ganito po ba? Ang init!",
+     "Ah, ganito po ba? Ang init!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Dahan-dahan lang. Tapos isawsaw mo sa sauce.",
+     "Dahan-dahan lang. Tapos isawsaw mo sa sauce."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Alin po ang masarap? Tatlo po ang sauce.",
+     "Alin po ang masarap? Tatlo po ang sauce."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Matamis, maanghang, at suka. Paghaluin mo, mas masarap.",
+     "Matamis, maanghang, at suka. Paghaluin mo, mas masarap."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Mmm, ang sarap po! Ano po ’yung orange?",
+     "Mmm, ang sarap po! Ano po ’yung orange?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Kwek-kwek ’yan. Itlog ng pugo.",
+     "Kwek-kwek ’yan. Itlog ng pugo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Titikman ko rin po. Teka, nakailan na po ba ako?",
+     "Titikman ko rin po. Teka, nakailan na po ba ako?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Hindi ko rin alam. Honesty system tayo rito!",
+     "Hindi ko rin alam. Honesty system tayo rito!"
+    ]
+   ]
+  }
+ }
+}

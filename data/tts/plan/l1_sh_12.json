@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_12",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, pa-order po.",
+     "Kuya, pa-order po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Ano pong order n’yo?",
+     "Sige po. Ano pong order n’yo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Isang sinigang na baboy at dalawang kanin po.",
+     "Isang sinigang na baboy at dalawang kanin po."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Drinks po?",
+     "Drinks po?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Tubig na lang po. Maanghang ba ang sinigang?",
+     "Tubig na lang po. Maanghang ba ang sinigang?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po, maasim lang.",
+     "Hindi po, maasim lang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, buti naman. Hindi ako sanay sa maanghang.",
+     "Ay, buti naman. Hindi ako sanay sa maanghang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Koreano po kayo, tapos ayaw n’yo ng maanghang?",
+     "Koreano po kayo, tapos ayaw n’yo ng maanghang?"
+    ]
+   ]
+  }
+ }
+}

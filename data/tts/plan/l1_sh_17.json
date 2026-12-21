@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_17",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Good afternoon po. May reservation po ako.",
+     "Good afternoon po. May reservation po ako."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Good afternoon po! Ano pong pangalan n’yo?",
+     "Good afternoon po! Ano pong pangalan n’yo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "{name} po. Dalawang gabi.",
+     "{name} po. Dalawang gabi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Okay na po. Puwede pong makita ang ID n’yo?",
+     "Okay na po. Puwede pong makita ang ID n’yo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ito po ang passport ko.",
+     "Ito po ang passport ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Room 305 po kayo, sa third floor.",
+     "Salamat po. Room 305 po kayo, sa third floor."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "May almusal po ba?",
+     "May almusal po ba?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Meron po, six to ten. Pero mas masarap po ang lugaw sa kanto!",
+     "Meron po, six to ten. Pero mas masarap po ang lugaw sa kanto!"
+    ]
+   ]
+  }
+ }
+}

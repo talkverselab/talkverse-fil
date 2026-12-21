@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_14",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hi! Isang iced latte po.",
+     "Hi! Isang iced latte po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Anong size po?",
+     "Anong size po?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Medium lang po.",
+     "Medium lang po."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Dine-in or take-out po?",
+     "Dine-in or take-out po?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Dito na lang po.",
+     "Dito na lang po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Ano pong pangalan n’yo?",
+     "Sige po. Ano pong pangalan n’yo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "{name} po.",
+     "{name} po."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Okay po… paano po i-spell?",
+     "Okay po, paano po i-spell?"
+    ]
+   ]
+  }
+ }
+}

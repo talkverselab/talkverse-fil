@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_08",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Sir Ramon, may kailangan po akong sabihin sa inyo. May nagawa po akong mali.",
+     "Sir Ramon, may kailangan po akong sabihin sa inyo. May nagawa po akong mali."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, ano ’yon? Upo ka muna.",
+     "Sige, ano ’yon? Upo ka muna."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Naipadala ko po sa kliyente ’yung lumang quotation, hindi ’yung bago.",
+     "Naipadala ko po sa kliyente ’yung lumang quotation, hindi ’yung bago."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kailan mo naipadala?",
+     "Kailan mo naipadala?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Kahapon po ng hapon. Ngayong umaga ko lang napansin.",
+     "Kahapon po ng hapon. Ngayong umaga ko lang napansin."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Malaki ba ang pagkakaiba ng presyo?",
+     "Malaki ba ang pagkakaiba ng presyo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Mga ten percent po na mas mababa ’yung luma.",
+     "Mga ten percent po na mas mababa ’yung luma."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm. Sumagot na ba ang kliyente?",
+     "Hmm. Sumagot na ba ang kliyente?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi pa po. Kaya gusto ko pong itanong kung puwede ko na silang tawagan para itama.",
+     "Hindi pa po. Kaya gusto ko pong itanong kung puwede ko na silang tawagan para itama."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, tawagan mo agad. Humingi ka ng paumanhin at ipadala mo ’yung tama.",
+     "Oo, tawagan mo agad. Humingi ka ng paumanhin at ipadala mo ’yung tama."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Pasensiya na po talaga, Sir. Hindi na po mauulit.",
+     "Opo. Pasensiya na po talaga, Sir. Hindi na po mauulit."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang. Mabuti at sinabi mo agad. Mas malaking problema kung itinago mo.",
+     "Okay lang. Mabuti at sinabi mo agad. Mas malaking problema kung itinago mo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Akala ko po magagalit kayo.",
+     "Salamat po. Akala ko po magagalit kayo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Bakit ako magagalit? Noong unang taon ko, naipadala ko sa kliyente ’yung listahan ko ng grocery!",
+     "Bakit ako magagalit? Noong unang taon ko, naipadala ko sa kliyente ’yung listahan ko ng grocery!"
+    ]
+   ]
+  }
+ }
+}

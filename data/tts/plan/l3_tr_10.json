@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_10",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nanay Luz, ang bango po! Ano pong niluluto n’yo?",
+     "Nanay Luz, ang bango po! Ano pong niluluto n’yo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Pinikpikan, anak. Manok ’yan na may etag, luto ng mga tagarito.",
+     "Pinikpikan, anak. Manok ’yan na may etag, luto ng mga tagarito."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ngayon ko lang po narinig ’yan. Puwede po ba akong tumulong?",
+     "Ngayon ko lang po narinig ’yan. Puwede po ba akong tumulong?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, hiwain mo ’yung sayote. Marunong ka bang humawak ng kutsilyo?",
+     "Sige, hiwain mo ’yung sayote. Marunong ka bang humawak ng kutsilyo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Marunong naman po, pero mabagal. Ganito po ba kalaki?",
+     "Marunong naman po, pero mabagal. Ganito po ba kalaki?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Medyo liitan mo pa. Ayan, ganyan.",
+     "Medyo liitan mo pa. Ayan, ganyan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Lagi po ba kayong tumatanggap ng bisita rito?",
+     "Lagi po ba kayong tumatanggap ng bisita rito?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, mula nang mag-abroad ang mga anak ko. Para may kasama ako sa bahay.",
+     "Oo, mula nang mag-abroad ang mga anak ko. Para may kasama ako sa bahay."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po ba kayo nalulungkot kapag umaalis na ang mga bisita?",
+     "Hindi po ba kayo nalulungkot kapag umaalis na ang mga bisita?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Nalulungkot din. Pero may dumarating namang bago, tulad mo.",
+     "Nalulungkot din. Pero may dumarating namang bago, tulad mo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ang sarap po ng sabaw! Puwede po bang humingi pa ng kanin?",
+     "Ang sarap po ng sabaw! Puwede po bang humingi pa ng kanin?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Aba, kumuha ka lang! Dito sa amin, bawal ang nahihiya.",
+     "Aba, kumuha ka lang! Dito sa amin, bawal ang nahihiya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Baka po hindi na ako umuwi nito.",
+     "Salamat po. Baka po hindi na ako umuwi nito."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sige lang. Pero bukas, ikaw na ang magluluto!",
+     "Sige lang. Pero bukas, ikaw na ang magluluto!"
+    ]
+   ]
+  }
+ }
+}

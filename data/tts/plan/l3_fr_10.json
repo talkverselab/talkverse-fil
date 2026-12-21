@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_10",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Jun-jun, ang ingay! Hindi kita marinig sa lakas ng tambol!",
+     "Jun-jun, ang ingay! Hindi kita marinig sa lakas ng tambol!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ganyan talaga ang Sinulog! Sumigaw ka rin ng “Pit Señor!”",
+     "Ganyan talaga ang Sinulog! Sumigaw ka rin ng Pit Señor!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pit Señor! Ano bang ibig sabihin n’on?",
+     "Pit Señor! Ano bang ibig sabihin n’on?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Panawagan ’yon sa Santo Niño. Para sa kanya ang pistang ’to.",
+     "Panawagan ’yon sa Santo Niño. Para sa kanya ang pistang ’to."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ang gaganda ng mga damit ng mananayaw. Gaano katagal silang nag-ensayo?",
+     "Ang gaganda ng mga damit ng mananayaw. Gaano katagal silang nag-ensayo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mga tatlong buwan. ’Yung pinsan ko, kasali sa grupong ’yan.",
+     "Mga tatlong buwan. ’Yung pinsan ko, kasali sa grupong ’yan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Bakit paulit-ulit ang hakbang nila, dalawa paabante tapos isa paatras?",
+     "Talaga? Bakit paulit-ulit ang hakbang nila, dalawa paabante tapos isa paatras?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ginagaya raw n’on ang agos ng ilog. “Sulog” ang tawag sa agos sa Cebuano.",
+     "Ginagaya raw n’on ang agos ng ilog. Sulog ang tawag sa agos sa Cebuano."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, kaya pala Sinulog. Teka, nag-Cebuano ka ba kanina sa tindera?",
+     "Ah, kaya pala Sinulog. Teka, nag-Cebuano ka ba kanina sa tindera?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, Bisaya ang salita namin dito. Iba sa Tagalog na inaaral mo.",
+     "Oo, Bisaya ang salita namin dito. Iba sa Tagalog na inaaral mo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, ibig sabihin kailangan ko pang mag-aral ng isa pang wika?",
+     "Naku, ibig sabihin kailangan ko pang mag-aral ng isa pang wika?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang mag-alala, naiintindihan naman namin ang Tagalog.",
+     "Huwag kang mag-alala, naiintindihan naman namin ang Tagalog."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Buti naman. Paano ba sabihin ang “thank you” sa Bisaya?",
+     "Buti naman. Paano ba sabihin ang thank you sa Bisaya?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "“Salamat” din! Kita mo, marunong ka na palang mag-Bisaya!",
+     "Salamat din! Kita mo, marunong ka na palang mag-Bisaya!"
+    ]
+   ]
+  }
+ }
+}

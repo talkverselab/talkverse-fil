@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_29",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate Grace, puwede ko po bang makuha ang number n’yo?",
+     "Ate Grace, puwede ko po bang makuha ang number n’yo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman. Para saan?",
+     "Oo naman. Para saan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Para sa group chat po ng mga kapitbahay.",
+     "Para sa group chat po ng mga kapitbahay."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Ah, sige. Zero-nine-one-seven…",
+     "Ah, sige. Zero-nine-one-seven."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Teka lang po, isusulat ko.",
+     "Teka lang po, isusulat ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "May Viber ka ba? Doon na lang.",
+     "May Viber ka ba? Doon na lang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po, pero may Messenger ako.",
+     "Wala po, pero may Messenger ako."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ayos! Lahat ng tsismis, nandoon!",
+     "Ayos! Lahat ng tsismis, nandoon!"
+    ]
+   ]
+  }
+ }
+}

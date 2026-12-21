@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_18",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Aling Susan, totoo po bang may bagyo bukas?",
+     "Aling Susan, totoo po bang may bagyo bukas?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, signal number two raw dito sa Maynila.",
+     "Oo, signal number two raw dito sa Maynila."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ano pong ibig sabihin ng signal number two?",
+     "Ano pong ibig sabihin ng signal number two?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Malakas ang hangin. Walang pasok bukas, sigurado.",
+     "Malakas ang hangin. Walang pasok bukas, sigurado."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ano pong dapat kong ihanda?",
+     "Ano pong dapat kong ihanda?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kandila, flashlight, at tubig. Baka mag-brownout.",
+     "Kandila, flashlight, at tubig. Baka mag-brownout."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Icha-charge ko na rin po ang phone ko.",
+     "Sige po. Icha-charge ko na rin po ang phone ko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tama. At bumili ka na ng pagkain ngayon pa lang.",
+     "Tama. At bumili ka na ng pagkain ngayon pa lang."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ano pong bibilhin ko? De-lata po?",
+     "Ano pong bibilhin ko? De-lata po?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "De-lata, instant noodles, tinapay. ’Yung hindi na kailangang lutuin.",
+     "De-lata, instant noodles, tinapay. ’Yung hindi na kailangang lutuin."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "May instant noodles po ako, isang kahon. Galing Korea.",
+     "May instant noodles po ako, isang kahon. Galing Korea."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Isang kahon? E ’di sa ’yo na kami pupunta ’pag bumagyo!",
+     "Isang kahon? E ’di sa ’yo na kami pupunta ’pag bumagyo!"
+    ]
+   ]
+  }
+ }
+}

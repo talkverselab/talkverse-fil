@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_21",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Tita, sino po ’to sa picture?",
+     "Tita, sino po ’to sa picture?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "’Yan ang panganay ko, si Marco.",
+     "’Yan ang panganay ko, si Marco."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Nasaan na po siya ngayon?",
+     "Nasaan na po siya ngayon?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Nasa Dubai. Nurse siya roon.",
+     "Nasa Dubai. Nurse siya roon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ilan po ang anak n’yo?",
+     "Ilan po ang anak n’yo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Apat. Ikaw, ilan kayong magkakapatid?",
+     "Apat. Ikaw, ilan kayong magkakapatid?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Dalawa lang po kami. Ako po ang panganay.",
+     "Dalawa lang po kami. Ako po ang panganay."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Dalawa lang? Ang tahimik siguro ng bahay n’yo!",
+     "Dalawa lang? Ang tahimik siguro ng bahay n’yo!"
+    ]
+   ]
+  }
+ }
+}

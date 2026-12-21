@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_11",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Bogs! Ang tagal nating hindi nagkita. Saan ka ba nagtatago?",
+     "Bogs! Ang tagal nating hindi nagkita. Saan ka ba nagtatago?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Hindi ako nagtatago! Busy lang sa trabaho.",
+     "Ha? Hindi ako nagtatago! Busy lang sa trabaho."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ganoon ba? May itatanong sana ako, pero nahihiya ako.",
+     "Ganoon ba? May itatanong sana ako, pero nahihiya ako."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Alam ko na ’yan. Tungkol sa utang ko, ’di ba?",
+     "Alam ko na ’yan. Tungkol sa utang ko, ’di ba?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Oo sana. Kailangan ko kasi ng pambayad sa upa ngayong buwan.",
+     "Oo sana. Kailangan ko kasi ng pambayad sa upa ngayong buwan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensya na talaga, pare. Na-delay kasi ang sahod namin.",
+     "Pasensya na talaga, pare. Na-delay kasi ang sahod namin."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Naiintindihan ko. Pero tatlong buwan na kasi, at two thousand din ’yon.",
+     "Naiintindihan ko. Pero tatlong buwan na kasi, at two thousand din ’yon."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Babayaran kita sa katapusan, promise. Kahit kalahati muna.",
+     "Babayaran kita sa katapusan, promise. Kahit kalahati muna."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, okay na sa akin ang kalahati. Ayoko lang masira ang pagkakaibigan natin dahil sa pera.",
+     "Sige, okay na sa akin ang kalahati. Ayoko lang masira ang pagkakaibigan natin dahil sa pera."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ako rin. Kaya nga hindi kita matingnan nang diretso, nahihiya ako.",
+     "Ako rin. Kaya nga hindi kita matingnan nang diretso, nahihiya ako."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag ka nang mahiya. Sabihin mo lang kung kailan mo talaga kaya.",
+     "Huwag ka nang mahiya. Sabihin mo lang kung kailan mo talaga kaya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat sa pag-intindi. Ang bait mo talaga, kaya ikaw ang paborito kong kaibigan.",
+     "Salamat sa pag-intindi. Ang bait mo talaga, kaya ikaw ang paborito kong kaibigan."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, bakit parang may kasunod pa ’yang sinasabi mo?",
+     "Naku, bakit parang may kasunod pa ’yang sinasabi mo?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Wala naman… pero baka puwedeng makahiram ulit ng five hundred? Isasabay ko na lang sa katapusan!",
+     "Wala naman, pero baka puwedeng makahiram ulit ng five hundred? Isasabay ko na lang sa katapusan!"
+    ]
+   ]
+  }
+ }
+}

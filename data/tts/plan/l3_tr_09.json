@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_09",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, na-flat po ang gulong ng motor ko. Kaya n’yo po bang ayusin?",
+     "Kuya, na-flat po ang gulong ng motor ko. Kaya n’yo po bang ayusin?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Patingin nga. Ay, may pako. Kaya ’yan, vulcanize lang.",
+     "Patingin nga. Ay, may pako. Kaya ’yan, vulcanize lang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Gaano po katagal? May hinahabol po kasi akong sunset sa Cloud 9.",
+     "Gaano po katagal? May hinahabol po kasi akong sunset sa Cloud 9."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Mga twenty minutes lang. Aabot ka pa.",
+     "Mga twenty minutes lang. Aabot ka pa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po ang aabutin?",
+     "Magkano po ang aabutin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "One fifty lang. Pero luma na rin ’tong interior mo, dapat palitan.",
+     "One fifty lang. Pero luma na rin ’tong interior mo, dapat palitan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Nirentahan ko lang po ’to, e. Sasabihin ko na lang sa may-ari.",
+     "Nirentahan ko lang po ’to, e. Sasabihin ko na lang sa may-ari."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kanino mo nirentahan? Kay Aling Baby ba sa may kanto?",
+     "Kanino mo nirentahan? Kay Aling Baby ba sa may kanto?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Opo! Paano n’yo po nalaman?",
+     "Opo! Paano n’yo po nalaman?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Halos linggo-linggo, may turistang pumupunta rito dahil sa motor niya.",
+     "Halos linggo-linggo, may turistang pumupunta rito dahil sa motor niya."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ganoon po ba? Dapat po pala nag-check muna ako bago umalis.",
+     "Ganoon po ba? Dapat po pala nag-check muna ako bago umalis."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Oo. Sa susunod, pisilin mo muna ang gulong bago ka magbayad.",
+     "Oo. Sa susunod, pisilin mo muna ang gulong bago ka magbayad."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Tatandaan ko po. O, tapos na po ba?",
+     "Tatandaan ko po. O, tapos na po ba?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Tapos na. Sabihin mo kay Aling Baby, may komisyon dapat ako sa kanya!",
+     "Tapos na. Sabihin mo kay Aling Baby, may komisyon dapat ako sa kanya!"
+    ]
+   ]
+  }
+ }
+}

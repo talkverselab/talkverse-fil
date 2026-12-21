@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_17",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dennis, uuwi ka na ba? Ang lakas ng ulan!",
+     "Dennis, uuwi ka na ba? Ang lakas ng ulan!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi pa. Hihintayin ko munang tumila.",
+     "Hindi pa. Hihintayin ko munang tumila."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "May payong ka ba?",
+     "May payong ka ba?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Meron, pero sira. Ikaw?",
+     "Meron, pero sira. Ikaw?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Naiwan ko sa bahay. Akala ko kasi maaraw.",
+     "Naiwan ko sa bahay. Akala ko kasi maaraw."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ganyan talaga dito. Maaraw sa umaga, bagyo sa hapon.",
+     "Ganyan talaga dito. Maaraw sa umaga, bagyo sa hapon."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Baha na kaya sa España?",
+     "Baha na kaya sa España?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sigurado ’yan. Kaunting ulan lang, baha na doon.",
+     "Sigurado ’yan. Kaunting ulan lang, baha na doon."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Paano na ako uuwi?",
+     "Paano na ako uuwi?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Dito muna tayo. Magkape tayo sa baba.",
+     "Dito muna tayo. Magkape tayo sa baba."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Libre mo?",
+     "Sige. Libre mo?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sira na nga ang payong ko, ako pa ang manlilibre?",
+     "Sira na nga ang payong ko, ako pa ang manlilibre?"
+    ]
+   ]
+  }
+ }
+}

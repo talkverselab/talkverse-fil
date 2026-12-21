@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_13",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Aileen, naririnig mo ba ako? Parang putol-putol ka.",
+     "Aileen, naririnig mo ba ako? Parang putol-putol ka."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, naririnig kita. Sandali, lilipat lang ako malapit sa router.",
+     "Oo, naririnig kita. Sandali, lilipat lang ako malapit sa router."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ayan, malinaw na. Kumusta ang work from home mo?",
+     "Ayan, malinaw na. Kumusta ang work from home mo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Okay naman, kaso maingay dito. Nagka-karaoke ’yung kapitbahay kahit umaga pa lang.",
+     "Okay naman, kaso maingay dito. Nagka-karaoke ’yung kapitbahay kahit umaga pa lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ha ha, naririnig ko nga! Ang ganda ng boses niya, ha.",
+     "Ha ha, naririnig ko nga! Ang ganda ng boses niya, ha."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag mo nang purihin, baka lumakas pa. O, ano nang gagawin natin ngayon?",
+     "Huwag mo nang purihin, baka lumakas pa. O, ano nang gagawin natin ngayon?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kailangan nating tapusin ’yung presentation bago mag-three. Ako na sa slides one to ten.",
+     "Kailangan nating tapusin ’yung presentation bago mag-three. Ako na sa slides one to ten."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, sa akin na ’yung iba. I-share mo na lang ’yung file para sabay tayong mag-edit.",
+     "Sige, sa akin na ’yung iba. I-share mo na lang ’yung file para sabay tayong mag-edit."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Na-send ko na sa chat. Nakikita mo ba?",
+     "Na-send ko na sa chat. Nakikita mo ba?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, nakuha ko na. Teka, bakit may pusa sa likod mo?",
+     "Oo, nakuha ko na. Teka, bakit may pusa sa likod mo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, si Mingming ’yan. Gusto niyang umupo sa keyboard tuwing may meeting ako.",
+     "Ah, si Mingming ’yan. Gusto niyang umupo sa keyboard tuwing may meeting ako."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ang cute! Mas gusto ko pa siyang ka-meeting kaysa kay Boss.",
+     "Ang cute! Mas gusto ko pa siyang ka-meeting kaysa kay Boss."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Aileen… naka-on pa ’yung recording, at papanoorin ’to ni Boss mamaya.",
+     "Aileen, naka-on pa ’yung recording, at papanoorin ’to ni Boss mamaya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ay! Ibig kong sabihin… pareho silang cute! Hi po, Boss!",
+     "Ay! Ibig kong sabihin, pareho silang cute! Hi po, Boss!"
+    ]
+   ]
+  }
+ }
+}

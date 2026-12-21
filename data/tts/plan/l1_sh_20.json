@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_20",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Grabe, ang init ngayon!",
+     "Grabe, ang init ngayon!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo nga, e. Parang oven sa labas.",
+     "Oo nga, e. Parang oven sa labas."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ganito ba talaga kainit dito?",
+     "Ganito ba talaga kainit dito?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tuwing summer, oo. Mas mainit pa sa April.",
+     "Tuwing summer, oo. Mas mainit pa sa April."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hala! Hindi ko na kaya.",
+     "Hala! Hindi ko na kaya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Tara, halo-halo tayo.",
+     "Tara, halo-halo tayo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige! Saan may masarap?",
+     "Sige! Saan may masarap?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Sa mall. Hindi dahil sa halo-halo, dahil sa aircon!",
+     "Sa mall. Hindi dahil sa halo-halo, dahil sa aircon!"
+    ]
+   ]
+  }
+ }
+}

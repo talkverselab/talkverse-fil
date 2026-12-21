@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_28",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Grace, bakit parang puyat ka?",
+     "Grace, bakit parang puyat ka?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Nag-K-drama kasi ako kagabi. Hindi ko mapigilan!",
+     "Nag-K-drama kasi ako kagabi. Hindi ko mapigilan!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Anong pinanood mo?",
+     "Anong pinanood mo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "’Yung bago, ’yung may doktor. Ang guwapo ng bida!",
+     "’Yung bago, ’yung may doktor. Ang guwapo ng bida!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, alam ko ’yon. Ilang episode ang natapos mo?",
+     "Ah, alam ko ’yon. Ilang episode ang natapos mo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Walo. Alas-tres na ako natulog.",
+     "Walo. Alas-tres na ako natulog."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Walo?! May pasok pa tayo ngayon!",
+     "Walo?! May pasok pa tayo ngayon!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sulit naman. Uy, turuan mo naman ako ng Korean.",
+     "Sulit naman. Uy, turuan mo naman ako ng Korean."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Anong gusto mong matutunan?",
+     "Sige. Anong gusto mong matutunan?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung “saranghae.” Tama ba ang bigkas ko?",
+     "’Yung saranghae. Tama ba ang bigkas ko?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Tama! Pero kanino mo naman sasabihin ’yon?",
+     "Tama! Pero kanino mo naman sasabihin ’yon?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Sa doktor sa K-drama, siyempre!",
+     "Sa doktor sa K-drama, siyempre!"
+    ]
+   ]
+  }
+ }
+}

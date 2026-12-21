@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_09",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Excuse me, alam mo ba kung saan ’yung mga libro tungkol sa kasaysayan ng Pilipinas?",
+     "Excuse me, alam mo ba kung saan ’yung mga libro tungkol sa kasaysayan ng Pilipinas?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sa third floor, sa kaliwa pagkaakyat mo ng hagdan.",
+     "Sa third floor, sa kaliwa pagkaakyat mo ng hagdan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat. Puwede bang iuwi ’yung mga libro doon?",
+     "Salamat. Puwede bang iuwi ’yung mga libro doon?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung iba, oo. Pero ’yung may pulang sticker, dito lang puwedeng basahin.",
+     "’Yung iba, oo. Pero ’yung may pulang sticker, dito lang puwedeng basahin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang araw puwedeng hiramin?",
+     "Ilang araw puwedeng hiramin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "One week, tapos puwede mong i-renew online kung walang ibang naghihintay.",
+     "One week, tapos puwede mong i-renew online kung walang ibang naghihintay."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kailangan ko pa ba ng library card kahit exchange student lang ako?",
+     "Kailangan ko pa ba ng library card kahit exchange student lang ako?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi na, ID mo lang ang kailangan. Ano bang sinusulat mo?",
+     "Hindi na, ID mo lang ang kailangan. Ano bang sinusulat mo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Paper tungkol sa People Power. Kaso ang hirap basahin ng mga lumang diyaryo.",
+     "Paper tungkol sa People Power. Kaso ang hirap basahin ng mga lumang diyaryo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Malalim kasi ang Tagalog noon. Kung gusto mo, puwede kitang tulungan sa mga mahihirap na salita.",
+     "Malalim kasi ang Tagalog noon. Kung gusto mo, puwede kitang tulungan sa mga mahihirap na salita."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Hindi ba nakakaabala sa pag-aaral mo?",
+     "Talaga? Hindi ba nakakaabala sa pag-aaral mo?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman. Sa totoo lang, naghahanap ako ng dahilan para hindi mag-aral ng math.",
+     "Hindi naman. Sa totoo lang, naghahanap ako ng dahilan para hindi mag-aral ng math."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ha ha! Sige, tulungan mo ako sa Tagalog, tutulungan kita sa math.",
+     "Ha ha! Sige, tulungan mo ako sa Tagalog, tutulungan kita sa math."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ay, huwag na! Mas gusto ko pa ’yung mga lumang diyaryo!",
+     "Ay, huwag na! Mas gusto ko pa ’yung mga lumang diyaryo!"
+    ]
+   ]
+  }
+ }
+}

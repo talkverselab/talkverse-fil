@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_15",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, may large po ba nito?",
+     "Ate, may large po ba nito?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Meron. Anong kulay ang gusto mo?",
+     "Meron. Anong kulay ang gusto mo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung asul po sana.",
+     "’Yung asul po sana."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ubos na ang asul. Gusto mo ng itim?",
+     "Ay, ubos na ang asul. Gusto mo ng itim?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede ko po bang isukat?",
+     "Puwede ko po bang isukat?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, doon sa fitting room.",
+     "Sige, doon sa fitting room."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, medyo masikip po.",
+     "Ate, medyo masikip po."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Hindi ’yan masikip, fit lang! Bagay sa ’yo!",
+     "Hindi ’yan masikip, fit lang! Bagay sa ’yo!"
+    ]
+   ]
+  }
+ }
+}

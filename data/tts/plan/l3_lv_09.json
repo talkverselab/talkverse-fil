@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_09",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ang sarap po ng kare-kare, Tito. Kayo po ba ang nagluto?",
+     "Ang sarap po ng kare-kare, Tito. Kayo po ba ang nagluto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi, ang Tita mo. Ako, tagakain lang dito.",
+     "Hindi, ang Tita mo. Ako, tagakain lang dito."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pareho po pala tayo. Hindi rin po ako marunong magluto.",
+     "Pareho po pala tayo. Hindi rin po ako marunong magluto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm. E paano kung mag-asawa na kayo ng anak ko? Sino ang magluluto?",
+     "Hmm. E paano kung mag-asawa na kayo ng anak ko? Sino ang magluluto?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mag-aaral po ako, Tito. Nagsimula na nga po akong manood ng mga video.",
+     "Mag-aaral po ako, Tito. Nagsimula na nga po akong manood ng mga video."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti. May plano ka bang manatili rito, o babalik ka sa Korea?",
+     "Mabuti. May plano ka bang manatili rito, o babalik ka sa Korea?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Dito po muna ako. Kung aalis man po ako, pag-uusapan muna namin ni Carla.",
+     "Dito po muna ako. Kung aalis man po ako, pag-uusapan muna namin ni Carla."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tama ’yan. Ayokong umiyak ang anak ko dahil sa ’yo.",
+     "Tama ’yan. Ayokong umiyak ang anak ko dahil sa ’yo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Naiintindihan ko po. Aalagaan ko po siya hangga’t kaya ko.",
+     "Naiintindihan ko po. Aalagaan ko po siya hangga’t kaya ko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Isa pang tanong, at ito ang pinakamahalaga.",
+     "Sige. Isa pang tanong, at ito ang pinakamahalaga."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ano po ’yon, Tito?",
+     "Ano po ’yon, Tito?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Marunong ka bang kumanta? Kasi may videoke tayo pagkatapos kumain.",
+     "Marunong ka bang kumanta? Kasi may videoke tayo pagkatapos kumain."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Naku po. Hindi po ako magaling, pero susubukan ko.",
+     "Naku po. Hindi po ako magaling, pero susubukan ko."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ayos! Sa pamilyang ’to, hindi kailangang magaling. Kailangan lang malakas ang loob!",
+     "Ayos! Sa pamilyang ’to, hindi kailangang magaling. Kailangan lang malakas ang loob!"
+    ]
+   ]
+  }
+ }
+}

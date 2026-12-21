@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_35",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Bayad po! Isa, sa Cubao.",
+     "Bayad po! Isa, sa Cubao."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Saan galing?",
+     "Saan galing?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa Katipunan po.",
+     "Sa Katipunan po."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "O, sukli. Paabot na lang po.",
+     "O, sukli. Paabot na lang po."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Malapit na po ba ang Cubao?",
+     "Salamat po. Malapit na po ba ang Cubao?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Dalawang kanto na lang.",
+     "Dalawang kanto na lang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Para po! Dito na lang po ako.",
+     "Para po! Dito na lang po ako."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Sa tabi lang po! Bawal dito, may pulis!",
+     "Sa tabi lang po! Bawal dito, may pulis!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_03",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Jen, huwag ako! Hindi talaga ako marunong kumanta.",
+     "Jen, huwag ako! Hindi talaga ako marunong kumanta."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Walang ganyan dito! Lahat ng bisita, kailangang kumanta kahit isa.",
+     "Walang ganyan dito! Lahat ng bisita, kailangang kumanta kahit isa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pero nakakahiya, ang gagaling n’yong lahat.",
+     "Pero nakakahiya, ang gagaling n’yong lahat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Walang nakikinig, promise. Busy ang lahat sa pagkain.",
+     "Walang nakikinig, promise. Busy ang lahat sa pagkain."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na nga. Pero anong kanta? Wala akong alam na Tagalog.",
+     "Sige na nga. Pero anong kanta? Wala akong alam na Tagalog."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit English. O gusto mo, sabay tayo sa “Buwan”?",
+     "Kahit English. O gusto mo, sabay tayo sa Buwan?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Narinig ko na ’yan sa jeep, pero hindi ko kabisado ang lyrics.",
+     "Narinig ko na ’yan sa jeep, pero hindi ko kabisado ang lyrics."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "May lyrics naman sa screen. Sundan mo lang ’yung kulay.",
+     "May lyrics naman sa screen. Sundan mo lang ’yung kulay."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Teka, bakit may score sa dulo? Baka zero ang makuha ko.",
+     "Teka, bakit may score sa dulo? Baka zero ang makuha ko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag mong pansinin ’yon. Minsan, kahit sintunado, ninety-five pa rin.",
+     "Huwag mong pansinin ’yon. Minsan, kahit sintunado, ninety-five pa rin."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "May isa pa akong narinig. Bawal daw kumanta ng “My Way” dito?",
+     "May isa pa akong narinig. Bawal daw kumanta ng My Way dito?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ay oo, huwag ’yon! May nag-aaway raw dahil sa kantang ’yon.",
+     "Ay oo, huwag ’yon! May nag-aaway raw dahil sa kantang ’yon."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, “Buwan” na lang. Simulan mo, susunod ako.",
+     "Sige, Buwan na lang. Simulan mo, susunod ako."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ayan na! Mga kapitbahay, makinig kayo, may Koreano tayong kakanta!",
+     "Ayan na! Mga kapitbahay, makinig kayo, may Koreano tayong kakanta!"
+    ]
+   ]
+  }
+ }
+}

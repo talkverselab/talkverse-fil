@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_12",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dong, bakit ang daming tao sa kalye n’yo?",
+     "Dong, bakit ang daming tao sa kalye n’yo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Fiesta kasi ngayon dito sa barangay namin!",
+     "Fiesta kasi ngayon dito sa barangay namin!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya pala may banderitas. Ano bang ginagawa ’pag fiesta?",
+     "Kaya pala may banderitas. Ano bang ginagawa ’pag fiesta?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kainan, sayawan, tapos may prusisyon mamayang gabi.",
+     "Kainan, sayawan, tapos may prusisyon mamayang gabi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede ba akong sumama?",
+     "Puwede ba akong sumama?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman! Lahat welcome. Tara, kain muna tayo sa bahay.",
+     "Oo naman! Lahat welcome. Tara, kain muna tayo sa bahay."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Nakakahiya, hindi naman ako imbitado.",
+     "Nakakahiya, hindi naman ako imbitado."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Walang ganyan ’pag fiesta. Kahit sino, puwedeng kumain.",
+     "Walang ganyan ’pag fiesta. Kahit sino, puwedeng kumain."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Kahit hindi kakilala?",
+     "Talaga? Kahit hindi kakilala?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo! Kaya nga ang daming tao sa bahay namin ngayon.",
+     "Oo! Kaya nga ang daming tao sa bahay namin ngayon."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kilala mo ba silang lahat?",
+     "Kilala mo ba silang lahat?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi! Pero mukhang masaya naman sila.",
+     "Hindi! Pero mukhang masaya naman sila."
+    ]
+   ]
+  }
+ }
+}

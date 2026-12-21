@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_02",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Magandang gabi po, Tita. Mano po.",
+     "Magandang gabi po, Tita. Mano po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Ay, kaawaan ka ng Diyos. Marunong ka palang magmano!",
+     "Ay, kaawaan ka ng Diyos. Marunong ka palang magmano!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, tinuruan po ako ni Liza bago kami pumunta rito.",
+     "Opo, tinuruan po ako ni Liza bago kami pumunta rito."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti naman. Umupo ka, huwag kang mahiya.",
+     "Mabuti naman. Umupo ka, huwag kang mahiya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. May dala po akong kaunting prutas para sa inyo.",
+     "Salamat po. May dala po akong kaunting prutas para sa inyo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, nag-abala ka pa! Ilang taon na kayo ni Liza?",
+     "Naku, nag-abala ka pa! Ilang taon na kayo ni Liza?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Mag-iisang taon na po sa susunod na buwan.",
+     "Mag-iisang taon na po sa susunod na buwan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ganoon ba? Anong trabaho mo rito sa Pilipinas?",
+     "Ganoon ba? Anong trabaho mo rito sa Pilipinas?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Nagtuturo po ako ng Korean sa isang language school sa Ortigas.",
+     "Nagtuturo po ako ng Korean sa isang language school sa Ortigas."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, teacher ka pala. Kumakain ka ba ng pagkaing Pinoy?",
+     "Ah, teacher ka pala. Kumakain ka ba ng pagkaing Pinoy?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, paborito ko po ang sinigang, lalo na kapag maasim.",
+     "Opo, paborito ko po ang sinigang, lalo na kapag maasim."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Tamang-tama, sinigang ang niluto ko ngayong gabi!",
+     "Tamang-tama, sinigang ang niluto ko ngayong gabi!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga po? Sinabi po ba ni Liza sa inyo?",
+     "Talaga po? Sinabi po ba ni Liza sa inyo?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Hindi. Pero kung hindi mo mauubos ang isang mangkok, hindi kita papayagan sa anak ko!",
+     "Hindi. Pero kung hindi mo mauubos ang isang mangkok, hindi kita papayagan sa anak ko!"
+    ]
+   ]
+  }
+ }
+}

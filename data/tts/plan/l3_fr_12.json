@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_12",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate Lyn, baha pa rin sa atin! Bakit nakangiti pa kayo?",
+     "Ate Lyn, baha pa rin sa atin! Bakit nakangiti pa kayo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "E ano pang magagawa natin? Kung iiyak ako, hindi naman huhupa ang tubig.",
+     "E ano pang magagawa natin? Kung iiyak ako, hindi naman huhupa ang tubig."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pero nabasa po ang mga gamit n’yo, ’di ba?",
+     "Pero nabasa po ang mga gamit n’yo, ’di ba?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pati ’yung ref. Pero buhay kaming lahat, ’yon ang mahalaga.",
+     "Oo, pati ’yung ref. Pero buhay kaming lahat, ’yon ang mahalaga."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Humahanga po ako sa inyo. Kung ako ’yan, baka umiyak na ako.",
+     "Humahanga po ako sa inyo. Kung ako ’yan, baka umiyak na ako."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sanay na kami. Taon-taon may bagyo, kaya natuto na kaming tumawa.",
+     "Sanay na kami. Taon-taon may bagyo, kaya natuto na kaming tumawa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Lagi ko pong naririnig ang “bahala na.” Ano po ba talaga ang ibig sabihin n’on?",
+     "Lagi ko pong naririnig ang bahala na. Ano po ba talaga ang ibig sabihin n’on?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ibig sabihin, ginawa mo na ang kaya mo, kaya ipaubaya mo na ang iba sa Diyos.",
+     "Ibig sabihin, ginawa mo na ang kaya mo, kaya ipaubaya mo na ang iba sa Diyos."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po ba ’yon parang pagsuko?",
+     "Hindi po ba ’yon parang pagsuko?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi. Lakas ng loob ’yon. Tuloy ka pa rin kahit hindi mo alam ang mangyayari.",
+     "Hindi. Lakas ng loob ’yon. Tuloy ka pa rin kahit hindi mo alam ang mangyayari."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ang ganda po ng paliwanag n’yo. May maitutulong po ba ako sa paglilinis?",
+     "Ang ganda po ng paliwanag n’yo. May maitutulong po ba ako sa paglilinis?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat! Pakibuhat na lang ’yung mga upuan paakyat sa taas.",
+     "Salamat! Pakibuhat na lang ’yung mga upuan paakyat sa taas."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Teka, bakit po may mga batang lumalangoy sa kalye?",
+     "Sige po. Teka, bakit po may mga batang lumalangoy sa kalye?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ayan ang mga anak ko! Sabi nila, libre raw ang swimming pool ngayon!",
+     "Ayan ang mga anak ko! Sabi nila, libre raw ang swimming pool ngayon!"
+    ]
+   ]
+  }
+ }
+}

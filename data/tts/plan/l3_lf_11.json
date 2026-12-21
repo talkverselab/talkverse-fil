@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_11",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Coach, gusto ko po sanang mag-enroll. Magkano po ang membership?",
+     "Coach, gusto ko po sanang mag-enroll. Magkano po ang membership?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "One thousand five hundred a month, unlimited na sa gym. Hiwalay ang Zumba.",
+     "One thousand five hundred a month, unlimited na sa gym. Hiwalay ang Zumba."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po kapag isasama ang Zumba?",
+     "Magkano po kapag isasama ang Zumba?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Dagdag na five hundred. Tuwing Martes at Huwebes ’yon, six ng gabi.",
+     "Dagdag na five hundred. Tuwing Martes at Huwebes ’yon, six ng gabi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "May trial po ba muna? Hindi po kasi ako sigurado kung kaya ko.",
+     "May trial po ba muna? Hindi po kasi ako sigurado kung kaya ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "May one-day pass, one fifty. Kung mag-e-enroll ka pagkatapos, ibabawas na ’yon.",
+     "May one-day pass, one fifty. Kung mag-e-enroll ka pagkatapos, ibabawas na ’yon."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ayos po. Matagal na po akong hindi nag-e-exercise, e.",
+     "Ayos po. Matagal na po akong hindi nag-e-exercise, e."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang ’yan. Dahan-dahan lang muna tayo. Ano ba ang goal mo?",
+     "Okay lang ’yan. Dahan-dahan lang muna tayo. Ano ba ang goal mo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Magbawas po ng timbang. Ang sarap po kasi ng pagkain dito, tumaba ako.",
+     "Magbawas po ng timbang. Ang sarap po kasi ng pagkain dito, tumaba ako."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Lahat ng foreigner dito, ganyan ang sinasabi! Ilang kilo ang nadagdag?",
+     "Lahat ng foreigner dito, ganyan ang sinasabi! Ilang kilo ang nadagdag?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Five kilos po sa loob ng isang taon. Kanin po ang kalaban ko.",
+     "Five kilos po sa loob ng isang taon. Kanin po ang kalaban ko."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi mo kailangang iwasan ang kanin, bawasan lang. One cup, hindi three.",
+     "Hindi mo kailangang iwasan ang kanin, bawasan lang. One cup, hindi three."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Three po talaga ang nakakain ko… Sige po, magsisimula na ako bukas.",
+     "Three po talaga ang nakakain ko, Sige po, magsisimula na ako bukas."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Bukas? Lahat sinasabi ’yan. Ngayon na — may Zumba in ten minutes!",
+     "Bukas? Lahat sinasabi ’yan. Ngayon na — may Zumba in ten minutes!"
+    ]
+   ]
+  }
+ }
+}

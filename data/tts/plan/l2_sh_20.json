@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_20",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Lola, sino po itong nasa picture?",
+     "Lola, sino po itong nasa picture?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "’Yan ang mga anak ko. Lima sila.",
+     "’Yan ang mga anak ko. Lima sila."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Lima po? Ang dami!",
+     "Lima po? Ang dami!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kaunti pa nga ’yan. Kami noon, sampung magkakapatid.",
+     "Kaunti pa nga ’yan. Kami noon, sampung magkakapatid."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Nasaan na po sila ngayon?",
+     "Nasaan na po sila ngayon?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung panganay, nasa Dubai. ’Yung bunso, nasa Canada.",
+     "’Yung panganay, nasa Dubai. ’Yung bunso, nasa Canada."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Malayo po pala. Hindi po ba kayo nalulungkot?",
+     "Malayo po pala. Hindi po ba kayo nalulungkot?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Minsan. Pero tumatawag naman sila tuwing Linggo.",
+     "Minsan. Pero tumatawag naman sila tuwing Linggo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Buti naman po. Ilan po ang apo n’yo?",
+     "Buti naman po. Ilan po ang apo n’yo?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Labindalawa na! Ikaw, ilan kayong magkakapatid?",
+     "Labindalawa na! Ikaw, ilan kayong magkakapatid?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Dalawa lang po kami.",
+     "Dalawa lang po kami."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Dalawa lang? Kaya pala tahimik sa Korea!",
+     "Dalawa lang? Kaya pala tahimik sa Korea!"
+    ]
+   ]
+  }
+ }
+}

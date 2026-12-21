@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_13",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, bill out po.",
+     "Ate, bill out po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sandali lang po. Cash or card?",
+     "Sandali lang po. Cash or card?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po bang GCash?",
+     "Puwede po bang GCash?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po. Paki-scan na lang po ’to.",
+     "Puwede po. Paki-scan na lang po ’to."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ayan, bayad na po.",
+     "Ayan, bayad na po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po! Nabusog po ba kayo?",
+     "Salamat po! Nabusog po ba kayo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sobra po! Ang sarap ng pagkain.",
+     "Sobra po! Ang sarap ng pagkain."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Balik po kayo! May libreng halo-halo sa birthday n’yo.",
+     "Balik po kayo! May libreng halo-halo sa birthday n’yo."
+    ]
+   ]
+  }
+ }
+}

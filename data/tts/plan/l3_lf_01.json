@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate Shiela, ito po ba ’yung studio na nasa ad?",
+     "Ate Shiela, ito po ba ’yung studio na nasa ad?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, twenty-two square meters, may sariling banyo at maliit na kusina.",
+     "Opo, twenty-two square meters, may sariling banyo at maliit na kusina."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po ang upa kada buwan?",
+     "Magkano po ang upa kada buwan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Eighteen thousand po, hindi pa kasama ang kuryente at tubig.",
+     "Eighteen thousand po, hindi pa kasama ang kuryente at tubig."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "May association dues pa po ba bukod doon?",
+     "May association dues pa po ba bukod doon?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mayroon po, mga two thousand. Kasama na roon ang gym at pool.",
+     "Mayroon po, mga two thousand. Kasama na roon ang gym at pool."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang buwan po ang deposit at advance?",
+     "Ilang buwan po ang deposit at advance?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Two months deposit, one month advance po. One year ang kontrata.",
+     "Two months deposit, one month advance po. One year ang kontrata."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Medyo mabigat po ’yon. Puwede po bang six months lang muna ang kontrata?",
+     "Medyo mabigat po ’yon. Puwede po bang six months lang muna ang kontrata?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Tatanungin ko po ang may-ari. Minsan pumapayag siya kapag mabait ang uupa.",
+     "Tatanungin ko po ang may-ari. Minsan pumapayag siya kapag mabait ang uupa."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Mabait naman po ako! Maingay po ba rito sa gabi?",
+     "Mabait naman po ako! Maingay po ba rito sa gabi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman po. Pero tuwing Sabado, may nagvi-videoke sa kabilang building.",
+     "Hindi naman po. Pero tuwing Sabado, may nagvi-videoke sa kabilang building."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Hanggang anong oras po sila kumakanta?",
+     "Hanggang anong oras po sila kumakanta?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Hanggang alas-diyes lang po… ng umaga. Biro lang po! Hanggang alas-diyes ng gabi.",
+     "Hanggang alas-diyes lang po, ng umaga. Biro lang po! Hanggang alas-diyes ng gabi."
+    ]
+   ]
+  }
+ }
+}

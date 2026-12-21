@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_02",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Uy, Mika! Ikaw pala!",
+     "Uy, Mika! Ikaw pala!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "{name}! Anong ginagawa mo rito?",
+     "{name}! Anong ginagawa mo rito?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bibili lang ng kape. Ikaw?",
+     "Bibili lang ng kape. Ikaw?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ako rin! Nag-aaral ako sa taas.",
+     "Ako rin! Nag-aaral ako sa taas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Sabay na tayo bumili.",
+     "Talaga? Sabay na tayo bumili."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige! Pero libre mo ako ng kape, ha?",
+     "Sige! Pero libre mo ako ng kape, ha?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Bakit ako?",
+     "Ha? Bakit ako?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Kasi ikaw ang nauna sa pila!",
+     "Kasi ikaw ang nauna sa pila!"
+    ]
+   ]
+  }
+ }
+}

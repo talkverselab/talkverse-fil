@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_38",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dan, uuwi ako sa Korea bukas.",
+     "Dan, uuwi ako sa Korea bukas."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Bakit biglaan?",
+     "Ha? Bakit biglaan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bakasyon lang. Dalawang linggo.",
+     "Bakasyon lang. Dalawang linggo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, akala ko for good na.",
+     "Ah, akala ko for good na."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi! Babalik ako. Anong gusto mong pasalubong?",
+     "Hindi! Babalik ako. Anong gusto mong pasalubong?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Kahit ano. Pero kung may Korean snacks…",
+     "Kahit ano. Pero kung may Korean snacks."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, dadalhan kita.",
+     "Sige, dadalhan kita."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Mga sampung pack lang naman!",
+     "Mga sampung pack lang naman!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_22",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Uy, Kim, bakit ang saya mo ngayon?",
+     "Uy, Kim, bakit ang saya mo ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Wala lang. Masaya lang ako.",
+     "Wala lang. Masaya lang ako."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Weh? Kanina ka pa nakangiti sa phone mo.",
+     "Weh? Kanina ka pa nakangiti sa phone mo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi, a! May nakakatawa lang.",
+     "Hindi, a! May nakakatawa lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sino ’yang ka-chat mo?",
+     "Sino ’yang ka-chat mo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Wala! Kaibigan lang.",
+     "Wala! Kaibigan lang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Kaibigan lang? Namumula ka, o!",
+     "Kaibigan lang? Namumula ka, o!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Mainit lang kasi!",
+     "Mainit lang kasi!"
+    ]
+   ]
+  }
+ }
+}

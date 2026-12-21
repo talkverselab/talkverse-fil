@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_11",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, ito po ba ang bus papuntang Baguio?",
+     "Kuya, ito po ba ang bus papuntang Baguio?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pero ordinary ’to. ’Yung aircon, sa kabilang lane.",
+     "Oo, pero ordinary ’to. ’Yung aircon, sa kabilang lane."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ano po ang pagkakaiba, bukod sa aircon?",
+     "Ano po ang pagkakaiba, bukod sa aircon?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Mas mura ’to nang two hundred, pero mas maraming hinto.",
+     "Mas mura ’to nang two hundred, pero mas maraming hinto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mga ilang oras po ang biyahe?",
+     "Mga ilang oras po ang biyahe?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Six to seven hours, depende sa traffic sa NLEX.",
+     "Six to seven hours, depende sa traffic sa NLEX."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ang tagal po pala. May hinto po ba para makapag-CR at makakain?",
+     "Ang tagal po pala. May hinto po ba para makapag-CR at makakain?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Dalawa, sa Tarlac at sa may Sison. Tig-fifteen minutes.",
+     "Dalawa, sa Tarlac at sa may Sison. Tig-fifteen minutes."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, dito na lang ako. Puwede po bang sa tabi ng bintana?",
+     "Sige po, dito na lang ako. Puwede po bang sa tabi ng bintana?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede, marami pang bakante. Ilagay mo na lang sa taas ang bag mo.",
+     "Puwede, marami pang bakante. Ilagay mo na lang sa taas ang bag mo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Malamig daw po sa Baguio ngayon. Totoo po ba?",
+     "Malamig daw po sa Baguio ngayon. Totoo po ba?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Totoo. May dala ka bang jacket? Sa gabi, parang ref doon.",
+     "Totoo. May dala ka bang jacket? Sa gabi, parang ref doon."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po, e. Akala ko po mainit sa buong Pilipinas.",
+     "Wala po, e. Akala ko po mainit sa buong Pilipinas."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ayos lang ’yan. Maraming ukay-ukay doon — fifty pesos, may jacket ka na!",
+     "Ayos lang ’yan. Maraming ukay-ukay doon — fifty pesos, may jacket ka na!"
+    ]
+   ]
+  }
+ }
+}

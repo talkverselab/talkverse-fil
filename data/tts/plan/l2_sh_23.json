@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_23",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hello po?",
+     "Hello po?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hello po, delivery po. Nandito na po ako sa labas ng building n’yo.",
+     "Hello po, delivery po. Nandito na po ako sa labas ng building n’yo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, wala po ako sa bahay ngayon. Nasa opisina po ako.",
+     "Ay, wala po ako sa bahay ngayon. Nasa opisina po ako."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ganoon po ba? May puwede po bang tumanggap?",
+     "Ganoon po ba? May puwede po bang tumanggap?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Paki-iwan na lang po sa guard sa lobby.",
+     "Paki-iwan na lang po sa guard sa lobby."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. COD po ito, three-fifty po.",
+     "Sige po. COD po ito, three-fifty po."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, oo nga pala. Puwede po bang GCash?",
+     "Naku, oo nga pala. Puwede po bang GCash?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po. Ite-text ko po ang number ko.",
+     "Puwede po. Ite-text ko po ang number ko."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, ise-send ko na agad. Ano po ulit ang pangalan n’yo?",
+     "Sige po, ise-send ko na agad. Ano po ulit ang pangalan n’yo?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Jay po. Na-receive ko na po, salamat!",
+     "Jay po. Na-receive ko na po, salamat!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Salamat din po. Ingat po sa biyahe!",
+     "Salamat din po. Ingat po sa biyahe!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Salamat po. Ah, tanong lang po… ano po bang laman nito? Ang bigat po kasi, e!",
+     "Salamat po. Ah, tanong lang po, ano po bang laman nito? Ang bigat po kasi, e!"
+    ]
+   ]
+  }
+ }
+}

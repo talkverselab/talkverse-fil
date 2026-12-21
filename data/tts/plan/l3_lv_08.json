@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_08",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, magkano po ’yung bouquet na may pulang rosas?",
+     "Kuya, magkano po ’yung bouquet na may pulang rosas?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Eight hundred po ’yan, sir. Para kanino po ba?",
+     "Eight hundred po ’yan, sir. Para kanino po ba?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa girlfriend ko po. Monthsary kasi namin bukas.",
+     "Sa girlfriend ko po. Monthsary kasi namin bukas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Ay, unang monthsary? Dapat espesyal ’yan, sir!",
+     "Ay, unang monthsary? Dapat espesyal ’yan, sir!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, pero hindi po ako sigurado kung anong kulay ang gusto niya.",
+     "Opo, pero hindi po ako sigurado kung anong kulay ang gusto niya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kung hindi kayo sigurado, pink na lang. Halos lahat ng babae, gusto ’yan.",
+     "Kung hindi kayo sigurado, pink na lang. Halos lahat ng babae, gusto ’yan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Puwede po bang lagyan ng maliit na card?",
+     "Sige po. Puwede po bang lagyan ng maliit na card?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po, libre na ’yon. Ano pong isusulat natin?",
+     "Puwede po, libre na ’yon. Ano pong isusulat natin?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sa Tagalog po sana, pero hindi ko alam kung tama ang grammar ko.",
+     "Sa Tagalog po sana, pero hindi ko alam kung tama ang grammar ko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sabihin n’yo lang po, tutulungan ko kayo.",
+     "Sabihin n’yo lang po, tutulungan ko kayo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "“Salamat sa isang buwan. Sana tumagal pa tayo.” Tama po ba?",
+     "Salamat sa isang buwan. Sana tumagal pa tayo. Tama po ba?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Tama po! Ang sweet n’yo naman, sir. Kinikilig ako!",
+     "Tama po! Ang sweet n’yo naman, sir. Kinikilig ako!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. May discount po ba kung kukuha ako ulit sa susunod na buwan?",
+     "Salamat po. May discount po ba kung kukuha ako ulit sa susunod na buwan?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Buwan-buwan po? Naku sir, gagawin ko na kayong suki!",
+     "Buwan-buwan po? Naku sir, gagawin ko na kayong suki!"
+    ]
+   ]
+  }
+ }
+}

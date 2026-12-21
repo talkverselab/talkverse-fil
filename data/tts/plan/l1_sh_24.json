@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_24",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Good morning po. Ako po si {name}, bagong empleyado.",
+     "Good morning po. Ako po si {name}, bagong empleyado."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Ay, ikaw pala ’yon! Ako si Liza. Welcome!",
+     "Ay, ikaw pala ’yon! Ako si Liza. Welcome!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Saan po ako uupo?",
+     "Salamat po. Saan po ako uupo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Dito, sa tabi ko. Huwag ka nang mag-po, magkaedad lang tayo.",
+     "Dito, sa tabi ko. Huwag ka nang mag-po, magkaedad lang tayo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Medyo kinakabahan ako.",
+     "Sige. Medyo kinakabahan ako."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang ’yan. Mababait ang mga tao rito.",
+     "Okay lang ’yan. Mababait ang mga tao rito."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Buti naman. Anong oras ang lunch?",
+     "Buti naman. Anong oras ang lunch?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Twelve. First day mo pa lang, lunch na agad ang iniisip mo!",
+     "Twelve. First day mo pa lang, lunch na agad ang iniisip mo!"
+    ]
+   ]
+  }
+ }
+}

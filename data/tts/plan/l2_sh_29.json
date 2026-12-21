@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_29",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Migs, long weekend sa susunod na linggo. May plano ka na?",
+     "Migs, long weekend sa susunod na linggo. May plano ka na?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Wala pa. Gusto kong mag-beach. Ikaw?",
+     "Wala pa. Gusto kong mag-beach. Ikaw?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ako rin! Saan kaya maganda? Boracay?",
+     "Ako rin! Saan kaya maganda? Boracay?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Mahal ang pamasahe ngayon. Mag-La Union na lang tayo, bus lang.",
+     "Mahal ang pamasahe ngayon. Mag-La Union na lang tayo, bus lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang oras ang biyahe?",
+     "Ilang oras ang biyahe?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mga lima o anim, depende sa traffic.",
+     "Mga lima o anim, depende sa traffic."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang. Magkano kaya ang budget?",
+     "Okay lang. Magkano kaya ang budget?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Mga five thousand siguro, kasama na ang matutuluyan at pagkain.",
+     "Mga five thousand siguro, kasama na ang matutuluyan at pagkain."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya ’yan. Marunong ka bang mag-surf?",
+     "Kaya ’yan. Marunong ka bang mag-surf?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Hindi, pero may nagtuturo doon. Subukan natin!",
+     "Hindi, pero may nagtuturo doon. Subukan natin!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige! Sino ang magbu-book ng bus?",
+     "Sige! Sino ang magbu-book ng bus?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ikaw na. Ako na ang bahala… sa pag-picture.",
+     "Ikaw na. Ako na ang bahala, sa pag-picture."
+    ]
+   ]
+  }
+ }
+}

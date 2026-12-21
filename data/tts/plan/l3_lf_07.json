@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_07",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Aling Mila, magkano po ang kilo ng bangus ngayon?",
+     "Aling Mila, magkano po ang kilo ng bangus ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Two twenty, suki. Sariwa ’yan, kararating lang kaninang madaling-araw.",
+     "Two twenty, suki. Sariwa ’yan, kararating lang kaninang madaling-araw."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mahal naman po! One eighty lang po noong isang linggo.",
+     "Ang mahal naman po! One eighty lang po noong isang linggo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tumaas kasi ang gasolina, kaya pati isda, tumaas.",
+     "Tumaas kasi ang gasolina, kaya pati isda, tumaas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po bang two hundred na lang? Two kilos naman po ang kukunin ko.",
+     "Puwede po bang two hundred na lang? Two kilos naman po ang kukunin ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na nga, dahil suki kita. Lilinisin ko na ba?",
+     "Sige na nga, dahil suki kita. Lilinisin ko na ba?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, pakitanggal na rin po ang hasang at kaliskis.",
+     "Opo, pakitanggal na rin po ang hasang at kaliskis."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ano’ng lulutuin mo? Sinigang o prito?",
+     "Ano’ng lulutuin mo? Sinigang o prito?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sinigang po sana, pero hindi ko po alam kung anong gulay ang kailangan.",
+     "Sinigang po sana, pero hindi ko po alam kung anong gulay ang kailangan."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Kangkong, labanos, sitaw, at kamatis. Meron lahat diyan kay Aling Rosa sa tapat.",
+     "Kangkong, labanos, sitaw, at kamatis. Meron lahat diyan kay Aling Rosa sa tapat."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po! Kayo po talaga ang nagtuturo sa aking magluto.",
+     "Salamat po! Kayo po talaga ang nagtuturo sa aking magluto."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Dapat lang! Sayang ang bangus ko kung hindi masarap ang luto mo.",
+     "Dapat lang! Sayang ang bangus ko kung hindi masarap ang luto mo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Dadalhan ko po kayo bukas para matikman n’yo.",
+     "Dadalhan ko po kayo bukas para matikman n’yo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sige. Pero kapag maasim masyado, two fifty na ang bangus mo sa susunod!",
+     "Sige. Pero kapag maasim masyado, two fifty na ang bangus mo sa susunod!"
+    ]
+   ]
+  }
+ }
+}

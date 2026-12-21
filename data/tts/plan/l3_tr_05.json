@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_05",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Jessa, ang daming tao rito! Ano ’yung iniihaw nila?",
+     "Jessa, ang daming tao rito! Ano ’yung iniihaw nila?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Isaw ’yan, bituka ng manok. Masarap ’yan, lalo na kapag may suka.",
+     "Isaw ’yan, bituka ng manok. Masarap ’yan, lalo na kapag may suka."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bituka? Hindi ba ’yan nakakasakit ng tiyan?",
+     "Bituka? Hindi ba ’yan nakakasakit ng tiyan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman, basta bagong luto. Dito ako laging bumibili.",
+     "Hindi naman, basta bagong luto. Dito ako laging bumibili."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, susubukan ko ang isa. Ano naman ’yung kulay orange?",
+     "Sige, susubukan ko ang isa. Ano naman ’yung kulay orange?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kwek-kwek, itlog ng pugo na may harina. Isawsaw mo sa suka.",
+     "Kwek-kwek, itlog ng pugo na may harina. Isawsaw mo sa suka."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Uy, masarap nga! Mas gusto ko ’to kaysa sa isaw.",
+     "Uy, masarap nga! Mas gusto ko ’to kaysa sa isaw."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sabi ko sa ’yo, e. O, heto, balut naman.",
+     "Sabi ko sa ’yo, e. O, heto, balut naman."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Teka lang. ’Di ba ’yan ’yung itlog na may sisiw sa loob?",
+     "Teka lang. ’Di ba ’yan ’yung itlog na may sisiw sa loob?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo. Kapag kinain mo ’yan, tunay ka nang Pinoy.",
+     "Oo. Kapag kinain mo ’yan, tunay ka nang Pinoy."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko yata kaya. Puwede bang ’yung sabaw lang ang higupin ko?",
+     "Hindi ko yata kaya. Puwede bang ’yung sabaw lang ang higupin ko?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi puwede! Kailangang buo. Pumikit ka na lang.",
+     "Hindi puwede! Kailangang buo. Pumikit ka na lang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Sige na nga… Hmm. Hindi naman pala masama!",
+     "Sige na nga, Hmm. Hindi naman pala masama!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "’Di ba? Isa pa? Ako na sa sisiw mo, ikaw sa sabaw.",
+     "’Di ba? Isa pa? Ako na sa sisiw mo, ikaw sa sabaw."
+    ]
+   ]
+  }
+ }
+}

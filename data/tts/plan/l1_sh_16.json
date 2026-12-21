@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_16",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, may gamot po ba kayo sa sakit ng ulo?",
+     "Ate, may gamot po ba kayo sa sakit ng ulo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Meron po. Kailan pa po sumasakit?",
+     "Meron po. Kailan pa po sumasakit?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kaninang umaga pa po.",
+     "Kaninang umaga pa po."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "May lagnat po ba kayo?",
+     "May lagnat po ba kayo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Wala naman po. Puyat lang siguro ako.",
+     "Wala naman po. Puyat lang siguro ako."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ito po, isang tableta pagkatapos kumain.",
+     "Ito po, isang tableta pagkatapos kumain."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Magkano po?",
+     "Salamat po. Magkano po?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ten pesos lang po. Pero ang totoong gamot diyan, tulog!",
+     "Ten pesos lang po. Pero ang totoong gamot diyan, tulog!"
+    ]
+   ]
+  }
+ }
+}

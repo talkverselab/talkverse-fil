@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_12",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya Migs, kinakabahan po ako. Gaano po kalaki ang butanding?",
+     "Kuya Migs, kinakabahan po ako. Gaano po kalaki ang butanding?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Mga kasinlaki ng bus. Pero mabait ’yan, plankton lang ang kinakain.",
+     "Mga kasinlaki ng bus. Pero mabait ’yan, plankton lang ang kinakain."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sigurado po kayong hindi ako kakainin?",
+     "Sigurado po kayong hindi ako kakainin?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sigurado. Mas takot pa ’yan sa ’yo kaysa ikaw sa kanya.",
+     "Sigurado. Mas takot pa ’yan sa ’yo kaysa ikaw sa kanya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ano po ang mga bawal gawin sa tubig?",
+     "Ano po ang mga bawal gawin sa tubig?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bawal hawakan, bawal mag-flash, at dapat four meters ang layo mo.",
+     "Bawal hawakan, bawal mag-flash, at dapat four meters ang layo mo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "E paano po kung siya ang lumapit sa akin?",
+     "E paano po kung siya ang lumapit sa akin?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag kang gagalaw. Hayaan mo lang siyang dumaan.",
+     "Huwag kang gagalaw. Hayaan mo lang siyang dumaan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Okay po. Ilang minuto po tayo sa tubig?",
+     "Okay po. Ilang minuto po tayo sa tubig?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Thirty minutes lang, para hindi ma-stress ang mga butanding.",
+     "Thirty minutes lang, para hindi ma-stress ang mga butanding."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti naman po at inaalagaan n’yo sila.",
+     "Mabuti naman po at inaalagaan n’yo sila."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Siyempre, sila ang bumubuhay sa bayan namin. O, handa ka na? Talon!",
+     "Siyempre, sila ang bumubuhay sa bayan namin. O, handa ka na? Talon!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Teka po, teka! … Wow, nandiyan na siya sa ilalim ko!",
+     "Teka po, teka!, Wow, nandiyan na siya sa ilalim ko!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sabi ko, bawal lumapit — pero ikaw yata ang nagustuhan niya!",
+     "Sabi ko, bawal lumapit — pero ikaw yata ang nagustuhan niya!"
+    ]
+   ]
+  }
+ }
+}

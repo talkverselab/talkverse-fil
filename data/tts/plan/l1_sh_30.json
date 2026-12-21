@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_30",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Good morning po. Magpapapalit po ako ng dollars.",
+     "Good morning po. Magpapapalit po ako ng dollars."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po?",
+     "Magkano po?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Two hundred dollars po. Magkano po ang palitan ngayon?",
+     "Two hundred dollars po. Magkano po ang palitan ngayon?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Fifty-eight po ngayon.",
+     "Fifty-eight po ngayon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Ito po.",
+     "Sige po. Ito po."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Pakibilang na lang po.",
+     "Pakibilang na lang po."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Tama po. Salamat!",
+     "Tama po. Salamat!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ingat po kayo sa daan, ang dami n’yong dala!",
+     "Ingat po kayo sa daan, ang dami n’yong dala!"
+    ]
+   ]
+  }
+ }
+}

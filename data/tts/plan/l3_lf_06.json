@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_06",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, magpapalaba po ako. Magkano po ang isang kilo?",
+     "Ate, magpapalaba po ako. Magkano po ang isang kilo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Thirty-five po per kilo, minimum na five kilos. Kasama na ang tupi.",
+     "Thirty-five po per kilo, minimum na five kilos. Kasama na ang tupi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Mga six kilos siguro ’to. Kailan ko po makukuha?",
+     "Sige po. Mga six kilos siguro ’to. Kailan ko po makukuha?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Bukas po ng hapon, mga four.",
+     "Bukas po ng hapon, mga four."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po bang mas maaga? May isusuot po kasi ako diyan para sa interview bukas ng umaga.",
+     "Puwede po bang mas maaga? May isusuot po kasi ako diyan para sa interview bukas ng umaga."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "May rush po kami, dagdag na fifty. Makukuha n’yo mamayang seven ng gabi.",
+     "May rush po kami, dagdag na fifty. Makukuha n’yo mamayang seven ng gabi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, rush na lang. ’Yung puting polo po, pakihiwalay sa may kulay.",
+     "Sige po, rush na lang. ’Yung puting polo po, pakihiwalay sa may kulay."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, hinihiwalay po talaga namin. Gusto n’yo po bang plantsahin na rin?",
+     "Opo, hinihiwalay po talaga namin. Gusto n’yo po bang plantsahin na rin?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, ’yung polo lang po. Magkano po ang plantsa?",
+     "Opo, ’yung polo lang po. Magkano po ang plantsa?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Twenty po isang piraso.",
+     "Twenty po isang piraso."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Okay po. Ay, last time po pala, nawala ’yung isang medyas ko.",
+     "Okay po. Ay, last time po pala, nawala ’yung isang medyas ko."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, pasensiya na po. Hahanapin ko po, baka napasama sa iba.",
+     "Naku, pasensiya na po. Hahanapin ko po, baka napasama sa iba."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang po. Kaso tatlo na pong medyas ko ang walang kapares.",
+     "Okay lang po. Kaso tatlo na pong medyas ko ang walang kapares."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "E ’di pagparesin na lang po natin sila — uso naman ngayon ang magkaiba!",
+     "E ’di pagparesin na lang po natin sila — uso naman ngayon ang magkaiba!"
+    ]
+   ]
+  }
+ }
+}

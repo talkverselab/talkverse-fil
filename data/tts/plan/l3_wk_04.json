@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Magandang hapon po, customer service. Ano po ang maitutulong ko?",
+     "Magandang hapon po, customer service. Ano po ang maitutulong ko?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Tatlong araw na akong naghihintay sa order ko, wala pa rin hanggang ngayon!",
+     "Tatlong araw na akong naghihintay sa order ko, wala pa rin hanggang ngayon!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensiya na po sa abala, Ma’am. Puwede ko po bang makuha ang order number n’yo?",
+     "Pasensiya na po sa abala, Ma’am. Puwede ko po bang makuha ang order number n’yo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Sandali… four-seven-two-one. Ang sabi sa akin, darating daw kahapon.",
+     "Sandali, four-seven-two-one. Ang sabi sa akin, darating daw kahapon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Tinitingnan ko na po… Ayon po rito, na-delay sa warehouse dahil sa bagyo.",
+     "Tinitingnan ko na po, Ayon po rito, na-delay sa warehouse dahil sa bagyo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "E bakit walang nagsabi sa akin? Kailangan ko ’yon para sa birthday ng anak ko!",
+     "E bakit walang nagsabi sa akin? Kailangan ko ’yon para sa birthday ng anak ko!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Naiintindihan ko po kung bakit kayo naiinis. Kailan po ang birthday?",
+     "Naiintindihan ko po kung bakit kayo naiinis. Kailan po ang birthday?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Sa Sabado na!",
+     "Sa Sabado na!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, ipapa-rush ko po ito para dumating bago mag-Biyernes.",
+     "Sige po, ipapa-rush ko po ito para dumating bago mag-Biyernes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sigurado ka ba? Baka mamaya, pangako na naman ’yan.",
+     "Sigurado ka ba? Baka mamaya, pangako na naman ’yan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, at ite-text ko po kayo mismo kapag nakaalis na sa warehouse.",
+     "Opo, at ite-text ko po kayo mismo kapag nakaalis na sa warehouse."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Ano nga ulit ang pangalan mo?",
+     "Sige. Ano nga ulit ang pangalan mo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "{name} po. Hindi po ako Pilipino, kaya pasensiya na kung may mali sa Tagalog ko.",
+     "{name} po. Hindi po ako Pilipino, kaya pasensiya na kung may mali sa Tagalog ko."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ha? Hindi ka Pilipino? Naku, mas malinaw ka pang kausap kaysa sa asawa ko!",
+     "Ha? Hindi ka Pilipino? Naku, mas malinaw ka pang kausap kaysa sa asawa ko!"
+    ]
+   ]
+  }
+ }
+}

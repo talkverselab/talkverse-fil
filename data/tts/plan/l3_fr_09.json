@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_09",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Mylene, congrats! Sa wakas, bukas na ang tindahan mo!",
+     "Mylene, congrats! Sa wakas, bukas na ang tindahan mo!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat at nakarating ka! Kinakabahan ako, baka walang bumili.",
+     "Salamat at nakarating ka! Kinakabahan ako, baka walang bumili."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Imposible ’yan. Ang ganda ng puwesto mo, katapat pa ng eskuwelahan.",
+     "Imposible ’yan. Ang ganda ng puwesto mo, katapat pa ng eskuwelahan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sana nga. Inutang ko pa sa kapatid ko ang puhunan dito.",
+     "Sana nga. Inutang ko pa sa kapatid ko ang puhunan dito."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mababawi mo rin ’yan basta masarap ang tinda mo.",
+     "Mababawi mo rin ’yan basta masarap ang tinda mo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Tikman mo nga ’to, bagong flavor. Sabihin mo ang totoo, ha.",
+     "Tikman mo nga ’to, bagong flavor. Sabihin mo ang totoo, ha."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm, masarap! Pero medyo matamis para sa akin.",
+     "Hmm, masarap! Pero medyo matamis para sa akin."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ganyan talaga ang gusto ng mga Pinoy. Pero puwede kong bawasan ang asukal kung gusto mo.",
+     "Ganyan talaga ang gusto ng mga Pinoy. Pero puwede kong bawasan ang asukal kung gusto mo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit pala may mga barya sa sahig sa may pintuan?",
+     "Bakit pala may mga barya sa sahig sa may pintuan?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Pampasuwerte ’yan. Naghahagis kami ng barya para pumasok daw ang pera.",
+     "Pampasuwerte ’yan. Naghahagis kami ng barya para pumasok daw ang pera."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, may ganyan din sa amin, pero baboy naman ang gamit namin.",
+     "Ah, may ganyan din sa amin, pero baboy naman ang gamit namin."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Baboy? Buhay na baboy sa loob ng tindahan?",
+     "Baboy? Buhay na baboy sa loob ng tindahan?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Hindi, ulo lang ng baboy na nakangiti!",
+     "Hindi, ulo lang ng baboy na nakangiti!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Nakakatakot naman! Sige, bumili ka na lang ng sampung milk tea, ’yon na ang pampasuwerte mo sa akin!",
+     "Nakakatakot naman! Sige, bumili ka na lang ng sampung milk tea, ’yon na ang pampasuwerte mo sa akin!"
+    ]
+   ]
+  }
+ }
+}

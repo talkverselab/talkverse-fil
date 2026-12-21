@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_07",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hi, Andrea! Kanina ka pa ba?",
+     "Hi, Andrea! Kanina ka pa ba?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi, kararating ko lang din.",
+     "Hindi, kararating ko lang din."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Buti naman. Ang ganda ng lugar na ’to, ’no?",
+     "Buti naman. Ang ganda ng lugar na ’to, ’no?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo nga. Paano mo nalaman ’to?",
+     "Oo nga. Paano mo nalaman ’to?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ni-recommend ng officemate ko. Anong gusto mong kainin?",
+     "Ni-recommend ng officemate ko. Anong gusto mong kainin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ikaw, ano bang gusto mo? Kumakain ka ba ng maanghang?",
+     "Ikaw, ano bang gusto mo? Kumakain ka ba ng maanghang?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman! Koreano ako, e.",
+     "Oo naman! Koreano ako, e."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, oo nga pala! Subukan natin ’yung Bicol Express.",
+     "Ay, oo nga pala! Subukan natin ’yung Bicol Express."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Madalas ka bang kumain sa labas?",
+     "Sige. Madalas ka bang kumain sa labas?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Minsan lang. Mas gusto ko ’yung luto ng nanay ko.",
+     "Minsan lang. Mas gusto ko ’yung luto ng nanay ko."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Sana matikman ko rin ’yon.",
+     "Talaga? Sana matikman ko rin ’yon."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Uy, first date pa lang, gusto mo nang makilala ang nanay ko?",
+     "Uy, first date pa lang, gusto mo nang makilala ang nanay ko?"
+    ]
+   ]
+  }
+ }
+}

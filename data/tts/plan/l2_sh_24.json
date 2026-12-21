@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_24",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Tita Linda, puwede n’yo po ba akong turuang magluto ng adobo?",
+     "Tita Linda, puwede n’yo po ba akong turuang magluto ng adobo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Aba, oo naman! Halika rito sa kusina.",
+     "Aba, oo naman! Halika rito sa kusina."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ano pong mga kailangan?",
+     "Ano pong mga kailangan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Manok, toyo, suka, bawang, at paminta. ’Yun lang.",
+     "Manok, toyo, suka, bawang, at paminta. ’Yun lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "’Yun lang po? Ang dali pala.",
+     "’Yun lang po? Ang dali pala."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Madali, pero may sikreto. Huwag mong haluin pagkalagay ng suka.",
+     "Madali, pero may sikreto. Huwag mong haluin pagkalagay ng suka."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit po?",
+     "Bakit po?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Para maluto muna ang suka. Kung hindi, maasim masyado.",
+     "Para maluto muna ang suka. Kung hindi, maasim masyado."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, ganoon po pala. Gaano po katagal lulutuin?",
+     "Ah, ganoon po pala. Gaano po katagal lulutuin?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Mga thirty minutes, hanggang sa lumambot ang manok.",
+     "Mga thirty minutes, hanggang sa lumambot ang manok."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ang bango na po! Puwede ko po bang tikman ulit?",
+     "Ang bango na po! Puwede ko po bang tikman ulit?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Sandali! Pangatlong tikim mo na ’yan. Mauubos na bago maluto!",
+     "Sandali! Pangatlong tikim mo na ’yan. Mauubos na bago maluto!"
+    ]
+   ]
+  }
+ }
+}

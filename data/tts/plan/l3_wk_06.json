@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_06",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Migs, bakit ang saya mo ngayon?",
+     "Migs, bakit ang saya mo ngayon?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Hindi mo ba alam? Sweldo na ngayon!",
+     "Hindi mo ba alam? Sweldo na ngayon!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, oo nga pala! Pumasok na ba sa account mo?",
+     "Ay, oo nga pala! Pumasok na ba sa account mo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kaninang six pa! Tiningnan ko agad pagkagising ko.",
+     "Kaninang six pa! Tiningnan ko agad pagkagising ko."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Anong gagawin mo sa sweldo mo?",
+     "Anong gagawin mo sa sweldo mo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Una, magpapadala ako sa nanay ko sa probinsya. Tapos bayad sa upa at kuryente.",
+     "Una, magpapadala ako sa nanay ko sa probinsya. Tapos bayad sa upa at kuryente."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ang bait mo namang anak. Magkano ang natitira sa ’yo pagkatapos?",
+     "Ang bait mo namang anak. Magkano ang natitira sa ’yo pagkatapos?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kaunti na lang, pero sapat para sa isang masarap na hapunan mamaya.",
+     "Kaunti na lang, pero sapat para sa isang masarap na hapunan mamaya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ako naman, gusto kong mag-ipon ngayong buwan para makauwi ako sa Pasko.",
+     "Ako naman, gusto kong mag-ipon ngayong buwan para makauwi ako sa Pasko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Maganda ’yan. Pero mahirap mag-ipon kapag may sale sa mall.",
+     "Maganda ’yan. Pero mahirap mag-ipon kapag may sale sa mall."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya nga hindi ako dadaan sa mall ngayong linggo.",
+     "Kaya nga hindi ako dadaan sa mall ngayong linggo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sayang! Yayayain pa naman sana kitang mag-samgyupsal mamaya.",
+     "Sayang! Yayayain pa naman sana kitang mag-samgyupsal mamaya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Samgyupsal? Hmm… sa susunod na buwan na lang ako mag-iipon.",
+     "Samgyupsal? Hmm, sa susunod na buwan na lang ako mag-iipon."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ha ha! ’Yan ang tinatawag naming “petsa de peligro” sa susunod na linggo!",
+     "Ha ha! ’Yan ang tinatawag naming petsa de peligro sa susunod na linggo!"
+    ]
+   ]
+  }
+ }
+}

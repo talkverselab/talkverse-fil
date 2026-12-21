@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_03",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, magkano po ang island hopping, ’yung Tour A?",
+     "Kuya, magkano po ang island hopping, ’yung Tour A?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "One thousand four hundred po bawat tao, kasama na ang tanghalian.",
+     "One thousand four hundred po bawat tao, kasama na ang tanghalian."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kasama na rin po ba ang snorkel at life vest?",
+     "Kasama na rin po ba ang snorkel at life vest?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Life vest po, oo. ’Yung snorkel, one hundred ang renta.",
+     "Life vest po, oo. ’Yung snorkel, one hundred ang renta."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang isla po ang pupuntahan natin?",
+     "Ilang isla po ang pupuntahan natin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Lima po, kasama ang Big Lagoon. Doon po pinakamagandang mag-kayak.",
+     "Lima po, kasama ang Big Lagoon. Doon po pinakamagandang mag-kayak."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Paano po kung umulan bukas? Ibabalik n’yo po ba ang bayad?",
+     "Paano po kung umulan bukas? Ibabalik n’yo po ba ang bayad?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kapag kinansela ng coast guard, ibabalik po namin nang buo.",
+     "Kapag kinansela ng coast guard, ibabalik po namin nang buo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ayos. Hindi po ako masyadong marunong lumangoy, okay lang po ba?",
+     "Ayos. Hindi po ako masyadong marunong lumangoy, okay lang po ba?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang po, basta suot n’yo ang life vest. Babantayan ko po kayo.",
+     "Okay lang po, basta suot n’yo ang life vest. Babantayan ko po kayo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, magpapalista na ako. Anong oras po ang alis?",
+     "Sige po, magpapalista na ako. Anong oras po ang alis?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Eight thirty po sa beach. Huwag po kayong male-late, ha, hindi naghihintay ang bangka.",
+     "Eight thirty po sa beach. Huwag po kayong male-late, ha, hindi naghihintay ang bangka."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Ay, may mga pating po ba doon?",
+     "Opo. Ay, may mga pating po ba doon?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Wala po. Pero ’yung mga isda, mahilig kumagat ng… tinapay n’yo!",
+     "Wala po. Pero ’yung mga isda, mahilig kumagat ng, tinapay n’yo!"
+    ]
+   ]
+  }
+ }
+}

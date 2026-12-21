@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_23",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Excuse me, may nakaupo ba rito?",
+     "Excuse me, may nakaupo ba rito?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Wala. Sige, upo ka.",
+     "Wala. Sige, upo ka."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Salamat. Uy, nabasa ko rin ’yang librong ’yan!",
+     "Salamat. Uy, nabasa ko rin ’yang librong ’yan!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Nagustuhan mo ba?",
+     "Talaga? Nagustuhan mo ba?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, lalo na ’yung ending.",
+     "Oo, lalo na ’yung ending."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Teka, huwag mong sabihin! Nasa gitna pa lang ako.",
+     "Teka, huwag mong sabihin! Nasa gitna pa lang ako."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, sorry! Wala akong sinabi.",
+     "Ay, sorry! Wala akong sinabi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Pero… masaya ba o malungkot? Isa lang!",
+     "Pero, masaya ba o malungkot? Isa lang!"
+    ]
+   ]
+  }
+ }
+}

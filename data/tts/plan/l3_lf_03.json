@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_03",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Aling Cora, dumating na po ba ang bill ng kuryente?",
+     "Aling Cora, dumating na po ba ang bill ng kuryente?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, heto. Three thousand two hundred ngayong buwan.",
+     "Oo, heto. Three thousand two hundred ngayong buwan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Bakit po ang laki? Two thousand lang po noong nakaraang buwan.",
+     "Ha? Bakit po ang laki? Two thousand lang po noong nakaraang buwan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tag-init na kasi. Baka buong gabing nakabukas ang aircon mo.",
+     "Tag-init na kasi. Baka buong gabing nakabukas ang aircon mo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman po. Naka-timer po ’yon, three hours lang.",
+     "Hindi naman po. Naka-timer po ’yon, three hours lang."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Baka tumaas ang singil ng Meralco. Tingnan mo, nakasulat diyan.",
+     "Baka tumaas ang singil ng Meralco. Tingnan mo, nakasulat diyan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Oo nga po, tumaas ang rate. E ’yung tubig po, magkano?",
+     "Oo nga po, tumaas ang rate. E ’yung tubig po, magkano?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Four hundred, gaya ng dati.",
+     "Four hundred, gaya ng dati."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Saan po puwedeng magbayad? Sa inyo po ba o diretso sa Meralco?",
+     "Saan po puwedeng magbayad? Sa inyo po ba o diretso sa Meralco?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sa akin na lang, isasabay ko sa bayad ko. O kaya sa GCash, kung gusto mo.",
+     "Sa akin na lang, isasabay ko sa bayad ko. O kaya sa GCash, kung gusto mo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, ise-send ko na lang mamayang gabi pagkasuweldo.",
+     "Sige po, ise-send ko na lang mamayang gabi pagkasuweldo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Walang problema. Basta bago mag-due date, ha, baka maputulan tayo.",
+     "Walang problema. Basta bago mag-due date, ha, baka maputulan tayo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Simula po ngayon, electric fan na lang ang gagamitin ko.",
+     "Opo. Simula po ngayon, electric fan na lang ang gagamitin ko."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Sus, sinabi mo rin ’yan noong Abril! Tingnan natin kung hanggang kailan.",
+     "Sus, sinabi mo rin ’yan noong Abril! Tingnan natin kung hanggang kailan."
+    ]
+   ]
+  }
+ }
+}

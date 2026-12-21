@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_06",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Sir, magre-report po sana ako. Nadukutan po ako ng wallet.",
+     "Sir, magre-report po sana ako. Nadukutan po ako ng wallet."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Saan po nangyari at mga anong oras?",
+     "Saan po nangyari at mga anong oras?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa Divisoria po, mga eleven kaninang umaga. Siksikan po kasi.",
+     "Sa Divisoria po, mga eleven kaninang umaga. Siksikan po kasi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Nakita n’yo po ba kung sino ang kumuha?",
+     "Nakita n’yo po ba kung sino ang kumuha?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po. Napansin ko na lang na bukas na ang bag ko.",
+     "Hindi po. Napansin ko na lang na bukas na ang bag ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ano-ano po ang laman ng wallet?",
+     "Ano-ano po ang laman ng wallet?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Mga two thousand pesos po, ATM card, at ’yung ID ko.",
+     "Mga two thousand pesos po, ATM card, at ’yung ID ko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tawagan n’yo po agad ang bangko para ma-block ang card.",
+     "Tawagan n’yo po agad ang bangko para ma-block ang card."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Nagawa ko na po kanina. Kailangan ko po ng police report para sa embassy.",
+     "Nagawa ko na po kanina. Kailangan ko po ng police report para sa embassy."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, gagawan ko kayo. Pakisulat dito ang pangalan at address n’yo.",
+     "Sige po, gagawan ko kayo. Pakisulat dito ang pangalan at address n’yo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sa tingin n’yo po, may pag-asa pa bang maibalik?",
+     "Sa tingin n’yo po, may pag-asa pa bang maibalik?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sa totoo lang po, mahirap. Pero minsan, ibinabalik ang mga ID.",
+     "Sa totoo lang po, mahirap. Pero minsan, ibinabalik ang mga ID."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Buti na lang po, nasa hotel ang passport ko.",
+     "Buti na lang po, nasa hotel ang passport ko."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Tama po ’yan. Sa susunod, sa harap n’yo ilagay ang bag — para kayong buntis, pero ligtas!",
+     "Tama po ’yan. Sa susunod, sa harap n’yo ilagay ang bag — para kayong buntis, pero ligtas!"
+    ]
+   ]
+  }
+ }
+}

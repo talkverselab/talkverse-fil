@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_22",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dok, magandang hapon po.",
+     "Dok, magandang hapon po."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Magandang hapon. Ano pong nararamdaman n’yo?",
+     "Magandang hapon. Ano pong nararamdaman n’yo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Masakit po ang tiyan ko, simula kahapon.",
+     "Masakit po ang tiyan ko, simula kahapon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Nagsusuka ba kayo o nagtatae?",
+     "Nagsusuka ba kayo o nagtatae?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Nagtatae po, tatlong beses na ngayong araw.",
+     "Nagtatae po, tatlong beses na ngayong araw."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ano pong kinain n’yo kahapon?",
+     "Ano pong kinain n’yo kahapon?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Marami po… isaw, kwek-kwek, tsaka halo-halo.",
+     "Marami po, isaw, kwek-kwek, tsaka halo-halo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, street food. Mukhang hindi pa sanay ang tiyan n’yo.",
+     "Ah, street food. Mukhang hindi pa sanay ang tiyan n’yo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Malala po ba?",
+     "Malala po ba?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman. Uminom kayo ng maraming tubig at inumin n’yo itong gamot, tatlong beses isang araw.",
+     "Hindi naman. Uminom kayo ng maraming tubig at inumin n’yo itong gamot, tatlong beses isang araw."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po, Dok. Kailan po ako puwedeng kumain ulit ng isaw?",
+     "Salamat po, Dok. Kailan po ako puwedeng kumain ulit ng isaw?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Hindi pa nga kayo magaling, isaw na agad ang iniisip n’yo!",
+     "Hindi pa nga kayo magaling, isaw na agad ang iniisip n’yo!"
+    ]
+   ]
+  }
+ }
+}

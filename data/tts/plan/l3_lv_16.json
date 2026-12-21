@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_16",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Lola, mano po. Ako po si {name}, asawa ni Grace.",
+     "Lola, mano po. Ako po si {name}, asawa ni Grace."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ikaw pala ’yung Koreano! Ang tangkad mo, apo.",
+     "Ay, ikaw pala ’yung Koreano! Ang tangkad mo, apo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Ang dami po palang tao rito. Lahat po ba sila, kamag-anak?",
+     "Salamat po. Ang dami po palang tao rito. Lahat po ba sila, kamag-anak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, mga anak, apo, at apo sa tuhod ko. Singkuwenta kami kapag kumpleto.",
+     "Oo, mga anak, apo, at apo sa tuhod ko. Singkuwenta kami kapag kumpleto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Singkuwenta po? Paano n’yo po natatandaan ang mga pangalan nila?",
+     "Singkuwenta po? Paano n’yo po natatandaan ang mga pangalan nila?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko na natatandaan! “Hoy” na lang ang tawag ko sa lahat.",
+     "Hindi ko na natatandaan! Hoy na lang ang tawag ko sa lahat."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ang saya po ng pamilya n’yo. Sa amin po, apat lang kami kapag may okasyon.",
+     "Ang saya po ng pamilya n’yo. Sa amin po, apat lang kami kapag may okasyon."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kawawa naman. Kaya ngayon, pamilya mo na rin kaming lahat.",
+     "Kawawa naman. Kaya ngayon, pamilya mo na rin kaming lahat."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po, Lola. Natutuwa po ako sa sinabi n’yo.",
+     "Salamat po, Lola. Natutuwa po ako sa sinabi n’yo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Kumain ka nang marami, ha. Ang payat mo, baka sabihin nila ginugutom ka ni Grace.",
+     "Kumain ka nang marami, ha. Ang payat mo, baka sabihin nila ginugutom ka ni Grace."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Nakakatatlong plato na po ako, Lola.",
+     "Nakakatatlong plato na po ako, Lola."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Kulang pa ’yan! Dito sa amin, kapag busog ka na, saka ka pa lang magsisimulang kumain.",
+     "Kulang pa ’yan! Dito sa amin, kapag busog ka na, saka ka pa lang magsisimulang kumain."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Pero Lola, kailan po ba matatapos ang kainan?",
+     "Sige po. Pero Lola, kailan po ba matatapos ang kainan?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Matatapos? Apo, may merienda pa mamaya, tapos hapunan, tapos videoke hanggang umaga!",
+     "Matatapos? Apo, may merienda pa mamaya, tapos hapunan, tapos videoke hanggang umaga!"
+    ]
+   ]
+  }
+ }
+}

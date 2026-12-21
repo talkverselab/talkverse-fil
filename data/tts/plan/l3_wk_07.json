@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_07",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ma’am Carol, tuloy po ba ang biyahe natin sa Cebu next week?",
+     "Ma’am Carol, tuloy po ba ang biyahe natin sa Cebu next week?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, tuloy. Na-book na ang flight natin, Tuesday ng umaga.",
+     "Oo, tuloy. Na-book na ang flight natin, Tuesday ng umaga."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Anong oras po tayo dapat nasa airport?",
+     "Anong oras po tayo dapat nasa airport?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Five a.m. Maaga, kasi mahaba ang pila sa Terminal 3.",
+     "Five a.m. Maaga, kasi mahaba ang pila sa Terminal 3."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Ano po ang mga kailangan kong dalhin para sa meeting?",
+     "Sige po. Ano po ang mga kailangan kong dalhin para sa meeting?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung laptop mo, mga sample ng produkto, at ’yung kontrata na pipirmahan ng kliyente.",
+     "’Yung laptop mo, mga sample ng produkto, at ’yung kontrata na pipirmahan ng kliyente."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang kopya po ng kontrata ang ipi-print ko?",
+     "Ilang kopya po ng kontrata ang ipi-print ko?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tatlo, para sigurado. Minsan kasi may nagbabago last minute.",
+     "Tatlo, para sigurado. Minsan kasi may nagbabago last minute."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Pagkatapos po ng Cebu, pupunta pa ba tayo sa Davao?",
+     "Pagkatapos po ng Cebu, pupunta pa ba tayo sa Davao?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Depende kung pipirma agad ang kliyente. Kung hindi, isang araw pa tayo sa Cebu.",
+     "Depende kung pipirma agad ang kliyente. Kung hindi, isang araw pa tayo sa Cebu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kung may libreng oras po, puwede ba tayong kumain ng lechon?",
+     "Kung may libreng oras po, puwede ba tayong kumain ng lechon?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Siyempre naman! Hindi puwedeng pumunta sa Cebu nang hindi kumakain ng lechon.",
+     "Siyempre naman! Hindi puwedeng pumunta sa Cebu nang hindi kumakain ng lechon."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ayos! Magdadala po ako ng mas malaking bag.",
+     "Ayos! Magdadala po ako ng mas malaking bag."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Para sa mga sample, ha, hindi para sa pasalubong na lechon!",
+     "Para sa mga sample, ha, hindi para sa pasalubong na lechon!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Magandang umaga po!",
+     "Magandang umaga po!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Magandang umaga rin! Saan ka pupunta?",
+     "Magandang umaga rin! Saan ka pupunta?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa trabaho po. Kayo po?",
+     "Sa trabaho po. Kayo po?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sa palengke. Bibili ako ng isda.",
+     "Sa palengke. Bibili ako ng isda."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Ang aga n’yo po!",
+     "Ang aga n’yo po!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Siyempre, mas sariwa ang isda sa umaga.",
+     "Siyempre, mas sariwa ang isda sa umaga."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ingat po kayo!",
+     "Ingat po kayo!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ikaw rin, anak. Sige, ingat!",
+     "Ikaw rin, anak. Sige, ingat!"
+    ]
+   ]
+  }
+ }
+}

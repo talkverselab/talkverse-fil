@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_14",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate, ano po ang magandang pasalubong mula rito sa Cebu?",
+     "Ate, ano po ang magandang pasalubong mula rito sa Cebu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Dried mangoes po ang pinakamabenta, saka otap at danggit.",
+     "Dried mangoes po ang pinakamabenta, saka otap at danggit."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po ba masisira ang danggit kung dadalhin ko sa Korea?",
+     "Hindi po ba masisira ang danggit kung dadalhin ko sa Korea?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi po, tuyo naman ’yan. Ibabalot ko nang mabuti para hindi mangamoy.",
+     "Hindi po, tuyo naman ’yan. Ibabalot ko nang mabuti para hindi mangamoy."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Sampung dried mangoes at limang otap. May discount po ba kapag marami?",
+     "Sige po. Sampung dried mangoes at limang otap. May discount po ba kapag marami?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bibigyan ko po kayo ng isang libre. Okay na po ba ’yon?",
+     "Bibigyan ko po kayo ng isang libre. Okay na po ba ’yon?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ayos po! Kaso ang bigat nito. Puwede po bang ipadala na lang sa Maynila?",
+     "Ayos po! Kaso ang bigat nito. Puwede po bang ipadala na lang sa Maynila?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po, may LBC diyan sa tapat. Dalawang araw lang, darating na.",
+     "Puwede po, may LBC diyan sa tapat. Dalawang araw lang, darating na."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Mga magkano po kaya ang padala?",
+     "Mga magkano po kaya ang padala?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Depende po sa timbang. Siguro mga three hundred ’yan.",
+     "Depende po sa timbang. Siguro mga three hundred ’yan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po, ganoon na lang. Puwede n’yo po bang ilagay sa kahon?",
+     "Sige po, ganoon na lang. Puwede n’yo po bang ilagay sa kahon?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, may kahon po kami. Lalagyan ko na rin ng tape.",
+     "Opo, may kahon po kami. Lalagyan ko na rin ng tape."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Sana po hindi kainin ng kasama ko sa bahay bago ako makauwi.",
+     "Salamat po. Sana po hindi kainin ng kasama ko sa bahay bago ako makauwi."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Kaya nga po may isang libre — para sa kanya ’yon!",
+     "Kaya nga po may isang libre — para sa kanya ’yon!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_15",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ma’am Tess, tinawag n’yo raw po ako?",
+     "Ma’am Tess, tinawag n’yo raw po ako?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, upo ka. Pag-uusapan natin ang kontrata mo, kasi matatapos na sa susunod na buwan.",
+     "Oo, upo ka. Pag-uusapan natin ang kontrata mo, kasi matatapos na sa susunod na buwan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Sa totoo lang po, iniisip ko rin ’yan nitong mga nakaraang araw.",
+     "Opo. Sa totoo lang po, iniisip ko rin ’yan nitong mga nakaraang araw."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Gusto ka naming manatili. Masaya ang team mo sa trabaho mo.",
+     "Gusto ka naming manatili. Masaya ang team mo sa trabaho mo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Gusto ko rin pong magpatuloy, pero may gusto po sana akong itanong.",
+     "Salamat po. Gusto ko rin pong magpatuloy, pero may gusto po sana akong itanong."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, ano ’yon?",
+     "Sige, ano ’yon?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Posible po bang pag-usapan ang sweldo? Tumaas na po kasi ang upa ko.",
+     "Posible po bang pag-usapan ang sweldo? Tumaas na po kasi ang upa ko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Naiintindihan ko. Puwede kaming magbigay ng ten percent na increase.",
+     "Naiintindihan ko. Puwede kaming magbigay ng ten percent na increase."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Paano naman po ang visa ko? Ang kompanya pa rin po ba ang mag-aasikaso?",
+     "Salamat po. Paano naman po ang visa ko? Ang kompanya pa rin po ba ang mag-aasikaso?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, kami pa rin. Kailangan mo lang ibigay ang passport mo bago matapos ang buwan.",
+     "Oo, kami pa rin. Kailangan mo lang ibigay ang passport mo bago matapos ang buwan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang taon po ang bagong kontrata?",
+     "Ilang taon po ang bagong kontrata?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Dalawang taon. Kung okay sa ’yo, puwede mo nang pirmahan ngayon.",
+     "Dalawang taon. Kung okay sa ’yo, puwede mo nang pirmahan ngayon."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede ko po bang basahin muna sa bahay? Mabagal pa po akong magbasa ng pormal na Tagalog.",
+     "Puwede ko po bang basahin muna sa bahay? Mabagal pa po akong magbasa ng pormal na Tagalog."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Oo naman. Pero huwag kang mag-alala, English ang kontrata!",
+     "Oo naman. Pero huwag kang mag-alala, English ang kontrata!"
+    ]
+   ]
+  }
+ }
+}

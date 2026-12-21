@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dennis, seven na! Six ang usapan natin, ’di ba?",
+     "Dennis, seven na! Six ang usapan natin, ’di ba?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Relax ka lang, maaga pa nga ako. Wala pa ’yung iba, o.",
+     "Relax ka lang, maaga pa nga ako. Wala pa ’yung iba, o."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Maaga? Isang oras na akong nakatayo rito!",
+     "Maaga? Isang oras na akong nakatayo rito!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi mo ba alam ang Filipino time? Kapag six ang usapan, seven dumarating ang tao.",
+     "Hindi mo ba alam ang Filipino time? Kapag six ang usapan, seven dumarating ang tao."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "E bakit hindi na lang sabihing seven kung seven naman pala?",
+     "E bakit hindi na lang sabihing seven kung seven naman pala?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Kasi kapag sinabing seven, eight na sila darating!",
+     "Kasi kapag sinabing seven, eight na sila darating!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ang gulo naman. Sa Korea, kapag late ka nang limang minuto, humihingi ka na ng tawad.",
+     "Ang gulo naman. Sa Korea, kapag late ka nang limang minuto, humihingi ka na ng tawad."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Dito, kapag on time ka, ikaw ang nakakahiya, kasi wala pang handa.",
+     "Dito, kapag on time ka, ikaw ang nakakahiya, kasi wala pang handa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Paano kung trabaho o interview? Late pa rin ba?",
+     "Paano kung trabaho o interview? Late pa rin ba?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi, iba ’yon. Sa trabaho, dapat on time. Sa gimik lang ang ganito.",
+     "Hindi, iba ’yon. Sa trabaho, dapat on time. Sa gimik lang ang ganito."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, tatandaan ko ’yan. Sa susunod, seven na rin ako pupunta.",
+     "Sige, tatandaan ko ’yan. Sa susunod, seven na rin ako pupunta."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ayan, natututo ka na! Nasaan na kaya sina Joy?",
+     "Ayan, natututo ka na! Nasaan na kaya sina Joy?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Nag-text siya kanina. “On the way na” raw.",
+     "Nag-text siya kanina. On the way na raw."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Naku, “on the way”? Ibig sabihin niyan, naliligo pa lang siya!",
+     "Naku, on the way? Ibig sabihin niyan, naliligo pa lang siya!"
+    ]
+   ]
+  }
+ }
+}

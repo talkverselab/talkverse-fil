@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_04",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Good morning po, Ma’am. Dito po ba nagpapa-extend ng tourist visa?",
+     "Good morning po, Ma’am. Dito po ba nagpapa-extend ng tourist visa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, dito. Dala n’yo ba ang passport at ’yung application form?",
+     "Opo, dito. Dala n’yo ba ang passport at ’yung application form?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Passport lang po ang dala ko. Saan po makakakuha ng form?",
+     "Passport lang po ang dala ko. Saan po makakakuha ng form?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Doon po sa Window 1. Sagutan n’yo muna, tapos balik po kayo rito.",
+     "Doon po sa Window 1. Sagutan n’yo muna, tapos balik po kayo rito."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Gaano po katagal ang puwede kong i-extend?",
+     "Gaano po katagal ang puwede kong i-extend?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Twenty-nine days po ang una. Pagkatapos no’n, puwedeng isa o dalawang buwan.",
+     "Twenty-nine days po ang una. Pagkatapos no’n, puwedeng isa o dalawang buwan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po ang babayaran?",
+     "Magkano po ang babayaran?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Mga three thousand po, depende sa tagal. Sa cashier po ang bayad.",
+     "Mga three thousand po, depende sa tagal. Sa cashier po ang bayad."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kailangan ko po bang bumalik bukas para kunin?",
+     "Kailangan ko po bang bumalik bukas para kunin?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Kung maaga kayong nakapila, makukuha n’yo rin mamayang hapon.",
+     "Kung maaga kayong nakapila, makukuha n’yo rin mamayang hapon."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Mabuti naman po. Akala ko po aabutin ng isang linggo.",
+     "Mabuti naman po. Akala ko po aabutin ng isang linggo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman po. Basta kumpleto ang papeles, mabilis lang.",
+     "Hindi naman po. Basta kumpleto ang papeles, mabilis lang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po, Ma’am. Kayo po ang pinakamabait na officer na nakilala ko.",
+     "Salamat po, Ma’am. Kayo po ang pinakamabait na officer na nakilala ko."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, salamat po! Pero kahit bolahin n’yo ako, sa pila pa rin po kayo.",
+     "Naku, salamat po! Pero kahit bolahin n’yo ako, sa pila pa rin po kayo."
+    ]
+   ]
+  }
+ }
+}

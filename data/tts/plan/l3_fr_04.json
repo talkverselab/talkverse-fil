@@ -1,0 +1,134 @@
+{
+ "ep": "l3_fr_04",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Rica, may aaminin ako sa ’yo. Huwag ka sanang magalit.",
+     "Rica, may aaminin ako sa ’yo. Huwag ka sanang magalit."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, kinakabahan ako. Ano ’yon?",
+     "Naku, kinakabahan ako. Ano ’yon?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung payong na hiniram ko sa ’yo noong Lunes, naiwan ko sa bus.",
+     "’Yung payong na hiniram ko sa ’yo noong Lunes, naiwan ko sa bus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "’Yung kulay dilaw? Regalo pa naman ’yon ng nanay ko!",
+     "’Yung kulay dilaw? Regalo pa naman ’yon ng nanay ko!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sorry talaga. Bumalik ako sa terminal, pero wala na raw.",
+     "Sorry talaga. Bumalik ako sa terminal, pero wala na raw."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sayang naman. Matagal ko na ring gamit ’yon.",
+     "Sayang naman. Matagal ko na ring gamit ’yon."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Papalitan ko, promise. Sabihin mo lang kung saan mo binili.",
+     "Papalitan ko, promise. Sabihin mo lang kung saan mo binili."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag na, okay lang. Hindi mo naman sinasadya.",
+     "Huwag na, okay lang. Hindi mo naman sinasadya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi puwede, nakokonsensya ako. Kahit ilibre man lang kita ng tanghalian.",
+     "Hindi puwede, nakokonsensya ako. Kahit ilibre man lang kita ng tanghalian."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, kung mapilit ka. Pero may aaminin din ako sa ’yo.",
+     "Sige, kung mapilit ka. Pero may aaminin din ako sa ’yo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Ano naman ’yon?",
+     "Ha? Ano naman ’yon?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung librong hiniram ko sa ’yo last year? Nabasa ng ulan, kumulubot na.",
+     "’Yung librong hiniram ko sa ’yo last year? Nabasa ng ulan, kumulubot na."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "’Yung Korean novel ko? Kaya pala hindi mo isinasauli!",
+     "’Yung Korean novel ko? Kaya pala hindi mo isinasauli!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Oo! Kaya quits na tayo. Pero tuloy pa rin ’yung libre mong tanghalian, ha!",
+     "Oo! Kaya quits na tayo. Pero tuloy pa rin ’yung libre mong tanghalian, ha!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_34",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Wow, ang ganda ng sunset!",
+     "Wow, ang ganda ng sunset!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sabi sa ’yo, e. Pinakamaganda dito sa Manila Bay.",
+     "Sabi sa ’yo, e. Pinakamaganda dito sa Manila Bay."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Lagi ka bang pumupunta rito?",
+     "Lagi ka bang pumupunta rito?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, kapag stressed ako.",
+     "Oo, kapag stressed ako."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Picturan mo naman ako!",
+     "Picturan mo naman ako!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Sige. One, two, three… Ay, nakapikit ka!",
+     "Sige. One, two, three, Ay, nakapikit ka!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Isa pa!",
+     "Isa pa!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Bilisan mo, lulubog na ang araw!",
+     "Bilisan mo, lulubog na ang araw!"
+    ]
+   ]
+  }
+ }
+}

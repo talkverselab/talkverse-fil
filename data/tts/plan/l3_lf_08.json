@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lf_08",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ate Grace, brownout po ba sa buong building o sa akin lang?",
+     "Ate Grace, brownout po ba sa buong building o sa akin lang?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sa buong barangay. May sumabog daw na transformer sa may kanto.",
+     "Sa buong barangay. May sumabog daw na transformer sa may kanto."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Naku. Hanggang anong oras po kaya ’to?",
+     "Naku. Hanggang anong oras po kaya ’to?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sabi sa Facebook ng Meralco, mga three hours pa raw.",
+     "Sabi sa Facebook ng Meralco, mga three hours pa raw."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Three hours? Ang init pa naman po, tapos low batt na ang cellphone ko.",
+     "Three hours? Ang init pa naman po, tapos low batt na ang cellphone ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "May power bank ako, hiramin mo muna. May kandila ka ba?",
+     "May power bank ako, hiramin mo muna. May kandila ka ba?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po. Flashlight lang po ng cellphone ang gamit ko.",
+     "Wala po. Flashlight lang po ng cellphone ang gamit ko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Heto, dalawang kandila. Ingat lang, huwag mong iiwang may sindi.",
+     "Heto, dalawang kandila. Ingat lang, huwag mong iiwang may sindi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. ’Yung pagkain ko po sa ref, masisira po kaya?",
+     "Salamat po. ’Yung pagkain ko po sa ref, masisira po kaya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag mo lang bubuksan nang bubuksan ang ref, tatagal pa ’yan.",
+     "Huwag mo lang bubuksan nang bubuksan ang ref, tatagal pa ’yan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Ano pong ginagawa n’yo kapag ganito?",
+     "Sige po. Ano pong ginagawa n’yo kapag ganito?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Lumalabas kami sa hallway, nagkukuwentuhan. Halika, may pancit pa ako.",
+     "Lumalabas kami sa hallway, nagkukuwentuhan. Halika, may pancit pa ako."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga po? Ngayon ko lang po nakilala ang mga kapitbahay natin.",
+     "Talaga po? Ngayon ko lang po nakilala ang mga kapitbahay natin."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Kita mo, kailangan pa ng brownout para lumabas ka ng kuwarto mo!",
+     "Kita mo, kailangan pa ng brownout para lumabas ka ng kuwarto mo!"
+    ]
+   ]
+  }
+ }
+}

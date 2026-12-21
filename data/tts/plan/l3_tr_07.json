@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_07",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Mang Tonyo, ligtas po bang tumawid ngayon? Parang malakas ang alon.",
+     "Mang Tonyo, ligtas po bang tumawid ngayon? Parang malakas ang alon."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya pa ’yan. Sanay na ang bangka ko sa ganyang alon.",
+     "Kaya pa ’yan. Sanay na ang bangka ko sa ganyang alon."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Gaano po katagal bago tayo makarating sa isla?",
+     "Gaano po katagal bago tayo makarating sa isla?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Mga forty minutes, kung hindi tayo sasalubungin ng hangin.",
+     "Mga forty minutes, kung hindi tayo sasalubungin ng hangin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Saan po ako dapat umupo para hindi ako mabasa?",
+     "Saan po ako dapat umupo para hindi ako mabasa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sa gitna ka. Pero mababasa ka pa rin nang kaunti, ganyan talaga.",
+     "Sa gitna ka. Pero mababasa ka pa rin nang kaunti, ganyan talaga."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang po. Ito pong bag ko, saan ko ilalagay? May laptop po kasi sa loob.",
+     "Okay lang po. Ito pong bag ko, saan ko ilalagay? May laptop po kasi sa loob."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Akin na, ilalagay ko sa plastik sa ilalim ng upuan.",
+     "Akin na, ilalagay ko sa plastik sa ilalim ng upuan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Medyo nahihilo po ako sa bangka, e.",
+     "Salamat po. Medyo nahihilo po ako sa bangka, e."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Tumingin ka lang sa malayo, huwag sa cellphone.",
+     "Tumingin ka lang sa malayo, huwag sa cellphone."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Uy, tingnan n’yo po, may tumatalon! Dolphin po ba ’yon?",
+     "Sige po. Uy, tingnan n’yo po, may tumatalon! Dolphin po ba ’yon?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, suwerte ka. Hindi ’yan nagpapakita araw-araw.",
+     "Oo, suwerte ka. Hindi ’yan nagpapakita araw-araw."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ang ganda! Nawala po bigla ang hilo ko.",
+     "Ang ganda! Nawala po bigla ang hilo ko."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Kita mo na? Mas mabisa ang dolphin kaysa sa gamot!",
+     "Kita mo na? Mas mabisa ang dolphin kaysa sa gamot!"
+    ]
+   ]
+  }
+ }
+}

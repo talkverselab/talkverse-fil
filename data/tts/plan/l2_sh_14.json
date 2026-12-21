@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_14",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Good morning po. Gusto ko po sanang magbukas ng account.",
+     "Good morning po. Gusto ko po sanang magbukas ng account."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Good morning po! Savings account po ba?",
+     "Good morning po! Savings account po ba?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Opo. Ano pong kailangan?",
+     "Opo. Ano pong kailangan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Dalawang valid ID po at proof of address.",
+     "Dalawang valid ID po at proof of address."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Passport at ACR card po, puwede na po ba?",
+     "Passport at ACR card po, puwede na po ba?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Puwede po. Paki-fill out na lang po itong form.",
+     "Puwede po. Paki-fill out na lang po itong form."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Magkano po ang initial deposit?",
+     "Sige po. Magkano po ang initial deposit?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Two thousand po. May ATM card na rin po ’yan.",
+     "Two thousand po. May ATM card na rin po ’yan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kailan ko po makukuha ang card?",
+     "Kailan ko po makukuha ang card?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Mga isang linggo po. Ite-text po namin kayo.",
+     "Mga isang linggo po. Ite-text po namin kayo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat po. Ah, pasensya na po, pangit ang sulat ko.",
+     "Salamat po. Ah, pasensya na po, pangit ang sulat ko."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Okay lang po ’yan. Mas pangit pa po ang sulat ng mga doktor!",
+     "Okay lang po ’yan. Mas pangit pa po ang sulat ng mga doktor!"
+    ]
+   ]
+  }
+ }
+}

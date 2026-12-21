@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_16",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ma’am Cruz, hindi po ako makapaniwala na huling klase na natin ngayon.",
+     "Ma’am Cruz, hindi po ako makapaniwala na huling klase na natin ngayon."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ako rin. Parang kahapon lang, “Magandang umaga” lang ang alam mo.",
+     "Ako rin. Parang kahapon lang, Magandang umaga lang ang alam mo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Opo, at mali pa po ang bigkas ko noon!",
+     "Opo, at mali pa po ang bigkas ko noon!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tingnan mo ngayon, nakakapagbiro ka na sa Tagalog. Anong plano mo pagkatapos nito?",
+     "Tingnan mo ngayon, nakakapagbiro ka na sa Tagalog. Anong plano mo pagkatapos nito?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Magtatrabaho po ako rito sa Maynila. Gusto ko pong gamitin araw-araw ang natutunan ko.",
+     "Magtatrabaho po ako rito sa Maynila. Gusto ko pong gamitin araw-araw ang natutunan ko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Maganda ’yan. Huwag kang titigil sa pagbabasa, ha, kahit busy ka na.",
+     "Maganda ’yan. Huwag kang titigil sa pagbabasa, ha, kahit busy ka na."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Opo, pangako. Ma’am, may gusto po sana akong ibigay sa inyo.",
+     "Opo, pangako. Ma’am, may gusto po sana akong ibigay sa inyo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Naku, hindi mo na kailangang mag-abala!",
+     "Naku, hindi mo na kailangang mag-abala!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Maliit lang po ito. Sulat po, at sa Tagalog ko po isinulat lahat.",
+     "Maliit lang po ito. Sulat po, at sa Tagalog ko po isinulat lahat."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Talaga? Babasahin ko ’to mamaya… ay, hindi, ngayon na!",
+     "Talaga? Babasahin ko ’to mamaya, ay, hindi, ngayon na!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag po muna, Ma’am! Nahihiya po ako habang nandito pa ako.",
+     "Huwag po muna, Ma’am! Nahihiya po ako habang nandito pa ako."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Sige na nga. Pero kung may maling grammar, ibabalik ko ’to na may pulang marka!",
+     "Sige na nga. Pero kung may maling grammar, ibabalik ko ’to na may pulang marka!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit sa huling araw po, may assignment pa rin?",
+     "Kahit sa huling araw po, may assignment pa rin?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Siyempre! Hindi natatapos ang pag-aaral. Pero ikaw ang paborito kong estudyante… huwag mong sasabihin sa iba!",
+     "Siyempre! Hindi natatapos ang pag-aaral. Pero ikaw ang paborito kong estudyante, huwag mong sasabihin sa iba!"
+    ]
+   ]
+  }
+ }
+}

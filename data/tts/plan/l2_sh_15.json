@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_15",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, may load po ba kayo?",
+     "Kuya, may load po ba kayo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Meron. Anong network?",
+     "Meron. Anong network?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Globe po. One hundred po sana.",
+     "Globe po. One hundred po sana."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Regular load ba o may promo?",
+     "Regular load ba o may promo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ano po ’yung promo?",
+     "Ano po ’yung promo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung may data. One week, ninety-nine lang.",
+     "’Yung may data. One week, ninety-nine lang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ay, ’yun na lang po. Lagi po akong nauubusan ng data.",
+     "Ay, ’yun na lang po. Lagi po akong nauubusan ng data."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Anong number mo?",
+     "Sige. Anong number mo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Zero-nine-one-seven… teka po, nakalimutan ko.",
+     "Zero-nine-one-seven, teka po, nakalimutan ko."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi mo alam ang sarili mong number?",
+     "Hindi mo alam ang sarili mong number?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Bago lang po kasi ang SIM ko. Ayan po, nasa phone ko.",
+     "Bago lang po kasi ang SIM ko. Ayan po, nasa phone ko."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "O, pumasok na. Sa susunod, isulat mo sa kamay mo!",
+     "O, pumasok na. Sa susunod, isulat mo sa kamay mo!"
+    ]
+   ]
+  }
+ }
+}

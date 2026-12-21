@@ -1,0 +1,134 @@
+{
+ "ep": "l3_tr_13",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Trina, may five days akong bakasyon sa Mayo. Saan kaya magandang pumunta?",
+     "Trina, may five days akong bakasyon sa Mayo. Saan kaya magandang pumunta?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Depende. Dagat ba ang gusto mo o bundok?",
+     "Depende. Dagat ba ang gusto mo o bundok?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Dagat sana, pero ayoko ng masyadong maraming tao.",
+     "Dagat sana, pero ayoko ng masyadong maraming tao."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "E ’di huwag sa Boracay. Subukan mo ang Siquijor, tahimik doon.",
+     "E ’di huwag sa Boracay. Subukan mo ang Siquijor, tahimik doon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Paano pumunta roon mula sa Maynila?",
+     "Paano pumunta roon mula sa Maynila?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Lipad ka pa-Dumaguete, tapos mag-barko ka, mga one hour lang.",
+     "Lipad ka pa-Dumaguete, tapos mag-barko ka, mga one hour lang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano kaya ang aabutin lahat-lahat?",
+     "Magkano kaya ang aabutin lahat-lahat?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kung magtitipid ka, kasya na ang fifteen thousand, kasama ang pamasahe.",
+     "Kung magtitipid ka, kasya na ang fifteen thousand, kasama ang pamasahe."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi na masama. Ligtas ba roon kahit mag-isa lang ako?",
+     "Hindi na masama. Ligtas ba roon kahit mag-isa lang ako?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Ligtas naman. Pero bakit ka mag-iisa? Sama ako!",
+     "Ligtas naman. Pero bakit ka mag-iisa? Sama ako!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? ’Di ba sabi mo wala ka nang leave?",
+     "Talaga? ’Di ba sabi mo wala ka nang leave?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Gagawan ko ng paraan. Sasabihin ko, may sakit ang lola ko.",
+     "Gagawan ko ng paraan. Sasabihin ko, may sakit ang lola ko."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ilang beses na bang nagkasakit ang lola mo ngayong taon?",
+     "Ilang beses na bang nagkasakit ang lola mo ngayong taon?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Pang-apat na. Ang lakas pa rin niya, awa ng Diyos!",
+     "Pang-apat na. Ang lakas pa rin niya, awa ng Diyos!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_39",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Manong, sa palengke po. Magkano po?",
+     "Manong, sa palengke po. Magkano po?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Fifty po, special.",
+     "Fifty po, special."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mahal naman po. Thirty na lang po, puwede?",
+     "Ang mahal naman po. Thirty na lang po, puwede?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sige na nga, forty. Ang taas na kasi ng gasolina.",
+     "Sige na nga, forty. Ang taas na kasi ng gasolina."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. Dahan-dahan lang po, ha?",
+     "Sige po. Dahan-dahan lang po, ha?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bakit po, takot kayo?",
+     "Bakit po, takot kayo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "First time ko po kasing sumakay ng tricycle.",
+     "First time ko po kasing sumakay ng tricycle."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Kapit lang po kayo! Mas mabilis ’to sa Grab!",
+     "Kapit lang po kayo! Mas mabilis ’to sa Grab!"
+    ]
+   ]
+  }
+ }
+}

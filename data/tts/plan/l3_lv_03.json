@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_03",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Migs, may itatanong sana ako sa ’yo. Tungkol kay Trisha.",
+     "Migs, may itatanong sana ako sa ’yo. Tungkol kay Trisha."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ayan na! Sabi ko na nga ba, may gusto ka sa kanya.",
+     "Ayan na! Sabi ko na nga ba, may gusto ka sa kanya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Halata ba? Akala ko hindi mo napapansin.",
+     "Halata ba? Akala ko hindi mo napapansin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Halatang-halata! Lagi kang nakangiti kapag dumadaan siya.",
+     "Halatang-halata! Lagi kang nakangiti kapag dumadaan siya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ang problema, hindi ko alam kung paano ko sasabihin sa kanya.",
+     "Ang problema, hindi ko alam kung paano ko sasabihin sa kanya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Simple lang. Yayain mo muna siyang magkape.",
+     "Simple lang. Yayain mo muna siyang magkape."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Paano kung tumanggi siya? Nakakahiya, magkatrabaho pa naman kami.",
+     "Paano kung tumanggi siya? Nakakahiya, magkatrabaho pa naman kami."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "E ’di at least alam mo na. Mas mahirap ’yung nag-iisip ka gabi-gabi.",
+     "E ’di at least alam mo na. Mas mahirap ’yung nag-iisip ka gabi-gabi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "May point ka. Pero baka may boyfriend na siya.",
+     "May point ka. Pero baka may boyfriend na siya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Wala. Tinanong ko na ’yung kaibigan niya last week.",
+     "Wala. Tinanong ko na ’yung kaibigan niya last week."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Bakit mo naman tinanong?",
+     "Ha? Bakit mo naman tinanong?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Kasi alam kong hindi mo kayang magtanong!",
+     "Kasi alam kong hindi mo kayang magtanong!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat, pare. Sige, kakausapin ko siya bukas.",
+     "Salamat, pare. Sige, kakausapin ko siya bukas."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Bukas? Sinabi mo rin ’yan noong isang buwan!",
+     "Bukas? Sinabi mo rin ’yan noong isang buwan!"
+    ]
+   ]
+  }
+ }
+}

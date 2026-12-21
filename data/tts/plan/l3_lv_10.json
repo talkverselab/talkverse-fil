@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_10",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nicole, bakit ang tahimik mo? May problema ba?",
+     "Nicole, bakit ang tahimik mo? May problema ba?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Wala. Sino nga pala ’yung kasama mo sa picture kagabi?",
+     "Wala. Sino nga pala ’yung kasama mo sa picture kagabi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, si Joanna ’yon. Katrabaho ko lang, birthday niya kasi.",
+     "Ah, si Joanna ’yon. Katrabaho ko lang, birthday niya kasi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Katrabaho lang? Bakit ang lapit n’yo sa isa’t isa?",
+     "Katrabaho lang? Bakit ang lapit n’yo sa isa’t isa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Sampu kami sa picture! Masikip lang talaga ’yung mesa.",
+     "Sampu kami sa picture! Masikip lang talaga ’yung mesa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm. Bakit hindi mo sinabi na may party pala kayo?",
+     "Hmm. Bakit hindi mo sinabi na may party pala kayo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Biglaan lang kasi. Pero tama ka, dapat nag-text ako sa ’yo.",
+     "Biglaan lang kasi. Pero tama ka, dapat nag-text ako sa ’yo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman ako nagseselos, ha. Nagtatanong lang.",
+     "Hindi naman ako nagseselos, ha. Nagtatanong lang."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang kahit magselos ka. Ibig sabihin, mahal mo ako.",
+     "Okay lang kahit magselos ka. Ibig sabihin, mahal mo ako."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ang yabang mo! Sinong may sabing nagseselos ako?",
+     "Ang yabang mo! Sinong may sabing nagseselos ako?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, hindi na. Sa susunod, isasama na lang kita para makilala mo sila.",
+     "Sige, hindi na. Sa susunod, isasama na lang kita para makilala mo sila."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Kahit sa mga party ng opisina n’yo?",
+     "Talaga? Kahit sa mga party ng opisina n’yo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Oo naman. Ipagmamalaki pa kita sa kanila.",
+     "Oo naman. Ipagmamalaki pa kita sa kanila."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sige na nga. Pero i-delete mo muna ’yung picture… biro lang, i-crop mo na lang!",
+     "Sige na nga. Pero i-delete mo muna ’yung picture, biro lang, i-crop mo na lang!"
+    ]
+   ]
+  }
+ }
+}

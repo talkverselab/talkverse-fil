@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_05",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kristine, may sasabihin sana ako sa ’yo. Matagal ko na ’tong iniisip.",
+     "Kristine, may sasabihin sana ako sa ’yo. Matagal ko na ’tong iniisip."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ano ’yon? Bakit parang kinakabahan ka?",
+     "Ano ’yon? Bakit parang kinakabahan ka?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kasi mahalaga ’to sa akin. Gusto kita, hindi lang bilang kaibigan.",
+     "Kasi mahalaga ’to sa akin. Gusto kita, hindi lang bilang kaibigan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Seryoso ka ba? Hindi ka nagbibiro?",
+     "Seryoso ka ba? Hindi ka nagbibiro?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Seryoso ako. Kung papayag ka, gusto sana kitang ligawan.",
+     "Seryoso ako. Kung papayag ka, gusto sana kitang ligawan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Wow, alam mo pala ’yung salitang ligaw!",
+     "Wow, alam mo pala ’yung salitang ligaw!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pinag-aralan ko talaga ’yan para sa ’yo.",
+     "Oo, pinag-aralan ko talaga ’yan para sa ’yo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Nakakatuwa ka naman. Pero alam mo ba kung gaano katagal ang ligawan dito?",
+     "Nakakatuwa ka naman. Pero alam mo ba kung gaano katagal ang ligawan dito?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko alam. Isang linggo?",
+     "Hindi ko alam. Isang linggo?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Isang linggo? Si Papa, dalawang taon niligawan si Mama!",
+     "Isang linggo? Si Papa, dalawang taon niligawan si Mama!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Dalawang taon? Okay lang, maghihintay ako kahit gaano katagal.",
+     "Dalawang taon? Okay lang, maghihintay ako kahit gaano katagal."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Talaga? Kahit umulan, pupunta ka pa rin sa bahay?",
+     "Talaga? Kahit umulan, pupunta ka pa rin sa bahay?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Kahit bumaha pa sa España, pupuntahan kita.",
+     "Kahit bumaha pa sa España, pupuntahan kita."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Biro lang! Hindi ko kayang maghintay ng dalawang taon. Oo na.",
+     "Biro lang! Hindi ko kayang maghintay ng dalawang taon. Oo na."
+    ]
+   ]
+  }
+ }
+}

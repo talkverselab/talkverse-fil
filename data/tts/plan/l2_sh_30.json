@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_30",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Rex, anong meron? Bakit sarado ang kalye?",
+     "Rex, anong meron? Bakit sarado ang kalye?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "May liga ng basketball. Finals ngayon!",
+     "May liga ng basketball. Finals ngayon!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sa gitna ng kalye?",
+     "Sa gitna ng kalye?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, dito ang court namin. Normal lang ’yan dito.",
+     "Oo, dito ang court namin. Normal lang ’yan dito."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Paano ’yung mga kotse?",
+     "Paano ’yung mga kotse?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Iikot na lang sila. Alam na nila ’yan.",
+     "Iikot na lang sila. Alam na nila ’yan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sino ang kalaban n’yo?",
+     "Sino ang kalaban n’yo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung kabilang kalye. Magaling sila, pero mas magaling kami.",
+     "’Yung kabilang kalye. Magaling sila, pero mas magaling kami."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Naglalaro ka rin ba?",
+     "Naglalaro ka rin ba?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, pero kulang kami ng isa. Marunong ka bang mag-basketball?",
+     "Oo, pero kulang kami ng isa. Marunong ka bang mag-basketball?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kaunti lang. Pero nakatsinelas lang ako.",
+     "Kaunti lang. Pero nakatsinelas lang ako."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Ayos lang ’yan! Lahat kami nakatsinelas!",
+     "Ayos lang ’yan! Lahat kami nakatsinelas!"
+    ]
+   ]
+  }
+ }
+}

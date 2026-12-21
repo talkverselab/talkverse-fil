@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_11",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Paula, kumusta ka na? Nag-alala ako nang mabasa ko ’yung message mo.",
+     "Paula, kumusta ka na? Nag-alala ako nang mabasa ko ’yung message mo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ko alam. Tatlong taon kami, tapos sa text lang siya nakipaghiwalay.",
+     "Hindi ko alam. Tatlong taon kami, tapos sa text lang siya nakipaghiwalay."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Grabe naman ’yon. Hindi mo deserve ang ganoong trato.",
+     "Grabe naman ’yon. Hindi mo deserve ang ganoong trato."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Iniisip ko kung ano bang mali sa akin.",
+     "Iniisip ko kung ano bang mali sa akin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Walang mali sa ’yo. Siya ang nawalan, hindi ikaw.",
+     "Walang mali sa ’yo. Siya ang nawalan, hindi ikaw."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Salamat. Pero ang sakit pa rin talaga.",
+     "Salamat. Pero ang sakit pa rin talaga."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Normal lang ’yan. Umiyak ka lang kung gusto mo, nandito lang ako.",
+     "Normal lang ’yan. Umiyak ka lang kung gusto mo, nandito lang ako."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Pasensya ka na, ha. Naabala pa kita ngayong gabi.",
+     "Pasensya ka na, ha. Naabala pa kita ngayong gabi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ano ka ba, para saan pa ang kaibigan?",
+     "Ano ka ba, para saan pa ang kaibigan?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi pa ako kumakain mula kaninang umaga.",
+     "Hindi pa ako kumakain mula kaninang umaga."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya nga may dala akong ice cream at pancit. Kain muna tayo.",
+     "Kaya nga may dala akong ice cream at pancit. Kain muna tayo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Ice cream at pancit? Ang weird ng combination mo.",
+     "Ice cream at pancit? Ang weird ng combination mo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Sabi kasi nila, pampahaba raw ng buhay ang pancit. Kailangan mo ’yan ngayon.",
+     "Sabi kasi nila, pampahaba raw ng buhay ang pancit. Kailangan mo ’yan ngayon."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Loko ka talaga. Sige, pero akin ’yung ice cream, sa ’yo ’yung pancit!",
+     "Loko ka talaga. Sige, pero akin ’yung ice cream, sa ’yo ’yung pancit!"
+    ]
+   ]
+  }
+ }
+}

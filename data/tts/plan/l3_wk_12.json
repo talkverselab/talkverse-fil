@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_12",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Mang Rudy, magkano po kung magpapagawa kami ng two hundred T-shirts?",
+     "Mang Rudy, magkano po kung magpapagawa kami ng two hundred T-shirts?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "May print sa harap at likod? One-eighty ang isa.",
+     "May print sa harap at likod? One-eighty ang isa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Medyo mataas po ’yon para sa budget namin. Wala po bang discount kung maramihan?",
+     "Medyo mataas po ’yon para sa budget namin. Wala po bang discount kung maramihan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "’Yan na nga ang presyo para sa maramihan, e. Maganda ang tela namin.",
+     "’Yan na nga ang presyo para sa maramihan, e. Maganda ang tela namin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Alam ko po, kaya nga po kayo ang pinili namin. Pero one-fifty lang po ang kaya namin.",
+     "Alam ko po, kaya nga po kayo ang pinili namin. Pero one-fifty lang po ang kaya namin."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Naku, lugi ako diyan. One-seventy, last price ko na ’yan.",
+     "Naku, lugi ako diyan. One-seventy, last price ko na ’yan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Paano po kung sa harap lang ang print? Bababa po ba ang presyo?",
+     "Paano po kung sa harap lang ang print? Bababa po ba ang presyo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kung harap lang, puwede na sa one-fifty-five.",
+     "Kung harap lang, puwede na sa one-fifty-five."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sige po. At kung kayo rin po ang kukunin namin para sa Christmas party, one-fifty na lang?",
+     "Sige po. At kung kayo rin po ang kukunin namin para sa Christmas party, one-fifty na lang?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ang galing mong tumawad, a! Sinong nagturo sa ’yo?",
+     "Ang galing mong tumawad, a! Sinong nagturo sa ’yo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "’Yung landlady ko po. Lagi ko po siyang sinasamahan sa Divisoria.",
+     "’Yung landlady ko po. Lagi ko po siyang sinasamahan sa Divisoria."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Kaya pala! Sige na nga, one-fifty. Pero fifty percent down payment, ha.",
+     "Kaya pala! Sige na nga, one-fifty. Pero fifty percent down payment, ha."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Deal po! Kailan po namin makukuha?",
+     "Deal po! Kailan po namin makukuha?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Sa Biyernes. At pakisabi sa landlady mo, huwag na siyang pupunta rito!",
+     "Sa Biyernes. At pakisabi sa landlady mo, huwag na siyang pupunta rito!"
+    ]
+   ]
+  }
+ }
+}

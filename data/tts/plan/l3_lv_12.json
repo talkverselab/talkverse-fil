@@ -1,0 +1,134 @@
+{
+ "ep": "l3_lv_12",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Sam, tumaas na naman ang upa ko. Fifteen thousand na simula sa susunod na buwan.",
+     "Sam, tumaas na naman ang upa ko. Fifteen thousand na simula sa susunod na buwan."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ang mahal! Ako rin, twelve thousand na, ang liit pa ng kuwarto ko.",
+     "Ang mahal! Ako rin, twelve thousand na, ang liit pa ng kuwarto ko."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Naisip ko lang, paano kung magsama na lang tayo sa isang bahay?",
+     "Naisip ko lang, paano kung magsama na lang tayo sa isang bahay?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Seryoso ka ba, o nagtitipid ka lang?",
+     "Ha? Seryoso ka ba, o nagtitipid ka lang?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pareho! Pero mas gusto ko talagang kasama ka araw-araw.",
+     "Pareho! Pero mas gusto ko talagang kasama ka araw-araw."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi ganoon kadali ’yon. Ano na lang ang sasabihin ng mga magulang ko?",
+     "Hindi ganoon kadali ’yon. Ano na lang ang sasabihin ng mga magulang ko?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kung kailangan, kakausapin ko sila nang maayos.",
+     "Kung kailangan, kakausapin ko sila nang maayos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Konserbatibo si Mama. Gusto niya, kasal muna bago magsama.",
+     "Konserbatibo si Mama. Gusto niya, kasal muna bago magsama."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Naiintindihan ko. Ayoko namang magalit sila sa akin.",
+     "Naiintindihan ko. Ayoko namang magalit sila sa akin."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Pero kung sakali, sino ang maghuhugas ng pinggan?",
+     "Pero kung sakali, sino ang maghuhugas ng pinggan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ako na! Basta ikaw ang magluluto.",
+     "Ako na! Basta ikaw ang magluluto."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "E ang maglalaba? Ang maglilinis ng banyo?",
+     "E ang maglalaba? Ang maglilinis ng banyo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Hati tayo. Lunes hanggang Miyerkules ako, tapos ikaw na sa natitirang araw.",
+     "Hati tayo. Lunes hanggang Miyerkules ako, tapos ikaw na sa natitirang araw."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Teka, apat na araw sa akin? Bago tayo magsama, mag-aral ka munang magbilang!",
+     "Teka, apat na araw sa akin? Bago tayo magsama, mag-aral ka munang magbilang!"
+    ]
+   ]
+  }
+ }
+}

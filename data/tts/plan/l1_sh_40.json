@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_40",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Uy, Trish! Long time no see!",
+     "Uy, Trish! Long time no see!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "{name}! Kumusta ka na?",
+     "{name}! Kumusta ka na?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Okay naman. Ikaw, kumusta?",
+     "Okay naman. Ikaw, kumusta?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Heto, busy sa trabaho. Uy, tumaba ka yata!",
+     "Heto, busy sa trabaho. Uy, tumaba ka yata!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Grabe ka naman! Kakakita pa lang natin, e.",
+     "Grabe ka naman! Kakakita pa lang natin, e."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Joke lang! Ibig sabihin, masaya ka rito.",
+     "Joke lang! Ibig sabihin, masaya ka rito."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kasi naman, ang sarap ng pagkain dito.",
+     "Kasi naman, ang sarap ng pagkain dito."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Tara, kain tayo! Para tumaba ka pa!",
+     "Tara, kain tayo! Para tumaba ka pa!"
+    ]
+   ]
+  }
+ }
+}

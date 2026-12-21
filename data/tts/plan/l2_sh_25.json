@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_25",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Mang Tony, magandang gabi po. Ito na po ang upa ko ngayong buwan.",
+     "Mang Tony, magandang gabi po. Ito na po ang upa ko ngayong buwan."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Uy, salamat. Ang aga mo, a! Sa a-singko pa naman ang due.",
+     "Uy, salamat. Ang aga mo, a! Sa a-singko pa naman ang due."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Baka po kasi makalimutan ko. Ah, may sasabihin po sana ako.",
+     "Baka po kasi makalimutan ko. Ah, may sasabihin po sana ako."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ano ’yon? May problema ba sa kuwarto?",
+     "Ano ’yon? May problema ba sa kuwarto?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Tumutulo po kasi ang gripo sa banyo.",
+     "Tumutulo po kasi ang gripo sa banyo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kailan pa?",
+     "Kailan pa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Mga tatlong araw na po. Maingay po sa gabi.",
+     "Mga tatlong araw na po. Maingay po sa gabi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Sige, ipapaayos ko bukas. Nandiyan ka ba sa umaga?",
+     "Sige, ipapaayos ko bukas. Nandiyan ka ba sa umaga?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Wala po, may pasok ako. Pero puwede po kayong pumasok.",
+     "Wala po, may pasok ako. Pero puwede po kayong pumasok."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "O sige. May iba pa bang sira?",
+     "O sige. May iba pa bang sira?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Wala na po. Ah, ’yung aircon po pala, medyo mahina.",
+     "Wala na po. Ah, ’yung aircon po pala, medyo mahina."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Naku, kaya pala ang aga mong nagbayad!",
+     "Naku, kaya pala ang aga mong nagbayad!"
+    ]
+   ]
+  }
+ }
+}

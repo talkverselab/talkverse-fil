@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_03",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Kuya, saan po ang sakayan papuntang Quiapo?",
+     "Kuya, saan po ang sakayan papuntang Quiapo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Diyan lang, sa kanto. ’Yung jeep na puti.",
+     "Diyan lang, sa kanto. ’Yung jeep na puti."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Malayo po ba ang Quiapo?",
+     "Malayo po ba ang Quiapo?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi naman. Mga twenty minutes lang.",
+     "Hindi naman. Mga twenty minutes lang."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Magkano po ang pamasahe?",
+     "Magkano po ang pamasahe?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Thirteen pesos lang. Marunong ka palang mag-Tagalog!",
+     "Thirteen pesos lang. Marunong ka palang mag-Tagalog!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Kaunti lang po. Nag-aaral pa ako.",
+     "Kaunti lang po. Nag-aaral pa ako."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Galing! Tara, sabay na tayo. Doon din ako.",
+     "Galing! Tara, sabay na tayo. Doon din ako."
+    ]
+   ]
+  }
+ }
+}

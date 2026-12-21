@@ -1,0 +1,80 @@
+{
+ "ep": "l1_sh_04",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hi! Ako si {name}. Ikaw?",
+     "Hi! Ako si {name}. Ikaw?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Paolo. Kaibigan ka ni Carla?",
+     "Paolo. Kaibigan ka ni Carla?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, sa klase kami nagkakilala.",
+     "Oo, sa klase kami nagkakilala."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, sa Korean class?",
+     "Ah, sa Korean class?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Hindi, sa Tagalog class!",
+     "Hindi, sa Tagalog class!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Weh? Si Carla, nag-aaral ng Tagalog?",
+     "Weh? Si Carla, nag-aaral ng Tagalog?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Hindi siya estudyante. Teacher namin siya.",
+     "Hindi siya estudyante. Teacher namin siya."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Ay, kaya pala ang galing mo!",
+     "Ay, kaya pala ang galing mo!"
+    ]
+   ]
+  }
+ }
+}

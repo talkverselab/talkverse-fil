@@ -1,0 +1,134 @@
+{
+ "ep": "l3_wk_02",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Trish, tapos mo na ba ’yung part mo sa report?",
+     "Trish, tapos mo na ba ’yung part mo sa report?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Hindi pa. Kalahati pa lang, tapos bukas na ang deadline!",
+     "Hindi pa. Kalahati pa lang, tapos bukas na ang deadline!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ako rin, e. Kulang pa ’yung data galing sa sales.",
+     "Ako rin, e. Kulang pa ’yung data galing sa sales."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Nag-email ka na ba sa kanila?",
+     "Nag-email ka na ba sa kanila?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, kaninang umaga pa, pero wala pa silang sagot.",
+     "Oo, kaninang umaga pa, pero wala pa silang sagot."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Tawagan mo na lang kaya? Mas mabilis ’yon kaysa maghintay.",
+     "Tawagan mo na lang kaya? Mas mabilis ’yon kaysa maghintay."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sige. Kung hindi nila maibigay ngayon, gagamitin ko na lang ’yung data noong last month.",
+     "Sige. Kung hindi nila maibigay ngayon, gagamitin ko na lang ’yung data noong last month."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang ’yon, basta lagyan mo ng note para alam ni Boss.",
+     "Okay lang ’yon, basta lagyan mo ng note para alam ni Boss."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Mukhang mag-o-overtime tayo ngayong gabi.",
+     "Mukhang mag-o-overtime tayo ngayong gabi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Mukha nga. Pa-deliver na lang tayo ng pagkain?",
+     "Mukha nga. Pa-deliver na lang tayo ng pagkain?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Game! Ano’ng gusto mo, pizza o chicken?",
+     "Game! Ano’ng gusto mo, pizza o chicken?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Pareho! Kailangan natin ng lakas.",
+     "Pareho! Kailangan natin ng lakas."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Teka, may email si Boss… Na-move daw ang deadline sa Friday!",
+     "Teka, may email si Boss, Na-move daw ang deadline sa Friday!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Talaga?! E ’di tuloy pa rin ang pizza, pero sa bahay ko na kakainin!",
+     "Talaga?! E ’di tuloy pa rin ang pizza, pero sa bahay ko na kakainin!"
+    ]
+   ]
+  }
+ }
+}

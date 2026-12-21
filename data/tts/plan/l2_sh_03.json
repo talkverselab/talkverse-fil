@@ -1,0 +1,116 @@
+{
+ "ep": "l2_sh_03",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Jessa, nasaan ka na? Nandito na ako sa mall.",
+     "Jessa, nasaan ka na? Nandito na ako sa mall."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Sorry, {name}… hindi ako makakapunta. May lagnat ako.",
+     "Sorry, {name}, hindi ako makakapunta. May lagnat ako."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ha? Kailan pa?",
+     "Ha? Kailan pa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kagabi pa. Masakit din ang ulo ko.",
+     "Kagabi pa. Masakit din ang ulo ko."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Uminom ka na ba ng gamot?",
+     "Uminom ka na ba ng gamot?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Oo, kanina. Pero wala pa ring epekto.",
+     "Oo, kanina. Pero wala pa ring epekto."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Magpahinga ka muna. Gusto mo dalhan kita ng lugaw?",
+     "Magpahinga ka muna. Gusto mo dalhan kita ng lugaw?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Huwag na, baka mahawa ka pa.",
+     "Huwag na, baka mahawa ka pa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Okay lang. Iiwan ko na lang sa pinto mo.",
+     "Okay lang. Iiwan ko na lang sa pinto mo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ang bait mo talaga. Salamat, ha.",
+     "Ang bait mo talaga. Salamat, ha."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Wala ’yon. Magpagaling ka agad!",
+     "Wala ’yon. Magpagaling ka agad!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Oo. Pero… puwede bang may kasamang milk tea ’yung lugaw?",
+     "Oo. Pero, puwede bang may kasamang milk tea ’yung lugaw?"
+    ]
+   ]
+  }
+ }
+}
