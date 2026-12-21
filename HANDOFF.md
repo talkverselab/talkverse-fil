@@ -3,12 +3,15 @@
 _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈로그어 캄보디아어 세션 추가 … 저장소 새로 만들기 깃새로 만들기」)로 만들었고, 같은 날 라오어앱을 그대로 복제해 빌드 1 을 올렸다._
 
 ## 지금 상태 (12-14) — 토크버스 필수 회화 5편, 빌드 14
-- 5편 `tv_01~05`(R1, 숫자·시간·요일·돈·큰 숫자, 편당 14줄·끝줄 반전) = `assets/data/dialogues/R1/{life,friends}/` (사본 `data/newdlg/TV/`), 각 편 `"series": "토크버스 필수 회화"` · 서버 원고 rev 38.
+- 5편 `tv_01~05`(R1, 숫자·시간·요일·돈·큰 숫자, 편당 14줄·끝줄 반전) = `assets/data/dialogues/R1/{life,friends}/` (사본 `data/newdlg/TV/`), 각 편 `"series": "토크버스 필수 회화"` · 서버 원고 rev 39(12-21 Fable 판).
 - 앱: `Dialogue.series`/`essential`, `DialogueService.essentials` → 회화 첫 화면 오늘의 컷 아래 맨 위 줄 「⭐ 토크버스 필수 회화」 + 칸마다 「★ 필수」(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 달고 떼면 그대로). 주제 목록에서는 필수 편을 뺀다. 확인 시험 `integration_test/tv_shots_test.dart`, 컷 `~/talkverse/READY/shots/fil/tv_essential/`.
 - **검수 못 함**: M4 제미나이 크롬(9273)이 로그아웃 상태(LOGOUT) — 쿠키 복사 금지라 진행. 사용자가 M4 `~/chrome-gemini-fil` 프로필에서 구글 로그인하면 `GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_STABLE=8 GEMINI_CDP_PORT=9273 /usr/bin/python3 tools/gemini_send.py data/newdlg/TV/gemini_prompt_20261214.md data/newdlg/TV/gemini_review_20261214.txt`(도구는 vi eadf1a5d ANS 줄로 고침). **검수 작업(보내기·답 읽기·원고 반영)은 Opus 하위 에이전트(model opus)로**(12-14 사용자 지시, NOTICES) — 본 세션·Sonnet 으로 돌리지 않는다.
 - **번역 남음**(12-14 uk 공지: 사용자가 말할 때까지 20개 언어 번역 금지): 5편 제목·장면·뜻은 한국어만. 뱃지 두 문구만 vi 묶음 것을 가져옴(vi 화면 언어는 ko 앱 vi 묶음).
-- **Fable 재작성 대기**(12-14 11:00 공지: 필수 회화 원고는 Fable 하위 에이전트가 쓴다, Opus 로 쓴 5편은 재작업): Fable 호출이 한도로 실패(12-19 13:00 풀림) → Opus 로 대신 쓰지 않고 uk 에 알림. 풀리면 Fable 에이전트로 다시 쓰기 → 서버 원고 올림(빌드 안 함) → 그림 요청서 첫 줄 「Fable 작성 원고」 → uk 에 「fil 필수 회화 Fable 재작성 끝」. 지금 서버·빌드 14 의 5편은 Opus 원고. uk 답(12-14 12:00): Opus 판은 숨기지 않고 서버에 그대로, 그림 요청서는 Fable 판이 나올 때까지 그림에 넘기지 않음. **빌드 일시 정지**(12-14 12:20 공지): 새 빌드·화면 컷은 사용자가 「빌드」라고 할 때 uk 차례로 한 번에 — Fable 재작성도 서버 원고만 올린다.
-- 그림 요청서 `~/talkverse/READY/fil_tv_scene_request_20261214.md` — 검수 전이라 그리기 보류로 적음. 음성은 GPU 차례 때.
+- **Fable 재작성 끝(12-21)**: 12-19 한도가 풀려 Fable 하위 에이전트로 5편을 처음부터 새로 씀(1 충전 번호·2 밴 출발 시간·3 에어컨 수리 요일·4 바나나 깎기·5 콘도 집세) → 서버 원고 rev 39. 빌드는 하지 않음(빌드 14 에 묶인 5편은 옛 Opus 원고 — 서버 원고를 받으면 새 것으로 바뀜). 파일 자리는 옛 것 그대로(tv_02·03 은 friends) — 자리를 옮기면 설치된 앱의 묶음 파일과 겹칠 수 있어서. 값(바나나 80·집세 15,000·콘도 400만·타호 20)은 어림이라 검수 때 확인.
+- **빌드 일시 정지**(12-14 12:20 공지): 새 빌드·화면 컷은 사용자가 「빌드」라고 할 때 uk 차례로 한 번에.
+- **하위 에이전트는 전부 Fable**(12-21 밤 사용자 지시, NOTICES 맨 위) — 제미나이 검수 에이전트도 Fable 로. 검수 프롬프트 `data/newdlg/TV/gemini_prompt_20261214.md` 는 옛 원고 기준이라 검수 전에 새 5편으로 다시 만들 것.
+- 그림 요청서 `~/talkverse/READY/fil_tv_scene_request_20261214.md` — 12-21 Fable 원고에 맞춰 36컷 전부 다시 씀(첫 줄 「Fable 작성 원고」), 검수 전. 음성은 GPU 차례 때.
+- ⚠ `tools/tts/`·`data/tts/` 의 커밋 안 된 변경(12-21 10:42~15:42)은 이 세션이 만든 것이 아님 — 손대지 않음.
 
 ## 지금 상태 (12-13) — 외부 앱 리뷰(26개 언어) 수정 + L0 동네 지도, 빌드 13
 - 빌드 13: https://apps.talkverse.uk/OfRup/1384 · PC 백업 끝(크기 대조) · 서버 원고 rev 37 · iOS 는 올리지 않음(통합 앱은 uk). 확인 컷 `~/talkverse/READY/shots/fil/fix_review26/`.

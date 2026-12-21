@@ -4,8 +4,8 @@
 "dialogues/R1/friends/l1_sh_21.json": "00cbb5f50ad1",
 "dialogues/R1/friends/l1_sh_27.json": "da744426e56b",
 "dialogues/R1/friends/l1_sh_40.json": "768605c9414a",
-"dialogues/R1/friends/tv_02.json": "0bbb6e955319",
-"dialogues/R1/friends/tv_03.json": "5fc0e91f5bc2",
+"dialogues/R1/friends/tv_02.json": "02aac705ce9e",
+"dialogues/R1/friends/tv_03.json": "5cba50d9e267",
 "dialogues/R1/life/l1_sh_01.json": "2509800b42c1",
 "dialogues/R1/life/l1_sh_05.json": "6efc92826a04",
 "dialogues/R1/life/l1_sh_07.json": "cf7d29ef465d",
@@ -19,9 +19,9 @@
 "dialogues/R1/life/l1_sh_31.json": "12f36e4b5015",
 "dialogues/R1/life/l1_sh_32.json": "b3d06e2eb36a",
 "dialogues/R1/life/l1_sh_37.json": "5648faceb753",
-"dialogues/R1/life/tv_01.json": "a26b01399a93",
-"dialogues/R1/life/tv_04.json": "aeb3967a1cbd",
-"dialogues/R1/life/tv_05.json": "15c59eaff74f",
+"dialogues/R1/life/tv_01.json": "28f5e84fb3f2",
+"dialogues/R1/life/tv_04.json": "62e0dbecc353",
+"dialogues/R1/life/tv_05.json": "0643d6850e3a",
 "dialogues/R1/travel/l1_sh_03.json": "5814190354a0",
 "dialogues/R1/travel/l1_sh_06.json": "58f03ab1ee8d",
 "dialogues/R1/travel/l1_sh_10.json": "18c49d7a06e7",
@@ -182,5 +182,5 @@
 "opi/practice_th.json": "a8446a2328f3",
 "sentences/th_l0_sentences.json": "8bcfb2dec7ed"
 },
-"rev": 38
+"rev": 39
 }
