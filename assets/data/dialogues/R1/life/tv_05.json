@@ -1,0 +1,183 @@
+{
+ "id": "tv_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "큰 숫자 필수 회화 · 마카티 월세",
+ "emoji": "🏢",
+ "scene": "마카티의 원룸. 중개인 카를로가 {name}에게 집을 보여 준다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carlo"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "필수 큰 숫자: libo(천)·milyon(백만)·isandaang libo(십만)",
+ "expressions": [],
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "th": "Ito po ang unit. Studio, dito sa Makati.",
+   "rd": "이또 뽀 앙 유닛. 스뚜디오, 디또 사 마까띠.",
+   "ko": "이 집이에요. 원룸, 여기 마카티요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "th": "Magkano po ang upa?",
+   "rd": "막까노 뽀 앙 우빠?",
+   "ko": "월세가 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "th": "Dalawampu’t limang libo kada buwan.",
+   "rd": "달라왐뿟 리망 리보 까다 부완.",
+   "ko": "한 달에 2만 5천 페소요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "th": "Dalawampu’t limang libo?!",
+   "rd": "달라왐뿟 리망 리보?!",
+   "ko": "2만 5천이요?!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "th": "Tapos, two months advance, two months deposit.",
+   "rd": "따뽀스, 투 먼스 어드밴스, 투 먼스 디파짓.",
+   "ko": "그리고 선불 두 달, 보증금 두 달이요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "th": "Ibig sabihin… isandaang libo agad?",
+   "rd": "이빅 사비힌… 이산다앙 리보 아갓?",
+   "ko": "그러니까… 처음에 바로 10만 페소요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "th": "Opo. O kaya bilhin n’yo na lang. Sampung milyon lang.",
+   "rd": "오뽀. 오 까야 빌힌 뇨 나 랑. 삼뿡 밀리온 랑.",
+   "ko": "네. 아니면 그냥 사세요. 천만 페소밖에 안 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "th": "Sampung milyon?! “Lang”?!",
+   "rd": "삼뿡 밀리온?! 랑?!",
+   "ko": "천만이요?! “밖에”라고요?!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "th": "May mas mura po. Walong libo.",
+   "rd": "마이 마스 무라 뽀. 왈롱 리보.",
+   "ko": "더 싼 것도 있어요. 8천.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "th": "Walong libo? Saan po?",
+   "rd": "왈롱 리보? 사안 뽀?",
+   "ko": "8천이요? 어디요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "th": "Bedspace po. Anim kayo sa isang kuwarto.",
+   "rd": "베드스페이스 뽀. 아님 까요 사 이상 꾸와르또.",
+   "ko": "침대 하나만 빌리는 거예요. 한 방에 여섯 명.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "th": "Anim?! May mas mura pa ba?",
+   "rd": "아님?! 마이 마스 무라 빠 바?",
+   "ko": "여섯 명이요?! 더 싼 건 없어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "th": "Meron po. Tatlong libo.",
+   "rd": "메론 뽀. 땃롱 리보.",
+   "ko": "있어요. 3천.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Parking slot po. Walang kuwarto… pero may bubong!",
+   "rd": "파킹 슬롯 뽀. 왈랑 꾸와르또… 뻬로 마이 부봉!",
+   "ko": "주차 칸이요. 방은 없지만… 지붕은 있어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 import 'achievements.dart';
 import 'dart:convert';
 
-import 'package:flutter/foundation.dart' show ValueNotifier;
+import 'package:flutter/foundation.dart' show ValueNotifier, visibleForTesting;
 import 'package:flutter/services.dart' show AssetManifest;
 import 'script_sync.dart';
 
@@ -109,6 +109,10 @@ class Dialogue {
   final bool draft;
   /// 이용권 없이 열리는 편(편 파일의 `free` — tools/free_mark.py, 서버 원고로 바꿀 수 있음).
   final bool free;
+  /// 묶음 이름(편 파일의 `series`, 서버 원고로 바뀜) — 「토크버스 필수 회화」 편은 회화 첫 화면 맨 위 줄에 「★ 필수」와 함께(12-14 사용자 지시).
+  /// 편 id 를 코드에 두지 않는다 — 서버 원고에서 series 를 달거나 빼면 다음 원고 받기 뒤 그대로 반영된다.
+  final String series;
+  bool get essential => series.isNotEmpty;
   final String? art; // 편 대표 장면 그림 URL(나중에 채움)
   const Dialogue({
     required this.id,
@@ -125,6 +129,7 @@ class Dialogue {
     required this.turns,
     this.draft = false,
     this.free = false,
+    this.series = '',
     this.art,
   });
   factory Dialogue.fromJson(Map<String, dynamic> j) => Dialogue(
@@ -142,6 +147,7 @@ class Dialogue {
         turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
         draft: j['draft'] == true,
         free: j['free'] == true,
+        series: j['series'] as String? ?? '',
         art: j['art'] as String?,
       );
   bool get isChat => kind == 'chat';
@@ -310,13 +316,23 @@ class DialogueService {
       ..addAll(next);
   }
 
+  /// 시험용: 편 하나를 서버 원고가 바뀐 것처럼 바꿔 넣는다(필수 회화 series 를 뺐을 때 아래 줄로 내려가는지 확인).
+  @visibleForTesting
+  void debugPut(Dialogue d) {
+    _byId[d.id] = d;
+    revision.value++;
+  }
+
   Dialogue? byId(String id) => _byId[id];
   List<Dialogue> get all => _byId.values.toList();
 
-  /// 레벨·주제의 편 목록(편 순서대로).
+  /// 「토크버스 필수 회화」 편(모든 레벨, 편 id 순).
+  List<Dialogue> get essentials => _byId.values.where((d) => d.essential).toList()..sort((a, b) => a.id.compareTo(b.id));
+
+  /// 레벨·주제의 편 목록(편 순서대로). 필수 회화 편은 맨 위 줄에 따로 있으므로 주제 목록에서는 뺀다.
   List<Dialogue> list({String? region, String? island}) {
     final r = region ?? _level;
-    final out = _byId.values.where((d) => d.region == r && (island == null || d.island == island)).toList();
+    final out = _byId.values.where((d) => d.region == r && (island == null || d.island == island) && (island == null || !d.essential)).toList();
     out.sort((a, b) => a.orderKey.compareTo(b.orderKey));
     return out;
   }

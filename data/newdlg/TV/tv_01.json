@@ -1,0 +1,184 @@
+{
+ "id": "tv_01",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "숫자 필수 회화 · 번호 좀 불러 주세요",
+ "emoji": "📱",
+ "scene": "동네 사리사리 가게. {name}이 휴대폰 충전(로드)을 하려고 번호를 부른다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aling Nena",
+  "C": "Kuya Ben"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "필수 숫자: isa·dalawa·tatlo… 와 영어로 부르는 전화번호",
+ "expressions": [],
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Aling Nena, pa-load po.",
+   "rd": "아링 네나, 빠 로드 뽀.",
+   "ko": "네나 아주머니, 휴대폰 충전해 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sige. Magkano?",
+   "rd": "시게. 막까노?",
+   "ko": "그래. 얼마치?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Limampung piso po.",
+   "rd": "리맘뿡 삐소 뽀.",
+   "ko": "50페소요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Ano’ng number mo?",
+   "rd": "아농 넘버 모?",
+   "ko": "번호가 뭐니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Sero, siyam, isa, pito…",
+   "rd": "세로, 시암, 이사, 삐또…",
+   "ko": "영, 구, 일, 칠…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ha? Dahan-dahan lang. Isa-isa.",
+   "rd": "하? 다한다한 랑. 이사이사.",
+   "ko": "응? 천천히. 하나씩.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Sero… siyam… isa… pito… tatlo… lima…",
+   "rd": "세로… 시암… 이사… 삐또… 땃로… 리마…",
+   "ko": "영… 구… 일… 칠… 삼… 오…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "th": "Boss, mag-English na lang tayo. Mas mabilis.",
+   "rd": "보스, 막 잉글리시 나 랑 따요. 마스 마빌리스.",
+   "ko": "손님, 그냥 영어로 해요. 그게 더 빨라요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Ay, oo nga. Zero nine one seven…",
+   "rd": "아이, 오오 응아. 제로 나인 원 세븐…",
+   "ko": "아, 그러네요. 제로 나인 원 세븐…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "’Yan! Zero nine one seven… tapos?",
+   "rd": "얀! 제로 나인 원 세븐… 따뽀스?",
+   "ko": "그거야! 0917… 그다음은?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Isa, dalawa, tatlo, apat, lima, anim, pito.",
+   "rd": "이사, 달라와, 땃로, 아빳, 리마, 아님, 삐또.",
+   "ko": "일, 이, 삼, 사, 오, 육, 칠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Isa hanggang pito? Totoo ba ’yan?",
+   "rd": "이사 항강 삐또? 또또오 바 얀?",
+   "ko": "1부터 7까지? 그게 진짜야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Opo. Madaling tandaan, ’di ba?",
+   "rd": "오뽀. 마달링 딴다안, 디 바?",
+   "ko": "네. 외우기 쉽잖아요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "th": "Teka… number ko ’yan dati, a!",
+   "rd": "떼까… 넘버 꼬 얀 다띠, 아!",
+   "ko": "잠깐… 그거 예전에 내 번호였는데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}
