@@ -169,3 +169,4 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - **L0 코스(L0CourseScreen, 17일·204문장)는 태국어 자료** — 열쇠 `l0course` 가 없어 첫 화면 L0 타일은 바로 문장(64)을 열고 진행 탭 L0 갈래는 가림. 필리핀어 L0 코스 자료를 만들면 fil_ready 에 `l0course` 를 넣는다.
 - 서버 원고 rev 35. 빌드 9 안드로이드 https://apps.talkverse.uk/OfRup/1305 (PC 백업은 PC 이전 중이라 미룸 — NOTICES 14:05).
 - 17:30 uk 리뷰 1차 9건 반영(17ad353) — 빌드 10 https://apps.talkverse.uk/OfRup/1315, PC 백업 9·10 끝. ⚠ `ssh pc` 별칭이 desktop-3ctm7d3 로 바뀌어 이 맥에서 이름을 못 찾음 → `Administrator@100.127.143.37` 로 scp. 절벽 구간 화면 이름은 순위만(kCliffNames 는 내부). pubspec 빌드 번호를 빌드마다 같이 올릴 것(프로필에 보임).
+- 12-22 13:45 문법 세션(2060 VoxCPM2, 사용자 「모두 진행해」 12-21): 앱 회화 전편(tv 5편 빼고) 첫 음성 — 음성 도구 새로(tools/tts, cfg.py·numread.py), 감정 칸이 없어 문장부호로 어림 — 150/150편 서버에 올림(후처리 2단계), 마지막 QA 나쁨 1조각(가장 나은 판 씀). 작업 폴더 ~/tts_work/fil/run_1221
