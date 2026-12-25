@@ -36,6 +36,8 @@ def notes():
     for p in glob.glob(str(ROOT / 'assets/data/dialogues/R[0-4]/*/*.json')):
         for t in json.loads(Path(p).read_text(encoding='utf-8'))['turns']:
             if t.get('note'): out[t['note']] = [part[x] for x in t['note'].split('\n')]
+    # 다른 줄에 달려 있던 옛 묶음(12-26 옮김) — 원고를 아직 새로 받지 않은 앱이 찾는다
+    for x in json.loads((ROOT / 'data/i18n/old_notes.json').read_text(encoding='utf-8')): out.setdefault(x, [part[y] for y in x.split('\n')])
     return out
 
 

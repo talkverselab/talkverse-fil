@@ -34,7 +34,7 @@
    "th": "Nagustuhan mo ba ’yung pelikula?",
    "rd": "나구스뚜한 모 바 융 뻴리꿀라?",
    "ko": "영화 마음에 들었어?",
-   "note": "",
+   "note": "Nagustuhan mo ba? = 마음에 들었어? · 본 것·먹은 것이 어땠는지 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -122,7 +122,7 @@
    "th": "Alam mo, masaya ako kapag kasama kita.",
    "rd": "알람 모, 마사야 아꼬 까빡 까사마 끼따.",
    "ko": "있잖아, 난 너랑 같이 있으면 즐거워.",
-   "note": "",
+   "note": "Masaya ako kapag kasama kita. = 너랑 있으면 즐거워. · 같이 있는 게 좋다고 말할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Sige, pero magkape ka muna bago tayo manood, ha!",
    "rd": "시게, 뻬로 막까뻬 까 무나 바고 따요 마노오드, 하!",
    "ko": "좋아, 대신 보기 전에 커피부터 마셔!",
-   "note": "Nagustuhan mo ba? = 마음에 들었어? · 본 것·먹은 것이 어땠는지 물을 때\nMasaya ako kapag kasama kita. = 너랑 있으면 즐거워. · 같이 있는 게 좋다고 말할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

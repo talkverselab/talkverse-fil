@@ -34,7 +34,7 @@
    "th": "Kuya Nestor, kailan po kinukuha ang basura dito?",
    "rd": "꾸야 Nestor, 까일란 뽀 끼누꾸하 앙 바수라 디또?",
    "ko": "네스토르 형, 여기 쓰레기는 언제 가져가요?",
-   "note": "",
+   "note": "Kailan po kinukuha ang basura? = 쓰레기는 언제 가져가요? · 쓰레기 버리는 날을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -122,7 +122,7 @@
    "th": "E ’yung mga bote at karton po, saan ko ilalagay?",
    "rd": "에 융 망아 보떼 앗 까르똔 뽀, 사안 꼬 일랄라가이?",
    "ko": "그럼 병이랑 상자는 어디에 둬요?",
-   "note": "",
+   "note": "Saan ko ilalagay? = 어디에 둬요? · 물건 둘 곳을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Sampu? Naku, yayaman si Mang Tasyo sa ’yo!",
    "rd": "삼뿌? 나꾸, 야야만 시 Mang Tasyo 사 요!",
    "ko": "열 개? 아이고, 타쇼 아저씨가 네 덕에 부자 되겠다!",
-   "note": "Kailan po kinukuha ang basura? = 쓰레기는 언제 가져가요? · 쓰레기 버리는 날을 물을 때\nSaan ko ilalagay? = 어디에 둬요? · 물건 둘 곳을 물을 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

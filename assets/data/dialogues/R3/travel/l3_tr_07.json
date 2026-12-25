@@ -34,7 +34,7 @@
    "th": "Mang Tonyo, ligtas po bang tumawid ngayon? Parang malakas ang alon.",
    "rd": "망 Tonyo, 릭따스 뽀 방 뚜마위드 (응)아욘? 빠랑 말라까스 앙 알론.",
    "ko": "토뇨 아저씨, 지금 건너가도 안전해요? 파도가 센 것 같은데요.",
-   "note": "",
+   "note": "Ligtas po bang …? = …해도 안전해요? · 안전한지 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -89,7 +89,7 @@
    "th": "Sa gitna ka. Pero mababasa ka pa rin nang kaunti, ganyan talaga.",
    "rd": "사 깃나 까. 뻬로 마바바사 까 빠 린 낭 까운띠, 가냔 딸라가.",
    "ko": "가운데 앉아. 그래도 조금은 젖어, 원래 그래.",
-   "note": "",
+   "note": "Ganyan talaga. = 원래 그래. · 어쩔 수 없는 일이라고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Oo, suwerte ka. Hindi ’yan nagpapakita araw-araw.",
    "rd": "오오, 수웨르떼 까. 힌디 얀 낙빠빠끼따 아라우아라우.",
    "ko": "응, 운 좋네. 쟤들 날마다 나오는 게 아니야.",
-   "note": "",
+   "note": "Suwerte ka. = 운 좋네. · 좋은 일이 생긴 사람에게",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Kita mo na? Mas mabisa ang dolphin kaysa sa gamot!",
    "rd": "끼따 모 나? 마스 마비사 앙 돌쁘힌 까이사 사 가못!",
    "ko": "거봐. 약보다 돌고래가 더 잘 듣는다니까!",
-   "note": "Ligtas po bang …? = …해도 안전해요? · 안전한지 물을 때\nGanyan talaga. = 원래 그래. · 어쩔 수 없는 일이라고 할 때\nSuwerte ka. = 운 좋네. · 좋은 일이 생긴 사람에게",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

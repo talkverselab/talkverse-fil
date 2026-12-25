@@ -77,7 +77,7 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
         elevation: 0,
         actions: const [KoReadingToggleAction()],
         title: Column(mainAxisSize: MainAxisSize.min, children: [
-          Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.khram, fontWeight: FontWeight.w800, fontSize: 15)),
+          Text('${d.emoji} ${showText(d.title)}', style: const TextStyle(color: AppColors.khram, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
           Text('${_pos + 1} / ${_order.length}', style: const TextStyle(color: AppColors.thongDeep, fontSize: 10, letterSpacing: 2)),
         ]),
@@ -166,7 +166,7 @@ class _CardText extends StatelessWidget {
                 const Divider(height: 2, color: AppColors.thong),
                 const SizedBox(height: 10),
                 Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.khram, height: 1.4)),
-                if (t.note.isNotEmpty) ...[const SizedBox(height: 10), Text('💡 ${t.note}', style: const TextStyle(fontSize: 12, color: AppColors.kluayMaiDeep, height: 1.4))],
+                if (t.note.isNotEmpty) ...[const SizedBox(height: 10), Text('💡 ${showText(t.note)}', style: const TextStyle(fontSize: 12, color: AppColors.kluayMaiDeep, height: 1.4))],
               ]),
             )
           : Center(

@@ -34,7 +34,7 @@
    "th": "Kuya, isang ticket po papuntang Baguio.",
    "rd": "꾸야, 이상 ticket 뽀 빠뿐땅 바구이오.",
    "ko": "저기요, 바기오 가는 표 한 장이요.",
-   "note": "",
+   "note": "Isang ticket po papuntang … = … 가는 표 한 장이요. · 표를 살 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -67,7 +67,7 @@
    "th": "Mga limang oras po, kung walang traffic.",
    "rd": "망아 리망 오라스 뽀, 꿍 왈랑 traffic.",
    "ko": "5시간쯤요, 안 막히면요.",
-   "note": "",
+   "note": "Kung walang traffic. = 안 막히면요. · 길 사정에 달렸다고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Seven-fifty po. Magdala kayo ng jacket, sobrang lamig ng aircon!",
    "rd": "Seven fifty 뽀. 막달라 까요 낭 jacket, 소브랑 라믹 낭 aircon!",
    "ko": "750이에요. 겉옷 챙기세요, 에어컨이 엄청 추워요!",
-   "note": "Isang ticket po papuntang … = … 가는 표 한 장이요. · 표를 살 때\nKung walang traffic. = 안 막히면요. · 길 사정에 달렸다고 할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

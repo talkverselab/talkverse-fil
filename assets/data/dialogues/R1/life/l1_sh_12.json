@@ -34,7 +34,7 @@
    "th": "Kuya, pa-order po.",
    "rd": "꾸야, 빠 order 뽀.",
    "ko": "저기요, 주문할게요.",
-   "note": "",
+   "note": "Pa-order po. = 주문할게요. · 식당에서 종업원을 부를 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -100,7 +100,7 @@
    "th": "Ay, buti naman. Hindi ako sanay sa maanghang.",
    "rd": "아이, 부띠 나만. 힌디 아꼬 사나이 사 마앙항.",
    "ko": "아, 다행이다. 매운 거 잘 못 먹어요.",
-   "note": "",
+   "note": "Buti naman. = 다행이다. · 마음이 놓일 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Koreano po kayo, tapos ayaw n’yo ng maanghang?",
    "rd": "꼬레아노 뽀 까요, 따뽀스 아야우 느요 낭 마앙항?",
    "ko": "한국 분인데 매운 걸 싫어하세요?",
-   "note": "Pa-order po. = 주문할게요. · 식당에서 종업원을 부를 때\nButi naman. = 다행이다. · 마음이 놓일 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

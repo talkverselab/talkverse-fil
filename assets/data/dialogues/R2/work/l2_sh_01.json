@@ -45,7 +45,7 @@
    "th": "Hindi naman. Bakit, anong meron?",
    "rd": "힌디 나만. 바낏, 아농 메론?",
    "ko": "아니, 별로. 왜, 무슨 일이야?",
-   "note": "",
+   "note": "Anong meron? = 무슨 일이야? · 왜 그러는지, 무슨 일이 있는지 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -89,7 +89,7 @@
    "th": "Uy, game ako diyan! Sino pang kasama?",
    "rd": "우이, game 아꼬 쟌! 시노 빵 까사마?",
    "ko": "오, 나 콜! 또 누구 가?",
-   "note": "Sino pang kasama? = 또 누구 가? · 함께 가는 사람을 물을 때",
+   "note": "Game ako! = 나 콜! · 제안에 기꺼이 하겠다고 할 때\nSino pang kasama? = 또 누구 가? · 함께 가는 사람을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Six?! Akala ko ba bakasyon ’to!",
    "rd": "Six?! 아깔라 꼬 바 바까숀 또!",
    "ko": "여섯 시?! 이거 휴가 아니었어?",
-   "note": "Anong meron? = 무슨 일이야? · 왜 그러는지, 무슨 일이 있는지 물을 때\nGame ako! = 나 콜! · 제안에 기꺼이 하겠다고 할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

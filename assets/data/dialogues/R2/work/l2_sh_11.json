@@ -45,7 +45,7 @@
    "th": "Uy, {name}! Salamat, buti nakarating ka! Pasok, pasok.",
    "rd": "우이, {name}! 살라맛, 부띠 나까라띵 까! 빠속, 빠속.",
    "ko": "어머, {name}! 고마워, 와 줘서 다행이다! 들어와, 들어와.",
-   "note": "",
+   "note": "Buti nakarating ka! = 와 줘서 다행이야! · 손님을 반길 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -67,7 +67,7 @@
    "th": "Naku, nag-abala ka pa! Kumain ka na, ang daming handa.",
    "rd": "나꾸, 낙아발라 까 빠! 꾸마인 까 나, 앙 다밍 한다.",
    "ko": "아이고, 뭘 이런 걸 다! 어서 먹어, 음식 많이 차렸어.",
-   "note": "",
+   "note": "Nag-abala ka pa! = 뭘 이런 걸 다! · 선물을 받고 고마워할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -144,7 +144,7 @@
    "th": "Busog na po ako, Tita.",
    "rd": "부속 나 뽀 아꼬, 띠따.",
    "ko": "이모, 저 배불러요.",
-   "note": "",
+   "note": "Busog na po ako. = 배불러요. · 더 못 먹겠다고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Busog? Hindi puwede ’yan. May pabaon pa ako sa ’yo mamaya!",
    "rd": "부속? 힌디 뿌웨데 얀. 마이 빠바온 빠 아꼬 사 요 마마야!",
    "ko": "배불러? 그건 안 되지. 이따 싸 줄 것도 있는데!",
-   "note": "Buti nakarating ka! = 와 줘서 다행이야! · 손님을 반길 때\nNag-abala ka pa! = 뭘 이런 걸 다! · 선물을 받고 고마워할 때\nBusog na po ako. = 배불러요. · 더 못 먹겠다고 할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

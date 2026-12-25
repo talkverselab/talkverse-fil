@@ -34,7 +34,7 @@
    "th": "Hello po, puwede po bang magpa-schedule ng gupit?",
    "rd": "헬로 뽀, 뿌웨데 뽀 방 막빠 schedule 낭 구삣?",
    "ko": "여보세요, 커트 예약할 수 있어요?",
-   "note": "",
+   "note": "Puwede po bang magpa-schedule ng …? = … 예약할 수 있어요? · 예약을 잡을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -67,7 +67,7 @@
    "th": "Sandali lang po… Puno na po ang three. Puwede po ba ang five?",
    "rd": "산달리 랑 뽀… 뿌노 나 뽀 앙 three. 뿌웨데 뽀 바 앙 five?",
    "ko": "잠시만요… 3시는 꽉 찼어요. 5시 괜찮으세요?",
-   "note": "",
+   "note": "Sandali lang po. = 잠시만요. · 잠깐 기다려 달라고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -89,7 +89,7 @@
    "th": "Two-fifty po, kasama na ang shampoo.",
    "rd": "뚸 fifty 뽀, 까사마 나 앙 shampoo.",
    "ko": "250페소요, 샴푸 포함이에요.",
-   "note": "",
+   "note": "Kasama na ang … = … 포함이에요 · 값에 들어 있다고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Ako po, si Jhun. Huwag po kayong mag-alala, ako rin ang gumugupit sa sarili ko!",
    "rd": "아꼬 뽀, 시 Jhun. 후왁 뽀 까용 막알랄라, 아꼬 린 앙 구무구삣 사 사릴리 꼬!",
    "ko": "저요, 준이에요. 걱정 마세요, 제 머리도 제가 잘라요!",
-   "note": "Puwede po bang magpa-schedule ng …? = … 예약할 수 있어요? · 예약을 잡을 때\nSandali lang po. = 잠시만요. · 잠깐 기다려 달라고 할 때\nKasama na ang … = … 포함이에요 · 값에 들어 있다고 할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

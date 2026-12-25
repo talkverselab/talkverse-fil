@@ -34,7 +34,7 @@
    "th": "Sir, may ibabalita po ako. Natapos ko na po ’yung librong ipinahiram n’yo!",
    "rd": "써, 마이 이바발리따 뽀 아꼬. 나따뽀스 꼬 나 뽀 융 리브롱 이삐나히람 느요!",
    "ko": "선생님, 소식이 있어요. 빌려주신 책을 다 읽었어요!",
-   "note": "",
+   "note": "May ibabalita po ako. = 소식이 있어요. · 알릴 일이 있을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -67,7 +67,7 @@
    "th": "Normal lang ’yon sa unang libro. Naintindihan mo ba ang kuwento?",
    "rd": "노르말 랑 욘 사 우낭 리브로. 나인띤디한 모 바 앙 꾸웬또?",
    "ko": "첫 책은 원래 그래요. 이야기는 이해했어요?",
-   "note": "",
+   "note": "Normal lang ’yon. = 그건 당연한 거야. · 걱정할 일이 아니라고 달랠 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -122,7 +122,7 @@
    "th": "Ganoon po ba? Akala ko po ako lang ang hindi nakakaintindi.",
    "rd": "가노온 뽀 바? 아깔라 꼬 뽀 아꼬 랑 앙 힌디 나까까인띤디.",
    "ko": "그래요? 저만 못 알아듣는 줄 알았어요.",
-   "note": "",
+   "note": "Akala ko po ako lang. = 저만 그런 줄 알았어요. · 남들도 같다는 걸 알고 안심할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Pasensiya na, ito ang susunod. Five hundred pages lang naman!",
    "rd": "빠센샤 나, 이또 앙 수수노드. Five 훈드레드 빠게스 랑 나만!",
    "ko": "미안하지만 다음은 이거예요. 500쪽밖에 안 돼요!",
-   "note": "May ibabalita po ako. = 소식이 있어요. · 알릴 일이 있을 때\nNormal lang ’yon. = 그건 당연한 거야. · 걱정할 일이 아니라고 달랠 때\nAkala ko po ako lang. = 저만 그런 줄 알았어요. · 남들도 같다는 걸 알고 안심할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

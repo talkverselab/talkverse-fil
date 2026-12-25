@@ -34,7 +34,7 @@
    "th": "Kuya, may load po ba kayo?",
    "rd": "꾸야, 마이 load 뽀 바 까요?",
    "ko": "저기요, 로드 충전 돼요?",
-   "note": "",
+   "note": "May load po ba kayo? = 로드 충전 돼요? · 가게에서 선불 충전을 부탁할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -100,7 +100,7 @@
    "th": "Ay, ’yun na lang po. Lagi po akong nauubusan ng data.",
    "rd": "아이, 윤 나 랑 뽀. 라기 뽀 아꽁 나우우부산 낭 data.",
    "ko": "아, 그걸로 할게요. 맨날 데이터가 떨어져서요.",
-   "note": "",
+   "note": "’Yun na lang po. = 그걸로 할게요. · 고르기를 끝낼 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -122,7 +122,7 @@
    "th": "Zero-nine-one-seven… teka po, nakalimutan ko.",
    "rd": "Zero 니네 one seven… 떼까 뽀, 나깔리무딴 꼬.",
    "ko": "공구일칠… 잠깐만요, 까먹었어요.",
-   "note": "",
+   "note": "Nakalimutan ko. = 까먹었어요. · 기억이 안 날 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "O, pumasok na. Sa susunod, isulat mo sa kamay mo!",
    "rd": "오, 뿌마속 나. 사 수수노드, 이술랏 모 사 까마이 모!",
    "ko": "자, 들어갔어요. 다음엔 손에 적어 와요!",
-   "note": "May load po ba kayo? = 로드 충전 돼요? · 가게에서 선불 충전을 부탁할 때\n’Yun na lang po. = 그걸로 할게요. · 고르기를 끝낼 때\nNakalimutan ko. = 까먹었어요. · 기억이 안 날 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

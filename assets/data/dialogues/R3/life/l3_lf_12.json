@@ -34,7 +34,7 @@
    "th": "Ate, may gamot po ba kayo para sa ubo at sipon?",
    "rd": "아떼, 마이 가못 뽀 바 까요 빠라 사 우보 앗 시뽄?",
    "ko": "언니, 기침이랑 콧물에 듣는 약 있어요?",
-   "note": "",
+   "note": "May gamot po ba kayo para sa …? = …에 듣는 약 있어요? · 약국에서 약을 찾을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -100,7 +100,7 @@
    "th": "Nakakaantok po ba ’yung para sa sipon? May trabaho po kasi ako.",
    "rd": "나까까안똑 뽀 바 융 빠라 사 시뽄? 마이 뜨라바호 뽀 까시 아꼬.",
    "ko": "콧물약은 먹으면 졸려요? 일을 해야 해서요.",
-   "note": "",
+   "note": "Nakakaantok po ba? = 먹으면 졸려요? · 약의 부작용을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Tama po siya! Pero huwag n’yong sabihin sa boss ko, mawawalan kami ng benta.",
    "rd": "따마 뽀 샤! 뻬로 후왁 느용 사비힌 사 boss 꼬, 마와왈란 까미 낭 벤따.",
    "ko": "그분 말이 맞아요! 근데 저희 사장님한텐 말하지 마세요, 약이 안 팔려요.",
-   "note": "May gamot po ba kayo para sa …? = …에 듣는 약 있어요? · 약국에서 약을 찾을 때\nNakakaantok po ba? = 먹으면 졸려요? · 약의 부작용을 물을 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

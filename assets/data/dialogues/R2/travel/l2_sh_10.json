@@ -34,7 +34,7 @@
    "th": "Manong, magkano po hanggang sa Mabini Street?",
    "rd": "마농, 막까노 뽀 항강 사 Mabini 스뜨레엣?",
    "ko": "아저씨, 마비니 거리까지 얼마예요?",
-   "note": "",
+   "note": "Magkano po hanggang sa …? = …까지 얼마예요? · 타기 전에 요금을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -78,7 +78,7 @@
    "th": "Sige po. Dahan-dahan lang po, ha. Madulas.",
    "rd": "시게 뽀. 다한다한 랑 뽀, 하. 마둘라스.",
    "ko": "네. 천천히 가 주세요. 미끄러워요.",
-   "note": "",
+   "note": "Dahan-dahan lang po. = 천천히 가 주세요. · 조심히 몰아 달라고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Naku, marunong na po talaga kayong tumawad!",
    "rd": "나꾸, 마루농 나 뽀 딸라가 까용 뚜마와드!",
    "ko": "아이고, 이제 흥정도 진짜 잘하시네요!",
-   "note": "Magkano po hanggang sa …? = …까지 얼마예요? · 타기 전에 요금을 물을 때\nDahan-dahan lang po. = 천천히 가 주세요. · 조심히 몰아 달라고 할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

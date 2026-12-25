@@ -34,7 +34,7 @@
    "th": "Carlo, may plano ka ba sa Sabado?",
    "rd": "Carlo, 마이 쁠라노 까 바 사 사바도?",
    "ko": "카를로, 토요일에 계획 있어?",
-   "note": "",
+   "note": "May plano ka ba? = 계획 있어? · 약속을 잡기 전에 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -67,7 +67,7 @@
    "th": "Ay, ang ganda doon! Sasama ako.",
    "rd": "아이, 앙 간다 도온! 사사마 아꼬.",
    "ko": "오, 거기 예뻐! 나도 갈래.",
-   "note": "",
+   "note": "Sasama ako! = 나도 갈래! · 같이 가겠다고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -78,7 +78,7 @@
    "th": "Talaga? Anong oras tayo magkikita?",
    "rd": "딸라가? 아농 오라스 따요 막끼끼따?",
    "ko": "진짜? 몇 시에 만날까?",
-   "note": "",
+   "note": "Anong oras? = 몇 시? · 시간을 정할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Ako? Hindi ako si Gab!",
    "rd": "아꼬? 힌디 아꼬 시 Gab!",
    "ko": "나? 난 갑이 아니야!",
-   "note": "May plano ka ba? = 계획 있어? · 약속을 잡기 전에 물을 때\nSasama ako! = 나도 갈래! · 같이 가겠다고 할 때\nAnong oras? = 몇 시? · 시간을 정할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

@@ -34,7 +34,7 @@
    "th": "Lola, sino po itong nasa picture?",
    "rd": "롤라, 시노 뽀 이똥 나사 picture?",
    "ko": "할머니, 이 사진 속 사람은 누구예요?",
-   "note": "",
+   "note": "Sino po itong …? = 이 …은 누구예요? · 사진 속 사람을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -133,7 +133,7 @@
    "th": "Labindalawa na! Ikaw, ilan kayong magkakapatid?",
    "rd": "라빈달라와 나! 이까우, 일란 까용 막까까빠띠드?",
    "ko": "벌써 열둘이야! 너는 형제가 몇이니?",
-   "note": "",
+   "note": "Ilan kayong magkakapatid? = 형제가 몇이야? · 형제 수를 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Dalawa lang? Kaya pala tahimik sa Korea!",
    "rd": "달라와 랑? 까야 빨라 따히믹 사 꼬레아!",
    "ko": "둘뿐이야? 그래서 한국이 조용하구나!",
-   "note": "Sino po itong …? = 이 …은 누구예요? · 사진 속 사람을 물을 때\nIlan kayong magkakapatid? = 형제가 몇이야? · 형제 수를 물을 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

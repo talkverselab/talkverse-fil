@@ -34,7 +34,7 @@
    "th": "Excuse me, may nakaupo ba rito?",
    "rd": "Excuse me, 마이 나까우뽀 바 리또?",
    "ko": "실례합니다, 여기 자리 있어요?",
-   "note": "",
+   "note": "May nakaupo ba rito? = 여기 자리 있어요? · 빈자리인지 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -89,7 +89,7 @@
    "th": "Teka, huwag mong sabihin! Nasa gitna pa lang ako.",
    "rd": "떼까, 후왁 몽 사비힌! 나사 깃나 빠 랑 아꼬.",
    "ko": "잠깐, 말하지 마요! 아직 중간이에요.",
-   "note": "",
+   "note": "Huwag mong sabihin! = 말하지 마! · 듣고 싶지 않을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Pero… masaya ba o malungkot? Isa lang!",
    "rd": "뻬로… 마사야 바 오 말룽꼿? 이사 랑!",
    "ko": "근데… 해피엔딩이에요, 새드엔딩이에요? 하나만요!",
-   "note": "May nakaupo ba rito? = 여기 자리 있어요? · 빈자리인지 물을 때\nHuwag mong sabihin! = 말하지 마! · 듣고 싶지 않을 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

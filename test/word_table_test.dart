@@ -34,13 +34,21 @@ void main() {
     expect(n, 20);
   });
 
-  test('낱말 뜻은 글자가 같은 화면 문구에 가리지 않는다(회사 = company, 화면 문구는 Office)', () {
-    final ui = UiLang.parse(File('assets/data/i18n/en.json').readAsStringSync());
-    final means = (json.decode(File('data/i18n/content_tr/en/words.json').readAsStringSync()) as Map).cast<String, String>();
-    UiLang.debugSet('en', ui, content: json.encode({'s': means}));
+  test('낱말 뜻은 글자가 같은 화면 문구에 가리지 않는다 — 화면 언어 20개 모두(회사 = company, 화면 문구는 Office)', () {
     addTearDown(() => UiLang.debugSet('ko', const {}));
-    expect(showText('회사'), 'Office');
-    expect([for (final w in words) if (showMeaning(w['ko'] as String) != means[w['ko']]) w['w']], isEmpty);
+    var n = 0;
+    for (final d in Directory('data/i18n/content_tr').listSync().whereType<Directory>()) {
+      final f = File('${d.path}/words.json');
+      if (!f.existsSync()) continue;
+      n++;
+      final c = d.path.split('/').last;
+      final means = (json.decode(f.readAsStringSync()) as Map).cast<String, String>();
+      UiLang.debugSet(c, UiLang.parse(File('assets/data/i18n/$c.json').readAsStringSync()), content: json.encode({'s': means}));
+      if (c == 'en') expect(showText('회사'), 'Office');
+      // 옮긴 글을 Text 가 한 번 더 지나가도(showText) 그대로여야 한다
+      expect([for (final w in words) if (showText(showMeaning(w['ko'] as String)) != means[w['ko']]) w['w']], isEmpty, reason: c);
+    }
+    expect(n, 20);
     expect(File('lib/screens/word_freq_screen.dart').readAsStringSync(), contains('showMeaning(w.ko)'));
   });
 }

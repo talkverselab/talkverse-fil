@@ -45,7 +45,7 @@
    "th": "Ala e, ikaw pala ’yon! Tuloy ka, pasensya ka na sa bahay namin, maliit laang.",
    "rd": "알라 에, 이까우 빨라 욘! 뚤로이 까, 빠센샤 까 나 사 바하이 나민, 말리잇 라앙.",
    "ko": "아이고, 자네가 그 사람이구먼! 들어와, 집이 작아서 미안하네.",
-   "note": "",
+   "note": "Tuloy ka. = 들어와. · 손님을 집에 들일 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -100,7 +100,7 @@
    "th": "Opo, kung hindi po abala. Paano n’yo po kinukuha ’yon sa taas?",
    "rd": "오뽀, 꿍 힌디 뽀 아발라. 빠아노 느요 뽀 끼누꾸하 욘 사 따아스?",
    "ko": "네, 번거롭지 않으시다면요. 저 위에 있는 걸 어떻게 따세요?",
-   "note": "",
+   "note": "Kung hindi po abala. = 번거롭지 않으시다면요. · 호의를 조심스럽게 받을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -122,7 +122,7 @@
    "th": "Naku, mag-ingat po kayo! Baka po mahulog kayo.",
    "rd": "나꾸, 막잉앗 뽀 까요! 바까 뽀 마훌록 까요.",
    "ko": "아이고, 조심하세요! 떨어지시면 어떡해요.",
-   "note": "",
+   "note": "Mag-ingat po kayo! = 조심하세요! · 위험해 보일 때 어른에게",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Bumaba ka na at baka ikaw pa ang mahulog! Dito, ang bisita, taga-inom lang ng buko!",
    "rd": "부마바 까 나 앗 바까 이까우 빠 앙 마훌록! 디또, 앙 비시따, 따가이놈 랑 낭 부꼬!",
    "ko": "그만 내려오게, 자네가 떨어지겠어! 여기서 손님은 코코넛 물이나 마시면 되는 거야!",
-   "note": "Tuloy ka. = 들어와. · 손님을 집에 들일 때\nKung hindi po abala. = 번거롭지 않으시다면요. · 호의를 조심스럽게 받을 때\nMag-ingat po kayo! = 조심하세요! · 위험해 보일 때 어른에게",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

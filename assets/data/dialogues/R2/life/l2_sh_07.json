@@ -45,7 +45,7 @@
    "th": "Hindi, kararating ko lang din.",
    "rd": "힌디, 까라라띵 꼬 랑 딘.",
    "ko": "아니, 나도 방금 왔어.",
-   "note": "",
+   "note": "Kararating ko lang. = 방금 왔어. · 막 도착했다고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Ay, oo nga pala! Subukan natin ’yung Bicol Express.",
    "rd": "아이, 오오 (응)아 빨라! 수부깐 나띤 융 Bicol Express.",
    "ko": "아, 맞다! 비콜 익스프레스 먹어 보자.",
-   "note": "Subukan natin … = … 해 보자 · 같이 한번 해 보자고 할 때",
+   "note": "Oo nga pala! = 아, 맞다! · 잊고 있던 것이 떠올랐을 때\nSubukan natin … = … 해 보자 · 같이 한번 해 보자고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Uy, first date pa lang, gusto mo nang makilala ang nanay ko?",
    "rd": "우이, first date 빠 랑, 구스또 모 낭 마낄랄라 앙 나나이 꼬?",
    "ko": "야, 이제 첫 데이트인데 벌써 우리 엄마를 만나겠다고?",
-   "note": "Kararating ko lang. = 방금 왔어. · 막 도착했다고 할 때\nOo nga pala! = 아, 맞다! · 잊고 있던 것이 떠올랐을 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

@@ -34,7 +34,7 @@
    "th": "Kuya, saan po ang sakayan papuntang Quiapo?",
    "rd": "꾸야, 사안 뽀 앙 사까얀 빠뿐땅 Quiapo?",
    "ko": "저기요, 키아포 가는 정류장이 어디예요?",
-   "note": "",
+   "note": "Saan po ang …? = …이 어디예요? · 장소를 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -78,7 +78,7 @@
    "th": "Magkano po ang pamasahe?",
    "rd": "막까노 뽀 앙 빠마사헤?",
    "ko": "차비가 얼마예요?",
-   "note": "",
+   "note": "Magkano po? = 얼마예요? · 값을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Galing! Tara, sabay na tayo. Doon din ako.",
    "rd": "갈링! 따라, 사바이 나 따요. 도온 딘 아꼬.",
    "ko": "대단하네! 가자, 같이 타. 나도 거기 가.",
-   "note": "Saan po ang …? = …이 어디예요? · 장소를 물을 때\nMagkano po? = 얼마예요? · 값을 물을 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

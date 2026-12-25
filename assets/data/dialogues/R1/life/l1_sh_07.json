@@ -34,7 +34,7 @@
    "th": "Lola, aalis na po ako.",
    "rd": "롤라, 아알리스 나 뽀 아꼬.",
    "ko": "할머니, 저 나가요.",
-   "note": "",
+   "note": "Aalis na po ako. = 다녀올게요. · 집을 나설 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -45,7 +45,7 @@
    "th": "Teka, umuulan! May payong ka ba?",
    "rd": "떼까, 우무울란! 마이 빠용 까 바?",
    "ko": "잠깐, 비 와! 우산 있니?",
-   "note": "",
+   "note": "Teka! = 잠깐! · 누군가를 멈춰 세울 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -67,7 +67,7 @@
    "th": "Naku, lalakas pa ’yan. Dalhin mo ’to.",
    "rd": "나꾸, 랄라까스 빠 얀. 달힌 모 또.",
    "ko": "아이고, 더 세질 거야. 이거 가져가.",
-   "note": "",
+   "note": "Naku! = 아이고! · 놀라거나 걱정할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Kapag umuulan, malamig na sa akin!",
    "rd": "까빡 우무울란, 말라믹 나 사 아낀!",
    "ko": "비 오면 나한텐 추운 거야!",
-   "note": "Aalis na po ako. = 다녀올게요. · 집을 나설 때\nTeka! = 잠깐! · 누군가를 멈춰 세울 때\nNaku! = 아이고! · 놀라거나 걱정할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

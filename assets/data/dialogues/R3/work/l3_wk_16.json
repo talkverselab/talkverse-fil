@@ -34,7 +34,7 @@
    "th": "Ma’am Cruz, hindi po ako makapaniwala na huling klase na natin ngayon.",
    "rd": "마암 Cruz, 힌디 뽀 아꼬 마까빠니왈라 나 훌링 끌라세 나 나띤 (응)아욘.",
    "ko": "선생님, 오늘이 마지막 수업이라는 게 안 믿겨요.",
-   "note": "",
+   "note": "Hindi po ako makapaniwala. = 믿기지 않아요. · 놀랍거나 실감이 안 날 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -45,7 +45,7 @@
    "th": "Ako rin. Parang kahapon lang, “Magandang umaga” lang ang alam mo.",
    "rd": "아꼬 린. 빠랑 까하뽄 랑, “마간당 우마가” 랑 앙 알람 모.",
    "ko": "나도요. “Magandang umaga”밖에 모르던 게 엊그제 같은데.",
-   "note": "",
+   "note": "Parang kahapon lang. = 엊그제 같아. · 시간이 빨리 갔다고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -111,7 +111,7 @@
    "th": "Naku, hindi mo na kailangang mag-abala!",
    "rd": "나꾸, 힌디 모 나 까일랑앙 막아발라!",
    "ko": "아이고, 이런 거 안 챙겨도 되는데!",
-   "note": "",
+   "note": "Hindi mo na kailangang mag-abala! = 이런 거 안 챙겨도 되는데! · 선물이나 호의를 받을 때 사양하는 말",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Siyempre! Hindi natatapos ang pag-aaral. Pero ikaw ang paborito kong estudyante… huwag mong sasabihin sa iba!",
    "rd": "솀쁘레! 힌디 나따따뽀스 앙 빡아아랄. 뻬로 이까우 앙 빠보리또 꽁 에스뚜잔떼… 후왁 몽 사사비힌 사 이바!",
    "ko": "당연하죠! 배움엔 끝이 없어요. 그래도 내가 제일 아끼는 학생은 {name}이에요… 다른 애들한테는 말하지 말아요!",
-   "note": "Hindi po ako makapaniwala. = 믿기지 않아요. · 놀랍거나 실감이 안 날 때\nParang kahapon lang. = 엊그제 같아. · 시간이 빨리 갔다고 할 때\nHindi mo na kailangang mag-abala! = 이런 거 안 챙겨도 되는데! · 선물이나 호의를 받을 때 사양하는 말",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

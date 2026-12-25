@@ -34,7 +34,7 @@
    "th": "Kuya Migs, kinakabahan po ako. Gaano po kalaki ang butanding?",
    "rd": "꾸야 Migs, 끼나까바한 뽀 아꼬. 가아노 뽀 깔라끼 앙 부딴딩?",
    "ko": "믹스 형, 저 떨려요. 고래상어가 얼마나 커요?",
-   "note": "",
+   "note": "Kinakabahan po ako. = 저 떨려요. · 긴장되거나 겁날 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -78,7 +78,7 @@
    "th": "Ano po ang mga bawal gawin sa tubig?",
    "rd": "아노 뽀 앙 망아 바왈 가윈 사 뚜빅?",
    "ko": "물에서 하면 안 되는 게 뭐예요?",
-   "note": "",
+   "note": "Ano po ang mga bawal gawin? = 하면 안 되는 게 뭐예요? · 지켜야 할 것을 물을 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Sabi ko, bawal lumapit — pero ikaw yata ang nagustuhan niya!",
    "rd": "사비 꼬, 바왈 루마삣 — 뻬로 이까우 야따 앙 나구스뚜한 냐!",
    "ko": "가까이 가면 안 된다고 했는데 — 걔가 네가 마음에 들었나 봐!",
-   "note": "Kinakabahan po ako. = 저 떨려요. · 긴장되거나 겁날 때\nAno po ang mga bawal gawin? = 하면 안 되는 게 뭐예요? · 지켜야 할 것을 물을 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

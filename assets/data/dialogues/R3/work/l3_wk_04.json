@@ -56,7 +56,7 @@
    "th": "Pasensiya na po sa abala, Ma’am. Puwede ko po bang makuha ang order number n’yo?",
    "rd": "빠센샤 나 뽀 사 아발라, Ma’am. 뿌웨데 꼬 뽀 방 마꾸하 앙 order number 느요?",
    "ko": "불편을 드려 죄송합니다. 주문 번호 좀 알려 주시겠어요?",
-   "note": "",
+   "note": "Pasensiya na po sa abala. = 불편을 드려 죄송합니다. · 폐를 끼쳐 사과할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -100,7 +100,7 @@
    "th": "Naiintindihan ko po kung bakit kayo naiinis. Kailan po ang birthday?",
    "rd": "나이인띤디한 꼬 뽀 꿍 바낏 까요 나이이니스. 까일란 뽀 앙 birthday?",
    "ko": "속상하신 거 충분히 이해합니다. 생일이 언제인가요?",
-   "note": "",
+   "note": "Naiintindihan ko po. = 이해합니다. · 상대의 사정이나 기분을 받아 줄 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -177,7 +177,7 @@
    "th": "Ha? Hindi ka Pilipino? Naku, mas malinaw ka pang kausap kaysa sa asawa ko!",
    "rd": "하? 힌디 까 삘리삐노? 나꾸, 마스 말리나우 까 빵 까우삽 까이사 사 아사와 꼬!",
    "ko": "네? 필리핀 사람이 아니에요? 아이고, 우리 남편보다 말이 더 잘 통하네!",
-   "note": "Pasensiya na po sa abala. = 불편을 드려 죄송합니다. · 폐를 끼쳐 사과할 때\nNaiintindihan ko po. = 이해합니다. · 상대의 사정이나 기분을 받아 줄 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []

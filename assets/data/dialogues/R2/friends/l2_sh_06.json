@@ -34,7 +34,7 @@
    "th": "Nico, nood tayo ng sine mamaya.",
    "rd": "Nico, 노오드 따요 낭 시네 마마야.",
    "ko": "니코, 이따 영화 보자.",
-   "note": "",
+   "note": "Nood tayo ng sine. = 영화 보자. · 영화 보러 가자고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -100,7 +100,7 @@
    "th": "Kaya nga, para makapag-practice ako.",
    "rd": "까야 (응)아, 빠라 마까빡 practice 아꼬.",
    "ko": "그러니까, 연습하려고.",
-   "note": "",
+   "note": "Kaya nga! = 그러니까! · 상대 말을 받아 맞다고 할 때",
    "tags": [],
    "new": [],
    "lemmas": []
@@ -155,7 +155,7 @@
    "th": "Kaya nga ako sa popcorn!",
    "rd": "까야 (응)아 아꼬 사 popcorn!",
    "ko": "그러니까 내가 팝콘이지!",
-   "note": "Nood tayo ng sine. = 영화 보자. · 영화 보러 가자고 할 때\nKaya nga! = 그러니까! · 상대 말을 받아 맞다고 할 때",
+   "note": "",
    "tags": [],
    "new": [],
    "lemmas": []
