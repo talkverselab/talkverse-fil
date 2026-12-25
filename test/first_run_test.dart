@@ -94,8 +94,14 @@ void main() {
     final src = File('lib/screens/sync_screen.dart').readAsStringSync();
     final keys = {
       for (final m in RegExp(r"trf?\('([^']+)'").allMatches(src)) m[1]!,
+      '나중에',
+      '멈추고 앱 먼저 열기',
+      // 앞서 나간 빌드(15 까지)가 쓰는 문구 — 서버 묶음에 남겨 둔다
       '그림을 내려받는 중',
       '그림 내려받기',
+      '그림 {0}장 · 약 {1}MB',
+      '처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.',
+      '나중에 — 그림 없이 먼저 열기',
     }..remove('필리핀어유니버스');
     expect(keys.length, greaterThan(6));
     for (final (code, _, _) in UiLang.langs.skip(1)) {

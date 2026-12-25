@@ -976,6 +976,15 @@
 "예: 세부 호텔에 늦게 도착해서 체크인": "VD: Đến khách sạn ở Cebu muộn và làm thủ tục nhận phòng",
 "Unti-unti lang · 천천히 꾸준히": "Unti-unti lang · Chậm mà đều",
 "그림 내려받기": "Tải hình ảnh",
-"그림을 내려받는 중": "Đang tải hình ảnh"
+"그림을 내려받는 중": "Đang tải hình ảnh",
+"학습 자료 내려받기": "Tải tài liệu học",
+"학습 자료를 내려받는 중": "Đang tải tài liệu học",
+"회화 음성 {0}개": "{0} đoạn âm thanh hội thoại",
+"그림 {0}장": "{0} hình",
+"약 {0}MB": "khoảng {0} MB",
+"모두 받았어요.": "Đã tải xong tất cả.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 「프로필 · 설정」에서 언제든 받을 수 있어요.": "Nếu chọn “Để sau”, ứng dụng sẽ mở mà không tải. Bạn có thể tải bất cứ lúc nào trong “Hồ sơ · Cài đặt”.",
+"{0}개를 받지 못했어요.": "Có {0} mục chưa tải được.",
+"다시 받기": "Tải lại"
 }
 }

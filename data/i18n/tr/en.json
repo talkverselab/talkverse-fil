@@ -976,6 +976,15 @@
 "예: 세부 호텔에 늦게 도착해서 체크인": "E.g. Arriving late at a hotel in Cebu and checking in",
 "Unti-unti lang · 천천히 꾸준히": "Unti-unti lang · Slowly but steadily",
 "그림 내려받기": "Download pictures",
-"그림을 내려받는 중": "Downloading pictures"
+"그림을 내려받는 중": "Downloading pictures",
+"학습 자료 내려받기": "Download study materials",
+"학습 자료를 내려받는 중": "Downloading study materials",
+"회화 음성 {0}개": "{0} dialogue audio clips",
+"그림 {0}장": "{0} pictures",
+"약 {0}MB": "about {0} MB",
+"모두 받았어요.": "Everything is downloaded.",
+"「나중에」를 고르면 받지 않고 앱을 엽니다. 「프로필 · 설정」에서 언제든 받을 수 있어요.": "If you choose “Later”, the app opens without downloading. You can download anytime in “Profile · Settings”.",
+"{0}개를 받지 못했어요.": "Items not downloaded: {0}",
+"다시 받기": "Download again"
 }
 }

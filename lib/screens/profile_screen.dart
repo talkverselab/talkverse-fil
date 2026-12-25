@@ -17,6 +17,8 @@ import '../services/dev_notes.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import 'dev_notes_screen.dart';
+import '../services/content_sync.dart';
+import 'sync_screen.dart';
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});
@@ -110,7 +112,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 letterSpacing: 2,
               )),
           const SizedBox(height: 8),
-          _SettingsGroup(items: [
+          // 내려받기가 나아가면 남은 개수도 바뀐다
+          ValueListenableBuilder(valueListenable: ContentSync.instance.progress, builder: (context, _, _) => _SettingsGroup(items: [
             // 통합 앱(Talkverse)에서만: 다른 언어 앱으로(2026-11-09)
             if (switchLanguage != null)
               _SettingItem(icon: Icons.swap_horiz, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 의 다른 언어로 이동'), onTap: switchLanguage!),
@@ -145,7 +148,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 title: tr('언어 / Language'),
                 subtitle: UiLang.nameOf(UiLang.code),
                 onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const UiLangSelectScreen()))),
-          ]),
+            // 「나중에」로 남은 것 이어 받기 — 다 받았으면 안 보인다(uk 공지 12-25 23:00)
+            if (SyncScreen.sizeText() case final size?)
+              _SettingItem(
+                  icon: Icons.download_outlined,
+                  title: tr('학습 자료 내려받기'),
+                  subtitle: size,
+                  onTap: () => openPane(context, (_) => const SyncScreen())),
+          ])),
           const SizedBox(height: 16),
           Text(tr('정보'),
               style: TextStyle(
