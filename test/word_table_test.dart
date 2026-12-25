@@ -1,6 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:filipino_universe/core/l10n.dart';
+import 'package:filipino_universe/core/ui_lang.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// 낱말 표(사용자 결정 12-26): 거친 말은 카드에 없고, 읽기는 한글이며, 모든 뜻이 20개 언어로 번역돼 있다.
@@ -30,5 +32,15 @@ void main() {
       expect([for (final w in words) if (!keys.contains(w['ko'])) w['w']], isEmpty, reason: d.path);
     }
     expect(n, 20);
+  });
+
+  test('낱말 뜻은 글자가 같은 화면 문구에 가리지 않는다(회사 = company, 화면 문구는 Office)', () {
+    final ui = UiLang.parse(File('assets/data/i18n/en.json').readAsStringSync());
+    final means = (json.decode(File('data/i18n/content_tr/en/words.json').readAsStringSync()) as Map).cast<String, String>();
+    UiLang.debugSet('en', ui, content: json.encode({'s': means}));
+    addTearDown(() => UiLang.debugSet('ko', const {}));
+    expect(showText('회사'), 'Office');
+    expect([for (final w in words) if (showMeaning(w['ko'] as String) != means[w['ko']]) w['w']], isEmpty);
+    expect(File('lib/screens/word_freq_screen.dart').readAsStringSync(), contains('showMeaning(w.ko)'));
   });
 }

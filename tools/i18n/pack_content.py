@@ -5,7 +5,7 @@
   python3 tools/i18n/pack_content.py --upload   # 서버 script/fil/i18n_content/<코드>.json 에 올린다
 
 원고 = data/i18n/content_tr/<코드>/*.json {한국어: 번역}. 앱(lib/core/ui_lang.dart)은 고른 언어의 묶음만 받아
-화면 문구 묶음 뒤에 얹는다. 그래서 화면 문구와 같은 키는 뺀다(화면 문구가 이긴다).
+화면 문구 묶음 뒤에 얹는다. 그래서 화면 문구와 같은 키는 뺀다(화면 문구가 이긴다). 낱말 뜻(words.json)만은 넣는다.
 `{name}` 이 든 문장은 앱이 이름을 넣은 뒤에 그리므로 틀(t)로 보낸다.
 """
 import json
@@ -52,7 +52,7 @@ def main():
         s, t, empty, han, ph = {}, [], 0, 0, 0
         for p in sorted([*d.glob('newconv_*.json'), *d.glob('words.json'), *d.glob('phrases.json'), *d.glob('grammar.json'), *d.glob('sense.json')]):  # 태국어앱에서 딸려 온 dialogues·vocab·wordsets 는 넣지 않는다
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
-                if ko in ui: continue
+                if ko in ui and p.name != 'words.json': continue   # 낱말 뜻은 화면 문구와 글자가 같아도 넣는다(앱 showMeaning 이 이것을 먼저 본다)
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue

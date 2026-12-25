@@ -271,7 +271,7 @@ class _WordTile extends StatelessWidget {
                   child: Text(w.word, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.khram)),
                 ),
                 if (w.ko.isNotEmpty)
-                  Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.khramLight)),
+                  Text(showMeaning(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.khramLight)),
               ],
             );
           },

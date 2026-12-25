@@ -46,6 +46,9 @@ String showText(String s) {
   return s;
 }
 
+/// 낱말 뜻 — 뜻풀이 묶음을 먼저 본다. 화면 문구에 글자가 같은 말이 있으면(회사 = 장소 이름 「Office」) 그 번역이 나오기 때문(12-26).
+String showMeaning(String ko) => UiLang.isKo ? ko : UiLang.content(ko) ?? showText(ko);
+
 /// UI 문구 — 고른 언어의 번역 묶음 → 옛 사전 → 없으면 한국어 그대로.
 String tr(String ko) => _find(ko);
 
