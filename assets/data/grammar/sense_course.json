@@ -15,7 +15,7 @@
      "note": "가게 계산대에서 주고받는 짧은 대화예요. po · na · lang · naman 이 어디에 끼는지 귀로 익혀 보세요.",
      "sentences": [
       {
-       "who": "Ate",
+       "who": "Ate Cely",
        "th": "Magandang umaga {po|1}!",
        "rd": "마간당 우마가 뽀!",
        "ko": "안녕하세{요|1}!"
@@ -27,7 +27,7 @@
        "ko": "안녕하세{요|1}. 물{만|2} 주세요."
       },
       {
-       "who": "Ate",
+       "who": "Ate Cely",
        "th": "Isa {lang|1} po {ba|2}?",
        "rd": "이사 랑 뽀 바?",
        "ko": "하나{만|1}{요?|2}"
@@ -39,7 +39,7 @@
        "ko": "네, 하나{만|1}요. 얼마{예요|2}?"
       },
       {
-       "who": "Ate",
+       "who": "Ate Cely",
        "th": "Bente pesos {lang|1} po.",
        "rd": "벤떼 뻬소스 랑 뽀.",
        "ko": "20페소{밖에|1} 안 해요."
@@ -51,7 +51,7 @@
        "ko": "싸{네요|1}!"
       },
       {
-       "who": "Ate",
+       "who": "Ate Cely",
        "th": "Oo {nga|1} po. May iba {pa|2} po ba?",
        "rd": "오오 (응)아 뽀. 마이 이바 빠 뽀 바?",
        "ko": "{그럼요|1}. {더|2} 필요한 거 있으세요?"
@@ -63,7 +63,7 @@
        "ko": "{이제|1} 없어요. 여기 돈이요."
       },
       {
-       "who": "Ate",
+       "who": "Ate Cely",
        "th": "Salamat po. Ingat po kayo!",
        "rd": "살라맛 뽀. 잉앗 뽀 까요!",
        "ko": "고맙습니다. 조심히 가세요!"
@@ -681,7 +681,7 @@
        "ko": "안녕하세요, 할머니. (손등 인사 드릴게{요|1}.)"
       },
       {
-       "who": "Lola",
+       "who": "Lola Remy",
        "th": "Kaawaan ka ng Diyos. Sino ka, {hijo|1}?",
        "rd": "까아와안 까 낭 죠스. 시노 까, hijo?",
        "ko": "복 받으렴. 누구니, {얘야|1}?"
@@ -693,7 +693,7 @@
        "ko": "저는 마르코 친구{예요|1}."
       },
       {
-       "who": "Lola",
+       "who": "Lola Remy",
        "th": "Ah, ganoon ba. Kumain ka na ba?",
        "rd": "아, 가노온 바. 꾸마인 까 나 바?",
        "ko": "아, 그렇구나. 밥은 먹었니?"
@@ -705,7 +705,7 @@
        "ko": "{네|1}, 먹었{습니다|2}. {할머니는|3} 어떻게 지내세요?"
       },
       {
-       "who": "Lola",
+       "who": "Lola Remy",
        "th": "Mabuti naman. Maupo ka muna.",
        "rd": "마부띠 나만. 마우뽀 까 무나.",
        "ko": "잘 지낸단다. 우선 앉으렴."
@@ -717,7 +717,7 @@
        "ko": "고맙습{니다|1}. {할머니|2} 댁이 참 예뻐{요|1}."
       },
       {
-       "who": "Lola",
+       "who": "Lola Remy",
        "th": "Salamat. Gusto mo ng kape?",
        "rd": "살라맛. 구스또 모 낭 까뻬?",
        "ko": "고맙구나. 커피 마실래?"
@@ -729,7 +729,7 @@
        "ko": "{괜찮습니다|1}, 저는 됐어{요|2}."
       },
       {
-       "who": "Lola",
+       "who": "Lola Remy",
        "th": "Sige. Sandali, tatawagin ko si Marco.",
        "rd": "시게. 산달리, 따따와긴 꼬 시 Marco.",
        "ko": "그래. 잠깐, 마르코 불러 줄게."
@@ -809,7 +809,7 @@
        "ko": "저기요, 주문{해도 될까요|1}?"
       },
       {
-       "who": "Waiter",
+       "who": "Kuya Jerome",
        "th": "Opo. Ano po ang order ninyo?",
        "rd": "오뽀. 아노 뽀 앙 order 니뇨?",
        "ko": "네. 뭐로 드릴까요?"
@@ -821,7 +821,7 @@
        "ko": "시니강 하나요. 밥{도 추가해 주세요|1}."
       },
       {
-       "who": "Waiter",
+       "who": "Kuya Jerome",
        "th": "Sige po. Inumin po?",
        "rd": "시게 뽀. 이누민 뽀?",
        "ko": "알겠습니다. 음료는요?"
@@ -833,7 +833,7 @@
        "ko": "물이면 돼요. 휴지도 {좀 주세요|1}."
       },
       {
-       "who": "Waiter",
+       "who": "Kuya Jerome",
        "th": "Heto po. May kailangan pa po ba kayo?",
        "rd": "헤또 뽀. 마이 까일랑안 빠 뽀 바 까요?",
        "ko": "여기 있습니다. 더 필요한 거 있으세요?"
@@ -845,7 +845,7 @@
        "ko": "창가로 옮겨{도 될까요|1}?"
       },
       {
-       "who": "Waiter",
+       "who": "Kuya Jerome",
        "th": "{Puwede|1} po. Dito po tayo.",
        "rd": "뿌웨데 뽀. 디또 뽀 따요.",
        "ko": "{됩니다|1}. 이쪽으로 가시죠."
@@ -857,7 +857,7 @@
        "ko": "고맙습니다. 제 휴대폰도 {충전 좀 해 주세요|1}."
       },
       {
-       "who": "Waiter",
+       "who": "Kuya Jerome",
        "th": "Sige po, {wala pong problema|1}.",
        "rd": "시게 뽀, 왈라 뽕 쁘롭레마.",
        "ko": "네, {문제없습니다|1}."
@@ -931,7 +931,7 @@
      "note": "집에서 형제끼리 나누는 대화예요. bumili(누가 샀나)와 binili(무엇을 샀나)가 어떻게 갈리는지 들어 보세요.",
      "sentences": [
       {
-       "who": "Ate",
+       "who": "Ate Rica",
        "th": "Sino ang {kumain|1} ng cake ko?",
        "rd": "시노 앙 꾸마인 낭 cake 꼬?",
        "ko": "누가 내 케이크 {먹었어|1}?"
@@ -943,7 +943,7 @@
        "ko": "나 아니야! 오빠가 {먹었어|1}."
       },
       {
-       "who": "Ate",
+       "who": "Ate Rica",
        "th": "{Binili|1} ko 'yon kahapon para sa birthday ni Nanay!",
        "rd": "비닐리 꼬 욘 까하뽄 빠라 사 birthday 니 나나이!",
        "ko": "그거 엄마 생신 축하하려고 어제 내가 {산 건데|1}!"
@@ -955,7 +955,7 @@
        "ko": "걱정 마. 내가 새로 {사 올게|1}."
       },
       {
-       "who": "Ate",
+       "who": "Ate Rica",
        "th": "Saan ka {bibili|1}?",
        "rd": "사안 까 비빌리?",
        "ko": "어디서 {살 건데|1}?"
@@ -967,7 +967,7 @@
        "ko": "모퉁이 빵집에서. 그 초콜릿 케이크로 {살게|1}."
       },
       {
-       "who": "Ate",
+       "who": "Ate Rica",
        "th": "Sige. {Ilagay|1} mo sa ref pag-uwi mo.",
        "rd": "시게. 일라가이 모 사 ref 빡우위 모.",
        "ko": "그래. 돌아오면 냉장고에 {넣어 둬|1}."
@@ -979,7 +979,7 @@
        "ko": "응. 오빠한테도 {말해 둘게|1}."
       },
       {
-       "who": "Ate",
+       "who": "Ate Rica",
        "th": "{Tulungan|1} mo rin akong maghanda mamaya.",
        "rd": "뚤룽안 모 린 아꽁 막한다 마마야.",
        "ko": "이따 준비하는 것도 좀 {도와줘|1}."
@@ -1065,7 +1065,7 @@
        "ko": "{흰|1} 셔츠 있어요?"
       },
       {
-       "who": "Tindera",
+       "who": "Aling Fely",
        "th": "Meron po. Ito po, {bagong|1} dating.",
        "rd": "메론 뽀. 이또 뽀, 바공 다띵.",
        "ko": "있어요. 이거요, {새로|1} 들어온 거예요."
@@ -1077,7 +1077,7 @@
        "ko": "예쁘네요. {더 큰|1} 사이즈 있어요?"
       },
       {
-       "who": "Tindera",
+       "who": "Aling Fely",
        "th": "Opo. Ito po ang {mas malaking|1} size.",
        "rd": "오뽀. 이또 뽀 앙 마스 말라낑 size.",
        "ko": "네. 이게 {더 큰|1} 사이즈예요."
@@ -1089,7 +1089,7 @@
        "ko": "고맙습니다. {검은|1} 바지도 사고 싶어요."
       },
       {
-       "who": "Tindera",
+       "who": "Aling Fely",
        "th": "Ito po, {manipis na|1} tela, {magandang|2} klase.",
        "rd": "이또 뽀, 마니삐스 나 뗄라, 마간당 끌라세.",
        "ko": "이거요, {얇은|1} 천이고 {좋은|2} 물건이에요."
@@ -1101,7 +1101,7 @@
        "ko": "이 {두|1} 개 얼마예요?"
       },
       {
-       "who": "Tindera",
+       "who": "Aling Fely",
        "th": "{Isang|1} libo po lahat.",
        "rd": "이상 리보 뽀 라핫.",
        "ko": "다 해서 {천|1} 페소예요."
@@ -1113,7 +1113,7 @@
        "ko": "{싼|1} 벨트 있어요?"
       },
       {
-       "who": "Tindera",
+       "who": "Aling Fely",
        "th": "Meron po, 'yung {brown na|1} sinturon doon.",
        "rd": "메론 뽀, 융 브로우느 나 신뚜론 도온.",
        "ko": "있어요, 저기 {갈색|1} 벨트요."

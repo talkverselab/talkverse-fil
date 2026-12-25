@@ -158,7 +158,7 @@ B|Balik po kayo! May libreng halo-halo sa birthday n’yo.|또 오세요! 생일
 +|Bill out po.|계산할게요.|식당에서 계산서를 달라고 할 때
 +|Puwede po bang …?|… 돼요?|되는지 물을 때
 +|Nabusog po ba kayo?|배부르게 드셨어요?|식사가 어땠는지 묻는 인사
-@l1_sh_14|Barista|카페에서 커피 주문|카페 계산대. {name}이 커피를 주문한다.
+@l1_sh_14|Kuya Jasper|카페에서 커피 주문|카페 계산대. {name}이 커피를 주문한다.
 A|Hi! Isang iced latte po.|안녕하세요! 아이스 라테 하나요.
 B|Anong size po?|사이즈는요?
 A|Medium lang po.|미디엄이요.
@@ -182,7 +182,7 @@ B|Hindi ’yan masikip, fit lang! Bagay sa ’yo!|그건 끼는 게 아니라 �
 +|May … po ba nito?|이거 … 있어요?|다른 크기·색이 있는지 물을 때
 +|Puwede ko po bang isukat?|입어 봐도 돼요?|옷을 입어 보고 싶을 때
 +|Bagay sa ’yo!|잘 어울려!|옷이나 머리가 어울린다고 할 때
-@l1_sh_16|Pharmacist|약국에서|약국. {name}이 머리가 아파서 약을 산다.
+@l1_sh_16|Ate Rowena|약국에서|약국. {name}이 머리가 아파서 약을 산다.
 A|Ate, may gamot po ba kayo sa sakit ng ulo?|저기요, 두통약 있어요?
 B|Meron po. Kailan pa po sumasakit?|있어요. 언제부터 아프셨어요?
 A|Kaninang umaga pa po.|오늘 아침부터요.
@@ -194,7 +194,7 @@ B|Ten pesos lang po. Pero ang totoong gamot diyan, tulog!|10페소예요. 근데
 +|May gamot po ba kayo sa …?|… 약 있어요?|약국에서 약을 찾을 때
 +|Kailan pa?|언제부터요?|언제 시작됐는지 물을 때
 +|Puyat lang ako.|잠을 못 자서 그래요.|피곤한 까닭을 말할 때
-@l1_sh_17|Receptionist|호텔 체크인|호텔 프런트. {name}이 예약한 방에 체크인한다.
+@l1_sh_17|Ms. Camille|호텔 체크인|호텔 프런트. {name}이 예약한 방에 체크인한다.
 A|Good afternoon po. May reservation po ako.|안녕하세요. 예약했어요.
 B|Good afternoon po! Ano pong pangalan n’yo?|안녕하세요! 성함이요?
 A|{name} po. Dalawang gabi.|{name}이요. 이틀 밤이요.
@@ -350,7 +350,7 @@ B|Ayos! Lahat ng tsismis, nandoon!|좋아! 소문은 다 거기 있거든!
 +|Puwede ko po bang makuha ang number n’yo?|전화번호 좀 알 수 있을까요?|연락처를 물을 때
 +|Oo naman.|그럼.|흔쾌히 된다고 할 때
 +|Para saan?|뭐에 쓰게?|쓰임을 물을 때
-@l1_sh_30|Teller|환전하기|환전소. {name}이 달러를 페소로 바꾼다.
+@l1_sh_30|Ate Marissa|환전하기|환전소. {name}이 달러를 페소로 바꾼다.
 A|Good morning po. Magpapapalit po ako ng dollars.|안녕하세요. 달러 환전하려고요.
 B|Magkano po?|얼마요?
 A|Two hundred dollars po. Magkano po ang palitan ngayon?|200달러요. 오늘 환율이 얼마예요?
@@ -386,7 +386,7 @@ B|Halika na, dito ka na lang kumain!|이리 와, 그냥 여기서 먹어!
 +|Tao po!|계세요!|남의 집 문 앞에서 부를 때
 +|Puwede po bang makahingi ng …?|… 좀 얻을 수 있을까요?|조금 나눠 달라고 할 때
 +|Halika na!|이리 와!|가까이 오라고 부를 때
-@l1_sh_33|Kuya Guard|성당에 들어가도 돼요|오래된 성당 앞. {name}이 경비원에게 묻는다.
+@l1_sh_33|Kuya Noel|성당에 들어가도 돼요|오래된 성당 앞. {name}이 경비원에게 묻는다.
 A|Kuya, puwede po bang pumasok sa simbahan?|저기요, 성당에 들어가도 돼요?
 B|Puwede po, bukas po ’yan sa lahat.|그럼요, 누구에게나 열려 있어요.
 A|Kailangan po bang magbayad?|돈 내야 해요?
@@ -410,7 +410,7 @@ B|Bilisan mo, lulubog na ang araw!|빨리 해, 해 다 진다!
 +|Ang ganda ng …!|… 예쁘다!|보기 좋은 것에 감탄할 때
 +|Picturan mo naman ako!|나 사진 좀 찍어 줘!|사진을 부탁할 때
 +|Isa pa!|한 번 더!|다시 해 달라고 할 때
-@l1_sh_35|Manong Driver|지프니에서 내리기|지프니 안. {name}이 요금을 내고 내릴 곳을 말한다.
+@l1_sh_35|Manong Lito|지프니에서 내리기|지프니 안. {name}이 요금을 내고 내릴 곳을 말한다.
 A|Bayad po! Isa, sa Cubao.|요금이요! 한 명, 쿠바오까지.
 B|Saan galing?|어디서 탔어요?
 A|Sa Katipunan po.|카티푸난에서요.
@@ -434,7 +434,7 @@ B|Uminom ka ng gamot. Tapos bukas, lima lang!|약 먹어. 그리고 내일은 �
 +|Ang sakit ng … ko.|… 아파.|아픈 데를 말할 때
 +|Anong kinain mo?|뭐 먹었어?|탈이 난 까닭을 물을 때
 +|Uminom ka ng gamot.|약 먹어.|약을 먹으라고 할 때
-@l1_sh_37|Kuya Waiter|휴대폰을 두고 갔어요|식당. {name}이 두고 간 휴대폰을 찾으러 돌아온다.
+@l1_sh_37|Kuya Jerome|휴대폰을 두고 갔어요|식당. {name}이 두고 간 휴대폰을 찾으러 돌아온다.
 A|Kuya, naiwan ko po yata ’yung cellphone ko rito.|저기요, 여기 휴대폰을 두고 간 것 같아요.
 B|Anong kulay po?|무슨 색이에요?
 A|Itim po, may sticker na pusa sa likod.|검은색이고, 뒤에 고양이 스티커가 붙어 있어요.

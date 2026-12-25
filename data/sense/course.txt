@@ -1,14 +1,14 @@
 # 언어감각 익히기 — 형식: @id|제목|외울 대화 머리말 / S|말하는 이|필리핀어({낱말|번호} = 색칠)|한국어 / F|각주 / R|참고 제목 / P|머리|풀이
 @L1|말맛을 내는 짧은 말|가게 계산대에서 주고받는 짧은 대화예요. po · na · lang · naman 이 어디에 끼는지 귀로 익혀 보세요.
-S|Ate|Magandang umaga {po|1}!|안녕하세{요|1}!
+S|Ate Cely|Magandang umaga {po|1}!|안녕하세{요|1}!
 S|나|Magandang umaga {po|1}. Tubig {lang|2} po.|안녕하세{요|1}. 물{만|2} 주세요.
-S|Ate|Isa {lang|1} po {ba|2}?|하나{만|1}{요?|2}
+S|Ate Cely|Isa {lang|1} po {ba|2}?|하나{만|1}{요?|2}
 S|나|Opo, isa {lang|1}. Magkano {po|2}?|네, 하나{만|1}요. 얼마{예요|2}?
-S|Ate|Bente pesos {lang|1} po.|20페소{밖에|1} 안 해요.
+S|Ate Cely|Bente pesos {lang|1} po.|20페소{밖에|1} 안 해요.
 S|나|Ang mura {naman|1}!|싸{네요|1}!
-S|Ate|Oo {nga|1} po. May iba {pa|2} po ba?|{그럼요|1}. {더|2} 필요한 거 있으세요?
+S|Ate Cely|Oo {nga|1} po. May iba {pa|2} po ba?|{그럼요|1}. {더|2} 필요한 거 있으세요?
 S|나|Wala {na|1} po. Ito po ang bayad.|{이제|1} 없어요. 여기 돈이요.
-S|Ate|Salamat po. Ingat po kayo!|고맙습니다. 조심히 가세요!
+S|Ate Cely|Salamat po. Ingat po kayo!|고맙습니다. 조심히 가세요!
 S|나|Salamat {din|1} po!|저{도|1} 고맙습니다!
 F|po 는 문장의 첫 덩이 바로 뒤에 온다. 한국어 「요」처럼 문장 끝이 아니다.
 F|lang(~만) · na(이제) · pa(더) · naman · nga 는 뜻보다 말투를 만든다. 통째로 외우는 편이 빠르다.
@@ -120,15 +120,15 @@ P|kanina · mamaya|아까 · 이따. 같은 날 안에서 쓴다.
 P|kahapon · bukas|어제 · 내일.
 @L6|높임말 익히기|친구네 할머니께 인사드리는 날이에요. po 가 어디에 들어가고 대명사가 어떻게 바뀌는지 익혀 보세요.
 S|나|Magandang hapon {po|1}, Lola. Mano {po|1}.|안녕하세요, 할머니. (손등 인사 드릴게{요|1}.)
-S|Lola|Kaawaan ka ng Diyos. Sino ka, {hijo|1}?|복 받으렴. 누구니, {얘야|1}?
+S|Lola Remy|Kaawaan ka ng Diyos. Sino ka, {hijo|1}?|복 받으렴. 누구니, {얘야|1}?
 S|나|Kaibigan {po|1} ako ni Marco.|저는 마르코 친구{예요|1}.
-S|Lola|Ah, ganoon ba. Kumain ka na ba?|아, 그렇구나. 밥은 먹었니?
+S|Lola Remy|Ah, ganoon ba. Kumain ka na ba?|아, 그렇구나. 밥은 먹었니?
 S|나|{Opo|1}, kumain na {po|2} ako. Kumusta po {kayo|3}?|{네|1}, 먹었{습니다|2}. {할머니는|3} 어떻게 지내세요?
-S|Lola|Mabuti naman. Maupo ka muna.|잘 지낸단다. 우선 앉으렴.
+S|Lola Remy|Mabuti naman. Maupo ka muna.|잘 지낸단다. 우선 앉으렴.
 S|나|Salamat {po|1}. Ang ganda {po|1} ng bahay {ninyo|2}.|고맙습{니다|1}. {할머니|2} 댁이 참 예뻐{요|1}.
-S|Lola|Salamat. Gusto mo ng kape?|고맙구나. 커피 마실래?
+S|Lola Remy|Salamat. Gusto mo ng kape?|고맙구나. 커피 마실래?
 S|나|{Huwag na po|1}, okay lang {po|2} ako.|{괜찮습니다|1}, 저는 됐어{요|2}.
-S|Lola|Sige. Sandali, tatawagin ko si Marco.|그래. 잠깐, 마르코 불러 줄게.
+S|Lola Remy|Sige. Sandali, tatawagin ko si Marco.|그래. 잠깐, 마르코 불러 줄게.
 F|어른에게는 po 를 넣고, ka · mo 대신 kayo · ninyo 를 쓴다. 대답은 oo 가 아니라 opo.
 F|Mano po 는 어른의 손등을 자기 이마에 대는 인사다.
 F|어른은 아랫사람에게 po 없이 말한다. hijo(남) · hija(여)는 「얘야」.
@@ -143,15 +143,15 @@ P|부르는 말|Lolo · Lola(할아버지·할머니), Tito · Tita(아저씨·�
 P|huwag na po|사양할 때. 「괜찮습니다, 안 주셔도 돼요」.
 @L7|부탁하고 허락받기|식당에서 주문하고 부탁하는 대화예요. paki- 와 puwede 를 통째로 익혀 보세요.
 S|나|Excuse me po, {puwede|1} po bang umorder?|저기요, 주문{해도 될까요|1}?
-S|Waiter|Opo. Ano po ang order ninyo?|네. 뭐로 드릴까요?
+S|Kuya Jerome|Opo. Ano po ang order ninyo?|네. 뭐로 드릴까요?
 S|나|Isang sinigang po. {Pakidagdagan|1} po ng kanin.|시니강 하나요. 밥{도 추가해 주세요|1}.
-S|Waiter|Sige po. Inumin po?|알겠습니다. 음료는요?
+S|Kuya Jerome|Sige po. Inumin po?|알겠습니다. 음료는요?
 S|나|Tubig lang po. {Pahingi|1} rin po ng tissue.|물이면 돼요. 휴지도 {좀 주세요|1}.
-S|Waiter|Heto po. May kailangan pa po ba kayo?|여기 있습니다. 더 필요한 거 있으세요?
+S|Kuya Jerome|Heto po. May kailangan pa po ba kayo?|여기 있습니다. 더 필요한 거 있으세요?
 S|나|{Puwede|1} po bang lumipat sa tabi ng bintana?|창가로 옮겨{도 될까요|1}?
-S|Waiter|{Puwede|1} po. Dito po tayo.|{됩니다|1}. 이쪽으로 가시죠.
+S|Kuya Jerome|{Puwede|1} po. Dito po tayo.|{됩니다|1}. 이쪽으로 가시죠.
 S|나|Salamat po. {Paki-charge|1} na rin po itong cellphone ko.|고맙습니다. 제 휴대폰도 {충전 좀 해 주세요|1}.
-S|Waiter|Sige po, {wala pong problema|1}.|네, {문제없습니다|1}.
+S|Kuya Jerome|Sige po, {wala pong problema|1}.|네, {문제없습니다|1}.
 F|paki- 를 동사 어근 앞에 붙이면 「~해 주세요」가 된다. 영어 낱말에도 붙는다(paki-charge).
 F|Pahingi ng ~ 는 「~ 좀 주세요」. 값을 치르지 않고 얻는 것을 청할 때 쓴다.
 F|Puwede bang + 동사 기본꼴? 은 허락을 구하는 틀이다. 말할 때는 pwede.
@@ -165,15 +165,15 @@ P|sige  그래요 · 좋아요|받아들이는 대답.
 P|sandali lang  잠깐만요|기다려 달라고 할 때.
 P|pasensiya na  미안해요|부탁을 못 들어줄 때, 폐를 끼칠 때.
 @L8|누가 했나, 무엇을 했나|집에서 형제끼리 나누는 대화예요. bumili(누가 샀나)와 binili(무엇을 샀나)가 어떻게 갈리는지 들어 보세요.
-S|Ate|Sino ang {kumain|1} ng cake ko?|누가 내 케이크 {먹었어|1}?
+S|Ate Rica|Sino ang {kumain|1} ng cake ko?|누가 내 케이크 {먹었어|1}?
 S|나|Hindi ako! Si Kuya ang {kumain|1}.|나 아니야! 오빠가 {먹었어|1}.
-S|Ate|{Binili|1} ko 'yon kahapon para sa birthday ni Nanay!|그거 엄마 생신 축하하려고 어제 내가 {산 건데|1}!
+S|Ate Rica|{Binili|1} ko 'yon kahapon para sa birthday ni Nanay!|그거 엄마 생신 축하하려고 어제 내가 {산 건데|1}!
 S|나|Huwag kang mag-alala. {Bibili|1} ako ng bago.|걱정 마. 내가 새로 {사 올게|1}.
-S|Ate|Saan ka {bibili|1}?|어디서 {살 건데|1}?
+S|Ate Rica|Saan ka {bibili|1}?|어디서 {살 건데|1}?
 S|나|Sa bakery sa kanto. {Bibilhin|1} ko 'yung tsokolate.|모퉁이 빵집에서. 그 초콜릿 케이크로 {살게|1}.
-S|Ate|Sige. {Ilagay|1} mo sa ref pag-uwi mo.|그래. 돌아오면 냉장고에 {넣어 둬|1}.
+S|Ate Rica|Sige. {Ilagay|1} mo sa ref pag-uwi mo.|그래. 돌아오면 냉장고에 {넣어 둬|1}.
 S|나|Oo. {Sasabihin|1} ko rin kay Kuya.|응. 오빠한테도 {말해 둘게|1}.
-S|Ate|{Tulungan|1} mo rin akong maghanda mamaya.|이따 준비하는 것도 좀 {도와줘|1}.
+S|Ate Rica|{Tulungan|1} mo rin akong maghanda mamaya.|이따 준비하는 것도 좀 {도와줘|1}.
 S|나|Sige, {tutulungan|1} kita.|그래, {도와줄게|1}.
 F|하는 사람이 주제면 -um-·mag- 동사(kumain, bibili), 대상이 주제면 -in·i-·-an 동사(binili, ilagay, tulungan).
 F|대상 쪽 동사에서는 하는 사람이 ko · mo · niya 로 나온다: Binili ko = 내가 샀다.
@@ -189,15 +189,15 @@ P|kita  내가 너를|Mahal kita = 사랑해.
 P|언제 대상 쪽을 쓰나|「그 책」「이것」처럼 정해진 것을 말할 때.
 @L9|이음말 na · -ng|옷 가게에서 옷을 고르는 대화예요. 꾸미는 말과 명사 사이에 끼는 na 와 -ng 를 익혀 보세요.
 S|나|May {puting|1} polo po ba kayo?|{흰|1} 셔츠 있어요?
-S|Tindera|Meron po. Ito po, {bagong|1} dating.|있어요. 이거요, {새로|1} 들어온 거예요.
+S|Aling Fely|Meron po. Ito po, {bagong|1} dating.|있어요. 이거요, {새로|1} 들어온 거예요.
 S|나|Maganda. May {mas malaking|1} size po ba?|예쁘네요. {더 큰|1} 사이즈 있어요?
-S|Tindera|Opo. Ito po ang {mas malaking|1} size.|네. 이게 {더 큰|1} 사이즈예요.
+S|Aling Fely|Opo. Ito po ang {mas malaking|1} size.|네. 이게 {더 큰|1} 사이즈예요.
 S|나|Salamat. Gusto ko rin ng {itim na|1} pantalon.|고맙습니다. {검은|1} 바지도 사고 싶어요.
-S|Tindera|Ito po, {manipis na|1} tela, {magandang|2} klase.|이거요, {얇은|1} 천이고 {좋은|2} 물건이에요.
+S|Aling Fely|Ito po, {manipis na|1} tela, {magandang|2} klase.|이거요, {얇은|1} 천이고 {좋은|2} 물건이에요.
 S|나|Magkano po ang {dalawang|1} ito?|이 {두|1} 개 얼마예요?
-S|Tindera|{Isang|1} libo po lahat.|다 해서 {천|1} 페소예요.
+S|Aling Fely|{Isang|1} libo po lahat.|다 해서 {천|1} 페소예요.
 S|나|May {murang|1} sinturon po ba?|{싼|1} 벨트 있어요?
-S|Tindera|Meron po, 'yung {brown na|1} sinturon doon.|있어요, 저기 {갈색|1} 벨트요.
+S|Aling Fely|Meron po, 'yung {brown na|1} sinturon doon.|있어요, 저기 {갈색|1} 벨트요.
 F|앞 낱말이 모음으로 끝나면 -ng 를 붙이고(bagong), n 으로 끝나면 g 만 덧붙이고(isang), 그 밖의 자음 뒤에는 na 를 띄어 쓴다(itim na).
 F|수도 이음말을 받는다: isang, dalawang, tatlong.
 F|mas 는 「더」. mas malaki = 더 큰.

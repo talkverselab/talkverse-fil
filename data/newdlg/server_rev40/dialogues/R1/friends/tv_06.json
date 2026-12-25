@@ -1,0 +1,196 @@
+{
+ "id": "tv_06",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "호칭 필수 회화 · 할머니도 아떼?",
+ "emoji": "👵",
+ "scene": "일요일 점심, 친구 믹스의 집. {name}이 문 앞에서 호칭을 배우고 들어가 믹스의 가족을 만난다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Migs",
+  "C": "Lola",
+  "D": "Tita Malou"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "손윗사람 부르기: Kuya(형·오빠)·Ate(누나·언니) · Tito(아저씨)·Tita(아주머니) · Lolo(할아버지)·Lola(할머니) · 끝에 po",
+ "expressions": [],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "th": "Tandaan mo: 'pag mas matanda sa'yo, Kuya o Ate ang tawag.",
+   "rd": "딴다안 모: 빡 마스 마딴다 사요, 꾸야 오 아떼 앙 따왁.",
+   "ko": "기억해. 너보다 나이가 많으면 '꾸야'나 '아떼'라고 불러.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "th": "E paano ang nanay at tatay ng kaibigan?",
+   "rd": "에 빠아노 앙 나나이 앗 따따이 낭 까이비간?",
+   "ko": "그럼 친구의 엄마 아빠는 어떻게 불러?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "th": "Tito at Tita. Sa matatanda, Lolo at Lola. At laging may \"po\".",
+   "rd": "띠또 앗 띠따. 사 마따딴다, 롤로 앗 롤라. 앗 라깅 마이 뽀.",
+   "ko": "'띠또'와 '띠따'. 어르신은 '롤로', '롤라'. 그리고 항상 '뽀'를 붙여.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "th": "Kuya, Ate, Tito, Tita, Lolo, Lola… po. Kaya ko 'to!",
+   "rd": "꾸야, 아떼, 띠또, 띠따, 롤로, 롤라… 뽀. 까야 꼬 또!",
+   "ko": "꾸야, 아떼, 띠또, 띠따, 롤로, 롤라… 뽀. 할 수 있어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "D",
+   "th": "Uy, ikaw pala ang kaibigan ni Migs! Pasok ka!",
+   "rd": "우이, 이까우 빨라 앙 까이비간 니 믹스! 빠속 까!",
+   "ko": "어머, 네가 믹스 친구구나! 들어와!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "th": "Magandang tanghali po, Tita!",
+   "rd": "마간당 땅할리 뽀, 띠따!",
+   "ko": "안녕하세요, 아주머니!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "D",
+   "th": "Ang galang naman! Kain tayo, ha.",
+   "rd": "앙 갈랑 나만! 까인 따요, 하.",
+   "ko": "예의도 바르네! 같이 밥 먹자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "th": "Sino 'yang bisita?",
+   "rd": "시노 양 비시따?",
+   "ko": "거기 그 손님은 누구니?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Magandang tanghali po… Ate!",
+   "rd": "마간당 땅할리 뽀… 아떼!",
+   "ko": "안녕하세요… 누나!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ate?! Lola ko 'yan!",
+   "rd": "아떼?! 롤라 꼬 얀!",
+   "ko": "누나라니?! 우리 할머니야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ay, sorry po! Lola po pala!",
+   "rd": "아이, 소리 뽀! 롤라 뽀 빨라!",
+   "ko": "아, 죄송해요! 할머니셨군요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "th": "Ate daw ako! Narinig n'yo? Mukha pa akong bata!",
+   "rd": "아떼 다우 아꼬! 나리닉 뇨? 묵하 빠 아꽁 바따!",
+   "ko": "나보고 누나래! 다들 들었지? 내가 아직 젊어 보이나 봐!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "th": "Migs, ibigay mo sa bisita ang pinakamalaking piraso ng manok!",
+   "rd": "믹스, 이비가이 모 사 비시따 앙 삐나까말라낑 삐라소 낭 마녹!",
+   "ko": "믹스, 제일 큰 닭고기 조각은 손님한테 드려라!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Lola naman! Paano po ako?",
+   "rd": "롤라 나만! 빠아노 뽀 아꼬?",
+   "ko": "할머니도 참! 그럼 저는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "D",
+   "th": "Teka, bakit ako Tita lang? Ate na rin ang itawag mo sa akin!",
+   "rd": "떼까, 바낏 아꼬 띠따 랑? 아떼 나 린 앙 이따왁 모 사 아낀!",
+   "ko": "잠깐, 왜 나만 아주머니야? 나도 누나라고 불러 줘!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ],
+ "series": "토크버스 필수 회화"
+}
