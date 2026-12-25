@@ -7,7 +7,8 @@ _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈�
 - **낱말(다음 빌드부터)**: puta 뺌(`fil_lemma_ko.tsv` 비고 「욕설(뺌)」), bakla 뜻 바꿈. 절벽 낱말 1,128개.
 - **태국 자료 정리(다음 빌드부터)**: 가려 두었던 태국어앱 화면·서비스·자료·글꼴 2종·쓰지 않는 패키지(drift·csv·record·speech_to_text·talkverse_pitch)를 지움. **되살릴 때는 git 34340c6 에서 꺼낸다.** 다시 들어오는지는 `test/thai_leftover_test.dart` 가 본다. 태국 글자 표시용 이름(`thai_decor.dart`, `AppColors.khram` 따위)은 코드 이름일 뿐이라 둠.
 - 독음 단추는 켬·끔 둘만(성조·로마자 단계는 태국어 자료가 있어야 해서 뺌). 진행 탭은 달성률·배지만.
-- 서버에만 남은 옛 파일 셋(`grammar/sfp`·`opi/practice_th`·`sentences/th_l0_sentences`)은 `tools/script_publish.py` `SERVER_ONLY` 가 목록에 이어 적는다 — uk 에 지우기를 부탁함. 지웠다는 답이 오면 여기서 빼고 다시 올린다.
+- 서버에만 남은 옛 파일 셋(`grammar/sfp`·`opi/practice_th`·`sentences/th_l0_sentences`)은 `tools/script_publish.py` `SERVER_ONLY` 가 목록에 이어 적는다 — 깔린 앱이 아직 받으므로 **새 빌드가 나올 때까지 그대로**. 빌드가 나오면 `SERVER_ONLY` 에서 빼고 올린 뒤 uk 에 알리면 uk 가 파일을 지운다(12-25 uk).
+- **첫 실행 순서(다음 빌드부터)**: 내려받기 → 화면 언어 → 홈(`embed.dart` `firstRunHome`). 고르기 전에는 기기 언어로 짐작해 내려받기 화면을 보이고, 목록에 없는 말(필리핀어 기기 포함)은 영어. 내려받기 제목은 「그림 내려받기」→「그림을 내려받는 중」. 시험 `test/first_run_test.dart`. 번역 묶음은 서버에 아직 안 올림(다음 원고 올림 때 같이 감) — 다음 빌드 때 한국어 기기에 새로 깔아 홈까지 가는지 볼 것.
 - 화면 번역: 이미 깔린 앱이 쓰는 문구는 `extra_keys.json` 에 남김. 태국 문구 89개만 뺌(깔린 앱에서는 앱 안 옛 사전으로 나온다).
 - **녹음 견주기**: 녹음 글이 지금 원고와 다르면 소리도 화면 글도 원고를 따름(`audioFitsScript`). **안드로이드 구독** 바꿔 사기·이미 산 것 확인·만료일도 고침.
 - **다음 빌드에서 볼 것**: iOS `pod install`(뺀 패키지), 마이크·음성 인식 설명을 Info.plist 에서 뺐으니 업로드가 통과하는지, 넓은 화면 첫 그림(동네 지도), 회화·진행·프로필 화면, 옛 앱 위에 깔았을 때 기록이 남는지, 안드로이드 구독 실제 결제.

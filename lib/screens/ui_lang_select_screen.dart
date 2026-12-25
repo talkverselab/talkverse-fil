@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart' hide Text;
-import '../core/tr_text.dart';
+import 'package:flutter/material.dart'; // 번역하는 Text(tr_text)를 쓰지 않는다 — 언어 이름은 제 글자로, 제목은 두 말로 고정
 
 import '../core/platform.dart';
 import '../core/theme.dart';

@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart' show WidgetsBinding;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
@@ -68,16 +69,16 @@ class UiLang {
       if (c != null) await p.setString(_key, c);
     }
     chosen = c != null;
-    code = c != null && has(c) ? c : 'ko';
+    // 아직 안 골랐으면 기기 언어로 짐작해 둔다 — 첫 실행의 내려받기 화면이 언어 고르기보다 먼저 나온다(uk 공지 12-25). chosen 은 false 그대로라 고르기 화면은 나온다.
+    code = c == null ? guess() : (has(c) ? c : 'ko');
     await _load();
     notifier.value = code;
   }
 
-  /// 기기 언어에서 짐작한 첫 제안.
+  /// 기기 언어에서 짐작한 첫 제안. 목록에 없는 말(필리핀어 기기 포함 — 가르치는 말이라 목록에 없음)은 영어.
   static String guess() {
-    final l = PlatformDispatcher.instance.locale.languageCode;
+    final l = WidgetsBinding.instance.platformDispatcher.locale.languageCode;
     if (l == 'zh') return 'zh-Hant';
-    if (l == 'tl') return 'fil';
     return has(l) ? l : 'en';
   }
 

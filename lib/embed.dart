@@ -109,10 +109,16 @@ class FilipinoUniverseApp extends StatelessWidget {
               child: DisplayFeatureInset(child: DevNoteOverlay(child: child ?? const SizedBox.shrink())),
             );
           },
-          home: _FirstLang(child: syncFirst && !SyncScreen.passed ? const SyncScreen(next: MainScreen()) : const MainScreen()),
+          home: firstRunHome(syncFirst: syncFirst, home: const MainScreen()),
       ),
     );
   }
+}
+
+/// 첫 실행 순서 = 내려받기 → 화면 언어 고르기 → 홈(사용자 확정 12-08). 두 번째부터는 받을 것이 있을 때만 내려받기, 아니면 바로 홈.
+Widget firstRunHome({required bool syncFirst, required Widget home}) {
+  final next = _FirstLang(child: home);
+  return syncFirst && !SyncScreen.passed ? SyncScreen(next: next) : next;
 }
 
 /// 처음 켰을 때 화면 언어를 한 번 묻는다(사용자 지시 2026-12-03). 고른 뒤에는 그대로 [child].
