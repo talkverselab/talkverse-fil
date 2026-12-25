@@ -1,0 +1,4 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+8 | 고침 | Sige na nga. Apat na digit na lang, 'di ba? | 알았어, 그래. 네 자리 남았지? | ①②④⑤ 가게 입말로 무난하고 10번과 이어지지만, 문맥 없이 「Apat na lang」만 두면 「4페소만/4개만」으로 들릴 수 있어 「Apat na digit na lang」처럼 자릿수 단서를 붙여야 바로 이해된다.
+9 | 고침 | Dalawa, tatlo… anim? Ay, hindi, walo po! Ito na lang. | 이, 삼… 육? 아, 아니다, 팔이요! 이건 손으로 할게요. | ①③④⑤ 「Ang huli, ganito po.」는 교과서식이라 손가락으로 보여 줄 때는 「Ito na lang.」이나 「Ganito na lang.」이 짧고 자연스러우며, 10~12번의 「anim」 오입력 흐름과도 이어진다.

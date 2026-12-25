@@ -1,6 +1,5 @@
 {
 "숫자 필수 회화 · 내 충전은 어디로?": "Numeri: conversazione essenziale · Dov'è finita la mia ricarica?",
-"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다.": "Un negozietto di quartiere (sari-sari store). {name} vuole ricaricare il cellulare e detta il numero in tagalog ad Aling Nena.",
 "숫자 0~9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · 전화번호는 실제로는 영어로 말한다": "Numeri da 0 a 9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · Nella realtà i numeri di telefono si dicono in inglese",
 "네나 아주머니, 충전해 주세요. 50페소요.": "Aling Nena, una ricarica, per favore. Da cinquanta pesos.",
 "그래. 번호가 뭐야?": "Certo. Qual è il tuo numero?",
@@ -9,8 +8,6 @@
 "감사합니다! 영, 구, 영, 영, 일, 오, 칠…": "Grazie! Zero, nove, zero, zero, uno, cinque, sette…",
 "느려! 여기서는 휴대폰 번호는 영어로 말해야지.": "Che lentezza! Qui i numeri di cellulare si dicono in inglese.",
 "그래요? 그래도 저는 연습하고 싶어요.": "Ah, sì? Però vorrei fare pratica.",
-"알았어, 그래. 다음은 뭐야?": "E va bene, dai. Poi cosa viene?",
-"이, 삼, 사… 육? 아, 아니다! 팔이요!": "Due, tre, quattro… sei? Ah, no! Otto!",
 "육… 됐다! 자, 보냈어.": "Sei… okay! Ecco, inviata.",
 "네? 육이 아니라 팔이에요!": "Eh? È otto, non sei!",
 "어머나! 내가 잘못 눌렀네. 육으로!": "Oddio! Ho premuto il tasto sbagliato. Sei!",
@@ -169,5 +166,8 @@
 "주황색이요. 뚱뚱해요. 빨간 목줄을 했어요.": "Arancione. Grasso. Ha un collare rosso.",
 "주황색… 뚱뚱하고… 빨간 목줄… 잠깐. 그거 내 고양이야!": "Arancione… grasso… collare rosso… Aspetta. Quello è il mio gatto!",
 "아저씨 고양이요?!": "Il Suo gatto?!",
-"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Ecco perché non mangia più quello che gli do! Si riempiva la pancia a casa tua!"
+"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Ecco perché non mangia più quello che gli do! Si riempiva la pancia a casa tua!",
+"알았어, 그래. 네 자리 남았지?": "E va bene, dai. Mancano solo quattro cifre, no?",
+"이, 삼… 육? 아, 아니다! 팔이요! 그다음은… 이렇게요.": "Due, tre… sei? Ah, no! Otto! E poi… così.",
+"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다. 마지막 한 자리는 말하지 않고 손가락으로 보여 준다.": "Un negozietto di quartiere (sari-sari store). {name} vuole ricaricare il cellulare e detta il numero in tagalog ad Aling Nena. L'ultima cifra non viene detta a voce, ma mostrata con le dita."
 }

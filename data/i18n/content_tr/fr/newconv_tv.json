@@ -1,6 +1,5 @@
 {
 "숫자 필수 회화 · 내 충전은 어디로?": "Les chiffres : conversation essentielle · Où est passé mon crédit ?",
-"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다.": "Une petite épicerie de quartier (sari-sari store). {name} veut recharger son téléphone et dicte le numéro en tagalog à Aling Nena.",
 "숫자 0~9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · 전화번호는 실제로는 영어로 말한다": "Chiffres de 0 à 9 : sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · En réalité, les numéros de téléphone se disent en anglais",
 "네나 아주머니, 충전해 주세요. 50페소요.": "Aling Nena, une recharge, s'il vous plaît. Cinquante pesos.",
 "그래. 번호가 뭐야?": "D'accord. C'est quoi, ton numéro ?",
@@ -9,8 +8,6 @@
 "감사합니다! 영, 구, 영, 영, 일, 오, 칠…": "Merci ! Zéro, neuf, zéro, zéro, un, cinq, sept…",
 "느려! 여기서는 휴대폰 번호는 영어로 말해야지.": "Que c'est lent ! Ici, les numéros de portable se disent en anglais.",
 "그래요? 그래도 저는 연습하고 싶어요.": "Ah bon ? Mais j'aimerais m'entraîner.",
-"알았어, 그래. 다음은 뭐야?": "Bon, allez, d'accord. Et ensuite ?",
-"이, 삼, 사… 육? 아, 아니다! 팔이요!": "Deux, trois, quatre… six ? Ah, non ! Huit !",
 "육… 됐다! 자, 보냈어.": "Six… c'est bon ! Voilà, c'est envoyé.",
 "네? 육이 아니라 팔이에요!": "Hein ? C'est huit, pas six !",
 "어머나! 내가 잘못 눌렀네. 육으로!": "Oh là là ! J'ai appuyé sur la mauvaise touche. Six !",
@@ -169,5 +166,8 @@
 "주황색이요. 뚱뚱해요. 빨간 목줄을 했어요.": "Roux. Gros. Il a un collier rouge.",
 "주황색… 뚱뚱하고… 빨간 목줄… 잠깐. 그거 내 고양이야!": "Roux… gros… collier rouge… Attends. C'est mon chat !",
 "아저씨 고양이요?!": "Votre chat ?!",
-"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Voilà pourquoi il ne mange plus ce que je lui donne ! Il se remplissait le ventre chez toi !"
+"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Voilà pourquoi il ne mange plus ce que je lui donne ! Il se remplissait le ventre chez toi !",
+"알았어, 그래. 네 자리 남았지?": "Bon, allez, d'accord. Plus que quatre chiffres, c'est ça ?",
+"이, 삼… 육? 아, 아니다! 팔이요! 그다음은… 이렇게요.": "Deux, trois… six ? Ah, non ! Huit ! Et puis… comme ça.",
+"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다. 마지막 한 자리는 말하지 않고 손가락으로 보여 준다.": "Une petite épicerie de quartier (sari-sari store). {name} veut recharger son téléphone et dicte le numéro en tagalog à Aling Nena. Le dernier chiffre n'est pas prononcé, mais montré avec les doigts."
 }

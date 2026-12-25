@@ -1,6 +1,5 @@
 {
 "숫자 필수 회화 · 내 충전은 어디로?": "Números: conversación esencial · ¿Adónde fue mi recarga?",
-"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다.": "Una tiendita de barrio (sari-sari store). {name} quiere recargar el celular y le dicta el número en tagalo a Aling Nena.",
 "숫자 0~9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · 전화번호는 실제로는 영어로 말한다": "Números del 0 al 9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · En la vida real, los números de teléfono se dicen en inglés",
 "네나 아주머니, 충전해 주세요. 50페소요.": "Aling Nena, una recarga, por favor. De cincuenta pesos.",
 "그래. 번호가 뭐야?": "Claro. ¿Cuál es tu número?",
@@ -9,8 +8,6 @@
 "감사합니다! 영, 구, 영, 영, 일, 오, 칠…": "¡Gracias! Cero, nueve, cero, cero, uno, cinco, siete…",
 "느려! 여기서는 휴대폰 번호는 영어로 말해야지.": "¡Qué lento! Aquí los números de móvil se dicen en inglés.",
 "그래요? 그래도 저는 연습하고 싶어요.": "¿Ah, sí? Pero es que quiero practicar.",
-"알았어, 그래. 다음은 뭐야?": "Bueno, está bien. ¿Qué sigue?",
-"이, 삼, 사… 육? 아, 아니다! 팔이요!": "Dos, tres, cuatro… ¿seis? ¡Ay, no! ¡Ocho!",
 "육… 됐다! 자, 보냈어.": "Seis… ¡listo! Ya está, enviada.",
 "네? 육이 아니라 팔이에요!": "¿Cómo? ¡Es ocho, no seis!",
 "어머나! 내가 잘못 눌렀네. 육으로!": "¡Ay, no! Me he equivocado de tecla. ¡Seis!",
@@ -169,5 +166,8 @@
 "주황색이요. 뚱뚱해요. 빨간 목줄을 했어요.": "Naranja. Gordo. Lleva un collar rojo.",
 "주황색… 뚱뚱하고… 빨간 목줄… 잠깐. 그거 내 고양이야!": "Naranja… gordo… collar rojo… Espera. ¡Ese es mi gato!",
 "아저씨 고양이요?!": "¡¿Su gato?!",
-"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "¡Con razón ya no se come lo que le pongo! ¡Se llenaba la barriga en tu casa!"
+"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "¡Con razón ya no se come lo que le pongo! ¡Se llenaba la barriga en tu casa!",
+"알았어, 그래. 네 자리 남았지?": "Bueno, está bien. Ya solo faltan cuatro dígitos, ¿no?",
+"이, 삼… 육? 아, 아니다! 팔이요! 그다음은… 이렇게요.": "Dos, tres… ¿seis? ¡Ay, no! ¡Ocho! Y luego… así.",
+"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다. 마지막 한 자리는 말하지 않고 손가락으로 보여 준다.": "Una tiendita de barrio (sari-sari store). {name} quiere recargar el celular y le dicta el número en tagalo a Aling Nena. El último dígito no lo dice, sino que lo muestra con los dedos."
 }

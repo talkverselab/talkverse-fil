@@ -1,6 +1,5 @@
 {
 "숫자 필수 회화 · 내 충전은 어디로?": "Getallen: onmisbaar gesprek · Waar is mijn beltegoed gebleven?",
-"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다.": "Een buurtwinkeltje (sari-sari store). {name} wil beltegoed kopen en geeft het nummer in het Tagalog door aan Aling Nena.",
 "숫자 0~9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · 전화번호는 실제로는 영어로 말한다": "Cijfers 0–9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · In het echt zeg je telefoonnummers in het Engels",
 "네나 아주머니, 충전해 주세요. 50페소요.": "Aling Nena, mag ik wat beltegoed? Vijftig peso.",
 "그래. 번호가 뭐야?": "Prima. Wat is je nummer?",
@@ -9,8 +8,6 @@
 "감사합니다! 영, 구, 영, 영, 일, 오, 칠…": "Dank u wel! Nul, negen, nul, nul, een, vijf, zeven…",
 "느려! 여기서는 휴대폰 번호는 영어로 말해야지.": "Wat traag! Hier zeg je mobiele nummers in het Engels.",
 "그래요? 그래도 저는 연습하고 싶어요.": "O ja? Maar ik wil graag oefenen.",
-"알았어, 그래. 다음은 뭐야?": "Nou, vooruit dan. Wat komt er daarna?",
-"이, 삼, 사… 육? 아, 아니다! 팔이요!": "Twee, drie, vier… zes? O nee! Acht!",
 "육… 됐다! 자, 보냈어.": "Zes… oké! Zo, het is verstuurd.",
 "네? 육이 아니라 팔이에요!": "Hè? Het is acht, niet zes!",
 "어머나! 내가 잘못 눌렀네. 육으로!": "O jee! Ik heb verkeerd gedrukt. Zes!",
@@ -169,5 +166,8 @@
 "주황색이요. 뚱뚱해요. 빨간 목줄을 했어요.": "Oranje. Dik. Met een rood halsbandje.",
 "주황색… 뚱뚱하고… 빨간 목줄… 잠깐. 그거 내 고양이야!": "Oranje… dik… rood halsbandje… Wacht. Dat is mijn kat!",
 "아저씨 고양이요?!": "Uw kat?!",
-"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Daarom eet hij mijn eten niet meer! Hij heeft zijn buikje bij jou rond gegeten!"
+"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Daarom eet hij mijn eten niet meer! Hij heeft zijn buikje bij jou rond gegeten!",
+"알았어, 그래. 네 자리 남았지?": "Nou, vooruit dan. Nog maar vier cijfers, toch?",
+"이, 삼… 육? 아, 아니다! 팔이요! 그다음은… 이렇게요.": "Twee, drie… zes? O nee! Acht! En dan… zo.",
+"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다. 마지막 한 자리는 말하지 않고 손가락으로 보여 준다.": "Een buurtwinkeltje (sari-sari store). {name} wil beltegoed kopen en geeft het nummer in het Tagalog door aan Aling Nena. Het laatste cijfer wordt niet uitgesproken, maar met de vingers getoond."
 }

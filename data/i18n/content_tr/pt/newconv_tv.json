@@ -1,6 +1,5 @@
 {
 "숫자 필수 회화 · 내 충전은 어디로?": "Números: conversa essencial · Cadê a minha recarga?",
-"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다.": "Uma vendinha de bairro (sari-sari store). {name} quer recarregar o celular e dita o número em tagalo para a Aling Nena.",
 "숫자 0~9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · 전화번호는 실제로는 영어로 말한다": "Números de 0 a 9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · Na vida real, os números de telefone são ditos em inglês",
 "네나 아주머니, 충전해 주세요. 50페소요.": "Aling Nena, uma recarga, por favor. De cinquenta pesos.",
 "그래. 번호가 뭐야?": "Claro. Qual é o seu número?",
@@ -9,8 +8,6 @@
 "감사합니다! 영, 구, 영, 영, 일, 오, 칠…": "Obrigado! Zero, nove, zero, zero, um, cinco, sete…",
 "느려! 여기서는 휴대폰 번호는 영어로 말해야지.": "Que lerdeza! Aqui, número de celular se fala em inglês.",
 "그래요? 그래도 저는 연습하고 싶어요.": "É mesmo? Mas eu queria praticar.",
-"알았어, 그래. 다음은 뭐야?": "Tá bom, vai. Qual é o próximo?",
-"이, 삼, 사… 육? 아, 아니다! 팔이요!": "Dois, três, quatro… seis? Ai, não! Oito!",
 "육… 됐다! 자, 보냈어.": "Seis… pronto! Aí, já foi.",
 "네? 육이 아니라 팔이에요!": "Hã? É oito, não seis!",
 "어머나! 내가 잘못 눌렀네. 육으로!": "Ai, não! Apertei errado. Seis!",
@@ -169,5 +166,8 @@
 "주황색이요. 뚱뚱해요. 빨간 목줄을 했어요.": "Laranja. Gordo. Tem uma coleira vermelha.",
 "주황색… 뚱뚱하고… 빨간 목줄… 잠깐. 그거 내 고양이야!": "Laranja… gordo… coleira vermelha… Espera. Esse gato é meu!",
 "아저씨 고양이요?!": "O gato é do senhor?!",
-"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Por isso ele não come mais a comida que eu dou! Estava enchendo a barriga na sua casa!"
+"어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!": "Por isso ele não come mais a comida que eu dou! Estava enchendo a barriga na sua casa!",
+"알았어, 그래. 네 자리 남았지?": "Tá bom, vai. Só faltam quatro dígitos, né?",
+"이, 삼… 육? 아, 아니다! 팔이요! 그다음은… 이렇게요.": "Dois, três… seis? Ai, não! Oito! E depois… assim.",
+"동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다. 마지막 한 자리는 말하지 않고 손가락으로 보여 준다.": "Uma vendinha de bairro (sari-sari store). {name} quer recarregar o celular e dita o número em tagalo para a Aling Nena. O último dígito não é falado, mas mostrado com os dedos."
 }
