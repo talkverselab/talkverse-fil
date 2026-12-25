@@ -1,0 +1,195 @@
+{
+ "id": "tv_04",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "돈 필수 회화 · 깎아서 90페소",
+ "emoji": "🍌",
+ "scene": "재래시장(팔렝케) 과일 가게. {name}이 바나나 값을 깎아 보려고 숫자를 떠올린다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aling Baby",
+  "C": "Ate Joy"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "값 묻기: Magkano po? · 값에 쓰는 숫자 bente(20)·singkwenta(50)·sisenta·setenta·otsenta·nobenta · tawad(에누리), sukli(거스름돈)",
+ "expressions": [],
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ate, magkano po ang saging?",
+   "rd": "아떼, 막까노 뽀 앙 사깅?",
+   "ko": "저기요, 바나나 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Otsenta ang kilo.",
+   "rd": "오첸따 앙 낄로.",
+   "ko": "1킬로에 80페소야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Otsenta? Ang mahal naman po! Wala na pong tawad?",
+   "rd": "오첸따? 앙 마할 나만 뽀! 왈라 나 뽕 따왓?",
+   "ko": "80요? 너무 비싸요! 좀 못 깎아 주세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Magkano ba ang gusto mo?",
+   "rd": "막까노 바 앙 구스또 모?",
+   "ko": "얼마를 원하는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Teka po… singkwenta, sisenta, setenta… Nobenta na lang po!",
+   "rd": "떼까 뽀… 싱꿴따, 시센따, 세뗀따… 노벤따 나 랑 뽀!",
+   "ko": "잠깐만요… 50, 60, 70… 90페소로 해 주세요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Nobenta? Sigurado ka?",
+   "rd": "노벤따? 시구라도 까?",
+   "ko": "90? 확실해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Opo! Nobenta. Last price ko na po 'yan.",
+   "rd": "오뽀! 노벤따. 라스트 쁘라이스 꼬 나 뽀 얀.",
+   "ko": "네! 90이요. 그게 제 마지막 값이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Aba, sige! Ilang kilo?",
+   "rd": "아바, 시게! 일랑 낄로?",
+   "ko": "어머, 좋아! 몇 킬로?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Dalawang kilo po. Magkano po lahat?",
+   "rd": "달라왕 낄로 뽀. 막까노 뽀 라핫?",
+   "ko": "2킬로요. 다 해서 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Isang daan at otsenta.",
+   "rd": "이상 다안 앗 오첸따.",
+   "ko": "180페소.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ito po, dalawang daan.",
+   "rd": "이또 뽀, 달라왕 다안.",
+   "ko": "여기 200페소요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Ito ang sukli mo, bente pesos. Salamat, suki!",
+   "rd": "이또 앙 수끌리 모, 벤떼 뻬소스. 살라맛, 수끼!",
+   "ko": "거스름돈 20페소 여기 있어. 고마워, 단골!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "th": "Aling Baby, magkano ang saging?",
+   "rd": "알링 베이비, 막까노 앙 사깅?",
+   "ko": "베이비 아주머니, 바나나 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Otsenta ang kilo, gaya ng dati.",
+   "rd": "오첸따 앙 낄로, 가야 낭 다띠.",
+   "ko": "늘 그렇듯 1킬로에 80페소야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "th": "Otsenta… nobenta… Ay! Mas malaki pala ang nobenta!",
+   "rd": "오첸따… 노벤따… 아이! 마스 말라끼 빨라 앙 노벤따!",
+   "ko": "80… 90… 아! 90이 더 큰 수였네!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

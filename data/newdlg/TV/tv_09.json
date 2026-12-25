@@ -137,8 +137,8 @@
   {
    "num": 11,
    "speaker": "A",
-   "th": "Kayo po, Tita? Kumain na po ba kayo?",
-   "rd": "까요 뽀, 띠따? 꾸마인 나 뽀 바 까요?",
+   "th": "Kayo po, Tita? Kumain na po kayo?",
+   "rd": "까요 뽀, 띠따? 꾸마인 나 뽀 까요?",
    "ko": "아주머니는요? 진지 드셨어요?",
    "note": "",
    "tags": [],
@@ -178,5 +178,6 @@
    "new": [],
    "lemmas": []
   }
- ]
+ ],
+ "series": "토크버스 필수 회화"
 }

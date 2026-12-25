@@ -40,9 +40,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "th": "E ang nanay at tatay ng kaibigan?",
-   "rd": "에 앙 나나이 앗 따따이 낭 까이비간?",
-   "ko": "그럼 친구의 엄마 아빠는?",
+   "th": "E paano ang nanay at tatay ng kaibigan?",
+   "rd": "에 빠아노 앙 나나이 앗 따따이 낭 까이비간?",
+   "ko": "그럼 친구의 엄마 아빠는 어떻게 불러?",
    "note": "",
    "tags": [],
    "new": [],
@@ -106,9 +106,9 @@
   {
    "num": 8,
    "speaker": "C",
-   "th": "Sino 'yang bisita natin?",
-   "rd": "시노 양 비시따 나띤?",
-   "ko": "우리 집에 온 손님이 누구니?",
+   "th": "Sino 'yang bisita?",
+   "rd": "시노 양 비시따?",
+   "ko": "거기 그 손님은 누구니?",
    "note": "",
    "tags": [],
    "new": [],
@@ -161,9 +161,9 @@
   {
    "num": 13,
    "speaker": "C",
-   "th": "Migs, ibigay mo sa bisita ang pinakamalaking manok!",
-   "rd": "믹스, 이비가이 모 사 비시따 앙 삐나까말라낑 마녹!",
-   "ko": "믹스, 제일 큰 닭고기는 손님한테 드려라!",
+   "th": "Migs, ibigay mo sa bisita ang pinakamalaking piraso ng manok!",
+   "rd": "믹스, 이비가이 모 사 비시따 앙 삐나까말라낑 삐라소 낭 마녹!",
+   "ko": "믹스, 제일 큰 닭고기 조각은 손님한테 드려라!",
    "note": "",
    "tags": [],
    "new": [],
@@ -191,5 +191,6 @@
    "new": [],
    "lemmas": []
   }
- ]
+ ],
+ "series": "토크버스 필수 회화"
 }

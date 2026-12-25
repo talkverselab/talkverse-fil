@@ -1,0 +1,184 @@
+{
+ "id": "tv_01",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "숫자 필수 회화 · 내 충전은 어디로?",
+ "emoji": "📱",
+ "scene": "동네 구멍가게(사리사리 스토어). {name}이 휴대폰 요금을 충전하려고 네나 아주머니에게 번호를 타갈로그어로 불러 준다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aling Nena",
+  "C": "Kuya Jun"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "숫자 0~9: sero, isa, dalawa, tatlo, apat, lima, anim, pito, walo, siyam · 전화번호는 실제로는 영어로 말한다",
+ "expressions": [],
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Aling Nena, pa-load po. Singkwenta pesos.",
+   "rd": "알링 네나, 빠 로드 뽀. 싱꿴따 뻬소스.",
+   "ko": "네나 아주머니, 충전해 주세요. 50페소요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Sige. Anong number mo?",
+   "rd": "시게. 아농 남버 모?",
+   "ko": "그래. 번호가 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sero, siyam, isa, pito…",
+   "rd": "세로, 시얌, 이사, 삐또…",
+   "ko": "영, 구, 일, 칠…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Teka! Tagalog? Ang galing mo naman!",
+   "rd": "떼까! 따갈록? 앙 갈링 모 나만!",
+   "ko": "잠깐! 타갈로그어로? 정말 잘하네!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Salamat po! Sero, siyam, isa, pito, lima, lima, lima…",
+   "rd": "살라맛 뽀! 세로, 시얌, 이사, 삐또, 리마, 리마, 리마…",
+   "ko": "감사합니다! 영, 구, 일, 칠, 오, 오, 오…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ang bagal! Dito, English ang number ng cellphone.",
+   "rd": "앙 바갈! 디또, 잉글리시 앙 남버 낭 셀폰.",
+   "ko": "느려! 여기서는 휴대폰 번호를 영어로 말해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Ganoon po ba? Pero gusto ko pong mag-practice.",
+   "rd": "가논 뽀 바? 뻬로 구스또 꼬 뽕 막 쁘락띠스.",
+   "ko": "그래요? 그래도 저는 연습하고 싶어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Sige na nga. Ano ang kasunod?",
+   "rd": "시게 나 응아. 아노 앙 까수놋?",
+   "ko": "알았어, 그래. 다음은 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Dalawa, tatlo, apat… anim? Ay, hindi! Walo po!",
+   "rd": "달라와, 따뜰로, 아빳… 아님? 아이, 힌디! 왈로 뽀!",
+   "ko": "이, 삼, 사… 육? 아, 아니다! 팔이요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Anim… okay! Ayan, na-send na.",
+   "rd": "아님… 오께이! 아얀, 나 센드 나.",
+   "ko": "육… 됐다! 자, 보냈어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Ha? Walo po, hindi anim!",
+   "rd": "하? 왈로 뽀, 힌디 아님!",
+   "ko": "네? 육이 아니라 팔이에요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Naku! Anim ang napindot ko.",
+   "rd": "나꾸! 아님 앙 나삔돗 꼬.",
+   "ko": "어머나! 내가 육을 눌렀네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Kanino po napunta ang load ko?",
+   "rd": "까니노 뽀 나뿐따 앙 로드 꼬?",
+   "ko": "제 충전은 누구한테 갔어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "th": "Uy, may nag-load sa akin! Singkwenta pesos! Sino kaya?",
+   "rd": "우이, 마이 낙 로드 사 아낀! 싱꿴따 뻬소스! 시노 까야?",
+   "ko": "어, 누가 나한테 충전해 줬네! 50페소! 누구지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

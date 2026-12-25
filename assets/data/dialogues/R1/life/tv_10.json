@@ -1,0 +1,183 @@
+{
+ "id": "tv_10",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "ang·ng 필수 회화 · 물고기가 고양이를?",
+ "emoji": "🐟",
+ "scene": "아파트 복도. {name}이 옆집 루디 아저씨에게 금붕어가 없어진 일을 말하는데 ang 과 ng 을 거꾸로 붙인다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mang Rudy"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "누가·무엇을: Kumain ang pusa ng isda.(고양이가 물고기를 먹었다) ↔ Kumain ng pusa ang isda.(물고기가 고양이를 먹었다) · ang = 한 쪽, ng = 당한 쪽",
+ "expressions": [],
+ "free": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Mang Rudy! Kumain po ng pusa ang isda ko!",
+   "rd": "망 루디! 꾸마인 뽀 낭 뿌사 앙 이스다 꼬!",
+   "ko": "루디 아저씨! 제 물고기가 고양이를 먹었어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Ano?! Kumain ng pusa ang isda mo? Gaano kalaki 'yang isda mo?",
+   "rd": "아노?! 꾸마인 낭 뿌사 앙 이스다 모? 가아노 깔라끼 양 이스다 모?",
+   "ko": "뭐?! 네 물고기가 고양이를 먹었다고? 물고기가 얼마나 큰데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Maliit lang po. Goldfish.",
+   "rd": "말리잇 랑 뽀. 골드피시.",
+   "ko": "조그매요. 금붕어예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Goldfish na kumain ng pusa?! Naku, delikado 'yan!",
+   "rd": "골드피시 나 꾸마인 낭 뿌사?! 나꾸, 델리까도 얀!",
+   "ko": "고양이를 먹은 금붕어?! 세상에, 위험하네!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Hindi po! Ang pusa… ng isda… Ay, baligtad po yata!",
+   "rd": "힌디 뽀! 앙 뿌사… 낭 이스다… 아이, 발릭땃 뽀 야따!",
+   "ko": "아니에요! 고양이가… 물고기를… 아, 거꾸로 말했나 봐요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Ah! \"Ang\" — siya ang kumain. \"Ng\" — 'yon ang pagkain.",
+   "rd": "아! 앙 — 시야 앙 꾸마인. 낭 — 욘 앙 빡까인.",
+   "ko": "아! '앙'이 붙은 쪽이 먹은 놈이고, '낭'이 붙은 쪽이 먹이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kumain po ang pusa ng isda ko!",
+   "rd": "꾸마인 뽀 앙 뿌사 낭 이스다 꼬!",
+   "ko": "고양이가 제 물고기를 먹었어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Ayan, tama! Kawawa naman ang isda mo.",
+   "rd": "아얀, 따마! 까와와 나만 앙 이스다 모.",
+   "ko": "그래, 맞아! 네 물고기 불쌍해서 어쩌니.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Kahapon po, kumain din ang pusa ng ulam ko.",
+   "rd": "까하뽄 뽀, 꾸마인 딘 앙 뿌사 낭 울람 꼬.",
+   "ko": "어제는 그 고양이가 제 반찬도 먹었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ang takaw! Anong kulay ng pusa?",
+   "rd": "앙 따까우! 아농 꿀라이 낭 뿌사?",
+   "ko": "먹보네! 고양이가 무슨 색이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Orange po. Mataba. May pulang kuwelyo.",
+   "rd": "오렌지 뽀. 마따바. 마이 뿔랑 꾸웰료.",
+   "ko": "주황색이요. 뚱뚱해요. 빨간 목줄을 했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Orange… mataba… pulang kuwelyo… Teka. Pusa ko 'yon!",
+   "rd": "오렌지… 마따바… 뿔랑 꾸웰료… 떼까. 뿌사 꼬 욘!",
+   "ko": "주황색… 뚱뚱하고… 빨간 목줄… 잠깐. 그거 내 고양이야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Pusa n'yo po?!",
+   "rd": "뿌사 뇨 뽀?!",
+   "ko": "아저씨 고양이요?!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Kaya pala hindi na siya kumakain ng pagkain ko! Busog na pala sa bahay n'yo!",
+   "rd": "까야 빨라 힌디 나 시야 꾸마까인 낭 빡까인 꼬! 부속 나 빨라 사 바하이 뇨!",
+   "ko": "어쩐지 요즘 내가 주는 밥을 안 먹더라! 너희 집에서 배를 채웠구나!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ],
+ "series": "토크버스 필수 회화"
+}

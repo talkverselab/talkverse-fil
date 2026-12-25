@@ -1,0 +1,183 @@
+{
+ "id": "tv_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "큰 숫자 필수 회화 · 사백만 페소요?",
+ "emoji": "🏢",
+ "scene": "마닐라의 원룸 콘도. {name}이 집주인 테스 씨에게 집세를 묻는데 숫자가 점점 커진다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ma'am Tess"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "큰 숫자: daan(백), libo(천), milyon(백만) · labinlimang libo(15,000), apatnapu't limang libo(45,000), apat na milyon(4,000,000) · upa(집세)",
+ "expressions": [],
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Ma'am Tess, magkano po ang upa dito kada buwan?",
+   "rd": "맴 떼스, 막까노 뽀 앙 우빠 디또 까다 부완?",
+   "ko": "테스 씨, 여기 한 달 집세가 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Labinlimang libo lang. Fifteen thousand.",
+   "rd": "라빈리망 리보 랑. 피프띤 따우선.",
+   "ko": "만 오천 페소밖에 안 해요. 영어로는 피프틴 사우전드.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Labinlimang libo… isa, lima, tapos tatlong sero. Okay po.",
+   "rd": "라빈리망 리보… 이사, 리마, 따뽀스 따뜰롱 세로. 오께이 뽀.",
+   "ko": "만 오천… 일, 오, 그리고 영이 세 개. 괜찮네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Pero may one month advance at two months deposit.",
+   "rd": "뻬로 마이 원 만스 어드반스 앗 뚜 만스 디뽀싯.",
+   "ko": "그런데 한 달 치 선불과 두 달 치 보증금이 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Tatlong buwan po agad? Magkano po lahat?",
+   "rd": "따뜰롱 부완 뽀 아갓? 막까노 뽀 라핫?",
+   "ko": "처음부터 석 달 치요? 다 해서 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Apatnapu't limang libo.",
+   "rd": "아빳나뿟 리망 리보.",
+   "ko": "사만 오천 페소요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Apatnapu't limang libo! Ang laki po!",
+   "rd": "아빳나뿟 리망 리보! 앙 라끼 뽀!",
+   "ko": "사만 오천! 너무 큰돈이에요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Gusto mo bang bilhin na lang? Apat na milyon lang.",
+   "rd": "구스또 모 방 빌힌 나 랑? 아빳 나 밀욘 랑.",
+   "ko": "아예 사는 건 어때요? 사백만 페소밖에 안 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Apat na milyon?! Ilang sero po 'yon?",
+   "rd": "아빳 나 밀욘?! 일랑 세로 뽀 욘?",
+   "ko": "사백만요?! 영이 몇 개예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Anim. Apat, tapos anim na sero.",
+   "rd": "아님. 아빳, 따뽀스 아님 나 세로.",
+   "ko": "여섯 개요. 사 뒤에 영이 여섯 개.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Isang libo lang po ang pera ko ngayon.",
+   "rd": "이상 리보 랑 뽀 앙 뻬라 꼬 응아욘.",
+   "ko": "저는 지금 천 페소밖에 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Isang daan, isang libo, isang milyon… Malayo pa!",
+   "rd": "이상 다안, 이상 리보, 이상 밀욘… 말라요 빠!",
+   "ko": "백, 천, 백만… 아직 한참 멀었네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ano po ang pinakamura dito?",
+   "rd": "아노 뽀 앙 삐나까무라 디또?",
+   "ko": "여기서 제일 싼 건 뭐예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Bente pesos. Taho sa baba. Tara, libre ko!",
+   "rd": "벤떼 뻬소스. 따호 사 바바. 따라, 리브레 꼬!",
+   "ko": "20페소요. 아래층에서 파는 타호. 가요, 내가 살게요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "tv_02",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "시간 읽기 필수 회화 · 한 명만 더!",
+ "emoji": "🚐",
+ "scene": "밴(UV 익스프레스) 타는 곳. {name}이 밴 밖에 서서 기사 도동에게 출발 시간을 자꾸 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuya Dodong",
+  "C": "Ate Liza"
+ },
+ "register": "casual",
+ "twist": 1,
+ "flags": [],
+ "goal": "시간 묻고 답하기: Anong oras na? · ala-una, alas-dos, alas-tres · y medya(반), kinse(15분)",
+ "expressions": [],
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Kuya, anong oras po aalis ang van?",
+   "rd": "꾸야, 아농 오라스 뽀 아알리스 앙 반?",
+   "ko": "기사님, 밴은 몇 시에 출발해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "Alas-dos. Ala-una y medya pa lang ngayon.",
+   "rd": "알라스 도스. 알라 우나 이 메쟈 빠 랑 응아욘.",
+   "ko": "두 시에. 지금은 아직 한 시 반이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Sige po, maghihintay ako dito.",
+   "rd": "시게 뽀, 막히힌따이 아꼬 디또.",
+   "ko": "네, 여기서 기다릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "th": "Kuya, ang init! Anong oras na?",
+   "rd": "꾸야, 앙 이닛! 아농 오라스 나?",
+   "ko": "기사님, 더워요! 지금 몇 시예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "th": "Alas-dos na. Sandali lang.",
+   "rd": "알라스 도스 나. 산달리 랑.",
+   "ko": "두 시 됐어요. 잠깐만요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "th": "Kuya, alas-dos na po. Aalis na po ba tayo?",
+   "rd": "꾸야, 알라스 도스 나 뽀. 아알리스 나 뽀 바 따요?",
+   "ko": "기사님, 두 시예요. 이제 출발해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "th": "Hindi pa. Mga alas-dos kinse.",
+   "rd": "힌디 빠. 망아 알라스 도스 낀세.",
+   "ko": "아직. 두 시 십오 분쯤.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "th": "Alas-dos y medya na po!",
+   "rd": "알라스 도스 이 메쟈 나 뽀!",
+   "ko": "벌써 두 시 반이에요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "th": "Malapit na. Alas-tres, sigurado.",
+   "rd": "말라삣 나. 알라스 뜨레스, 시구라도.",
+   "ko": "거의 다 됐어. 세 시에는 틀림없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "th": "Kuya, alas-tres na! Bakit hindi pa tayo umaalis?",
+   "rd": "꾸야, 알라스 뜨레스 나! 바낏 힌디 빠 따요 우마알리스?",
+   "ko": "기사님, 세 시예요! 왜 아직 안 가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "th": "Kulang pa kasi. Isa na lang.",
+   "rd": "꿀랑 빠 까시. 이사 나 랑.",
+   "ko": "아직 자리가 덜 찼거든. 한 명만 더 오면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "th": "Isa na lang? Sino po ang hinihintay natin?",
+   "rd": "이사 나 랑? 시노 뽀 앙 히니힌따이 나띤?",
+   "ko": "한 명요? 우리가 누구를 기다리는 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "th": "Ikaw! Kanina ka pa nakatayo diyan!",
+   "rd": "이까우! 까니나 까 빠 나까따요 쟌!",
+   "ko": "너야! 아까부터 거기 서 있기만 하잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Sumakay ka na! Alas-dos pa kami naghihintay sa'yo.",
+   "rd": "수마까이 까 나! 알라스 도스 빠 까미 낙히힌따이 사요.",
+   "ko": "얼른 타! 우리는 두 시부터 널 기다렸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

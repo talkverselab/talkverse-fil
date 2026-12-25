@@ -1,0 +1,107 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄별 자연스러움 검수 (고칠 것이 있는 줄만)
+6편 2번: E paano ang nanay at tatay ng kaibigan? — E 뒤에 명사구를 바로 붙이기보다 paano를 넣는 편이 마닐라 구어에서 더 자연스럽습니다.
+6편 8번: Sino 'yang bisita natin? — 손님 한 명을 가리키면 Sino 'yang bisita natin?도 쓰이지만, 한국어·맥락상 '우리 집에 온 손님이 누구니?'는 Sino 'yang bisita natin?보다 Sino 'yang bisita? 또는 Sino 'yang bagong dating?이 더 자연스럽습니다.
+6편 13번: Migs, ibigay mo sa bisita ang pinakamalaking piraso ng manok! — ang pinakamalaking manok은 '제일 큰 닭(살아있는 닭 한 마리)'처럼 들리므로, 부위·조각을 뜻하게 고쳐야 합니다.
+7편 1번: Alas-dose na! Kakain na kami sa baba. Bye! — 문법·구어는 자연스럽지만, 12시 퇴근/점심 직전이면 Mag-aalas-dose na나 Alas-dose na 모두 쓰이고, 보통 sa baba 뒤에 muna를 붙이면 더 자연스럽습니다.
+7편 6번: Bea, manonood kami ng sine mamayang gabi. — 일부러 kami를 쓴 학습자 발화이므로 문장은 유지하되, 마닐라 구어에서는 mamayang gabi 대신 mamaya만 써도 밤 약속 맥락이 통합니다.
+8편 1번: Ate, isang halo-halo po. Hindi po beans. — 일부러 넣은 외국인 오류로 그럴듯합니다(단어 hindi를 '아니다/빼다' 뜻으로 막 꽂는 실수).
+8편 7번: Wala po! …Hindi po? Ano po ang tama? — Wala po!는 '없어요'라 '넣지 마세요' 맥락과 어긋나므로, 학습자 혼란을 보여주려면 Ayaw ko po!나 Hindi po? 쪽이 자연스럽습니다.
+8편 10번: Hindi ka mahilig sa matamis, pero halo-halo ang order mo? — 구어에서는 order 대신 in-order나 pinili가 더 자연스럽습니다.
+9편 11번: Kayo po, Tita? Kumain na po ba kayo? — 1번 줄의 Kumain ka na?와 짝을 맞추려면 Kumain na po kayo?가 더 자연스럽습니다.
+10편 10번: Ang takaw! Anong kulay ng pusa? — ng pusa 대신 ang pusa 또는 niya가 마닐라 타갈로그어에서 훨씬 자연스럽습니다.
+10편 14번: Kaya pala hindi na siya kumakain ng pagkain ko! Busog na pala sa'yo! — sa'yo는 '너에게/너 때문에'라 어색하므로 sa bahay n'yo 또는 dahil sa'yo가 자연스럽습니다.
+2. 현실 고증 및 문법 설명 점검
+6편: 할머니에게 Ate라고 부르는 농담은 충분히 통하고, Ang galang naman!도 마닐라에서 칭찬으로 아주 자연스럽습니다.
+7편: kami(화자 포함·청자 제외)와 tayo(화자·청자 포함) 설명은 정확합니다. 끝줄 Tayo na! 말장난은 상황상 농담으로 통하지만, 실제로 '가자'는 Tara na가 훨씬 흔합니다.
+8편: hindi(부정/아니다), wala(없음), huwag(금지/하지 마) 구분은 맞습니다. 1번 줄 Hindi po beans.는 초보자가 자주 하는 그럴듯한 실수이며, 동네 할로할로 50페소는 과거·소형 컵 기준으로는 가능하지만 요즘 메트로 마닐라 물가로는 다소 저렴한 편입니다.
+9편: kumain(완료)·kumakain(진행)·kakain(미완료/예정) 쓰임은 정확합니다. Kain ulit!은 자연스럽고, Ayokong·tinatanong은 초급에게 다소 어렵습니다.
+10편: 6번 줄의 ang/ng 설명은 행위자 초점(-um- 등) 기준의 단순화이므로, 초급 입문용으로는 큰 오해 없이 넘어가도 무난합니다.
+3. 어려운 낱말의 쉬운 대안
+pinakamalaking (6편) → pinakamalaki 또는 pinakamalaking parte
+mahilig (8편) → gusto (Hindi ako mahilig... 대신 Ayaw ko...)
+pagkain (9편/10편) → ulam(반찬), pagkain은 그대로 두어도 되나 반복 시 pagkain → pagkain mo
+tinatanong (9편) → nag-tatanong (초급 암기용으로는 tanong 어근 노출이 중요)
+4. 반전(끝줄) 평가
+6편: 며느리/딸의 장난스러운 질투까지 더해져 필리핀 사람에게도 자연스럽고 웃깁니다.
+7편: Tayo na!를 연애 고백으로 받아치는 밈 감각이 살아 있어 꽤 웃깁니다.
+8편: '재료 없는 할로할로인데 돈은 다 받는다'는 짠내 개그라 공감됩니다.
+9편: 집주인의 집요한 밥 타령이 '같이 먹고 싶어서'로 수렴하는 따뜻하고 웃긴 반전입니다.
+10편: 이웃집 고양이였단 반전은 확실하지만, 마지막 sa'yo 표현이 어색해 웃음 타율이 살짝 떨어집니다.
+5. 고친 판 (필리핀어만)
+6편 호칭 필수 회화 · 할머니도 아떼?
+Migs: Tandaan mo: 'pag mas matanda sa'yo, Kuya o Ate ang tawag.
+Ako: E paano ang nanay at tatay ng kaibigan?
+Migs: Tito at Tita. Sa matatanda, Lolo at Lola. At laging may "po".
+Ako: Kuya, Ate, Tito, Tita, Lolo, Lola… po. Kaya ko 'to!
+Tita Malou: Uy, ikaw pala ang kaibigan ni Migs! Pasok ka!
+Ako: Magandang tanghali po, Tita!
+Tita Malou: Ang galang naman! Kain tayo, ha.
+Lola: Sino 'yang bisita?
+Ako: Magandang tanghali po… Ate!
+Migs: Ate?! Lola ko 'yan!
+Ako: Ay, sorry po! Lola po pala!
+Lola: Ate daw ako! Narinig n'yo? Mukha pa akong bata!
+Lola: Migs, ibigay mo sa bisita ang pinakamalaking piraso ng manok!
+Migs: Lola naman! Paano po ako?
+Tita Malou: Teka, bakit ako Tita lang? Ate na rin ang itawag mo sa akin!
+7편 '우리' 필수 회화 · 우리 벌써 사귀어?
+Jomar: Alas-dose na! Kakain na kami sa baba muna. Bye!
+Ako: Kami? E ako? Hindi ako kasama?
+Jomar: Ay, sorry! Kakain tayo. "Tayo" — kasama ka.
+Ako: Ah! Sa "kami", wala ako. Sa "tayo", kasama ako.
+Jomar: Tama! O, tara, kain tayo.
+Ako: Bea, manonood kami ng sine mamaya.
+Bea: Wow, enjoy kayo!
+Ako: Ha? Ayaw mo bang sumama?
+Bea: Sabi mo "kami". E di hindi ako kasama.
+Ako: Ay, mali! Tayo! Manonood tayo ng sine. Ikaw at ako.
+Bea: Tayong dalawa lang?
+Ako: Oo, tayo lang. Alas-siyete ang sine. Tayo na!
+Bea: Tayo na? Ang bilis mo naman! Sine muna, ha.
+8편 '아니' 필수 회화 · 섞을 게 없는 할로할로
+Ako: Ate, isang halo-halo po. Hindi po beans.
+Ate Weng: Ha? Hindi beans? Siyempre, halo-halo 'to, hindi beans!
+Ako: Hindi po… ano… no beans po!
+Ate Weng: Ah, walang beans! "Wala" ang sabihin mo, hindi "hindi".
+Ako: Walang beans po. At walang saging.
+Ate Weng: Sige. Lalagyan ko ng maraming gatas, ha?
+Ako: Ayaw ko po! …Hindi po? Ano po ang tama?
+Ate Weng: "Huwag po!" 'Yan ang "don't".
+Ako: Huwag po! Walang gatas, walang asukal. Hindi po ako mahilig sa matamis.
+Ate Weng: Hindi ka mahilig sa matamis, pero halo-halo ang in-order mo?
+Ako: Mainit po kasi. Ay, huwag din po 'yang ube!
+Ate Weng: Walang beans, walang saging, walang gatas, walang asukal, walang ube. O, ayan.
+Ako: Yelo lang po ito!
+Ate Weng: Oo. Halo-halo na walang halo. Singkwenta pesos pa rin, ha!
+9편 시제 필수 회화 · 밥 먹었니?
+Tita Cora: Uy, kumain ka na?
+Ako: Opo, Tita. Kumain na po ako kanina.
+Tita Cora: Kanina pa 'yon! Kain ulit!
+Tita Cora: O, kumain ka na ba?
+Ako: Kumakain po ako ngayon. Ito po, biskwit.
+Tita Cora: Biskwit? Hindi 'yan pagkain! Kanin ang pagkain.
+Tita Cora: Kumain ka na?
+Ako: Hindi pa po. Kakain po ako mamaya.
+Tita Cora: Mamaya? Ngayon na! Halika, may sinigang.
+Ako: Kumain, kumakain, kakain… Kahit ano po ang sagot ko, kain pa rin!
+Ako: Kayo po, Tita? Kumain na po kayo?
+Tita Cora: Hindi pa. Kanina pa kita hinihintay.
+Ako: Ako po? Bakit po?
+Tita Cora: Ayokong kumain nang mag-isa. Kaya araw-araw kitang tinatanong!
+10편 ang·ng 필수 회화 · 물고기가 고양이를?
+Ako: Mang Rudy! Kumain po ng pusa ang isda ko!
+Mang Rudy: Ano?! Kumain ng pusa ang isda mo? Gaano kalaki 'yang isda mo?
+Ako: Maliit lang po. Goldfish.
+Mang Rudy: Goldfish na kumain ng pusa?! Naku, delikado 'yan!
+Ako: Hindi po! Ang pusa… ng isda… Ay, baligtad po yata!
+Mang Rudy: Ah! "Ang" — siya ang kumain. "Ng" — 'yon ang pagkain.
+Ako: Kumain po ang pusa ng isda ko!
+Mang Rudy: Ayan, tama! Kawawa naman ang isda mo.
+Ako: Kahapon po, kumain din ang pusa ng ulam ko.
+Mang Rudy: Ang takaw! Anong kulay ng pusa niya?
+Ako: Orange po. Mataba. May pulang kuwelyo.
+Mang Rudy: Orange… mataba… pulang kuwelyo… Teka. Pusa ko 'yon!
+Ako: Pusa n'yo po?!
+Mang Rudy: Kaya pala hindi na siya kumakain ng pagkain ko! Busog na pala sa bahay n'yo!

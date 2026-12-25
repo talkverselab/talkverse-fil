@@ -126,8 +126,8 @@
   {
    "num": 10,
    "speaker": "B",
-   "th": "Hindi ka mahilig sa matamis, pero halo-halo ang order mo?",
-   "rd": "힌디 까 마힐릭 사 마따미스, 뻬로 할로 할로 앙 오더 모?",
+   "th": "Hindi ka mahilig sa matamis, pero halo-halo ang in-order mo?",
+   "rd": "힌디 까 마힐릭 사 마따미스, 뻬로 할로 할로 앙 인오더 모?",
    "ko": "단것을 안 좋아하는데 할로할로를 시켰어?",
    "note": "",
    "tags": [],
@@ -178,5 +178,6 @@
    "new": [],
    "lemmas": []
   }
- ]
+ ],
+ "series": "토크버스 필수 회화"
 }
