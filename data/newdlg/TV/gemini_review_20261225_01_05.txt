@@ -1,0 +1,138 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+마닐라 출신 편집자 입장에서 보면, 전체적으로 상황 설정과 유머 감각이 매우 훌륭합니다. 초급 학습자가 실제 메트로 마닐라의 정서(사리사리 스토어, UV Express, 팔렝케 흥정, 콘도 월세, 타호)를 느끼면서 숫자와 시간을 익히기에 딱 좋은 대본들입니다.
+요청하신 4가지 기준에 따라 꼼꼼히 검수하고, 마지막에 수정된 전체 대본을 정리했습니다.
+1. 자연스러운 마닐라 구어체 교정 (어색하거나 수정이 필요한 줄만)
+1편 · 내 충전은 어디로?
+3번, 5번: Sero → Zero (또는 타갈로그어 학습 목적이라면 Sero도 허용되나, 필리핀 사람은 숫자 0을 말할 때 Sero보다 영어식 Zero나 스페인어계 Sero를 씁니다. 다만 교육용으로 Sero를 유지하신다면 괜찮습니다.)
+6번: Dito, English ang number ng cellphone. → Dito, English dapat pag number ng cellphone. (마닐라 사람들은 "여기선 휴대폰 번호 말할 때 영어로 해(해야 해)"라고 할 때 dapat을 넣어 훨씬 자연스럽게 말합니다.)
+9번: Dalawa, tatlo, apat… anim? Ay, hindi! Walo po! → Dalawa, tatlo, apat… anim? Ay, hindi po! Walo po! (상대방에게 계속 존댓말 po를 쓰고 있으므로 Ay, hindi po!로 맞추는 것이 일관됩니다.)
+14번: Uy, may nag-load sa akin! Singkwenta pesos! Sino kaya? → Uy, may nag-load sa'kin! Singkwenta pesos! Sino kaya 'to? (마닐라 구어체에서는 sa akin을 sa'kin으로 줄여 말하고, Sino kaya 'to?("누구지 이거?")로 끝내야 자연스럽습니다.)
+2편 · 한 명만 더!
+4번: Kuya, ang init! Anong oras na? → Kuya, ang init na! Anong oras na ba? (na와 ba를 넣으면 더위에 지쳐 재촉하는 마닐라식 뉘앙스가 확 살아납니다.)
+13번: Ikaw! Kanina ka pa nakatayo diyan! → Ikaw kaya! Kanina ka pa nakatayo diyan! (핀잔을 주며 "너잖아!"라고 할 때는 kaya를 붙여야 훨씬 찰집니다.)
+3편 · 목요일만 돼요
+1번: Hello po, Manong Ben? Sira po ang aircon ko. → Hello po, Kuya Ben? Sira po ang aircon ko. (호칭 지적은 아래 2번 항목 참고. 마닐라에서는 보통 Manong보다 Kuya를 더 많이 씁니다.)
+5번: May trabaho po ako sa Miyerkoles at Biyernes. → May trabaho po ako ng Miyerkoles at Biyernes. (요일 앞에는 sa도 쓰지만, "수요일과 금요일에"라는 정기/일반적 일정에는 ng 또는 tuwing이 훨씬 자연스럽습니다.)
+7번: Sabado po, may lakad ako. → May lakad po ako ng Sabado. (어순을 May lakad po ako ng Sabado.로 두는 것이 앞선 문장들과도 어울리고 자연스럽습니다.)
+9번: Linggo po, tulog ako buong araw. → Tulog po ako buong araw pag Linggo. ("일요일이면 하루 종일 자요"라는 뉘앙스로 pag Linggo가 가장 자연스럽습니다.)
+14번: Kaya nga. Buksan mo ang pinto. Kanina pa ako kumakatok. → Kaya nga! Buksan mo na 'yung pinto. Kanina pa 'ko kumakatok. (na와 'yung, 'ko 축약을 쓰면 문 앞에서 기다리던 실제 전화 통화 느낌이 납니다.)
+4편 · 깎아서 90페소
+2번: Otsenta ang kilo. → Otsenta isang kilo. (시장 상인은 보통 Otsenta isang kilo 또는 Otsenta per kilo라고 합니다.)
+3번: Otsenta? Ang mahal naman po! Wala na pong tawad? → Otsenta? Ang mahal naman! Wala na pong tawad? (놀라며 혼잣말처럼 말할 때 Ang mahal naman!은 자연스럽고, 뒤에 po를 붙여 예의를 지킵니다.)
+10번: Isang daan at otsenta. → Siyento otsenta. (아래 2번 항목에서 자세히 설명하겠습니다. 가격 말할 때 타갈로그어와 스페인어계를 섞지 않습니다.)
+12번: Ito ang sukli mo, bente pesos. Salamat, suki! → Eto sukli mo, bente. Salamat, suki! (실제 시장에서는 Ito 대신 Eto, bente pesos 대신 그냥 bente라고 짧게 끊어 말합니다.)
+5편 · 사백만 페소요?
+2번: Labinlimang libo lang. Fifteen thousand. → Fifteen thousand lang. (초급 학습자를 위해 Labinlimang libo를 알려주려 한 의도는 좋지만, 실제 마닐라 집주인이라면 100% 영어로 먼저 말합니다. 대본에서는 Labinlimang libo… fifteen thousand lang.처럼 타갈로그어를 먼저 살짝 언급하고 영어로 정리해 주면 현실성과 학습 효과를 모두 잡을 수 있습니다.)
+6번: Apatnapu't limang libo. → Forty-five thousand. Apatnapu't limang libo. (5편 전체가 '큰 숫자' 학습용이므로, 실제 마닐라 말투인 영어를 자연스럽게 섞어주는 것이 좋습니다.)
+8번: Gusto mo bang bilhin na lang? Apat na milyon lang. → Gusto mo bilhin na lang? Four million lang. Apat na milyon. (Gusto mo bang에서 bang을 빼면 훨씬 친근한 구어체가 됩니다.)
+14번: Bente pesos. Taho sa baba. Tara, libre ko! → Bente pesos. Taho diyan sa baba. Tara, libre kita! (타갈로그어로 "내가 살게"는 libre ko도 쓰지만, "너한테 사줄게"라는 뜻의 libre kita!가 훨씬 더 흔하고 정감 있는 표현입니다.)
+2. 필리핀 현실·관행·호칭·숫자 점검
+1편 (번호·사리사리 load·영어 관행)
+번호 꼴 (0917-555-2348): 0917은 필리핀 Globe 통신사의 실제 대표 앞자리입니다. 하지만 가운데 국번 555는 실제 필리핀에서는 잘 쓰지 않는(미국식 가상 번호 느낌) 조합이지만, 오히려 실제 사용자가 없는 가상 번호라는 안전성 측면에서는 아주 좋은 선택입니다.
+사리사리 가게 load 충전: 네나 아주머니가 번호를 눌러서(napindot) 바로 보내주는 흐름(pa-load po, na-send na)은 100% 현실 고증입니다. (참고로 요즘은 GCash도 많이 쓰지만, 동네 사리사리 가게에서 현금 주고 번호 불러주는 pa-load는 여전히 일상의 기본입니다.)
+영어로 번호 부르기: 네나 아주머니의 대사처럼 실제 필리핀에서는 휴대폰 번호를 영어로만 부릅니다. 타갈로그어로 부르면 대사처럼 "우와 잘하네!" 했다가 곧 "아 너무 느려, 영어로 해"라고 할 법합니다.
+2편 (UV Express 관행·시간 표현)
+꽉 차야 출발하는 관행: 필리핀 UV Express와 지프니의 영원한 진리(puno na / isa na lang)를 완벽하게 잡았습니다. 기사님이 30분마다 말 바꾸는 것도 너무 현실적입니다.
+ala-una y medya / alas-dos kinse: 스페인어계 시간 표현이 정확합니다. ala-una(1시)만 단수형 ala-, 나머지 2시~12시는 alas-를 쓰는 규칙도 잘 지켜졌습니다.
+3편 (요일 쓰임·호칭·수리 기사 설정)
+요일 낱말: Lunes, Martes, Miyerkoles, Huwebes, Biyernes, Sabado, Linggo 철자와 쓰임 모두 정확합니다.
+호칭 (Manong Ben): 마닐라에서 Manong은 지방(일로코스 등) 출신이나 나이가 지긋하신 기사님·경비원에게 가끔 쓰지만, 에어컨 수리 기사에게는 보통 Kuya Ben을 훨씬 많이 씁니다.
+수리 기사 설정: 수리 기사가 약속을 안 잡았는데 이미 문 앞에 와서 두드리고 있다는 설정은 실제 필리핀에서는 다소 비현실적이지만(보통은 늦게 오거나 안 오기 때문), 코미디적 과장(오늘이 목요일인 줄 몰랐던 주인공)으로 보면 유머로 충분히 성립합니다.
+4편 (바나나 가격·숫자 혼용·suki/sukli)
+바나나 1kg 80페소: 마닐라 팔렝케(재래시장) 기준 라카탄(Lakatan) 바나나 가격이 1kg에 70~90페소 선이므로 80페소는 아주 정확한 시세입니다.
+Isang daan at otsenta vs Siyento otsenta vs One-eighty: 원어민은 Isang daan at otsenta처럼 타갈로그어(Isang daan)와 스페인어계(otsenta)를 섞어 쓰지 않습니다. 시장 상인이라면 무조건 스페인어계인 Siyento otsenta(또는 영어 One-eighty)라고 말합니다. Siyento otsenta로 고치는 것을 강력히 추천합니다.
+suki · sukli: 두 단어의 쓰임이 정확합니다. 처음 온 외국인에게도 상인들이 친근하게 suki(단골)라고 부르는 것도 실제 시장 풍경 그대로입니다.
+5편 (콘도 월세·선불/보증금·매매가·타호·큰 금액·끝줄)
+원룸 콘도 월세 15,000페소: BGC나 마카티 중심가는 더 비싸지만, 마닐라 일반 지역(퀘존, 만달루용, 파식 등)의 스튜디오(원룸) 콘도 월세로 15,000페소는 매우 현실적인 평균가입니다.
+1 month advance · 2 months deposit: 필리핀 장기 임대 계약의 표준 관행(1 month advance, 2 months deposit)과 정확히 일치합니다.
+매매가 400만 페소: 월세 15,000페소짜리 원룸 콘도의 매매가로 400만 페소(4M PHP)는 매우 정확한 시세입니다.
+타호 20페소: 길거리나 콘도 앞에서 파는 타호(Taho) 작은 컵이 20페소(예전엔 10~15페소였으나 최근 물가 반영)이므로 아주 현실적입니다.
+큰 금액 영어 관행: 필리핀에서는 1,000페소 이상의 큰 금액(특히 부동산·월세)은 사실상 100% 영어로 말합니다. 다만 학습 앱 특성상 Labinlimang libo, Apatnapu't limang libo, Apat na milyon을 함께 노출해 주는 것은 교육적으로 좋습니다.
+3. 초급 학습자에게 어려운 낱말 및 대안
+napindot (1편 12번, "눌러버렸다"): 초급자에게는 na- 수동태 과거형 변형이 어렵습니다. → na-press 또는 napindot 그대로 두되 뜻풀이에서 쉽게 설명하거나 mali ang pindot ko("잘못 눌렀어")로 바꾸면 더 직관적입니다.
+gaya ng dati (4편 14번, "늘 그렇듯"): 약간 문어체 느낌이 있습니다. → tulad ng dati 또는 그냥 gaya dati / dating presyo("예전 가격")가 쉽고 흔합니다.
+pinakamura (5편 13번, "제일 싼"): pinaka-(최상급) 접두사는 초급 후반에 나오므로, 설명을 곁들여 주면 좋습니다.
+4. 반전(끝줄) 재미 평가
+1편 (충전 오발송): 상. 필리핀 사람이라면 누구나 한 번쯤 겪어본 wrong send / wrong load 공감 개그입니다. Kuya Jun이 뜬금없이 "어, 누가 50페소 넣어줬네?" 하고 끝나는 타이밍이 딱 좋습니다.
+2편 (한 명만 더 = 나): 최상. 5편 중 가장 웃기고 완성도가 높습니다. UV Express 특유의 "한 명만 더 타면 출발해" 문화를 완벽하게 비틀었습니다.
+3편 (오늘이 목요일): 중상. 약간의 부조리 개그(연락도 없이 와 있던 기사님)지만, 요일 7개를 자연스럽게 읊고 나서 "문 열어"로 떨어지는 호흡이 시원하고 웃깁니다.
+4편 (깎아서 90페소): 상. 외국인이 숫자 80(otsenta)과 90(nobenta)을 헷갈려서 오히려 더 비싸게 사고 suki 소리까지 듣는 게 필리핀 상인들 사이에서도 실제로 웃픈 명장면으로 통할 만합니다.
+5편 (타호 20페소): 중상. 웃음 터지는 반전이라기보다는 필리핀 특유의 따뜻한 정(libre kita!)으로 마무리되는 훈훈한 엔딩입니다. 큰 숫자에 기가 죽었던 주인공이 타호 한 컵에 위로받는 느낌이 좋습니다.
+수정된 5편 전체 대본 (필리핀어 전용)
+1편 숫자 필수 회화 · 내 충전은 어디로?
+Ako: Aling Nena, pa-load po. Singkwenta pesos.
+Aling Nena: Sige. Anong number mo?
+Ako: Sero, siyam, isa, pito…
+Aling Nena: Teka! Tagalog? Ang galing mo naman!
+Ako: Salamat po! Sero, siyam, isa, pito, lima, lima, lima…
+Aling Nena: Ang bagal! Dito, English dapat pag number ng cellphone.
+Ako: Ganoon po ba? Pero gusto ko pong mag-practice.
+Aling Nena: Sige na nga. Ano ang kasunod?
+Ako: Dalawa, tatlo, apat… anim? Ay, hindi po! Walo po!
+Aling Nena: Anim… okay! Ayan, na-send na.
+Ako: Ha? Walo po, hindi anim!
+Aling Nena: Naku! Mali ang pindot ko, anim!
+Ako: Kanino po napunta ang load ko?
+Kuya Jun: Uy, may nag-load sa'kin! Singkwenta pesos! Sino kaya 'to?
+2편 시간 읽기 필수 회화 · 한 명만 더!
+Ako: Kuya, anong oras po aalis ang van?
+Kuya Dodong: Alas-dos. Ala-una y medya pa lang ngayon.
+Ako: Sige po, maghihintay ako dito.
+Ate Liza: Kuya, ang init na! Anong oras na ba?
+Kuya Dodong: Alas-dos na. Sandali lang.
+Ako: Kuya, alas-dos na po. Aalis na po ba tayo?
+Kuya Dodong: Hindi pa. Mga alas-dos kinse.
+Ako: Alas-dos y medya na po!
+Kuya Dodong: Malapit na. Alas-tres, sigurado.
+Ako: Kuya, alas-tres na! Bakit hindi pa tayo umaalis?
+Kuya Dodong: Kulang pa kasi. Isa na lang.
+Ako: Isa na lang? Sino po ang hinihintay natin?
+Ate Liza: Ikaw kaya! Kanina ka pa nakatayo diyan!
+Kuya Dodong: Sumakay ka na! Alas-dos pa kami naghihintay sa'yo.
+3편 요일 필수 회화 · 목요일만 돼요
+Ako: Hello po, Kuya Ben? Sira po ang aircon ko.
+Kuya Ben: Sige, aayusin ko. Anong araw ka puwede? Lunes?
+Ako: May klase po ako tuwing Lunes at Martes.
+Kuya Ben: E di Miyerkoles?
+Ako: May trabaho po ako ng Miyerkoles at Biyernes.
+Kuya Ben: Sabado?
+Ako: May lakad po ako ng Sabado.
+Kuya Ben: Linggo?
+Ako: Tulog po ako buong araw pag Linggo.
+Kuya Ben: Lunes, Martes, Miyerkoles, Biyernes, Sabado, Linggo… Huwebes na lang!
+Ako: Opo! Nasa bahay ako tuwing Huwebes.
+Kuya Ben: Anong araw ba ngayon?
+Ako: Teka po… Huwebes! Ngayon na po pala!
+Kuya Ben: Kaya nga! Buksan mo na 'yung pinto. Kanina pa 'ko kumakatok.
+4편 돈 필수 회화 · 깎아서 90페소
+Ako: Ate, magkano po ang saging?
+Aling Baby: Otsenta isang kilo.
+Ako: Otsenta? Ang mahal naman! Wala na pong tawad?
+Aling Baby: Magkano ba ang gusto mo?
+Ako: Teka po… singkwenta, sisenta, setenta… Nobenta na lang po!
+Aling Baby: Nobenta? Sigurado ka?
+Ako: Opo! Nobenta. Last price ko na po 'yan.
+Aling Baby: Aba, sige! Ilang kilo?
+Ako: Dalawang kilo po. Magkano po lahat?
+Aling Baby: Siyento otsenta.
+Ako: Ito po, dalawang daan.
+Aling Baby: Eto sukli mo, bente. Salamat, suki!
+Ate Joy: Aling Baby, magkano ang saging?
+Aling Baby: Otsenta isang kilo, dating presyo.
+Ako: Otsenta… nobenta… Ay! Mas malaki pala ang nobenta!
+5편 큰 숫자 필수 회화 · 사백만 페소요?
+Ako: Ma'am Tess, magkano po ang upa dito kada buwan?
+Ma'am Tess: Labinlimang libo… fifteen thousand lang.
+Ako: Labinlimang libo… isa, lima, tapos tatlong sero. Okay po.
+Ma'am Tess: Pero may one month advance at two months deposit.
+Ako: Tatlong buwan po agad? Magkano po lahat?
+Ma'am Tess: Forty-five thousand. Apatnapu't limang libo.
+Ako: Apatnapu't limang libo! Ang laki po!
+Ma'am Tess: Gusto mo bilhin na lang? Four million lang. Apat na milyon.
+Ako: Apat na milyon?! Ilang sero po 'yon?
+Ma'am Tess: Anim. Apat, tapos anim na sero.
+Ako: Isang libo lang po ang pera ko ngayon.
+Ma'am Tess: Isang daan, isang libo, isang milyon… Malayo pa!
+Ako: Ano po ang pinakamura dito?
+Ma'am Tess: Bente pesos. Taho diyan sa baba. Tara, libre kita!
