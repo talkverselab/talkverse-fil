@@ -336,7 +336,7 @@
 498	kahapon	부	어제	
 503	baliw	형	미치다, 미친	
 505	gamot	명	약, 약물	
-506	sama	동	함께 가다, 데리고 가다, 섞다	
+506	sama	동	함께 가다, 데리고 가다, 끼워 넣다	
 508	sagot	명	대답, 대답하다, 책임	
 509	telepono	명	전화	
 510	usap	동	이야기하다, 대화하다	
@@ -363,7 +363,7 @@
 544	klase	명	수업, 종류	
 545	ika	접사	~번째(서수 접두사)	
 547	pagod	형	피곤하다	
-549	tanga	형	바보 같다, 멍청하다	
+549	tanga	형	바보 같다, 멍청하다	욕설(뺌)
 550	sitwasyon	명	상황	
 552	pakiusap	명	부탁, 제발	
 556	muli	부	다시	
@@ -414,7 +414,7 @@
 638	droga	명	마약	
 639	limot	명	잊음, 망각; 잊다	
 640	normal	형	정상이다	
-641	pare	명	친구, 형(남자 호칭); 신부	
+641	pare	명	친구, 형(남자 호칭); 신부(사제)	
 642	laro	명	놀이, 게임, 경기	
 643	uri	명	종류	
 644	susi	명	열쇠	
@@ -461,7 +461,7 @@
 721	maaga	형	이르다	
 722	gulo	명	소란, 혼란	
 723	buti	명	좋음, 다행	
-724	gago	명	바보, 멍청이(욕)	
+724	gago	명	바보, 멍청이(욕)	욕설(뺌)
 727	bangkay	명	시체	
 728	lipas	형	지나간, 시효가 지난; 지나다	
 729	gayon	부	그렇게, 그와 같은	
@@ -513,7 +513,7 @@
 813	bilis	명	속도, 빠름	
 814	ewan	감탄	모르겠다	
 815	pansin	명	주의, 눈치	
-816	lintik	감탄	젠장, 빌어먹을; 벼락	
+816	lintik	감탄	젠장, 빌어먹을; 벼락	욕설(뺌)
 818	kwarto	명	방	
 819	suspek	명	용의자	
 821	karapatan	명	권리	
@@ -745,7 +745,7 @@
 1231	mahika	명	마법	
 1234	kilos	명	행동, 움직임	
 1237	karera	명	경주, 경력	
-1240	ulat	명	보고; 벌레	뜻갈림
+1240	ulat	명	보고, 보고서	뜻갈림
 1242	sarap	명	맛있음	
 1243	sayang	감탄	아깝다, 아쉽다	
 1244	mayor	명	시장	
@@ -915,7 +915,7 @@
 1622	kamakailan	부	최근에	
 1623	siyam	수	아홉, 구	
 1624	online	형	온라인	외래
-1625	sakali	부	한 번, 만일	
+1625	sakali	부	혹시, 만일	
 1626	kumita	동	벌다(돈을)	
 1627	palit	동	바꾸다, 갈다	
 1630	restaurant	명	식당	외래
@@ -946,7 +946,7 @@
 1672	kuryente	명	전기	
 1673	talon	동	뛰다	
 1674	gang	명	갱, 패거리	외래
-1675	pari	명	신부, 사제	
+1675	pari	명	신부(사제)	
 1678	hinding-hindi	부	결코 ~않다	
 1679	perpekto	형	완벽하다	
 1683	lahi	명	종족, 인종	
@@ -1065,7 +1065,7 @@
 1953	banta	명	위협	
 1954	sukat	명	치수, 크기	
 1955	dahan-dahan	부	천천히	
-1960	karami	명	대다수	
+1960	karami	명	많은 양, 아주 많음	
 1961	lupit	명	잔혹함	
 1963	henerasyon	명	세대	
 1966	dumi	명	때, 더러움	
@@ -1242,7 +1242,7 @@
 2358	drug	명	약, 마약	외래
 2360	field	명	들판, 분야	외래
 2361	imbita	명	초대	
-2362	sulit	형	값어치 있다; 시험	뜻갈림
+2362	sulit	형	값어치 있다	뜻갈림
 2363	tsokolate	명	초콜릿	
 2364	almusal	명	아침 식사	
 2367	fan	명	팬, 선풍기	외래

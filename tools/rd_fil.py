@@ -13,7 +13,9 @@ ON = {'b': 'ㅂ', 'd': 'ㄷ', 'g': 'ㄱ', 'h': 'ㅎ', 'k': 'ㄲ', 'l': 'ㄹ', 'm
 VW = {'a': 'ㅏ', 'e': 'ㅔ', 'i': 'ㅣ', 'o': 'ㅗ', 'u': 'ㅜ', 'ya': 'ㅑ', 'ye': 'ㅖ', 'yi': 'ㅣ', 'yo': 'ㅛ', 'yu': 'ㅠ', 'wa': 'ㅘ', 'we': 'ㅞ', 'wi': 'ㅟ', 'wo': 'ㅝ', 'wu': 'ㅜ'}
 CODA = {'p': 'ㅂ', 'b': 'ㅂ', 't': 'ㅅ', 'k': 'ㄱ', 'g': 'ㄱ', 'm': 'ㅁ', 'n': 'ㄴ', 'N': 'ㅇ', 'l': 'ㄹ'}
 TAIL = {'s': '스', 'r': '르', 'd': '드', 'w': '우', 'y': '이', 'C': '츠', 'J': '지'}   # 받침으로 못 적는 끝소리는 한 글자로
-WHOLE = {'ng': '낭', 'mga': '망아', 'okay': '오케이', 'ok': '오케이', 'sorry': '쏘리', 'hello': '헬로', 'hi': '하이', 'bye': '바이', 'sir': '써', "ma'am": '맴', 'text': '텍스트'}
+WHOLE = {'ng': '낭', 'mga': '망아', 'okay': '오케이', 'ok': '오케이', 'sorry': '쏘리', 'hello': '헬로', 'hi': '하이', 'bye': '바이', 'sir': '써', "ma'am": '맴', 'text': '텍스트',
+         'niyon': '니욘', 'opinyon': '오삔욘',   # 규칙대로면 「뇬」 — 욕처럼 보인다(사용자 결정 12-26)
+         'giyera': '기예라', 'biyenan': '비예난', 'filipino': '필리삐노', 'filipina': '필리삐나'}
 V = 'aeiou'
 
 
@@ -25,7 +27,7 @@ def word(w):
     if w in WHOLE: return WHOLE[w]
     w = w.replace('ng', 'N').replace('ts', 'C').replace('dy', 'J')
     w = re.sub(r'diy(?=[aeiou])', 'Jy', w); w = re.sub(r'tiy(?=[aeiou])', 'Cy', w)   # diyan → 쟌, tiyan → 쨘
-    w = re.sub(r'(?<=[^aeiou])iy(?=[aeiou])', 'y', w)          # siya → 샤, niya → 냐
+    w = re.sub(r'(?<=[^aeiouh])iy(?=[aeiou])', 'y', w)         # siya → 샤, niya → 냐 (h 뒤는 줄이지 않는다: hiya → 히야)
     out, i, n = [], 0, len(w)   # out = [초, 중, 종] 묶음 또는 낱글자
     while i < n:
         ch = w[i]
@@ -113,6 +115,7 @@ def fill():
     for w in d['words']: w['rd'] = line(w['w'])
     f.write_text(json.dumps(d, ensure_ascii=False, indent=0), encoding='utf-8'); print('낱말', len(d['words']))
     for f in sorted(glob.glob(str(R / 'assets/data/dialogues/R*/*/*.json'))):
+        if Path(f).name.startswith('tv_'): continue   # 필수 회화의 독음은 손으로 다듬은 것 — 덮지 않는다
         d = json.loads(Path(f).read_text(encoding='utf-8'))
         for t in d['turns']: t['rd'] = line(t['th']); n += 1
         Path(f).write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
