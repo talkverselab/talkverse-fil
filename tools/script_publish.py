@@ -29,8 +29,6 @@ PREFIX = 'script/fil'  # 필리핀어 자리
 FIL_READY = True  # 12-08 필리핀어 회화 150편이 들어감
 # 문법 파트도 원고처럼 — 언어감각(2026-11-19) + 문법 코스(사용자 지시 2026-11-23 「DB 업데이트하면서 업뎃되게」)
 GRAMMAR = ('sense_course', 'lessons')
-# 앱에서는 뺐지만(12-25 태국 자료 정리) 서버에 남아 있는 파일 — 지우는 일은 uk 몫이라 목록에 그대로 이어 적는다. uk 가 지웠다고 하면 여기서 뺀다.
-SERVER_ONLY = ('grammar/sfp.json', 'opi/practice_th.json', 'sentences/th_l0_sentences.json')
 AI_NAME = re.compile(r'claude|grok|gemini|chatgpt|openai', re.I)
 
 
@@ -77,7 +75,6 @@ def main():
         return
     base = json.loads(BASE.read_text(encoding='utf-8'))
     old = base['files']
-    now.update({p: old[p] for p in SERVER_ONLY if p in old})
     chg = sorted(p for p in now if p in old and old[p] != now[p])
     add = sorted(p for p in now if p not in old)
     rem = sorted(p for p in old if p not in now)
