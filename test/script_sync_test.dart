@@ -82,4 +82,19 @@ void main() {
     final s = ScriptSync.forTest(dir: dir, fetch: (u) async => json.encode({'rev': 2, 'files': {a: 'x'}}), baseline: base(2));
     expect(await s.refresh(), isFalse);
   });
+
+  test('기기 상태를 읽는 중에 또 불러도 다 읽은 뒤에 쓴다', () async {
+    Future<String?> fetch(String url) async => url.endsWith('/index.json')
+        ? json.encode({
+            'rev': 3,
+            'files': {a: sha(newA), b: 'same-b'},
+          })
+        : newA;
+    await ScriptSync.forTest(dir: dir, fetch: fetch, baseline: base(2)).refresh(); // 지난 실행에서 받아 둠
+    final s = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(2));
+    final first = s.init(); // 아직 끝나지 않음
+    expect(await s.load(a), newA);
+    expect(s.rev, 3);
+    await first;
+  });
 }

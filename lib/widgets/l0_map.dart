@@ -47,7 +47,7 @@ class L0PlaceMap extends StatelessWidget {
             final pin = (c.maxWidth / 10).clamp(44.0, 58.0);
             return Stack(children: [
               Positioned.fill(
-                child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
+                child: Image.asset(assetPath('assets/images/map/l0_town.jpg'), fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
               ),
               for (final p in places.where((p) => (total[p.id] ?? 0) > 0))
                 Positioned(

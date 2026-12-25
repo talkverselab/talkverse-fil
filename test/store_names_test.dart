@@ -51,4 +51,17 @@ void main() {
     ];
     expect(hits, isEmpty);
   });
+
+  test('묶음 그림·자료는 통합 앱에서도 찾는 경로로 읽는다', () {
+    // 맨 경로로 읽으면 단독 앱은 멀쩡하고 통합 앱에서만 비거나 대신 그림이 나온다(uk 공지 12-25 ⑦)
+    final bad = RegExp(r"(Image\.asset|AssetImage|rootBundle\.\w+)\((?!\s*assetPath\()");
+    final hits = [
+      for (final f in Directory('lib').listSync(recursive: true).whereType<File>())
+        if (f.path.endsWith('.dart'))
+          for (final m in bad.allMatches(f.readAsStringSync())) '${f.path}: ${m[0]}',
+    ];
+    expect(hits, isEmpty);
+    embedded = true;
+    expect(assetPath('assets/images/map/l0_town.jpg'), 'packages/filipino_universe/assets/images/map/l0_town.jpg');
+  });
 }
