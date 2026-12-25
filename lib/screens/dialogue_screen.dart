@@ -26,9 +26,20 @@ class DialogueHomeScreen extends StatefulWidget {
 class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
   bool _loading = true;
 
+  void _onRevision() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void dispose() {
+    DialogueService.instance.revision.removeListener(_onRevision);
+    super.dispose();
+  }
+
   @override
   void initState() {
     super.initState();
+    DialogueService.instance.revision.addListener(_onRevision); // 서버 원고가 늦게 와도 목록이 바뀐다
     DialogueService.instance.ensureLoaded().then((_) {
       if (mounted) setState(() => _loading = false);
     });
@@ -192,7 +203,9 @@ class DialogueListScreen extends StatelessWidget {
   const DialogueListScreen({super.key, required this.region, required this.island});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _page(context));
+
+  Widget _page(BuildContext context) {
     final svc = DialogueService.instance;
     final list = svc.list(region: region, island: island);
     return Scaffold(

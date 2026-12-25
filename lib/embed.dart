@@ -1,4 +1,5 @@
 import 'screens/ui_lang_select_screen.dart';
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
 
 import 'core/display_feature_inset.dart';
@@ -29,12 +30,16 @@ export 'core/embed_env.dart' show embedded;
 /// 통합 앱: `await embedInit()` → 이 언어 화면을 열 때 `embedApp(onSwitchLanguage: …)`.
 
 bool _inited = false;
-bool _syncFirst = false;
+
+/// 켤 때 하는 일(서버 원고·그림 목록)의 결과 — null 이면 하는 중(시작 화면), 끝나면 내려받기 화면을 띄울지.
+/// embedInit 이 도중에 실패해도 시작 화면에 갇히지 않게 처음 값은 false.
+final ValueNotifier<bool?> _startup = ValueNotifier(false);
 
 /// 「다른 언어 배우기」 — 통합 앱이 넘긴 콜백(없으면 메뉴를 안 보인다).
 VoidCallback? switchLanguage;
 
-/// 초기화 전부(runApp 제외). 여러 번 불러도 한 번만 한다.
+/// 초기화(runApp 제외). 여러 번 불러도 한 번만 한다. 기기에 있는 것만 읽고 돌아온다 —
+/// 서버를 기다리는 일은 [_startupWork] 가 시작 화면을 띄운 채 이어서 한다(uk 공지 12-25 20:45, 통합 앱도 같음).
 Future<void> embedInit({bool standalone = false}) async {
   if (_inited) return;
   _inited = true;
@@ -51,18 +56,38 @@ Future<void> embedInit({bool standalone = false}) async {
   Purchase.ownStream = standalone; // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다
   Entitlement.configure(); // 스토어 상품(기다리지 않음) — 가격표 ~/talkverse/PRICING.md
   if (standalone) UpdateService.instance.loadCurrent(); // 앱 버전 표시(단독 앱만)
+  _startup.value = null;
+  _startupWork().then((v) => _startup.value = v); // 기다리지 않는다 — 화면을 먼저 그린다
+}
+
+/// 서버를 기다리는 시작 일 — 원고와 그림 목록을 함께 확인한다. 하나가 실패해도 앱은 열린다(예외를 내지 않는다).
+Future<bool> _startupWork() async {
+  final (_, sync) = await (_script(), _art()).wait;
+  DevNotes.instance.flushQueue();
+  return sync;
+}
+
+Future<void> _script() async {
   // 회화 원고는 켤 때마다 무조건 서버 판을 확인해 받는다 — 그림·음성 내려받기(선택·「나중에」)와 따로(2026-11-18, 일본어앱 114 와 같게).
   // 느린 망에서는 startupWait 까지만 기다리고 앱을 연다(받기는 뒤에서 이어지고, 끝나면 회화 목록을 다시 읽는다).
   try {
-    await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
+    await ScriptSync.instance
+        .refresh()
+        .then((changed) => changed ? UiLang.reload() : null) // 새 화면 문구도 이번 실행부터(늦게 끝나도)
+        .timeout(ScriptSync.startupWait);
   } catch (_) {}
+}
+
+Future<bool> _art() async {
   // 그림(장면 컷·단어 그림)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작
   // 그림 목록 확인도 6초까지만 — 넘으면 묻지 않고 앱을 연다(다음 실행에 다시 확인)
-  _syncFirst = await ContentSync.instance
-      .init(large: _isTablet(), female: LearnerPrefs.isFemale)
-      .timeout(const Duration(seconds: 6), onTimeout: () => false)
-      .catchError((_) => false);
-  DevNotes.instance.flushQueue();
+  try {
+    return await ContentSync.instance
+        .init(large: _isTablet(), female: LearnerPrefs.isFemale)
+        .timeout(const Duration(seconds: 6));
+  } catch (_) {
+    return false;
+  }
 }
 
 /// 짧은 변 600 이상(태블릿·폴드 펼침)이면 큰 장면 컷(1168)을 받는다.
@@ -79,12 +104,12 @@ bool _isTablet() {
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
 Widget embedApp({VoidCallback? onSwitchLanguage}) {
   switchLanguage = onSwitchLanguage;
-  return FilipinoUniverseApp(syncFirst: _syncFirst);
+  return FilipinoUniverseApp(startup: _startup);
 }
 
 class FilipinoUniverseApp extends StatelessWidget {
-  final bool syncFirst;
-  const FilipinoUniverseApp({super.key, this.syncFirst = false});
+  final ValueListenable<bool?> startup;
+  const FilipinoUniverseApp({super.key, required this.startup});
 
   @override
   Widget build(BuildContext context) {
@@ -109,10 +134,34 @@ class FilipinoUniverseApp extends StatelessWidget {
               child: DisplayFeatureInset(child: DevNoteOverlay(child: child ?? const SizedBox.shrink())),
             );
           },
-          home: firstRunHome(syncFirst: syncFirst, home: const MainScreen()),
+          home: ValueListenableBuilder<bool?>(
+            valueListenable: startup,
+            builder: (_, sync, _) => sync == null ? const BootScreen() : firstRunHome(syncFirst: sync, home: const MainScreen()),
+          ),
       ),
     );
   }
+}
+
+/// 켤 때 준비하는 동안 바로 보이는 시작 화면. 화면 언어를 아직 모를 수 있어 글자는 언어 이름(필리핀어)만.
+class BootScreen extends StatelessWidget {
+  const BootScreen({super.key});
+  @override
+  Widget build(BuildContext context) => const Directionality(
+        textDirection: TextDirection.ltr,
+        child: ColoredBox(
+          color: AppColors.cream,
+          child: Center(
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              Text('Filipino',
+                  textScaler: TextScaler.noScaling,
+                  style: TextStyle(fontSize: 40, fontWeight: FontWeight.w800, color: AppColors.khram, decoration: TextDecoration.none)),
+              SizedBox(height: 24),
+              SizedBox(width: 28, height: 28, child: CircularProgressIndicator(strokeWidth: 3, color: AppColors.kluayMai)),
+            ]),
+          ),
+        ),
+      );
 }
 
 /// 첫 실행 순서 = 내려받기 → 화면 언어 고르기 → 홈(사용자 확정 12-08). 두 번째부터는 받을 것이 있을 때만 내려받기, 아니면 바로 홈.

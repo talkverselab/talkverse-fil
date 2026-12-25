@@ -91,6 +91,16 @@ class UiLang {
     notifier.value = code;
   }
 
+  /// 서버 원고를 새로 받은 뒤 화면 문구만 다시 읽는다(읽는 동안 한국어로 깜빡이지 않게 다 읽고 바꾼다).
+  static Future<void> reload() async {
+    final c = code;
+    if (c == 'ko') return;
+    try {
+      final s = parse(await ScriptSync.instance.load('i18n/$c.json'));
+      if (c == code) _s = s;
+    } catch (_) {/* 읽던 것 그대로 */}
+  }
+
   static Future<void> _load() async {
     _s = const {};
     if (code == 'ko') return;

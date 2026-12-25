@@ -99,8 +99,9 @@ class ContentSync {
 
   Future<bool> _fetchManifests(Prefs prefs) async {
     try {
-      final w = await _get(wordsManifestUrl);
-      final s = await _get(sceneManifestUrl);
+      // 셋을 함께 받는다(차례로 받으면 그만큼 시작이 늦다)
+      final audio = _get(audioManifestUrl).then<String?>((v) => v, onError: (Object _) => null);
+      final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
@@ -112,7 +113,7 @@ class ContentSync {
       _applyScene(s);
       await prefs.setString(_prefScene, s);
       try {
-        final a = await _get(audioManifestUrl);
+        final a = await audio;
         if (a != null && _applyAudio(a)) {
           await prefs.setString(_prefAudio, a);
         } else {
@@ -194,10 +195,11 @@ class ContentSync {
     progress.value = SyncProgress('download', done, _wanted.length, true);
     final q = List.of(todo);
     var since = 0;
+    final client = HttpClient()..connectionTimeout = const Duration(seconds: 10); // 파일마다 새로 연결하지 않는다
     Future<void> worker() async {
       while (q.isNotEmpty && !_cancel) {
         final e = q.removeAt(0);
-        if (await _fetchFile(e.key, e.value)) {
+        if (await _fetchFile(client, e.key, e.value)) {
           _index[e.key] = e.value;
           since++;
         }
@@ -209,7 +211,11 @@ class ContentSync {
         }
       }
     }
-    await Future.wait([for (var i = 0; i < _concurrency; i++) worker()]);
+    try {
+      await Future.wait([for (var i = 0; i < _concurrency; i++) worker()]);
+    } finally {
+      client.close(force: true);
+    }
     await _saveIndex();
     final left = _wanted.entries.where((e) => _index[e.key] != e.value).length;
     if (left == 0 && _wantedVersion != null) {
@@ -220,24 +226,22 @@ class ContentSync {
 
   void cancel() => _cancel = true;
 
-  Future<bool> _fetchFile(String key, String v) async {
+  Future<bool> _fetchFile(HttpClient client, String key, String v) async {
     try {
       final f = File('${_dir!.path}/$key');
       await f.parent.create(recursive: true);
-      final client = HttpClient()..connectionTimeout = const Duration(seconds: 10);
-      try {
-        final req = await client.getUrl(Uri.parse('$_base/$key${v == '0' ? '' : '?v=$v'}'));
-        req.headers.set(HttpHeaders.userAgentHeader, _ua);
-        final res = await req.close().timeout(const Duration(seconds: 40));
-        if (res.statusCode != 200) return false;
-        final tmp = File('${f.path}.part');
-        final sink = tmp.openWrite();
-        await res.pipe(sink);
-        await tmp.rename(f.path);
-        return true;
-      } finally {
-        client.close(force: true);
+      final req = await client.getUrl(Uri.parse('$_base/$key${v == '0' ? '' : '?v=$v'}'));
+      req.headers.set(HttpHeaders.userAgentHeader, _ua);
+      final res = await req.close().timeout(const Duration(seconds: 40));
+      if (res.statusCode != 200) {
+        await res.drain<void>();
+        return false;
       }
+      final tmp = File('${f.path}.part');
+      final sink = tmp.openWrite();
+      await res.pipe(sink);
+      await tmp.rename(f.path);
+      return true;
     } catch (e) {
       debugPrint('ContentSync: 받기 실패 $key $e');
       return false;
