@@ -9,8 +9,8 @@
  "domain": [
   "friends"
  ],
- "title": "왜 다들 잘 웃어요",
- "emoji": "🍻",
+ "title": "물이 찬 골목",
+ "emoji": "🌧️",
  "scene": "태풍이 지나간 다음 날, 무릎까지 물이 찬 골목. 이웃 린이 웃으며 {name}에게 손을 흔든다.",
  "where": "",
  "speakers": {
@@ -86,9 +86,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "th": "Sanay na kami. Taon-taon may bagyo, kaya natuto na kaming tumawa.",
-   "rd": "사나이 나 까미. 따온따온 마이 바교, 까야 나뚜또 나 까밍 뚜마와.",
-   "ko": "우린 익숙해. 해마다 태풍이 오니까 웃는 법을 배운 거지.",
+   "th": "Sanay na kami. Taon-taon may bagyo, kaya natuto na kaming magtulungan.",
+   "rd": "사나이 나 까미. 따온따온 마이 바교, 까야 나뚜또 나 까밍 막뚤룽안.",
+   "ko": "우린 익숙해. 해마다 태풍이 오니까 서로 돕는 법을 배운 거지.",
    "note": "",
    "tags": [],
    "new": [],
@@ -163,9 +163,9 @@
   {
    "num": 13,
    "speaker": "A",
-   "th": "Sige po. Teka, bakit po may mga batang lumalangoy sa kalye?",
-   "rd": "시게 뽀. 떼까, 바낏 뽀 마이 망아 바땅 루말랑오이 사 깔례?",
-   "ko": "네. 잠깐, 왜 길에서 애들이 헤엄치고 있어요?",
+   "th": "Sige po. Teka, may natutulog po yatang pusa rito sa isang upuan!",
+   "rd": "시게 뽀. 떼까, 마이 나뚜뚤록 뽀 야땅 뿌사 리또 사 이상 우뿌안!",
+   "ko": "네. 잠깐, 여기 의자 하나에 고양이가 자고 있는 것 같은데요!",
    "note": "",
    "tags": [],
    "new": [],
@@ -174,9 +174,9 @@
   {
    "num": 14,
    "speaker": "B",
-   "th": "Ayan ang mga anak ko! Sabi nila, libre raw ang swimming pool ngayon!",
-   "rd": "아얀 앙 망아 아낙 꼬! 사비 닐라, 리브레 라우 앙 쉼밍 pool (응)아욘!",
-   "ko": "저게 우리 애들이야! 오늘은 수영장이 공짜라네!",
+   "th": "Naku, si Muning! Siya lang ang hindi nabasa sa aming lahat!",
+   "rd": "나꾸, 시 Muning! 샤 랑 앙 힌디 나바사 사 아밍 라핫!",
+   "ko": "아이고, 무닝이네! 우리 식구 중에 안 젖은 건 걔뿐이야!",
    "note": "’Yon ang mahalaga. = 그게 중요한 거야. · 가장 중요한 점을 짚을 때\nMay maitutulong po ba ako? = 제가 도울 게 있을까요? · 도움을 주겠다고 나설 때",
    "tags": [],
    "new": [],

@@ -474,11 +474,11 @@ B|Kapit lang po kayo! Mas mabilis ’to sa Grab!|꽉 잡으세요! 이게 그랩
 A|Uy, Trish! Long time no see!|어, 트리시! 오랜만이야!
 B|{name}! Kumusta ka na?|{name}! 잘 지냈어?
 A|Okay naman. Ikaw, kumusta?|잘 지내. 너는 어때?
-B|Heto, busy sa trabaho. Uy, tumaba ka yata!|그냥, 일이 바빠. 너 살찐 것 같은데!
-A|Grabe ka naman! Kakakita pa lang natin, e.|너무하네! 이제 막 만났는데.
-B|Joke lang! Ibig sabihin, masaya ka rito.|농담이야! 여기서 행복하다는 뜻이지.
+B|Heto, busy sa trabaho. Uy, ang dami mong pinamili, a!|그냥, 일이 바빠. 야, 너 많이도 샀다!
+A|Grabe ka naman! Tatlong supot lang ’to, e.|너무하네! 겨우 세 봉지인데.
+B|Joke lang! Pero puro pagkain ’yan, ’di ba?|농담이야! 근데 그거 다 음식이지, 그치?
 A|Kasi naman, ang sarap ng pagkain dito.|응, 여기 음식이 맛있어서.
-B|Tara, kain tayo! Para tumaba ka pa!|가자, 먹으러! 더 찌게!
+B|Tara, kain tayo! Mamaya na ’yang tatlong supot mo!|가자, 먹으러! 그 세 봉지는 이따가 챙기고!
 +|Kumusta ka na?|잘 지냈어?|오랜만에 만났을 때
 +|Okay naman.|잘 지내.|안부에 답할 때
 +|Joke lang!|농담이야!|장난이었다고 할 때

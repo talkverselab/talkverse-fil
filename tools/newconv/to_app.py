@@ -23,7 +23,8 @@ DOM_KEYS = [
     ('love', '데이트 고백 좋아하 소개팅 남자친구 여자친구 연인 사귀'),
     ('friends', '친구 모임 파티 생일 노래 축제 놀'),
 ]
-EMOJI = {'travel': '🛺', 'work': '💼', 'love': '💕', 'friends': '🍻', 'life': '🏠'}
+EMOJI = {'travel': '🛺', 'work': '💼', 'love': '💕', 'friends': '🤝', 'life': '🏠'}
+EMOJI_EP = {'l3_fr_15': '🕯️', 'l3_fr_13': '👶', 'l3_fr_08': '⭐', 'l3_fr_12': '🌧️'}  # 장례·세례·새벽 미사·물난리는 친구 묶음 그림이 안 맞는다
 REGION = {'l1': 'R1', 'l2': 'R2', 'l3': 'R3'}
 
 
@@ -59,7 +60,7 @@ def main():
                 hit = next((t for t in turns if core(lo) and core(lo) in t['th']), turns[-1])
                 hit['note'] = (hit['note'] + '\n' if hit['note'] else '') + note
             j = {'id': e['id'], 'region': REGION[lv], 'island': dom, 'kind': 'short' if lv == 'l1' else 'long', 'purpose': [dom], 'domain': [dom],
-                 'title': e['title'], 'emoji': EMOJI[dom], 'scene': e['scene'], 'where': '', 'speakers': {'A': '{name}', 'B': e['b']},
+                 'title': e['title'], 'emoji': EMOJI_EP.get(e['id'], EMOJI[dom]), 'scene': e['scene'], 'where': '', 'speakers': {'A': '{name}', 'B': e['b']},
                  'register': 'casual', 'twist': 0, 'flags': [], 'goal': '', 'expressions': [c[0] for c in e['chunks']], 'free': free, 'turns': turns}
             p = f'{OUT}/{REGION[lv]}/{dom}/{e["id"]}.json'
             os.makedirs(os.path.dirname(p), exist_ok=True)

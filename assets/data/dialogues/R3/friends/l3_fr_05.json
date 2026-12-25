@@ -9,8 +9,8 @@
  "domain": [
   "friends"
  ],
- "title": "필리핀 시간",
- "emoji": "🍻",
+ "title": "약속은 여섯 시",
+ "emoji": "🤝",
  "scene": "식당 앞. 약속은 저녁 6시였는데 7시가 되도록 {name} 혼자 기다린다. 친구 데니스가 드디어 온다.",
  "where": "",
  "speakers": {
@@ -64,9 +64,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "th": "Hindi mo ba alam ang Filipino time? Kapag six ang usapan, seven dumarating ang tao.",
-   "rd": "힌디 모 바 알람 앙 Filipino time? 까빡 six 앙 우사빤, seven 두마라띵 앙 따오.",
-   "ko": "필리핀 시간 몰라? 6시 약속이면 사람들은 7시에 와.",
+   "th": "Hindi mo pa ba kilala ang barkada natin? Kapag six ang usapan, seven sila dumarating.",
+   "rd": "힌디 모 빠 바 낄랄라 앙 바르까다 나띤? 까빡 six 앙 우사빤, seven 실라 두마라띵.",
+   "ko": "우리 친구들 아직도 몰라? 6시 약속이면 7시에들 와.",
    "note": "",
    "tags": [],
    "new": [],
@@ -97,9 +97,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "th": "Ang gulo naman. Sa Korea, kapag late ka nang limang minuto, humihingi ka na ng tawad.",
-   "rd": "앙 굴로 나만. 사 꼬레아, 까빡 late 까 낭 리망 미누또, 후미힝이 까 나 낭 따와드.",
-   "ko": "복잡하네. 한국에서는 5분만 늦어도 사과하는데.",
+   "th": "Ang gulo naman. May kaibigan din akong ganyan sa amin, laging late.",
+   "rd": "앙 굴로 나만. 마이 까이비간 딘 아꽁 가냔 사 아민, 라깅 late.",
+   "ko": "복잡하네. 우리나라에도 그런 친구 있어, 맨날 늦는 애.",
    "note": "",
    "tags": [],
    "new": [],
@@ -108,9 +108,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "th": "Dito, kapag on time ka, ikaw ang nakakahiya, kasi wala pang handa.",
-   "rd": "디또, 까빡 on time 까, 이까우 앙 나까까햐, 까시 왈라 빵 한다.",
-   "ko": "여기서는 제시간에 오면 그 사람이 민망해, 아직 준비된 게 없으니까.",
+   "th": "Sa barkada natin, kapag on time ka, ikaw pa ang mahihiya, kasi wala ka pang kausap!",
+   "rd": "사 바르까다 나띤, 까빡 on time 까, 이까우 빠 앙 마히햐, 까시 왈라 까 빵 까우삽!",
+   "ko": "우리 사이에선 제시간에 오면 오히려 네가 민망해, 아직 얘기할 사람이 없으니까!",
    "note": "",
    "tags": [],
    "new": [],

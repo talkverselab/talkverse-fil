@@ -1,0 +1,18 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1-4 | OK
+1-5 | OK
+1-6 | 고침 | Joke lang! Pero puro pagkain ’yan, ’di ba? | 농담이야! 근데 그거 다 음식이지, 그치? | 'pagkain'은 '먹을 것'보다 '음식'으로 옮기는 것이 바로 이어지는 'ang sarap ng pagkain dito'와 더 자연스럽게 맞고, '’di ba?'의 부가의문문 뉘앙스를 살렸다.
+1-8 | 고침 | Tara, kain tayo! Mamaya na ’yang tatlong supot mo! | 가자, 먹으러! 그 세 봉지는 이따가 챙기고! | 'Mamaya na ’yang tatlong supot mo!'는 '먹다'가 아니라 '나중에 신경 써/챙겨'라는 뜻이다.
+2-4 | OK
+2-7 | OK
+2-8 | 고침 | Sa barkada natin, kapag on time ka, ikaw pa ang mahihiya, kasi wala ka pang kausap! | 우리 사이에선 제시간에 오면 오히려 네가 민망해, 아직 얘기할 사람이 없으니까! | 원문에 'ikaw'(너)를 써서 '그 사람'이 아니라 '너'로 옮기는 것이 정확하다.
+3-14 | OK
+4-6 | OK
+4-13 | OK
+4-14 | OK
+5-2 | OK
+6-14 | OK
+7-10 | OK
+8-4 | OK
+9-1 | OK

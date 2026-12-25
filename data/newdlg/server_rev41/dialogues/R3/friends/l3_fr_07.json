@@ -1,0 +1,186 @@
+{
+ "id": "l3_fr_07",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "소셜 미디어 사진",
+ "emoji": "🍻",
+ "scene": "바닷가 여행을 다녀온 다음 날. 친구 트리나가 {name}에게 단체 사진을 올려도 되는지 묻는다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Trina"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Okay lang ba sa ’yo?",
+  "Joke lang!",
+  "Ano namang masama?"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Trina, nakita ko na ’yung mga picture natin sa beach. Ang gaganda!",
+   "rd": "뜨리나, 나끼따 꼬 나 융 망아 picture 나띤 사 beach. 앙 가간다!",
+   "ko": "트리나, 우리 바닷가 사진 봤어. 다 예쁘더라!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "’Di ba? Ipo-post ko sana mamaya. Okay lang ba sa ’yo?",
+   "rd": "디 바? 이뽀뽀스뜨 꼬 사나 마마야. 오케이 랑 바 사 요?",
+   "ko": "그렇지? 이따 올리려고 하는데. 너 괜찮아?",
+   "note": "Okay lang ba sa ’yo? = 너 괜찮아? · 상대의 허락을 구할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Okay lang, pero huwag ’yung pangatlo. Nakapikit ako roon.",
+   "rd": "오케이 랑, 뻬로 후왁 융 빵앗로. 나까삐낏 아꼬 로온.",
+   "ko": "괜찮아, 근데 세 번째 건 빼 줘. 거기서 나 눈 감았어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Pero ’yon ang pinakamaganda kong kuha! Ang payat ko roon.",
+   "rd": "뻬로 욘 앙 삐나까마간다 꽁 꾸하! 앙 빠얏 꼬 로온.",
+   "ko": "근데 그게 내가 제일 잘 나온 사진이야! 거기서 나 날씬하게 나왔어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "E ako naman, mukhang natutulog nang nakatayo.",
+   "rd": "에 아꼬 나만, 묵항 나뚜뚤록 낭 나까따요.",
+   "ko": "그런데 나는 서서 자는 사람 같잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Sige, i-crop na lang kita. Joke lang! Hahanap ako ng iba.",
+   "rd": "시게, 이 crop 나 랑 끼따. Joke 랑! 하하납 아꼬 낭 이바.",
+   "ko": "알았어, 널 그냥 잘라 낼게. 농담이야! 다른 걸 찾아볼게.",
+   "note": "Joke lang! = 농담이야! · 장난이었다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Salamat. Paano ’yung video na sumasayaw tayo?",
+   "rd": "살라맛. 빠아노 융 video 나 수마사야우 따요?",
+   "ko": "고마워. 우리 춤추는 영상은 어떡해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "’Yon ang pinakamaraming magla-like, sigurado ako.",
+   "rd": "욘 앙 삐나까마라밍 막라 like, 시구라도 아꼬.",
+   "ko": "그게 좋아요를 제일 많이 받을 거야, 확실해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "th": "Huwag ’yon, please. Baka mapanood ng mga estudyante ko.",
+   "rd": "후왁 욘, please. 바까 마빠노오드 낭 망아 에스뚜잔떼 꼬.",
+   "ko": "그건 안 돼, 제발. 내 학생들이 볼지도 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "th": "Ano namang masama? Matutuwa pa nga sila sa ’yo.",
+   "rd": "아노 나망 마사마? 마뚜뚜와 빠 (응)아 실라 사 요.",
+   "ko": "그게 뭐가 나빠? 오히려 널 좋아할걸.",
+   "note": "Ano namang masama? = 그게 뭐가 나빠? · 문제될 게 없다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "th": "Teacher ako! Kailangan kong magmukhang seryoso sa klase.",
+   "rd": "Teacher 아꼬! 까일랑안 꽁 막묵항 세료소 사 끌라세.",
+   "ko": "나 선생이야! 수업에서는 진지해 보여야 해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "th": "Sige na nga, sa close friends ko na lang ipo-post.",
+   "rd": "시게 나 (응)아, 사 close friends 꼬 나 랑 이뽀뽀스뜨.",
+   "ko": "알았어, 친한 친구 공개로만 올릴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "th": "Ilan ba ang nasa close friends list mo?",
+   "rd": "일란 바 앙 나사 close friends 리스뜨 모?",
+   "ko": "친한 친구 목록에 몇 명이나 있는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "th": "Kaunti lang… mga tatlong daan!",
+   "rd": "까운띠 랑… 망아 땃롱 다안!",
+   "ko": "조금밖에 없어… 한 300명!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
-대상: 회화 편 `assets/data/dialogues/R0~R4/**.json` + 문법 `assets/data/grammar/{sense_course,lessons,sfp}.json` + L0 자주 쓰는 문장 `assets/data/sentences/th_l0_sentences.json`(2026-12-03) + 말하기 시험 실전연습 `assets/data/opi/practice_th.json`(2026-12-03) + 화면 문구 번역 묶음 `assets/data/i18n/<코드>.json`(2026-12-03, tools/i18n/pack_ui.py).
+대상: 회화 편 `assets/data/dialogues/R0~R4/**.json` + 문법 `assets/data/grammar/{sense_course,lessons}.json` + 화면 문구 번역 묶음 `assets/data/i18n/<코드>.json`(2026-12-03, tools/i18n/pack_ui.py).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
@@ -25,15 +25,17 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'assets/data'
 BASE = DATA / 'script_rev.json'
 BUCKET = 'talkverse-art'
-PREFIX = 'script/fil'  # 필리핀어 자리. 회화는 필리핀어, 문법·L0 문장·말하기 시험은 아직 태국어앱 것(바뀌면 그때 올라간다).
+PREFIX = 'script/fil'  # 필리핀어 자리
 FIL_READY = True  # 12-08 필리핀어 회화 150편이 들어감
-# 문법 파트도 원고처럼 — 언어감각(2026-11-19) + 문법 코스·어말조사(사용자 지시 2026-11-23 「DB 업데이트하면서 업뎃되게」)
-GRAMMAR = ('sense_course', 'lessons', 'sfp')
+# 문법 파트도 원고처럼 — 언어감각(2026-11-19) + 문법 코스(사용자 지시 2026-11-23 「DB 업데이트하면서 업뎃되게」)
+GRAMMAR = ('sense_course', 'lessons')
+# 앱에서는 뺐지만(12-25 태국 자료 정리) 서버에 남아 있는 파일 — 지우는 일은 uk 몫이라 목록에 그대로 이어 적는다. uk 가 지웠다고 하면 여기서 뺀다.
+SERVER_ONLY = ('grammar/sfp.json', 'opi/practice_th.json', 'sentences/th_l0_sentences.json')
 AI_NAME = re.compile(r'claude|grok|gemini|chatgpt|openai', re.I)
 
 
 def current():
-    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + [str(DATA / f'grammar/{n}.json') for n in GRAMMAR] + [str(DATA / 'sentences/th_l0_sentences.json'), str(DATA / 'opi/practice_th.json')] + sorted(glob.glob(str(DATA / 'i18n/*.json')))
+    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + [str(DATA / f'grammar/{n}.json') for n in GRAMMAR] + sorted(glob.glob(str(DATA / 'i18n/*.json')))
     out = {}
     for p in paths:
         b = Path(p).read_bytes()
@@ -75,6 +77,7 @@ def main():
         return
     base = json.loads(BASE.read_text(encoding='utf-8'))
     old = base['files']
+    now.update({p: old[p] for p in SERVER_ONLY if p in old})
     chg = sorted(p for p in now if p in old and old[p] != now[p])
     add = sorted(p for p in now if p not in old)
     rem = sorted(p for p in old if p not in now)

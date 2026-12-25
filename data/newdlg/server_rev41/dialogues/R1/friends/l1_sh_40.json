@@ -1,0 +1,120 @@
+{
+ "id": "l1_sh_40",
+ "region": "R1",
+ "island": "friends",
+ "kind": "short",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "오랜만이야",
+ "emoji": "🍻",
+ "scene": "쇼핑몰. {name}이 오랜만에 옛 반 친구를 만난다.",
+ "where": "",
+ "speakers": {
+  "A": "{name}",
+  "B": "Trish"
+ },
+ "register": "casual",
+ "twist": 0,
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Kumusta ka na?",
+  "Okay naman.",
+  "Joke lang!"
+ ],
+ "free": false,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "th": "Uy, Trish! Long time no see!",
+   "rd": "우이, Trish! 롱 time 노 세에!",
+   "ko": "어, 트리시! 오랜만이야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "th": "{name}! Kumusta ka na?",
+   "rd": "{name}! 꾸무스따 까 나?",
+   "ko": "{name}! 잘 지냈어?",
+   "note": "Kumusta ka na? = 잘 지냈어? · 오랜만에 만났을 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "th": "Okay naman. Ikaw, kumusta?",
+   "rd": "오케이 나만. 이까우, 꾸무스따?",
+   "ko": "잘 지내. 너는 어때?",
+   "note": "Okay naman. = 잘 지내. · 안부에 답할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "th": "Heto, busy sa trabaho. Uy, tumaba ka yata!",
+   "rd": "헤또, busy 사 뜨라바호. 우이, 뚜마바 까 야따!",
+   "ko": "그냥, 일이 바빠. 너 살찐 것 같은데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "th": "Grabe ka naman! Kakakita pa lang natin, e.",
+   "rd": "그라베 까 나만! 까까끼따 빠 랑 나띤, 에.",
+   "ko": "너무하네! 이제 막 만났는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "th": "Joke lang! Ibig sabihin, masaya ka rito.",
+   "rd": "Joke 랑! 이빅 사비힌, 마사야 까 리또.",
+   "ko": "농담이야! 여기서 행복하다는 뜻이지.",
+   "note": "Joke lang! = 농담이야! · 장난이었다고 할 때",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "th": "Kasi naman, ang sarap ng pagkain dito.",
+   "rd": "까시 나만, 앙 사랍 낭 빡까인 디또.",
+   "ko": "응, 여기 음식이 맛있어서.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "th": "Tara, kain tayo! Para tumaba ka pa!",
+   "rd": "따라, 까인 따요! 빠라 뚜마바 까 빠!",
+   "ko": "가자, 먹으러! 더 찌게!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "lemmas": []
+  }
+ ]
+}

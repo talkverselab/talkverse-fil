@@ -60,7 +60,7 @@ def eng_set():
     if p.exists(): s = {l.split('\t')[1] for l in p.read_text(encoding='utf-8').splitlines() if l.split('\t')[4] == '외래'}
     return s | set('''the and you my your is are of for with in on it this that take out order late drive send bill menu card airport english nice meet excuse me
 like love make made name same came game phone home time fine line online site store more sure place face page price sale safe life wife live give move done gone come
-some one use close share care here there where were true blue due issue schedule traffic mall grab load wifi email message update free please thanks thank'''.split())
+kangaroo some one use close share care here there where were true blue due issue schedule traffic mall grab load wifi email message update free please thanks thank'''.split())
 
 
 ENG = eng_set()

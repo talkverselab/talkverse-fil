@@ -10,7 +10,7 @@
   "friends"
  ],
  "title": "빌려준 돈 이야기",
- "emoji": "🍻",
+ "emoji": "🤝",
  "scene": "동네 구멍가게 앞. {name}이 석 달 전에 돈을 빌려 간 친구 복스와 마주친다.",
  "where": "",
  "speakers": {
@@ -174,9 +174,9 @@
   {
    "num": 14,
    "speaker": "B",
-   "th": "Wala naman… pero baka puwedeng makahiram ulit ng five hundred? Isasabay ko na lang sa katapusan!",
-   "rd": "왈라 나만… 뻬로 바까 뿌웨뎅 마까히람 울릿 낭 five 훈드레드? 이사사바이 꼬 나 랑 사 까따뿌산!",
-   "ko": "없어… 근데 혹시 500페소만 또 빌릴 수 있을까? 월말에 같이 갚을게!",
+   "th": "Wala naman… pero ang galing mong maningil, a. Puwede bang ikaw na rin ang maningil sa boss ko?",
+   "rd": "왈라 나만… 뻬로 앙 갈링 몽 마닝일, 아. 뿌웨데 방 이까우 나 린 앙 마닝일 사 boss 꼬?",
+   "ko": "없어… 근데 너 돈 받아 내는 솜씨 좋다. 우리 사장님한테도 네가 대신 받아 줄래?",
    "note": "Pasensya na talaga. = 정말 미안해. · 진심으로 사과할 때\nBabayaran kita. = 갚을게. · 빌린 돈을 갚겠다고 할 때",
    "tags": [],
    "new": [],
