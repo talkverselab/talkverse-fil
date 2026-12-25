@@ -105,11 +105,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                  _row(Icons.check_circle, tr('회화 150편 전부(무료 29편)')),
+                  _row(Icons.check_circle, tr('회화 160편 전부(무료 39편)')),
                   _row(Icons.check_circle, tr('문법 3단계부터 · 언어감각 6~10회')),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 휴대폰·태블릿 어디서나')),
-                  _row(Icons.check_circle_outline, tr('무료: 바로 문장 64개, 회화 29편, 알파벳·발음·단어 기본, 문법 1~2단계, 언어감각 1~5회'), muted: true),
+                  _row(Icons.check_circle_outline, tr('무료: 바로 문장 64개, 회화 39편, 알파벳·발음·단어 기본, 문법 1~2단계, 언어감각 1~5회'), muted: true),
                   if (_loadFailed)
                     Padding(
                       padding: const EdgeInsets.symmetric(vertical: 10),
