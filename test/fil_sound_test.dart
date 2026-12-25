@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:filipino_universe/core/fil_ready.dart';
 import 'package:filipino_universe/screens/fil_sound_screen.dart';
 
 void main() {
@@ -17,12 +16,5 @@ void main() {
       expect(t.takeException(), isNull);
     }
     addTearDown(t.view.reset);
-  });
-
-  test('열린 메뉴 — 필리핀어로 바뀐 것만', () {
-    expect(isFilReady('sound'), isTrue);
-    expect(isFilReady(''), isFalse); // 열쇠 없는 메뉴(태국 글자·성조 등)는 늘 숨김
-    expect(isFilReady('dialogue'), isTrue); // 회화 150편(12-08)
-    expect(isFilReady('story'), isFalse); // 학습 탭(옛 스토리)은 태국어 자료라 숨김
   });
 }

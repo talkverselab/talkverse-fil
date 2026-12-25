@@ -129,7 +129,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   Text(tr('필리핀어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
                   const SizedBox(height: 6),
                   for (final p in Purchase.plans.where((x) => !x.bundle && !x.exam)) _planTile(p, busy),
-                  if (isFilReady('opi') && Purchase.plans.any((x) => x.exam)) ...[ // OPI 메뉴가 없는 동안 프로+OPI 묶음은 숨김
+                  if (kOpiReady && Purchase.plans.any((x) => x.exam)) ...[ // OPI 메뉴가 없는 동안 프로+OPI 묶음은 숨김
                     const SizedBox(height: 8),
                     Text(tr('프로+OPI — 이용권 전부 + OPI · OPIc 실전연습'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
                     const SizedBox(height: 6),

@@ -11,8 +11,6 @@ import '../services/learner_prefs.dart';
 import '../widgets/episode_play_pane.dart' show thStyle, kCutShadow;
 import '../services/dialogue_audio.dart';
 import '../services/ko_reading.dart';
-import '../widgets/lemma_chips.dart';
-import '../widgets/lemma_text.dart';
 
 /// 편의 문장 플래시카드 — 앞면은 그림 + 한국어 뜻(「이 말을 태국어로 해 보세요」, 2026-11-04), 탭하면 태국어·독음·한국어·레마 칩.
 /// 그림 = 장면 컷 → 턴 art → 핵심 단어 그림 → 이모지. 틀림/맞음 2단계, 틀린 카드는 끝에 다시. (일본어앱 이식)
@@ -162,14 +160,13 @@ class _CardText extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text('$name · ${t.num}', style: const TextStyle(fontSize: 11, color: AppColors.thongDeep)),
                 const SizedBox(height: 8),
-                LemmaText(turn: t, text: LearnerPrefs.fill(t.th), style: thStyle(fontSize: 25, fontWeight: FontWeight.w900, color: AppColors.kluayMaiDeep, height: 1.35)),
+                Text(turnText(t), style: thStyle(fontSize: 25, fontWeight: FontWeight.w900, color: AppColors.kluayMaiDeep, height: 1.35)),
                 if (t.rd.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: KoReadingText(LearnerPrefs.fill(t.rd, ko: true), th: t.th, style: const TextStyle(fontSize: 13, color: AppColors.thongDeep))),
                 const SizedBox(height: 12),
                 const Divider(height: 2, color: AppColors.thong),
                 const SizedBox(height: 10),
                 Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.khram, height: 1.4)),
                 if (t.note.isNotEmpty) ...[const SizedBox(height: 10), Text('💡 ${t.note}', style: const TextStyle(fontSize: 12, color: AppColors.kluayMaiDeep, height: 1.4))],
-                if (t.lemmas.isNotEmpty) ...[const SizedBox(height: 12), LemmaChips(turn: t)],
               ]),
             )
           : Center(

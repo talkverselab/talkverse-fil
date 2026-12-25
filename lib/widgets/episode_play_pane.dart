@@ -7,7 +7,6 @@ import '../core/tr_text.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
-import '../core/thai_font.dart';
 import '../core/theme.dart';
 import '../screens/dialogue_card_screen.dart';
 import '../services/art_service.dart';
@@ -17,19 +16,17 @@ import '../services/learner_prefs.dart';
 import 'learner_setup_dialog.dart';
 import '../services/dialogue_audio.dart';
 import '../services/ko_reading.dart';
-import 'lemma_chips.dart';
-import 'lemma_text.dart';
 
 /// 태국어 본문 글꼴(설정의 태국어 폰트 적용) — 다른 위젯도 같은 헬퍼를 쓴다.
 TextStyle thStyle({double fontSize = 16, FontWeight fontWeight = FontWeight.w800, Color color = AppColors.khram, double height = 1.35}) =>
-    TextStyle(fontSize: fontSize, fontWeight: fontWeight, color: color, height: height, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback);
+    TextStyle(fontSize: fontSize, fontWeight: fontWeight, color: color, height: height, fontFamily: appFontFamily, fontFamilyFallback: AppTheme.fontFallback);
 
 const List<BoxShadow> kCutShadow = [BoxShadow(color: Color(0x1A5A3E28), blurRadius: 8, offset: Offset(0, 3), spreadRadius: -1)];
 
 /// 「모든 문장 듣기」 재생 패널 — Grok UXUI 시안 02 「만화책 읽기형」(일본어앱에서 이식, 2026-11-03).
 ///
 /// 장면 컷이 주인공. 아이패드(가로 720 이상): 왼쪽 = 대화 스크립트 목록, 오른쪽 = 큰 장면 컷(말풍선) + 현재 문장 캡션.
-/// 폰: 장면 컷이 위, 스크립트가 아래. 하단 고정 컨트롤 = ▶ 재생 · 진행 슬라이더 · 속도 · 자막 단계(ไทย/독음/한국어).
+/// 폰: 장면 컷이 위, 스크립트가 아래. 하단 고정 컨트롤 = ▶ 재생 · 진행 슬라이더 · 속도 · 자막 단계(필리핀어/독음/한국어).
 /// 그림: uk 장면 컷(`/art/th/scene`) → 턴 `art` → 핵심 단어 그림 → 장면 카드.
 /// `autoPlay: false` 면 편 화면(읽기 모드)으로도 쓴다 — 같은 레이아웃에서 ▶ 를 누르면 순차 재생.
 class EpisodePlayPane extends StatefulWidget {
@@ -87,7 +84,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     while (mounted && my == _session && _i < d.turns.length) {
       final t = d.turns[_i];
       _scrollTo(_i);
-      if (DialogueAudio.instance.line(d.id, t.num) != null || _ttsText(t).isNotEmpty) {
+      if (DialogueAudio.instance.line(d.id, t.num, script: t.th) != null || _ttsText(t).isNotEmpty) {
         await speakTurn(d, t, rate: _rate);
       } else {
         await Future.delayed(const Duration(milliseconds: 900)); // 침묵 턴
@@ -138,7 +135,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   /// TTS 용 본문: 괄호 지시·{name} 자리·555(웃음) 제거.
   static String _ttsText(DialogueTurn t) {
     var s = LearnerPrefs.fill(t.th).replaceAll(RegExp(r'[（(][^)）]*[)）]'), '');
-    s = s.replaceAll(RegExp(r'5{3,}'), 'ฮ่าๆ').replaceAll(RegExp(r'[…~]+'), ' ').trim();
+    s = s.replaceAll(RegExp(r'[…~]+'), ' ').trim();
     return s;
   }
 
@@ -305,7 +302,7 @@ class _Script extends StatelessWidget {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        LemmaText(turn: t, text: LearnerPrefs.fill(t.th), style: thStyle(fontSize: on ? 17 : 15.5)),
+                        Text(turnText(t), style: thStyle(fontSize: on ? 17 : 15.5)),
                         if (showRd && t.rd.isNotEmpty) KoReadingText(LearnerPrefs.fill(t.rd, ko: true), th: t.th, style: const TextStyle(fontSize: 11.5, color: AppColors.thongDeep)),
                         if (showKo) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.khramLight, height: 1.35)),
                         if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${showText(t.note)}', style: const TextStyle(fontSize: 11, color: AppColors.kluayMaiDeep, height: 1.35))),
@@ -337,7 +334,7 @@ class _SpeakerDot extends StatelessWidget {
         height: 22,
         alignment: Alignment.center,
         decoration: BoxDecoration(shape: BoxShape.circle, color: me ? AppColors.kluayMai : AppColors.khram),
-        child: Text(me ? 'A' : (name.isEmpty ? '?' : name.characters.first), style: TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: Colors.white, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
+        child: Text(me ? 'A' : (name.isEmpty ? '?' : name.characters.first), style: TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: Colors.white, fontFamily: appFontFamily, fontFamilyFallback: AppTheme.fontFallback)),
       );
 }
 
@@ -363,7 +360,7 @@ class _CutPanel extends StatelessWidget {
               const SizedBox(width: 6),
               Text(tr('회화 장면'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.khram)),
               const Spacer(),
-              Text(d.speakerLabel(turn.speaker), style: TextStyle(fontSize: 11, color: AppColors.thongDeep, fontWeight: FontWeight.w700, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
+              Text(d.speakerLabel(turn.speaker), style: TextStyle(fontSize: 11, color: AppColors.thongDeep, fontWeight: FontWeight.w700, fontFamily: appFontFamily, fontFamilyFallback: AppTheme.fontFallback)),
             ]),
           ),
         Expanded(child: SceneCut(dialogue: d, turn: turn)), // 문장은 아래 _Caption 에(그림을 덮지 않음, 2026-11-04)
@@ -395,10 +392,9 @@ class _Caption extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              LemmaText(turn: turn, text: LearnerPrefs.fill(turn.th), style: thStyle(fontSize: wide ? 21 : 18)),
+              Text(turnText(turn), style: thStyle(fontSize: wide ? 21 : 18)),
               if (showRd && turn.rd.isNotEmpty) KoReadingText(LearnerPrefs.fill(turn.rd, ko: true), th: turn.th, style: const TextStyle(fontSize: 12.5, color: AppColors.thongDeep)),
               if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(LearnerPrefs.fill(turn.ko, ko: true), style: const TextStyle(fontSize: 13.5, color: AppColors.khramLight, height: 1.35))),
-              if (turn.lemmas.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 8), child: LemmaChips(turn: turn, compact: !wide)),
             ]),
           ),
           IconButton(onPressed: onSpeak, icon: const Icon(Icons.volume_up, color: AppColors.kluayMai, size: 26)),
@@ -444,7 +440,7 @@ class _ControlBar extends StatelessWidget {
                 border: Border.all(color: fixed ? AppColors.kluayMai : (on ? AppColors.sunset : AppColors.thong)),
                 borderRadius: BorderRadius.circular(10),
               ),
-              child: Text(t, style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: fixed ? Colors.white : (on ? AppColors.sunsetDeep : AppColors.thongDeep), fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
+              child: Text(t, style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: fixed ? Colors.white : (on ? AppColors.sunsetDeep : AppColors.thongDeep), fontFamily: appFontFamily, fontFamilyFallback: AppTheme.fontFallback)),
             ),
           ),
         );
@@ -471,7 +467,7 @@ class _ControlBar extends StatelessWidget {
     final subs = Row(mainAxisSize: MainAxisSize.min, children: [
       Text(tr('자막'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.khram)),
       const SizedBox(width: 4),
-      chip('ไทย', true, null, fixed: true),
+      chip('Filipino', true, null, fixed: true),
       chip(tr('독음'), showRd, onRd),
       chip(tr('한국어'), showKo, onKo),
     ]);
@@ -585,7 +581,7 @@ class _LineStrip extends StatelessWidget {
             margin: const EdgeInsets.only(top: 3, right: 8),
             padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
             decoration: BoxDecoration(color: me ? AppColors.kluayMai : AppColors.khram, borderRadius: BorderRadius.circular(8)),
-            child: Text(speaker, style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Colors.white, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
+            child: Text(speaker, style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Colors.white, fontFamily: appFontFamily, fontFamilyFallback: AppTheme.fontFallback)),
           ),
           Expanded(child: Text(text, maxLines: small ? 2 : 3, overflow: TextOverflow.ellipsis, style: thStyle(fontSize: small ? 12.5 : 15))),
         ]),

@@ -29,19 +29,10 @@ dependencies:
   video_player: ^2.14.1  # 언어감각 회차 영상(일본어앱과 같은 판, 2026-11-19)
 
   # Util
-  csv: ^6.0.0
   package_info_plus: ^10.2.2
   flutter_svg: ^2.0.10+1
   flutter_tts: ^4.2.0
 
-  # Drift (SQLite ORM)
-  drift: ^2.33.0
-  drift_flutter: ^0.3.0
-  sqlite3_flutter_libs: ^0.6.0+eol
-  speech_to_text: ^7.4.0
-  record: ^6.2.1   # 성조연습 녹음(16kHz PCM) — 중국어앱과 같은 판
-  talkverse_pitch:   # 음높이 추적·곡선 비교 모듈(uk 담당 원본 ~/talkverse/talkverse-pitch 복사본 — 고치지 말 것)
-    path: packages/talkverse_pitch
   url_launcher: ^6.3.3
 
 dev_dependencies:
@@ -51,38 +42,20 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
 
-  # Drift codegen
-  drift_dev: ^2.33.0
-  build_runner: ^2.15.0
-
 
 flutter:
   uses-material-design: true
 
   fonts:
-    # 태국어 글꼴 선택(lib/core/thai_font.dart) — Grok 추천 3종(2026-11-02), 모두 OFL(assets/fonts/OFL_*.txt)
+    # 앱 글꼴(로마자) — OFL(assets/fonts/OFL_sarabun.txt)
     - family: Sarabun
       fonts:
         - asset: assets/fonts/Sarabun-Regular.ttf
         - asset: assets/fonts/Sarabun-SemiBold.ttf
           weight: 600
-    - family: Kanit
-      fonts:
-        - asset: assets/fonts/Kanit-Regular.ttf
-        - asset: assets/fonts/Kanit-SemiBold.ttf
-          weight: 600
-    - family: BaiJamjuree
-      fonts:
-        - asset: assets/fonts/BaiJamjuree-Regular.ttf
-        - asset: assets/fonts/BaiJamjuree-SemiBold.ttf
-          weight: 600
 
   assets:
     - assets/curriculum_fil.json   # 토크버스 커리큘럼 단계 기본값(서버 rev 가 높으면 받아 바꿈, CURRICULUM_SPEC §12)
-    - assets/data/alphabet/
-    - assets/data/tones/
-    - assets/data/sentences/   # L0 자주 쓰는 문장(tools/build_l0_th.py)
-    - assets/data/tone_drill.json   # 성조연습 자료(tools/build_tone_drill.py)
     - assets/data/dialogues/
     # 하위 폴더는 따로 적어야 번들에 들어간다(2026-11-19 확인 — 빠져 있었음)
     - assets/data/dialogues/R1/friends/
@@ -99,17 +72,9 @@ flutter:
     - assets/data/dialogues/R3/travel/
     - assets/data/dialogues/R3/work/
     - assets/data/wordsets/
-    - assets/data/opi/   # 말하기 시험 실전연습(답안 틀)
     - assets/data/i18n/   # 화면 문구 번역 묶음(tools/i18n/pack_ui.py)
     - assets/data/grammar/
     - assets/data/phrases/
-    - assets/data/vocab/
-    - assets/data/course/
-    - assets/data/content_manifest.json
     - assets/data/script_rev.json
-    - assets/data/version.json
     - assets/data/map_places.json   # L0 동네 지도 장소(ko 배치, 이름만 필리핀)
     - assets/images/map/   # 동네 그림 = 서버 art/map/fil/l0_town.jpg
-    - assets/audio/
-    - assets/images/
-    - assets/images/ipa/

@@ -20,16 +20,19 @@ class DialogueAudio {
   Completer<void>? _wait;
   int _gen = 0;
 
-  /// 이 턴에 쓸 음성(없으면 null).
-  AudioLine? line(String episodeId, int turn) =>
-      ContentSync.instance.audioIndex[episodeId]?[turn]?[LearnerPrefs.isFemale ? 'f' : 'm'];
+  /// 이 턴에 쓸 음성(없으면 null). [script] 를 주면 녹음 글이 지금 원고와 맞을 때만 — 대사만 고쳐 서버에 올려도 글과 소리가 어긋나지 않게.
+  AudioLine? line(String episodeId, int turn, {String? script}) {
+    final l = ContentSync.instance.audioIndex[episodeId]?[turn]?[LearnerPrefs.isFemale ? 'f' : 'm'];
+    if (l == null || script == null) return l;
+    return audioFitsScript(l.text, script) ? l : null;
+  }
 
   /// 이름 자리가 있는 턴마다 음성이 있는가(있으면 이름을 묻지 않는다 — 음성판의 이름으로 보인다).
-  bool covers(Dialogue d) => d.turns.every((t) => !t.th.contains('{name}') || line(d.id, t.num) != null);
+  bool covers(Dialogue d) => d.turns.every((t) => !t.th.contains('{name}') || line(d.id, t.num, script: t.th) != null);
 
   /// 음성을 끝까지 재생한다. 음성이 없거나 재생에 실패하면 false(부르는 쪽이 TTS 로 넘긴다).
-  Future<bool> play(String episodeId, int turn, {double rate = 1.0}) async {
-    final l = line(episodeId, turn);
+  Future<bool> play(String episodeId, int turn, {double rate = 1.0, String? script}) async {
+    final l = line(episodeId, turn, script: script);
     if (l == null) return false;
     final my = ++_gen;
     try {
@@ -70,14 +73,27 @@ class DialogueAudio {
   }
 }
 
-/// TTS 에 넘길 태국어 — 이름 자리 채우고 555 → 웃음, 말줄임 → 쉼.
+/// TTS 에 넘길 글 — 이름 자리 채우고 말줄임 → 쉼.
 String ttsTextOf(DialogueTurn t) =>
-    LearnerPrefs.fill(t.th).replaceAll(RegExp(r'5{3,}'), 'ฮ่าๆ').replaceAll(RegExp(r'[…~]+'), ' ').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
+    LearnerPrefs.fill(t.th).replaceAll(RegExp(r'[…~]+'), ' ').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
+
+/// 화면에 보일 줄 — 이름 자리를 채우고 감정 이모지가 있으면 끝에.
+String turnText(DialogueTurn t) => '${LearnerPrefs.fill(t.th)}${t.emoji == null ? '' : ' ${t.emoji}'}';
 
 /// 턴 하나 읽기: 생성 음성이 있으면 그것, 없으면 기기 음성. 끝날 때까지 기다린다.
 Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {
-  if (await DialogueAudio.instance.play(d.id, t.num, rate: rate)) return;
+  if (await DialogueAudio.instance.play(d.id, t.num, rate: rate, script: t.th)) return;
   final s = ttsTextOf(t);
   if (s.isEmpty) return;
   await TtsService.instance.speakAndWait(s, gender: LearnerPrefs.voiceGender(t.speaker), rate: rate * 0.45);
+}
+
+/// 녹음 글이 원고 줄과 같은 말인가. 자리 표시({name} …)는 아무 글이나, 대소문자·문장부호·괄호 속 지문은 보지 않는다.
+bool audioFitsScript(String audio, String script) {
+  String norm(String s) => s
+      .toLowerCase()
+      .replaceAll(RegExp(r'[（(][^)）]*[)）]'), '')
+      .replaceAll(RegExp(r'''[\s¿¡!?.,;:…"“”«»‘’'\-—–~]'''), '');
+  final parts = script.split(RegExp(r'\{[a-z_]+\}')).map((p) => RegExp.escape(norm(p)));
+  return RegExp('^${parts.join('.*?')}\$').hasMatch(norm(audio));
 }

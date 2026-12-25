@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 
 import 'embed.dart';
 
-export 'embed.dart' show appDb;
-
 /// 단독 앱(필리핀어유니버스) 진입점 — 초기화와 앱 위젯은 embed.dart(통합 앱과 같은 코드).
 void main() async {
   // 준비 중 오류가 나도 앱은 뜬다(외부 리뷰 12-13) — 묶여 있는 내용으로 열고 서버 확인은 다음에.

@@ -4,7 +4,6 @@ import '../core/tr_text.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
-import '../services/content_store.dart';
 import '../services/dev_notes.dart';
 
 /// 개발자 메모 설정 + 내가 보낸 메모와 처리 결과.
@@ -20,7 +19,6 @@ class _DevNotesScreenState extends State<DevNotesScreen> {
   List<Map<String, dynamic>>? _rows;
   String? _error;
   int _queued = 0;
-  String _content = '';
 
   @override
   void initState() {
@@ -38,12 +36,6 @@ class _DevNotesScreenState extends State<DevNotesScreen> {
       _error = '$e';
     }
     if (mounted) setState(() {});
-  }
-
-  Future<void> _checkContent() async {
-    setState(() => _content = tr('확인 중'));
-    await ContentStore.instance.refresh();
-    if (mounted) setState(() => _content = ContentStore.instance.lastResult);
   }
 
   static const _status = {'open': '📥 접수', 'doing': '🔧 작업 중', 'done': '✅ 반영', 'wontfix': '↩️ 보류'};
@@ -66,14 +58,6 @@ class _DevNotesScreenState extends State<DevNotesScreen> {
                 title: Text(tr('모든 화면에 메모 버튼 띄우기')),
                 subtitle: Text(tr('버튼을 누르면 지금 화면을 캡처해 메모와 같이 보내요. 끌어서 옮길 수 있어요.')),
               ),
-            ),
-            ListTile(
-              leading: const Icon(Icons.cloud_download_outlined),
-              title: Text(tr('콘텐츠 업데이트 확인')),
-              subtitle: Text(_content.isEmpty
-                  ? trf('스크립트·문법 문장은 APK 없이 받아요 · 지금 판 {0}', [ContentStore.instance.activeVersion])
-                  : _content),
-              onTap: _checkContent,
             ),
             if (_queued > 0)
               ListTile(

@@ -9,7 +9,7 @@ import '../widgets/memo_toggle.dart';
 import '../widgets/thai_decor.dart';
 
 /// 초급 문법 코스의 한 과 — `assets/data/grammar/lessons.json` 의 lesson 하나.
-/// 카드 = 문법 형태(예: ได้ + 동사) · 독음 · 이름 · 설명 · 예문(태국어 · 독음 · 뜻, 탭하면 읽어 줌).
+/// 카드 = 문법 형태(예: mag- + 뿌리말) · 독음 · 이름 · 설명 · 예문(필리핀어 · 독음 · 뜻, 탭하면 읽어 줌).
 class GrammarLesson {
   final String id;
   final String emoji;

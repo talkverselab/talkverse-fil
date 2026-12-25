@@ -1,10 +1,15 @@
 import 'package:flutter/material.dart';
 
+import 'embed_env.dart';
+
 /// 컬러 팔레트 — 「사원 노을 실크」(2026-11-02, 사용자 지시 "일반적인 태국 느낌, 부드럽고 따뜻하게" → Grok 제안).
 ///
 /// 사원 지붕 금빛이 노을에 물든 색 + 실크 광택 + 망고·파파야의 은은한 색. 낮은 채도·웜톤, 본문 대비 AA.
 /// 이름(kluayMai·thong·khram…)은 옛 팔레트에서 온 것이라 화면 코드가 그대로 쓰고 값만 바꾼다.
 /// 자음 분류·성조 색은 학습용이라 그대로 둔다.
+/// 앱 글꼴(로마자) — 통합 앱이면 packages/filipino_universe/ 접두.
+String? get appFontFamily => fontFamilyOf('Sarabun');
+
 class AppColors {
   // 주색 — 사원 금빛(primary)
   static const Color kluayMai = Color(0xFFC48A4A);
@@ -60,11 +65,11 @@ class AppColors {
   static const Color classLow = Color(0xFFF7900E); // 저자음 — 오렌지
 
   // 5성조 컬러 (시각 학습용)
-  static const Color toneMid = Color(0xFF8E8579); // 평성 สามัญ — 회색
-  static const Color toneLow = Color(0xFF1E88E5); // 저성 เอก — 파랑
-  static const Color toneFalling = Color(0xFFE53935); // 하성 โท — 빨강
-  static const Color toneHigh = Color(0xFFFB8C00); // 고성 ตรี — 주황
-  static const Color toneRising = Color(0xFF43A047); // 상성 จัตวา — 초록
+  static const Color toneMid = Color(0xFF8E8579); // 평성 — 회색
+  static const Color toneLow = Color(0xFF1E88E5); // 저성 — 파랑
+  static const Color toneFalling = Color(0xFFE53935); // 하성 — 빨강
+  static const Color toneHigh = Color(0xFFFB8C00); // 고성 — 주황
+  static const Color toneRising = Color(0xFF43A047); // 상성 — 초록
 
   // brand alias
   static const Color brand = kluayMai;
@@ -109,7 +114,7 @@ class AppTheme {
         outlineVariant: AppColors.thong,
       ),
       scaffoldBackgroundColor: AppColors.cream,
-      fontFamily: fontFamily, // 태국어 글꼴 선택(ThaiFontPrefs) — null 이면 기기 기본
+      fontFamily: fontFamily,
       fontFamilyFallback: fontFallback,
     );
 

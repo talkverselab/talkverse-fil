@@ -16,7 +16,6 @@ import '../services/ko_reading.dart';
 import '../services/dialogue_audio.dart';
 import '../services/tts_service.dart';
 import '../widgets/episode_play_pane.dart' show thStyle, kCutShadow;
-import 'loanword_screen.dart';
 import '../services/usage.dart';
 
 /// 언어감각 익히기 — 정규과정(일본어앱 96~112 와 같은 꼴, 태국어판 2026-11-19). L1~L10, 급마다 외울 대화 1회 + 참고.
@@ -95,11 +94,6 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     final d = _data;
     if (d != null && !await Entitlement.gate(context, Entitlement.senseLevelFree(SenseCourse.levelNo(d, index)))) return;
     if (!mounted) return;
-    final ls = SenseCourse.flat(_data!)[index].$2;
-    if (ls['open'] == 'loanword') {
-      await openPane(context, (_) => const LoanwordScreen()); // 참고 = 외국어 발음 규칙 화면
-      return;
-    }
     await openFull(context, (_) => SenseLessonScreen(index: index));
     _load();
   }
@@ -364,9 +358,9 @@ List<InlineSpan> markedSpans(String s, TextStyle base) {
 /// 외울 대화 한 줄 듣기 — 생성 음성(편 `sense_L<n>`, 턴 = 줄 번호 1부터, tools/tts/sense_eps.py)이 있으면 그것, 없으면 기기 TTS.
 Future<void> speakSenseLine(Map<String, dynamic> lesson, int i) async {
   final ep = 'sense_${(lesson['id'] as String? ?? '').split('-').first}';
-  if (await DialogueAudio.instance.play(ep, i + 1)) return;
-  final s = (lesson['sentences'] as List)[i] as Map<String, dynamic>;
-  await TtsService.instance.speak(plainMarked(s['th'] as String));
+  final text = plainMarked(((lesson['sentences'] as List)[i] as Map<String, dynamic>)['th'] as String);
+  if (await DialogueAudio.instance.play(ep, i + 1, script: text)) return;
+  await TtsService.instance.speak(text);
 }
 
 class _Memorize extends StatelessWidget {
@@ -421,17 +415,6 @@ class _Memorize extends StatelessWidget {
             padding: const EdgeInsets.only(top: 3),
             child: Text('· ${showText(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.khramLight, height: 1.45)),
           ),
-      ],
-      if (lesson['link'] == 'loanword') ...[
-        const SizedBox(height: 16),
-        OutlinedButton.icon(
-          key: const ValueKey('memorize-link'),
-          style: OutlinedButton.styleFrom(
-              foregroundColor: AppColors.kluayMaiDeep, side: const BorderSide(color: AppColors.kluayMaiDeep), minimumSize: const Size.fromHeight(46), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
-          onPressed: () => openPane(context, (_) => const LoanwordScreen()),
-          icon: const Icon(Icons.open_in_new, size: 18),
-          label: Text(tr('영어 유래 단어 메뉴 열기'), style: const TextStyle(fontWeight: FontWeight.w800)),
-        ),
       ],
     ]);
   }

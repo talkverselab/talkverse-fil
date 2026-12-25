@@ -4,18 +4,13 @@ import '../core/tr_text.dart';
 import '../data/entitlement.dart';
 import '../services/dialogue_audio.dart';
 import '../services/ko_reading.dart';
-import '../widgets/episode_grammar_intro.dart';
-import '../widgets/episode_word_intro.dart';
-import '../widgets/lemma_text.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
-import '../core/thai_font.dart';
 import '../core/theme.dart';
 import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/episode_play_pane.dart';
-import '../widgets/thai_font_action.dart';
 import 'dialogue_card_screen.dart';
 import '../services/usage.dart';
 
@@ -273,7 +268,6 @@ class DialogueScreen extends StatefulWidget {
 class _DialogueScreenState extends State<DialogueScreen> {
   Dialogue get d => widget.dialogue;
   bool get _locked => widget.gated && !Entitlement.dialogueOpen(d);
-  int _step = 0; // 0 새 단어 → 1 문법 한 장 → 2 회화(사용자 2026-12-03, 베트남어앱과 같게)
 
   @override
   void initState() {
@@ -307,7 +301,6 @@ class _DialogueScreenState extends State<DialogueScreen> {
               style: const TextStyle(color: AppColors.thongDeep, fontSize: 10, letterSpacing: 1)),
         ]),
         actions: [
-          const ThaiFontAction(),
           if (!_locked) IconButton(
             tooltip: tr('그림 카드(글자 없이)'),
             icon: const Icon(Icons.style_outlined, color: AppColors.kluayMai),
@@ -315,15 +308,10 @@ class _DialogueScreenState extends State<DialogueScreen> {
           ),
         ],
       ),
-      body: ValueListenableBuilder<String>(
-        valueListenable: ThaiFontPrefs.id,
-        builder: (context, _, _) => _locked
+      body: Builder(
+        builder: (context) => _locked
             ? _LockedEpisode(onBought: () => setState(() {}))
-            : _step == 0
-            ? EpisodeWordIntro(key: ValueKey('w${d.id}'), dialogue: d, onDone: () => setState(() => _step = 1))
-            : _step == 1
-                ? EpisodeGrammarIntro(key: ValueKey('g${d.id}'), dialogue: d, onDone: () => setState(() => _step = 2))
-                : wide
+            : wide
             ? EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false)
             : Column(children: [
                 Padding(
@@ -395,12 +383,9 @@ class _PlayFull extends StatelessWidget {
           foregroundColor: AppColors.khram,
           elevation: 0,
           title: Text('${dialogue.emoji} ${showText(dialogue.title)}', style: const TextStyle(color: AppColors.khram, fontWeight: FontWeight.w800, fontSize: 15)),
-          actions: const [KoReadingToggleAction(), ThaiFontAction()],
+          actions: const [KoReadingToggleAction()],
         ),
-        body: ValueListenableBuilder<String>(
-          valueListenable: ThaiFontPrefs.id,
-          builder: (context, _, _) => EpisodePlayPane(dialogue: dialogue, initialIndex: at),
-        ),
+        body: EpisodePlayPane(dialogue: dialogue, initialIndex: at),
       );
 }
 
@@ -437,7 +422,7 @@ class _Bubble extends StatelessWidget {
               ),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
                 Row(mainAxisSize: MainAxisSize.min, children: [
-                  Text('$name${t.at != null ? ' · ${t.at}' : ''}', style: TextStyle(fontSize: 10, color: AppColors.thongDeep, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
+                  Text('$name${t.at != null ? ' · ${t.at}' : ''}', style: TextStyle(fontSize: 10, color: AppColors.thongDeep, fontFamily: appFontFamily, fontFamilyFallback: AppTheme.fontFallback)),
                   if (!silent) ...[
                     const SizedBox(width: 6),
                     InkWell(
@@ -449,7 +434,7 @@ class _Bubble extends StatelessWidget {
                   InkWell(onTap: onPlayFrom, child: const Icon(Icons.play_circle_outline, size: 16, color: AppColors.sunset)),
                 ]),
                 const SizedBox(height: 4),
-                LemmaText(turn: t, text: LearnerPrefs.fill(t.th), style: thStyle(fontSize: 18, color: me ? AppColors.bubbleAText : AppColors.bubbleBText, height: 1.4)),
+                Text(turnText(t), style: thStyle(fontSize: 18, color: me ? AppColors.bubbleAText : AppColors.bubbleBText, height: 1.4)),
                 if (t.rd.isNotEmpty && !silent) KoReadingText(LearnerPrefs.fill(t.rd, ko: true), th: t.th, style: const TextStyle(fontSize: 12, color: AppColors.thongDeep)),
                 const SizedBox(height: 3),
                 Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.khramLight, height: 1.35)),
@@ -472,7 +457,7 @@ class _Bubble extends StatelessWidget {
         child: CircleAvatar(
           radius: 14,
           backgroundColor: AppColors.creamDeep,
-          child: Text(name.isEmpty ? '?' : name.characters.first, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.khram, fontFamily: ThaiFontPrefs.family, fontFamilyFallback: AppTheme.fontFallback)),
+          child: Text(name.isEmpty ? '?' : name.characters.first, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.khram, fontFamily: appFontFamily, fontFamilyFallback: AppTheme.fontFallback)),
         ),
       );
 }

@@ -75,7 +75,7 @@ class TodayMissionCard extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: 8),
-                      const GoldEmblem(text: 'วันนี้', size: 24),
+                      const GoldEmblem(text: 'Ngayon', size: 24),
                     ],
                   ),
                   const SizedBox(height: 10),

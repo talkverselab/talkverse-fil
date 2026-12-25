@@ -4,17 +4,13 @@ import 'package:flutter/material.dart';
 import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
-import 'core/thai_font.dart';
 import 'core/theme.dart';
-import 'data/db/app_database.dart';
-import 'data/db/seed_loader.dart';
 import 'data/entitlement.dart';
 import 'data/purchase.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/auth_service.dart';
 import 'services/cliff_service.dart';
-import 'services/content_store.dart';
 import 'services/content_sync.dart';
 import 'services/script_sync.dart';
 import 'services/dev_notes.dart';
@@ -23,7 +19,6 @@ import 'services/learner_prefs.dart';
 import 'services/update_service.dart';
 import 'widgets/dev_note_overlay.dart';
 import 'services/usage.dart';
-import 'services/audio_service.dart';
 import 'services/dialogue_audio.dart';
 import 'services/tts_service.dart';
 
@@ -33,7 +28,6 @@ export 'core/embed_env.dart' show embedded;
 /// 단독 앱 `main()` 도 이 두 함수를 쓴다: `await embedInit(standalone: true)` → `runApp(embedApp())`.
 /// 통합 앱: `await embedInit()` → 이 언어 화면을 열 때 `embedApp(onSwitchLanguage: …)`.
 
-late final AppDatabase appDb;
 bool _inited = false;
 bool _syncFirst = false;
 
@@ -46,13 +40,9 @@ Future<void> embedInit({bool standalone = false}) async {
   _inited = true;
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
-  appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
   await AppLangPrefs.load();
   await LearnerPrefs.load();
-  await ThaiFontPrefs.load();
-  await ContentStore.instance.init();
   CliffService.instance.ensureLoaded(); // 절벽구간 배지 — 기다리지 않음
   await DevNotes.instance.load();
   await AuthService.instance.init(); // 실패해도 앱은 뜬다(오프라인)
@@ -72,8 +62,6 @@ Future<void> embedInit({bool standalone = false}) async {
       .init(large: _isTablet(), female: LearnerPrefs.isFemale)
       .timeout(const Duration(seconds: 6), onTimeout: () => false)
       .catchError((_) => false);
-  // 콘텐츠만 바뀐 수정은 APK 없이 받는다 — 받으면 화면들이 revision 을 듣고 다시 읽는다.
-  ContentStore.instance.refresh();
   DevNotes.instance.flushQueue();
 }
 
@@ -91,28 +79,25 @@ bool _isTablet() {
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 설정 맨 위에 「다른 언어 배우기」.
 Widget embedApp({VoidCallback? onSwitchLanguage}) {
   switchLanguage = onSwitchLanguage;
-  return ThaiUniverseApp(syncFirst: _syncFirst);
+  return FilipinoUniverseApp(syncFirst: _syncFirst);
 }
 
-class ThaiUniverseApp extends StatelessWidget {
+class FilipinoUniverseApp extends StatelessWidget {
   final bool syncFirst;
-  const ThaiUniverseApp({super.key, this.syncFirst = false});
+  const FilipinoUniverseApp({super.key, this.syncFirst = false});
 
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
     return ValueListenableBuilder<String>(
       valueListenable: UiLang.notifier,
-      builder: (context, lang, _) => ValueListenableBuilder<String>(
-        // 태국어 글꼴이 바뀌면 테마만 바뀐다(화면 위치는 그대로)
-        valueListenable: ThaiFontPrefs.id,
-        builder: (context, _, _) => MaterialApp(
+      builder: (context, lang, _) => MaterialApp(
           key: ValueKey(lang),
           title: tr('필리핀어유니버스'),
           debugShowCheckedModeBanner: false,
           navigatorKey: DevNotes.instance.navigatorKey,
           navigatorObservers: [DevNotes.instance.observer],
-          theme: AppTheme.light(fontFamily: ThaiFontPrefs.family),
+          theme: AppTheme.light(fontFamily: appFontFamily),
           darkTheme: AppTheme.dark(),
           themeMode: ThemeMode.light,
           // 아이폰 Dynamic Type·갤럭시 글자 크기 설정이 커도 타일이 깨지지 않게 1.2배까지만
@@ -125,7 +110,6 @@ class ThaiUniverseApp extends StatelessWidget {
             );
           },
           home: _FirstLang(child: syncFirst && !SyncScreen.passed ? const SyncScreen(next: MainScreen()) : const MainScreen()),
-        ),
       ),
     );
   }
@@ -155,7 +139,6 @@ class _PauseAudio with WidgetsBindingObserver {
       TtsService.instance.stopSequence();
       TtsService.instance.stop();
       DialogueAudio.instance.stop();
-      AudioService.instance.stop();
     } catch (_) {}
   }
 }

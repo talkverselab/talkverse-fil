@@ -3,17 +3,15 @@ import 'dart:convert';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
-import '../services/content_store.dart';
 import '../services/script_sync.dart';
 import '../data/entitlement.dart';
 import '../services/dev_notes.dart';
 import '../widgets/thai_decor.dart';
-import 'grammar_lesson_screen.dart';
 import 'grammar_topic_screen.dart';
-import '../core/fil_ready.dart';
 import '../services/usage.dart';
 
 /// 문법 메뉴 — 초급 문법 코스 16과 목록. 기초 교재들이 공통으로 가르치는 순서.
@@ -36,7 +34,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
   }
 
   Future<void> _load() async {
-    final raw = await ScriptSync.instance.loadOr('assets/data/grammar/lessons.json', () => ContentStore.instance.loadString('assets/data/grammar/lessons.json'));
+    final raw = await ScriptSync.instance.loadOr('assets/data/grammar/lessons.json', () => tvBundle.loadString('assets/data/grammar/lessons.json'));
     final data = json.decode(raw) as Map<String, dynamic>;
     final list = (data['lessons'] as List?) ?? [];
     if (!mounted) return;
@@ -90,23 +88,6 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                   ),
                   const SizedBox(height: 8),
                 ],
-                // 태국어 어말조사 과 — 필리핀어는 「말맛을 내는 짧은 말」 과가 대신한다
-                if (isFilReady('sfp'))
-                _LessonTile(
-                  number: _lessons.length + 1,
-                  emoji: '🗣',
-                  title: tr('문장 끝 어조사'),
-                  sub: 'นะ · สิ · เถอะ · ล่ะ · หรอก · จัง',
-                  count: 14,
-                  accent: accent,
-                  locked: !Entitlement.stepFree(_lessons.length + 1) && !Entitlement.premium,
-                  onTap: () async {
-                    if (!await Entitlement.gate(context, Entitlement.stepFree(_lessons.length + 1)) || !context.mounted) return;
-                    Usage.grammar('sfp');
-                    await Navigator.push(context, MaterialPageRoute(builder: (_) => const GrammarLessonScreen()));
-                    if (mounted) setState(() {});
-                  },
-                ),
               ],
             ),
     );

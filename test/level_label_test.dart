@@ -1,5 +1,4 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:filipino_universe/screens/important_words_screen.dart';
 import 'package:filipino_universe/screens/sense_course_screen.dart';
 import 'package:filipino_universe/services/cliff_service.dart';
 import 'package:filipino_universe/services/dialogue_service.dart';
@@ -9,7 +8,6 @@ void main() {
     expect([for (var i = 1; i <= 5; i++) CliffService.labelOf('R$i')], ['1-80', '81-127', '128-348', '349-1238', '1239-2500']);
     expect(CliffService.rangeLabel('R1'), '1-80');
     expect(CliffService.regionOfRank(1), 'R1');
-    expect([for (final s in ImportantWordsScreen.stages.take(5)) s.range], ['1-80', '81-127', '128-348', '349-1238', '1239-2500']);
     expect([for (var i = 1; i <= 4; i++) DialogueService.levelLabel('R$i')], ['L1', 'L2', 'L3', 'L4']);
     expect(DialogueService.levelLabel('R0'), 'L1');
     expect([SenseCourse.label('L1'), SenseCourse.label('L10')], ['S1', 'S10']);

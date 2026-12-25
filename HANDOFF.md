@@ -2,6 +2,17 @@
 
 _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈로그어 캄보디아어 세션 추가 … 저장소 새로 만들기 깃새로 만들기」)로 만들었고, 같은 날 라오어앱을 그대로 복제해 빌드 1 을 올렸다._
 
+## 지금 상태 (12-25) — 문화 고침(서버 rev 42) + 태국 자료 정리, 빌드 없음
+- **문화 고침(사용자 결정 12-25)**: 회화 8편의 줄 15개·제목 2개(l3_fr_05 「약속은 여섯 시」, l3_fr_12 「물이 찬 골목」)를 바꿈. 제미나이 검수(`data/review/culture_20261225/`) → 20개 언어 번역. 🍻 24편은 🤝 로, 장례 🕯️·세례 👶·새벽 미사 ⭐·물난리 🌧️ (`tools/newconv/to_app.py` `EMOJI_EP`). rev 41 사본 `data/newdlg/server_rev41/`(i18n 묶음은 git 929650c 와 같아 뺌).
+- **낱말(다음 빌드부터)**: puta 뺌(`fil_lemma_ko.tsv` 비고 「욕설(뺌)」), bakla 뜻 바꿈. 절벽 낱말 1,128개.
+- **태국 자료 정리(다음 빌드부터)**: 가려 두었던 태국어앱 화면·서비스·자료·글꼴 2종·쓰지 않는 패키지(drift·csv·record·speech_to_text·talkverse_pitch)를 지움. **되살릴 때는 git 34340c6 에서 꺼낸다.** 다시 들어오는지는 `test/thai_leftover_test.dart` 가 본다. 태국 글자 표시용 이름(`thai_decor.dart`, `AppColors.khram` 따위)은 코드 이름일 뿐이라 둠.
+- 독음 단추는 켬·끔 둘만(성조·로마자 단계는 태국어 자료가 있어야 해서 뺌). 진행 탭은 달성률·배지만.
+- 서버에만 남은 옛 파일 셋(`grammar/sfp`·`opi/practice_th`·`sentences/th_l0_sentences`)은 `tools/script_publish.py` `SERVER_ONLY` 가 목록에 이어 적는다 — uk 에 지우기를 부탁함. 지웠다는 답이 오면 여기서 빼고 다시 올린다.
+- 화면 번역: 이미 깔린 앱이 쓰는 문구는 `extra_keys.json` 에 남김. 태국 문구 89개만 뺌(깔린 앱에서는 앱 안 옛 사전으로 나온다).
+- **녹음 견주기**: 녹음 글이 지금 원고와 다르면 소리도 화면 글도 원고를 따름(`audioFitsScript`). **안드로이드 구독** 바꿔 사기·이미 산 것 확인·만료일도 고침.
+- **다음 빌드에서 볼 것**: iOS `pod install`(뺀 패키지), 마이크·음성 인식 설명을 Info.plist 에서 뺐으니 업로드가 통과하는지, 넓은 화면 첫 그림(동네 지도), 회화·진행·프로필 화면, 옛 앱 위에 깔았을 때 기록이 남는지, 안드로이드 구독 실제 결제.
+- 그림 요청 `~/talkverse/READY/fil_culture_art_request_20261225.md`(첫 화면 새 그림, 지도의 식당 등).
+
 ## 지금 상태 (12-14) — 토크버스 필수 회화 5편, 빌드 14
 - 5편 `tv_01~05`(R1, 숫자·시간·요일·돈·큰 숫자, 편당 14줄·끝줄 반전) = `assets/data/dialogues/R1/{life,friends}/` (사본 `data/newdlg/TV/`), 각 편 `"series": "토크버스 필수 회화"` · 서버 원고 rev 39(12-21 Fable 판).
 - 앱: `Dialogue.series`/`essential`, `DialogueService.essentials` → 회화 첫 화면 오늘의 컷 아래 맨 위 줄 「⭐ 토크버스 필수 회화」 + 칸마다 「★ 필수」(편 id 를 코드에 두지 않음 — 서버 원고에서 series 를 달고 떼면 그대로). 주제 목록에서는 필수 편을 뺀다. 확인 시험 `integration_test/tv_shots_test.dart`, 컷 `~/talkverse/READY/shots/fil/tv_essential/`.

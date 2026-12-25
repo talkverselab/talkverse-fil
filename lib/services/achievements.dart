@@ -1,8 +1,6 @@
-import '../core/fil_ready.dart';
 import 'package:flutter/foundation.dart';
 
 import '../core/prefs.dart';
-import '../screens/l0_course_screen.dart';
 import '../screens/sense_course_screen.dart';
 import 'dialogue_service.dart';
 
@@ -88,13 +86,6 @@ class Achieve {
   static Future<AchSnapshot> snapshot({DateTime? now}) async {
     final p = await Prefs.getInstance();
 
-    // L0 — 끝낸 날, 아는 문장
-    final l0 = await _safe(() => L0Data.load(), const <List<L0Item>>[]);
-    final l0p = await _safe<L0Progress?>(() => L0Progress.load(), null);
-    final l0Days = l0.length;
-    final l0Done = (l0p?.days.length ?? 0).clamp(0, l0Days);
-    final l0Known = l0p?.known.length ?? 0;
-
     // 회화 — 끝까지 들은 편(화면 단계별, R0·R1 = L1)
     final svc = DialogueService.instance;
     await _safe(() => svc.ensureLoaded(), null);
@@ -114,15 +105,12 @@ class Achieve {
     final days = {...?p.getStringList(_kDays)};
     final streak = streakOf(days, now ?? DateTime.now());
 
-    return build(l0Done: l0Done, l0Days: l0Days, l0Known: l0Known, dlg: {for (final lv in ['L1', 'L2', 'L3', 'L4']) lv: (dn(lv), tt(lv))},
+    return build(dlg: {for (final lv in ['L1', 'L2', 'L3', 'L4']) lv: (dn(lv), tt(lv))},
         dlgDone: dlgDone, dlgAll: dlgAll, senseDone: senseDone, senseAll: senseIds.length, streak: streak, studyDays: days.length);
   }
 
   /// 숫자 → 갈래·배지(시험하기 쉽게 따로 뗌).
   static AchSnapshot build({
-    required int l0Done,
-    required int l0Days,
-    required int l0Known,
     required Map<String, (int, int)> dlg,
     required int dlgDone,
     required int dlgAll,
@@ -133,7 +121,6 @@ class Achieve {
   }) {
     final areas = [
       AchArea('sense', '🧠', '언어감각 익히기', senseDone, senseAll, '회'),
-      if (isFilReady('l0course')) AchArea('l0', '🗣️', 'L0 자주 쓰는 문장', l0Done, l0Days, '일'), // 필리핀어 L0 코스 전에는 가림
       for (final e in dlg.entries)
         if (e.value.$2 > 0) AchArea('dlg_${e.key}', '💬', '${e.key} 회화', e.value.$1, e.value.$2, '편'),
     ];
@@ -142,11 +129,6 @@ class Achieve {
       AchBadge('sense1', '🧠', '감각의 시작', '언어감각 한 회 끝내기', senseDone >= 1),
       AchBadge('sense10', '📖', '감각 열 걸음', '언어감각 10회 끝내기', senseDone >= 10),
       AchBadge('sense', '🎓', '언어감각 완주', '언어감각을 모두 끝내기', has('sense')),
-      if (isFilReady('l0course')) AchBadge('l0d1', '🌱', 'L0 첫날', 'L0 첫날 문장 끝내기', l0Done >= 1),
-      if (isFilReady('l0course')) AchBadge('l0half', '🌿', 'L0 절반', 'L0 묶음을 절반 끝내기', l0Days > 0 && l0Done * 2 >= l0Days),
-      if (isFilReady('l0course')) AchBadge('l0', '🌳', 'L0 완주', 'L0 문장을 끝까지 보기', has('l0')),
-      if (isFilReady('l0course')) AchBadge('l0k50', '🖐️', '문장 50개', '아는 L0 문장 50개', l0Known >= 50),
-      if (isFilReady('l0course')) AchBadge('l0k100', '💯', '문장 100개', '아는 L0 문장 100개', l0Known >= 100),
       AchBadge('dlg1', '💬', '첫 회화', '회화 한 편 끝까지 듣기', dlgDone >= 1),
       AchBadge('dlg10', '🗨️', '회화 10편', '회화 10편 끝까지 듣기', dlgDone >= 10),
       AchBadge('dlg30', '📗', '회화 30편', '회화 30편 끝까지 듣기', dlgDone >= 30),
