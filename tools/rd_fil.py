@@ -16,6 +16,16 @@ TAIL = {'s': '스', 'r': '르', 'd': '드', 'w': '우', 'y': '이', 'C': '츠', 
 WHOLE = {'ng': '낭', 'mga': '망아', 'okay': '오케이', 'ok': '오케이', 'sorry': '쏘리', 'hello': '헬로', 'hi': '하이', 'bye': '바이', 'sir': '써', "ma'am": '맴', 'text': '텍스트',
          'niyon': '니욘', 'opinyon': '오삔욘',   # 규칙대로면 「뇬」 — 욕처럼 보인다(사용자 결정 12-26)
          'giyera': '기예라', 'biyenan': '비예난', 'filipino': '필리삐노', 'filipina': '필리삐나'}
+# 회화에 섞인 영어(와 한국어) 낱말 — 필리핀에서 실제로 내는 소리로(12-26). 필리핀어로 굳어 철자대로 읽는 말(motor, normal, promo …)은 넣지 않는다.
+_EN = '''abroad 어브로드 absent 압센트 ad 애드 aileen 아일린 area 에리아 assignment 어사인먼트 bakery 베이커리 bank 뱅크 basketball 바스켓볼 batt 뱃 bell 벨 bellboy 벨보이 blood 블러드 book 북 break 브레이크 brown 브라운 budget 버짓 building 빌딩
+days 데이즈 deadline 데드라인 delay 딜레이 delayed 딜레이드 delete 딜리트 dengue 뎅게 dennis 데니스 deposit 디파짓 dine 다인 dollars 달러스 dolphin 돌핀 don't 돈트 dorm 돔 down 다운 dried 드라이드 drinks 드링크스 drowsy 드라우지 dues 듀스 duty 듀티
+earplugs 이어플러그스 eight 에이트 eighteen 에이틴 eighty 에이티 embassy 엠바시 enroll 엔롤 episode 에피소드 globe 글로브 goal 골 good 굿 grammar 그래머 guard 가드 gym 짐 hallway 홀웨이 happy 해피 hiking 하이킹 hmm 흠 honest 어니스트 honesty 어니스티 hopping 호핑 horror 호러 hotline 핫라인 hundred 헌드레드
+idea 아이디어 initial 이니셜 instant 인스턴트 interior 인테리어 internet 인터넷 island 아일랜드 keyboard 키보드 kristine 크리스틴 labor 레이버 landlady 랜드레이디 lane 레인 language 랭귀지 laptop 랩톱 large 라지 last 라스트 latte 라떼 leader 리더 least 리스트 less 레스 library 라이브러리 list 리스트 lobby 로비 logbook 로그북 lowbat 로우뱃
+mangoes 망고스 mark 마크 marketing 마케팅 meal 밀 medium 미디엄 messenger 메신저 meters 미터스 miguel 미겔 milk 밀크 minimum 미니멈 minute 미닛 minutes 미니츠 mmm 음 morning 모닝 mylene 마일린 network 네트워크 nine 나인 ninety 나인티 noodles 누들스 note 노트 nurse 너스 or 오어 orange 오렌지 ordinary 오디너리 original 오리지널
+pages 페이지스 paper 페이퍼 part 파트 pass 패스 passport 패스포트 password 패스워드 payment 페이먼트 pearl 펄 people 피플 per 퍼 pink 핑크 plan 플랜 plankton 플랑크톤 player 플레이어 point 포인트 pop 팝 post 포스트 power 파워 present 프레젠트 presentation 프레젠테이션 print 프린트 printer 프린터 promise 프라미스 promote 프로모트 propose 프로포즈
+rate 레이트 rebooking 리부킹 regular 레귤러 renew 리뉴 reply 리플라이 restart 리스타트 resume 레주메 rider 라이더 rubber 러버 rudy 루디 sales 세일즈 sample 샘플 samgyupsal 삼겹살 saranghae 사랑해 see 시 single 싱글 skyway 스카이웨이 slides 슬라이즈 smart 스마트 snorkel 스노클 spaghetti 스파게티 speaking 스피킹 spell 스펠 street 스트리트 stress 스트레스 stressed 스트레스트 student 스튜던트 studio 스튜디오 sugar 슈거 suggestion 서제스천 summer 서머 sunset 선셋 sweet 스위트
+tea 티 ten 텐 terminal 터미널 tess 테스 timer 타이머 times 타임스 tissue 티슈 tony 토니 tower 타워 trial 트라이얼 tteokbokki 떡볶이 tuesday 튜스데이 twenty 트웬티 two 투 union 유니온 unlimited 언리미티드 waiting 웨이팅 wallet 월렛 warranty 워런티 website 웹사이트 week 위크 work 워크 worrying 워링 year 이어 years 이어스'''.split()
+WHOLE.update(zip(_EN[::2], _EN[1::2]))
 V = 'aeiou'
 
 
@@ -23,7 +33,7 @@ def syl(c, v, j=' '): return chr(0xAC00 + CHO.index(c) * 588 + JUNG.index(v) * 2
 
 
 def word(w):
-    w = w.lower().replace('ñ', 'ny')
+    w = w.lower().replace('ñ', 'ny').replace('’', "'")
     if w in WHOLE: return WHOLE[w]
     w = w.replace('ng', 'N').replace('ts', 'C').replace('dy', 'J')
     w = re.sub(r'diy(?=[aeiou])', 'Jy', w); w = re.sub(r'tiy(?=[aeiou])', 'Cy', w)   # diyan → 쟌, tiyan → 쨘
@@ -88,12 +98,16 @@ lunes martes miyerkules huwebes biyernes sabado linggo enero pebrero marso abril
 def is_eng(t, first):
     l = t.lower()
     if l in PROPER: return False
+    if len(t) > 2 and t.isupper() and l not in KNOWN: return True   # MRT·ATM
     return bool(re.search('[cfjqvxz]|th|sh|ck|wh|ou', l)) or l in ENG or (t[0].isupper() and not first and l not in KNOWN)
 
 
 def line(s):
     out, first = [], True
-    for tok in re.findall(r"[A-Za-zñÑ'’\-]+|[^A-Za-zñÑ'’\-]+", s):
+    s = re.sub(r'\b(three|six|one) to (five|ten)\b', r'\1 투 \2', s)   # 영어 to — 필리핀어 ’to(또)와 가린다
+    s = re.sub(r'\ba (day|month|week)\b', r'어 \1', s)   # 영어 a — 감탄사 a(아)와 가린다
+    for tok in re.findall(r"\b[ap]\.m\.|[A-Za-zñÑ'’\-]+|[^A-Za-zñÑ'’\-]+", s):
+        if re.fullmatch(r'[ap]\.m\.', tok): out.append(tok); first = False; continue
         if not re.match(r"['’]?[A-Za-zñÑ]", tok): out.append(tok); first = first or bool(re.search('[.!?]', tok)); continue
         parts = tok.split('-')
         rd = []
@@ -101,7 +115,7 @@ def line(s):
             if not p: continue
             p = p.strip("'’")
             if not p: continue
-            r = None if is_eng(p, first) and p.lower() not in WHOLE else word(p)
+            r = None if is_eng(p, first) and p.lower().replace('’', "'") not in WHOLE else word(p)
             rd.append(r if r else p)
         # 붙임표: 한글끼리는 붙여 쓰고(막아랄), 로마자가 끼면 띄운다(막 text)
         out.append(''.join(rd) if all(re.match('[가-힣(]', x) for x in rd) else ' '.join(rd)); first = False
