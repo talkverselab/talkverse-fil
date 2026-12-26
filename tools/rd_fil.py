@@ -45,7 +45,7 @@ def word(w):
             if on not in ON: return None
             out.append([ON[on], v, ' '])
         elif on:            # 모음이 안 따르는 자음 = 앞 마디의 받침, 아니면 ㅡ 를 붙인 한 글자
-            if i + 1 < n and w[i + 1] in V and ((w[i] == 'r' and on in 'ptkbd') or (w[i] == 'l' and on in 'pbk' and not out)): out.append([ON[on], 'ㅡ', ' '])   # tr·pr·br… = 뜨라·쁘라
+            if i + 1 < n and w[i + 1] in V and ((w[i] == 'r' and on in 'ptkbd') or (w[i] == 'l' and (on in 'pb' or on == 'k' and (not out or 'reklam' in w)))): out.append([ON[on], 'ㅡ', ' '])   # tr·pr·br… = 뜨라·쁘라, 가운데 pl·bl = 쁠라·블라(eroplano 에로쁠라노). kl 은 토박이말이 끊어 읽어(ak-lat) 받침으로 두고 reklamo 만 예외
             elif on in CODA and out and isinstance(out[-1], list) and out[-1][2] == ' ': out[-1][2] = CODA[on]
             elif on in TAIL: out.append(TAIL[on])
             elif on == 'h': pass
