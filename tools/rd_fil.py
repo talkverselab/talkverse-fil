@@ -36,8 +36,8 @@ def word(w):
     w = w.lower().replace('ñ', 'ny').replace('’', "'")
     if w in WHOLE: return WHOLE[w]
     w = w.replace('ng', 'N').replace('ts', 'C').replace('dy', 'J')
-    w = re.sub(r'diy(?=[aeiou])', 'Jy', w); w = re.sub(r'tiy(?=[aeiou])', 'Cy', w)   # diyan → 쟌, tiyan → 쨘
-    w = re.sub(r'(?<=[^aeiouh])iy(?=[aeiou])', 'y', w)         # siya → 샤, niya → 냐 (h 뒤는 줄이지 않는다: hiya → 히야)
+    w = re.sub(r'diy(?=[aeiou])', 'Jy', w)   # diyan → 쟌
+    w = re.sub(r'(?<=[^aeiouhtr])iy(?=[aeiou])', 'y', w)       # siya → 샤, niya → 냐 (h·t·r 뒤는 줄이지 않는다: hiya → 히야, tiyo → 띠요, nariyan → 나리얀)
     out, i, n = [], 0, len(w)   # out = [초, 중, 종] 묶음 또는 낱글자
     while i < n:
         ch = w[i]
