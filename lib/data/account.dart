@@ -190,7 +190,7 @@ class Account {
     }
   }
 
-  static String get _device => 'th ${kIsWeb ? 'web' : Platform.operatingSystem}';
+  static String get _device => 'fil ${kIsWeb ? 'web' : Platform.operatingSystem}';
   static String _random(int n) {
     final r = Random.secure();
     return base64Url.encode(List<int>.generate(n, (_) => r.nextInt(256))).replaceAll('=', '');

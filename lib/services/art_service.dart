@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:flutter/foundation.dart' show debugPrint, visibleForTesting;
 
 import 'content_sync.dart';
 import 'learner_prefs.dart';
@@ -31,30 +31,32 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
-  final Map<int, String> _byRank = {}; // rank → key_512
   Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 
-  /// 단어(표제어) 또는 빈도 순위로 512px 그림 주소. 없으면 null.
-  Future<String?> urlFor(String word, {int? rank}) async {
+  /// 단어(표제어)가 정확히 맞는 512px 그림 주소. 없으면 null.
+  /// 순위로는 찾지 않는다 — 그림 목록의 순위가 낱말표와 달라 엉뚱한 그림이 붙는다(미얀마어·몽골어에서 실제로 있었음, 12-26).
+  Future<String?> urlFor(String word) async {
     await _ensure();
-    return urlForSync(word, rank: rank);
+    return urlForSync(word);
   }
 
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).
-  String? urlForSync(String word, {int? rank}) {
-    final key = _byWord[word.trim()] ?? (rank != null && rank > 0 ? _byRank[rank] : null);
+  String? urlForSync(String word) {
+    final key = _byWord[word.trim()];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
 
   /// 문장 안에 들어 있는 그림 단어(2자 이상) 중 가장 긴 것의 그림 — 새 단어·핵심 표현에 그림이 없을 때의 보조.
+  /// 띄어 쓴 낱말 단위로만 맞춘다(부분 문자열이면 짧은 낱말이 긴 낱말 안에 걸린다).
   Future<MapEntry<String, String>?> urlInText(String text) async {
     await _ensure();
     if (_base.isEmpty || text.isEmpty) return null;
+    final words = text.toLowerCase().split(RegExp(r"[^\p{L}\p{M}'’-]+", unicode: true)).where((w) => w.isNotEmpty).toSet();
     String? best;
     for (final w in _byWord.keys) {
-      if (w.length < 2 || !text.contains(w)) continue;
+      if (w.length < 2 || !words.contains(w.toLowerCase())) continue;
       if (best == null || w.length > best.length) best = w;
     }
     if (best == null) return null;
@@ -146,6 +148,13 @@ class ArtService {
     if (cached != null) _apply(cached); // 오래된 캐시라도 쓴다
   }
 
+  /// 시험용 — 그림 목록을 바로 넣는다.
+  @visibleForTesting
+  void setForTest(String manifest) {
+    _apply(manifest);
+    _loading = Future.value();
+  }
+
   bool _apply(String body) {
     try {
       final j = json.decode(body) as Map<String, dynamic>;
@@ -154,17 +163,12 @@ class ArtService {
       if (base.isEmpty || items.isEmpty) return false;
       _base = base;
       _byWord.clear();
-      _byRank.clear();
       for (final it in items) {
         final m = it as Map<String, dynamic>;
         final key = m['key_512'] as String? ?? m['key_1024'] as String?;
         if (key == null) continue;
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
-        final r = m['rank'];
-        final rank = r is int ? r : (r is String ? int.tryParse(r) : null);
-        // 음식은 rank 9001~ 라 단어장 순위와 겹치지 않는다
-        if (rank != null) _byRank[rank] = key;
       }
       return _byWord.isNotEmpty;
     } catch (e) {

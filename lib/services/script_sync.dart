@@ -177,7 +177,9 @@ class ScriptSync {
         await File('${_dir!.path}/staging/${e.key}').rename(dst.path);
       }
       final removed = {for (final p in _base.keys) if (!files.containsKey(p)) p};
-      await File('${_dir!.path}/state.json').writeAsString(json.encode({'rev': r, 'files': over, 'removed': removed.toList()}), flush: true);
+      final st = File('${_dir!.path}/state.json.tmp');
+      await st.writeAsString(json.encode({'rev': r, 'files': over, 'removed': removed.toList()}), flush: true);
+      await st.rename('${_dir!.path}/state.json');
       for (final p in _over.keys.where((p) => !over.containsKey(p))) {
         try {
           await File('${_dir!.path}/files/$p').delete();
