@@ -2,6 +2,50 @@
 
 _2026-12-08 새 세션. 맥미니6 제어 세션이 사용자 지시(「타갈로그어 캄보디아어 세션 추가 … 저장소 새로 만들기 깃새로 만들기」)로 만들었고, 같은 날 라오어앱을 그대로 복제해 빌드 1 을 올렸다._
 
+## 인계 (12-27) — 미얀마어 세션이 이어받음
+사용자가 미얀마어·필리핀어·크메르어·몽골어 코드를 미얀마어 중심으로 합치기로 함. 합치기는 미얀마어 세션이 하고, 이 세션은 닫음. 스토어 앱(번들 ID·상품)은 언어마다 그대로. **합칠 때 볼 답은 [`MERGE_ANSWERS.md`](MERGE_ANSWERS.md).**
+
+### 지금 상태
+- 코드 c460eb1 까지 푸시됨. 서버 원고 rev 51 = 앱의 `assets/data/script_rev.json`. 커밋하지 않은 것·돌고 있는 것 없음.
+- 나가 있는 앱: 안드로이드 빌드 15(https://apps.talkverse.uk/OfRup/1537), TestFlight 0.1.0 (2612251750). 둘 다 앱 코드 894e125.
+- 마지막 확인: `flutter test` 78개 통과. **빌드 15 와 그 뒤 고친 것은 기기에서 켜 보지 않음. 독음·번역은 원어민 확인 없음.**
+
+### 기다리는 일
+1. **다음 빌드(사용자가 말할 때)**: 빌드 15 뒤에 고친 앱 코드가 들어감 — 5900a2e·d6db375·054a684·1353553·c32ca0c·f24c26c·79accca·d230239·3a4b059·c460eb1. 기기에서 볼 것: 첫 켜기와 내려받기 화면(「나중에」 뒤 다시 묻지 않는지), 단어 카드 뜻·읽기, 다른 화면 언어에서 회화 카드·커리큘럼 연습의 제목·메모, 덮어 설치한 뒤 옛 기록이 남는지, 안드로이드 구독 실제 결제.
+2. **PC 가 켜지면**: 빌드 15 APK → `D:\OneDrive\app project\fil\`, `.work/ipa/` 의 IPA(24.9MB, git 밖) → `D:\OneDrive\app project\filipino_universe\ios\`. 옮긴 것을 확인한 뒤 맥의 IPA 를 지움. **그 전에 `.work/` 나 이 폴더를 지우지 말 것.**
+3. **그림 요청 2건**(차례는 uk): `~/talkverse/READY/fil_culture_art_request_20261225.md`, `fil_tv_scene_request_20261214.md`. 넣기 전에 `art_service.dart` 의 `urlInText`·`_byRank` 를 낱말이 똑같을 때만 붙게 고침.
+4. **녹음 목록 다시 내기**: 독음이 옛것(353줄), 대사가 바뀐 15줄은 녹음이 안 쓰임, 필수 회화 10편은 녹음 없음.
+5. **작은 것**: iOS 시작 그림이 기본 그림, `docs/store/store_listing.md` 가 아직 「150편」(지금 160편), 로그인 기기 이름이 `th` 로 감(`account.dart` `_device`), 구독 끝나는 날을 기기에서 셈함.
+
+### 사용자 결정이 남은 것
+- 안드로이드 정식 서명 키(지금은 디버그 키), 스토어 개인정보 문구를 언어별로 둘지.
+- 문화 점검 보고서의 「문화가 아닌 잘못」 목록은 아직 승인받지 않음 — 고치지 말 것.
+- 라오어·크메르어·미얀마어 화면 번역을 원어민에게 볼지.
+
+### 사용자가 정한 것 (바꾸지 말 것)
+- 앱 이름 「필리핀어유니버스」. 절벽 구간은 구어 표 80·127·348·1,238(끝 2,500).
+- 뺀 낱말: gago·lintik·tanga(거친 말), tae(uk 지시로 뺌). `fil_lemma_ko.tsv` 비고에 까닭이 있음 — 되살리지 말 것.
+- 필수 회화 1편: 전화번호 끝자리는 말하지 않고 손가락으로 보여 줌.
+- 회화 그림 자리는 새 그림이 올 때까지 동네 지도로 대신함.
+- 태국어에만 있는 메뉴는 숨김. 전자책 교재의 본문·예문은 앱과 공개 저장소에 옮기지 않음.
+- 물을 것은 고르는 방식으로 사용자에게 바로 묻고 알림을 보냄. 빌드는 말할 때만.
+
+### 자주 쓰는 명령 (이 폴더에서)
+```bash
+flutter analyze lib test && flutter test                        # 확인
+python3 tools/rd_fil.py --fill                                  # 독음 채우기(필수 회화 tv_* 는 덮지 않음)
+python3 tools/cliff/to_app.py && python3 tools/rd_fil.py --fill # 단어표(data/cliff/fil_lemma_ko.tsv) → 앱
+python3 tools/i18n/pack_ui.py                                   # 화면 문구(data/i18n/tr) → 앱 묶음
+python3 tools/i18n/pack_content.py [--upload]                   # 뜻 번역(data/i18n/content_tr) → 서버
+python3 tools/script_publish.py                                 # 서버와 다른 것 보기
+python3 tools/script_publish.py --publish                       # 서버에 올리기(「빠짐」이 1 이상이면 멈추고 uk 에)
+python3 ~/talkverse-uk/tools/i18n_server_diff.py fil            # 문구가 서버에 다 있는지
+~/talkverse/READY/build_turn.sh fil flutter build apk --release # 안드로이드(뒤에서 돌릴 것)
+~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "필리핀어유니버스" -c "바뀐 것 한 줄"
+~/talkverse/READY/build_turn.sh fil bash tools/ios_release.sh   # TestFlight(uk 가 말할 때)
+```
+빌드 전에 `pubspec.yaml` 번호를 올리고(다음 16), 끝나면 `~/talkverse/BUILD_DONE.tsv` 에 한 줄, `flutter clean`. `tools/zealot_push.sh` 는 태국어 앱 것이라 쓰지 말 것.
+
 ## 지금 상태 (12-26) — 단어표 고침·거친 말 뺌(다음 빌드부터), 서버 rev 51, 빌드 없음
 - **뺀 낱말 3개**(사용자 결정 「모두 빼기」): gago·lintik(목록에 있던 것), tanga(「멍청하다」, 우리가 찾은 것). `fil_lemma_ko.tsv` 비고 「욕설(뺌)」. 절벽 낱말 1,125개. 회화 대사는 그대로. bakla 는 사용자가 12-25 에 뜻을 바꾸기로 한 낱말이라 두고, buwisit(짜증)·loko·baliw 도 둠.
 - **뜻 7개**: sama·ulat(「벌레」 뺌)·sakali(「한 번」 → 「혹시」)·karami(「대다수」 → 「많은 양」)·sulit(「시험」 뺌)·pari·pare(신부 → 신부(사제)). 20개 언어 뜻도 맞춤. 옛 뜻 번역은 이미 나간 빌드가 쓰니 남김.
