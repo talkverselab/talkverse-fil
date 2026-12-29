@@ -45,19 +45,30 @@ Future<void> embedInit({bool standalone = false}) async {
   _inited = true;
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
-  await KoReadingPrefs.load();
-  await AppLangPrefs.load();
-  await LearnerPrefs.load();
+  // 하나가 실패해도 나머지와 앱은 이어진다(my·km 에서 옮김 12-29).
+  await _safe('독음 설정', KoReadingPrefs.load);
+  await _safe('화면 언어', AppLangPrefs.load);
+  await _safe('학습자', LearnerPrefs.load);
   CliffService.instance.ensureLoaded(); // 절벽구간 배지 — 기다리지 않음
-  await DevNotes.instance.load();
-  await AuthService.instance.init(); // 실패해도 앱은 뜬다(오프라인)
-  Usage.init(); // 화면 열람 기록(기다리지 않음)
-  WidgetsBinding.instance.addObserver(_PauseAudio()); // 앱이 뒤로 가면 소리를 멈춘다(외부 리뷰 12-13)
-  Purchase.ownStream = standalone; // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다
-  Entitlement.configure(); // 스토어 상품(기다리지 않음) — 가격표 ~/talkverse/PRICING.md
-  if (standalone) UpdateService.instance.loadCurrent(); // 앱 버전 표시(단독 앱만)
+  await _safe('메모', DevNotes.instance.load);
+  await _safe('로그인', AuthService.instance.init); // 오프라인이어도 앱은 뜬다
+  await _safe('서비스', () async {
+    Usage.init(); // 화면 열람 기록(기다리지 않음)
+    WidgetsBinding.instance.addObserver(_PauseAudio()); // 앱이 뒤로 가면 소리를 멈춘다(외부 리뷰 12-13)
+    Purchase.ownStream = standalone; // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다
+    Entitlement.configure(); // 스토어 상품(기다리지 않음) — 가격표 ~/talkverse/PRICING.md
+    if (standalone) UpdateService.instance.loadCurrent(); // 앱 버전 표시(단독 앱만)
+  });
   _startup.value = null;
   _startupWork().then((v) => _startup.value = v); // 기다리지 않는다 — 화면을 먼저 그린다
+}
+
+Future<void> _safe(String what, Future<void> Function() f) async {
+  try {
+    await f();
+  } catch (e) {
+    debugPrint('embedInit: $what 실패 $e');
+  }
 }
 
 /// 서버를 기다리는 시작 일 — 원고와 그림 목록을 함께 확인한다. 하나가 실패해도 앱은 열린다(예외를 내지 않는다).

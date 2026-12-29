@@ -102,8 +102,9 @@ class Purchase {
   static Future<bool> reloadProducts() async {
     if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return false;
     try {
-      if (!await InAppPurchase.instance.isAvailable()) return false;
-      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 15));
+      // 스토어가 답하지 않아도 끝없이 돌지 않게 — 넘으면 「다시 시도 / 닫기」(NOTICES 12-10 04:30)
+      if (!await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) return false;
+      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 10));
       products.value = {for (final d in r.productDetails) d.id: d};
       return products.value.isNotEmpty;
     } catch (_) {
@@ -166,10 +167,10 @@ class Purchase {
     _restoredAny = false;
     status.value = 'pending';
     try {
-      await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 30));
+      await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 20));
     } catch (_) {
       _restoring = false;
-      status.value = 'error'; // 스토어 예외·시간 초과
+      status.value = _restoredAny ? 'restored' : 'error'; // 스토어 예외·시간 초과 — 이미 복원된 것이 있으면 복원됨
       return;
     }
     // 복원할 것이 없으면 스트림에 아무것도 안 오는 플랫폼이 있다 — 잠시 뒤 결과를 정한다

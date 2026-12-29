@@ -73,7 +73,13 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   String _terms(Plan p) => p.lifetime
       ? tr('한 번 결제 · 자동 갱신 없음')
-      : trf('{0}마다 자동 갱신 · 언제든 해지', [p.months == 12 ? tr('1년') : trf('{0}개월', [p.months])]);
+      // 기간마다 문구를 따로 둔다(영어 「every 1 months」 방지, NOTICES 12-08 23:50 — km 에서 옮김 12-29)
+      : switch (p.months) {
+          1 => tr('매월 자동 갱신 · 언제든 해지'),
+          3 => tr('3개월마다 자동 갱신 · 언제든 해지'),
+          12 => tr('매년 자동 갱신 · 언제든 해지'),
+          _ => trf('{0}마다 자동 갱신 · 언제든 해지', [trf('{0}개월', [p.months])]),
+        };
 
   @override
   Widget build(BuildContext context) {
@@ -128,7 +134,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   Text(tr('필리핀어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
                   const SizedBox(height: 6),
-                  for (final p in Purchase.plans.where((x) => !x.bundle && !x.exam)) _planTile(p, busy),
+                  for (final p in Purchase.plans.where((x) => !x.bundle && !x.exam && Purchase.price(x.id) != null)) _planTile(p, busy),
                   if (kOpiReady && Purchase.plans.any((x) => x.exam)) ...[ // OPI 메뉴가 없는 동안 프로+OPI 묶음은 숨김
                     const SizedBox(height: 8),
                     Text(tr('프로+OPI — 이용권 전부 + OPI · OPIc 실전연습'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
@@ -136,10 +142,12 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     for (final p in Purchase.plans.where((x) => x.exam)) _planTile(p, busy),
                     Text(tr('OPI · OPIc 실전연습은 프로+OPI, 평생 이용권, 종합 패키지에서 열립니다.'), style: const TextStyle(fontSize: 11.5, color: AppColors.khramLight)),
                   ],
+                  if (Purchase.plans.any((x) => x.bundle && Purchase.price(x.id) != null)) ...[ // 가격을 못 받은 묶음은 제목도 그리지 않는다
                   const SizedBox(height: 8),
                   Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.khramLight)),
                   const SizedBox(height: 6),
-                  for (final p in Purchase.plans.where((x) => x.bundle)) _planTile(p, busy),
+                  for (final p in Purchase.plans.where((x) => x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                  ],
                   const SizedBox(height: 10),
                   if (st == 'error') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'), style: const TextStyle(color: Colors.redAccent, fontWeight: FontWeight.w700))),
                   if (st == 'nothing') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('복원할 구매가 없습니다.'), style: const TextStyle(color: AppColors.khramLight, fontWeight: FontWeight.w700))),

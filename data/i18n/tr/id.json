@@ -985,6 +985,9 @@
 "모두 받았어요.": "Semua sudah diunduh.",
 "「나중에」를 고르면 받지 않고 앱을 엽니다. 「프로필 · 설정」에서 언제든 받을 수 있어요.": "Jika memilih “Nanti”, aplikasi terbuka tanpa mengunduh. Anda bisa mengunduh kapan saja di “Profil · Pengaturan”.",
 "{0}개를 받지 못했어요.": "{0} item gagal diunduh.",
-"다시 받기": "Unduh lagi"
+"다시 받기": "Unduh lagi",
+"매월 자동 갱신 · 언제든 해지": "Perpanjangan otomatis setiap bulan · batalkan kapan saja",
+"3개월마다 자동 갱신 · 언제든 해지": "Perpanjangan otomatis setiap 3 bulan · batalkan kapan saja",
+"매년 자동 갱신 · 언제든 해지": "Perpanjangan otomatis setiap tahun · batalkan kapan saja"
 }
 }

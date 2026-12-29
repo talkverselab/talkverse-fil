@@ -985,6 +985,9 @@
 "모두 받았어요.": "Đã tải xong tất cả.",
 "「나중에」를 고르면 받지 않고 앱을 엽니다. 「프로필 · 설정」에서 언제든 받을 수 있어요.": "Nếu chọn “Để sau”, ứng dụng sẽ mở mà không tải. Bạn có thể tải bất cứ lúc nào trong “Hồ sơ · Cài đặt”.",
 "{0}개를 받지 못했어요.": "Có {0} mục chưa tải được.",
-"다시 받기": "Tải lại"
+"다시 받기": "Tải lại",
+"매월 자동 갱신 · 언제든 해지": "Tự động gia hạn hằng tháng · Hủy bất cứ lúc nào",
+"3개월마다 자동 갱신 · 언제든 해지": "Tự động gia hạn mỗi 3 tháng · Hủy bất cứ lúc nào",
+"매년 자동 갱신 · 언제든 해지": "Tự động gia hạn hằng năm · Hủy bất cứ lúc nào"
 }
 }

@@ -262,7 +262,7 @@ class ContentSync {
       }
       final tmp = File('${f.path}.part');
       final sink = tmp.openWrite();
-      await res.pipe(sink);
+      await res.pipe(sink).timeout(const Duration(seconds: 60)); // 받다가 끊긴 채 멈춰 있지 않게
       await tmp.rename(f.path);
       return true;
     } catch (e) {
@@ -303,7 +303,7 @@ class ContentSync {
       req.headers.set(HttpHeaders.userAgentHeader, _ua);
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
+      return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 20));
     } finally {
       client.close(force: true);
     }

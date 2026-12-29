@@ -985,6 +985,9 @@
 "모두 받았어요.": "Tout est téléchargé.",
 "「나중에」를 고르면 받지 않고 앱을 엽니다. 「프로필 · 설정」에서 언제든 받을 수 있어요.": "Si vous choisissez « Plus tard », l’app s’ouvre sans rien télécharger. Vous pouvez télécharger à tout moment dans « Profil · Réglages ».",
 "{0}개를 받지 못했어요.": "Éléments non téléchargés : {0}",
-"다시 받기": "Télécharger à nouveau"
+"다시 받기": "Télécharger à nouveau",
+"매월 자동 갱신 · 언제든 해지": "Renouvellement automatique chaque mois · résiliable à tout moment",
+"3개월마다 자동 갱신 · 언제든 해지": "Renouvellement automatique tous les 3 mois · résiliable à tout moment",
+"매년 자동 갱신 · 언제든 해지": "Renouvellement automatique chaque année · résiliable à tout moment"
 }
 }

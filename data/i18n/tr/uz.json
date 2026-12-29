@@ -985,6 +985,9 @@
 "모두 받았어요.": "Hammasi yuklab olindi.",
 "「나중에」를 고르면 받지 않고 앱을 엽니다. 「프로필 · 설정」에서 언제든 받을 수 있어요.": "“Keyinroq” tanlansa, ilova yuklab olmasdan ochiladi. “Profil · Sozlamalar” bo‘limida istalgan payt yuklab olishingiz mumkin.",
 "{0}개를 받지 못했어요.": "{0} ta fayl yuklab olinmadi.",
-"다시 받기": "Qayta yuklab olish"
+"다시 받기": "Qayta yuklab olish",
+"매월 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · istalgan payt bekor qilish mumkin",
+"3개월마다 자동 갱신 · 언제든 해지": "Har 3 oyda avtomatik yangilanadi · istalgan payt bekor qilish mumkin",
+"매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · istalgan payt bekor qilish mumkin"
 }
 }
